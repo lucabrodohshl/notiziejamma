@@ -1,2 +1,7 @@
 ._*
 .DS_Store
+__pycache__/
+*.py[cod]
+/inviojammaontuscia/data/secrets.json
+.env
+.env.*

@@ -1,9 +1,14 @@
 import time
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from inviojammaontuscia.credentials import get_credential, get_gemini_key
 from datetime import  timedelta
 
 
 
-OPENAI_API_KEY_ONTUSCIA= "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"
+OPENAI_API_KEY_ONTUSCIA = get_credential("openai_api_key", "OPENAI_API_KEY")
 
 MODEL = "gemini-2.5-flash"
 
@@ -34,21 +39,23 @@ massimaDurata = timedelta(hours=8)
 
 
 ontuscia_sender_email = "jammatv@gmail.com"
-ontuscia_sender_password = "ikja mgcj pnxn qmyx"
+ontuscia_sender_password = get_credential("ontuscia_sender_password")
 ontuscia_receiver_email = "maurizio@ontuscia.it"
 ontuscia_websites_file = "websitesNovita.txt"  
 
 
 
 jamma_sender_email = "jammatv@gmail.com"
-jamma_sender_password = "ikja mgcj pnxn qmyx"
+jamma_sender_password = get_credential("jamma_sender_password")
 jamma_receiver_email = "news@ontuscia.it"
 jamma_website_file = "websitesJamma.txt" 
 
 
 
 PAROLE_CHIAVE = ["Avvisi", "Novità", "Novita", "News", "AVVISI", "news", "Comunicati", "COMUNICATI", "COMUNICATO", "Pubblicata"]
-GOOGLE_API_KEY = "AIzaSyAeIeIakPAHVOHCcliE4szbe2iwO0svGKo"
+GOOGLE_API_KEY = get_gemini_key()
+HUGGINGFACE_API_KEY = get_credential("huggingface_api_key", "HUGGINGFACE_API_KEY")
+ALBO_SENDER_PASSWORD = get_credential("albo_sender_password")
 
 
 timeoutGiustizia = 60

@@ -1,6 +1,5 @@
 {
   "ai": {
-    "google_api_key": "AIzaSyCL8-U8-3_6ZDzTN6W21ChLv56jSiPYPW4",
     "model": "gemini-2.5-flash",
     "retry_max_attempts": 5,
     "retry_min_wait": 20.0,
@@ -12,7 +11,6 @@
       "smtp_server": "smtp.gmail.com",
       "smtp_port": 465,
       "sender_email": "jammatv@gmail.com",
-      "sender_password": "ikja mgcj pnxn qmyx",
       "receiver_email": "news@ontuscia.it",
       "subject_prefix": "Jamma"
     },
@@ -47,7 +45,6 @@
       "smtp_server": "smtp.gmail.com",
       "smtp_port": 465,
       "sender_email": "jammatv@gmail.com",
-      "sender_password": "ikja mgcj pnxn qmyx",
       "receiver_email": "maurizio@ontuscia.it",
       "subject_prefix": "Ontuscia"
     },
@@ -71,7 +68,6 @@
       "smtp_server": "smtp.gmail.com",
       "smtp_port": 465,
       "sender_email": "jammatv@gmail.com",
-      "sender_password": "ikja mgcj pnxn qmyx",
       "receiver_email": "news@ontuscia.it",
       "subject_prefix": "Giustizia"
     },

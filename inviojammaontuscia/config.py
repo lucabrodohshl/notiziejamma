@@ -1,10 +1,13 @@
 
 import json
 import os
+from copy import deepcopy
 from dataclasses import dataclass, field, asdict
 from datetime import timedelta
 from pathlib import Path
-from typing import List, Optional, Dict, Any, Optional, Dict, Any
+from typing import List, Optional, Dict, Any
+
+from .credentials import get_credential, get_gemini_key, load_credentials, save_credentials
 
 
 # Base directories
@@ -16,8 +19,7 @@ SETTINGS_FILE = DATA_DIR / "settings.json"
 @dataclass
 class AIConfig:
     """Configuration for AI processing."""
-    #google_api_key: str = "AIzaSyAeIeIakPAHVOHCcliE4szbe2iwO0svGKo"
-    google_api_key: str = "AIzaSyAeIeIakPAHVOHCcliE4szbe2iwO0svGKo"
+    google_api_key: str = field(default_factory=get_gemini_key, repr=False)
     model: str = "gemini-2.5-flash"  # Options: gemini-1.5-flash, gemini-1.5-pro, gemini-2.0-flash-exp
     retry_max_attempts: int = 5  # Max retry attempts on 503 errors
     retry_min_wait: float = 2.0  # Minimum wait time (seconds) before retry
@@ -38,7 +40,7 @@ class EmailConfig:
     smtp_server: str = "smtp.gmail.com"
     smtp_port: int = 465
     sender_email: str = ""
-    sender_password: str = ""
+    sender_password: str = field(default="", repr=False)
     receiver_email: str = ""
     subject_prefix: str = ""
     
@@ -99,7 +101,7 @@ AI_CONFIG = AIConfig()
 # Jamma Configuration
 JAMMA_EMAIL_CONFIG = EmailConfig(
     sender_email="jammatv@gmail.com",
-    sender_password="ikja mgcj pnxn qmyx",
+    sender_password=get_credential("jamma_sender_password"),
     receiver_email="news@ontuscia.it",
     subject_prefix="Jamma"
 )
@@ -133,7 +135,7 @@ JAMMA_CONFIG = ScraperConfig(
 # Ontuscia Configuration
 ONTUSCIA_EMAIL_CONFIG = EmailConfig(
     sender_email="jammatv@gmail.com",
-    sender_password="ikja mgcj pnxn qmyx",
+    sender_password=get_credential("ontuscia_sender_password"),
     receiver_email="maurizio@ontuscia.it",
     subject_prefix="Ontuscia"
 )
@@ -158,7 +160,7 @@ ONTUSCIA_CONFIG = ScraperConfig(
 # Giustizia Amministrativa Configuration
 GIUSTIZIA_EMAIL_CONFIG = EmailConfig(
     sender_email="jammatv@gmail.com",
-    sender_password="ikja mgcj pnxn qmyx",
+    sender_password=get_credential("giustizia_sender_password"),
     receiver_email="news@ontuscia.it",
     subject_prefix="Giustizia"
 )
@@ -238,7 +240,7 @@ class ConfigManager:
         """Get default configuration values."""
         return {
             "ai": {
-                "google_api_key": "AIzaSyAeIeIakPAHVOHCcliE4szbe2iwO0svGKo",
+                "google_api_key": "",
                 "model": "gemini-1.5-flash",
                 "retry_max_attempts": 5,
                 "retry_min_wait": 2.0,
@@ -250,7 +252,7 @@ class ConfigManager:
                     "smtp_server": "smtp.gmail.com",
                     "smtp_port": 465,
                     "sender_email": "jammatv@gmail.com",
-                    "sender_password": "ikja mgcj pnxn qmyx",
+                    "sender_password": "",
                     "receiver_email": "news@ontuscia.it",
                     "subject_prefix": "Jamma"
                 },
@@ -272,7 +274,7 @@ class ConfigManager:
                     "smtp_server": "smtp.gmail.com",
                     "smtp_port": 465,
                     "sender_email": "jammatv@gmail.com",
-                    "sender_password": "ikja mgcj pnxn qmyx",
+                    "sender_password": "",
                     "receiver_email": "maurizio@ontuscia.it",
                     "subject_prefix": "Ontuscia"
                 },
@@ -288,7 +290,7 @@ class ConfigManager:
                     "smtp_server": "smtp.gmail.com",
                     "smtp_port": 465,
                     "sender_email": "jammatv@gmail.com",
-                    "sender_password": "ikja mgcj pnxn qmyx",
+                    "sender_password": "",
                     "receiver_email": "news@ontuscia.it",
                     "subject_prefix": "Giustizia"
                 },
@@ -321,8 +323,23 @@ class ConfigManager:
                 self.settings = defaults
         else:
             self.settings = defaults
+
+        credentials = load_credentials(self.settings_file.with_name("secrets.json"))
+        ai = self.settings["ai"]
+        migrate = bool(ai.get("google_api_key"))
+        ai["google_api_key"] = (
+            credentials.get("gemini_api_key") or ai.get("google_api_key")
+            or os.environ.get("GOOGLE_API_KEY") or os.environ.get("GEMINI_API_KEY") or ""
+        )
+        for source in ("jamma", "ontuscia", "giustizia"):
+            email = self.settings[source]["email"]
+            migrate = migrate or bool(email.get("sender_password"))
+            email["sender_password"] = credentials.get(
+                source + "_sender_password", email.get("sender_password", "")
+            )
+        if migrate or not self.settings_file.exists():
             self.save_settings()
-            
+
     def _deep_merge(self, base: Dict, override: Dict) -> Dict:
         """Deep merge two dictionaries."""
         result = base.copy()
@@ -336,8 +353,16 @@ class ConfigManager:
     def save_settings(self):
         """Save current settings to file."""
         self._ensure_data_dir()
+        private_path = self.settings_file.with_name("secrets.json")
+        credentials = load_credentials(private_path)
+        public_settings = deepcopy(self.settings)
+        credentials["gemini_api_key"] = public_settings["ai"].pop("google_api_key", "")
+        for source in ("jamma", "ontuscia", "giustizia"):
+            credentials[source + "_sender_password"] = public_settings[source]["email"].pop("sender_password", "")
+        save_credentials(credentials, private_path)
         with open(self.settings_file, 'w', encoding='utf-8') as f:
-            json.dump(self.settings, f, indent=2, ensure_ascii=False)
+            json.dump(public_settings, f, indent=2, ensure_ascii=False)
+            f.write("\n")
             
     def get(self, *keys, default=None):
         """Get a nested setting value."""

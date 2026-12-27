@@ -8,13 +8,13 @@ from datetime import datetime, timedelta
 from urllib.parse import urljoin
 import os
 from google import genai
+import config
 import PyPDF2
 from io import BytesIO   # For in-memory file handling
 
 
-HUGGINGFACE_API_KEY = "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"  # Access the API key
-GOOGLE_API_KEY = "AIzaSyAuTWLIcMJ81cOpO8Q-PxS2Ht7Q_EclEYQ"
-os.environ["GENAI_API_KEY"] = GOOGLE_API_KEY
+HUGGINGFACE_API_KEY = config.HUGGINGFACE_API_KEY
+GOOGLE_API_KEY = config.GOOGLE_API_KEY
 client = genai.Client(api_key=GOOGLE_API_KEY)
 
 PROMPT = "Usa il contenuto del pdf per crearmi un articolo da giornale SEO. Non usare gli asterschi, elenchi e emojii. Non usare sotto titoli. Non usare il doppio asterisco per il bold. Pronto da copia incolla"
@@ -44,7 +44,7 @@ def process_with_ai_hug(text, prompt_prefix=PROMPT, model_name="mistralai/Devstr
         return "Error: HUGGINGFACE_API_KEY is not set."
 
     api_url = "https://api-inference.huggingface.co/models/gpt2"
-    headers = {"Authorization": f"Bearer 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"}
+    headers = {"Authorization": f"Bearer {HUGGINGFACE_API_KEY}"}
 
     prompt = f"{prompt_prefix} {text}"
     payload = {"inputs": prompt}
@@ -84,7 +84,7 @@ def save_article_to_file(article, website, useless=""):
 def send_article_via_email(article, website, file_url=""):
     # Replace with your email credentials
     sender_email = "jammatv@gmail.com"
-    sender_password = "ikja mgcj pnxn qmyx"
+    sender_password = config.ALBO_SENDER_PASSWORD
     receiver_email = "maurizio@ontuscia.it"
 
     msg = MIMEText(article)
