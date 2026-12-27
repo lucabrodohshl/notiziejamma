@@ -9,6 +9,7 @@ from urllib.parse import urljoin
 import os
 from google import genai
 import config
+from inviojammaontuscia.services.email_service import connect_smtp, smtp_password
 import PyPDF2
 from io import BytesIO   # For in-memory file handling
 
@@ -92,9 +93,11 @@ def send_article_via_email(article, website, file_url=""):
     msg["From"] = sender_email
     msg["To"] = receiver_email
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
-        smtp.login(sender_email, sender_password)
-        smtp.send_message(msg)
+    with connect_smtp("smtp.gmail.com", 465) as smtp:
+        smtp.login(sender_email.strip(), smtp_password("smtp.gmail.com", sender_password))
+        refused = smtp.send_message(msg)
+        if refused:
+            raise smtplib.SMTPRecipientsRefused(refused)
 
 
 def check_for_new_articles(websites_file, lookback_hours=1):

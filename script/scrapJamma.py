@@ -17,6 +17,7 @@ from tqdm import tqdm
 import time
 from google import genai
 import config
+from inviojammaontuscia.services.email_service import connect_smtp, smtp_password
 from inviojammaontuscia.services.pending_mail import PendingMail
 client = genai.Client(api_key=config.GOOGLE_API_KEY)
 script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -83,9 +84,11 @@ def send_article_via_email(article, website, file_url=""):
     msg["To"] = config.jamma_receiver_email
 
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
-        smtp.login(config.jamma_sender_email, config.jamma_sender_password)
-        smtp.send_message(msg)
+    with connect_smtp("smtp.gmail.com", 465) as smtp:
+        smtp.login(config.jamma_sender_email.strip(), smtp_password("smtp.gmail.com", config.jamma_sender_password))
+        refused = smtp.send_message(msg)
+        if refused:
+            raise smtplib.SMTPRecipientsRefused(refused)
 
 PAROLE_CHIAVE = ["Avvisi", "Novità", "Novita", "News", "AVVISI", "news", "ANNOUNCEMENTS", "INTERACTIVE GAMING", "aktuelnosti", "releases", "Releases", "nieuws", "HEADLINES", "nyheder", "NYHEDER", "Nyheder"]
 SITI_NO_PAROLE_CHIAVE = ["https://www.gamingcommission.be/nl/nieuws/recent-nieuws", "https://www.gamingcommission.gov.gr/index.php/enimerosi/deltia-typou", "https://www.gluecksspiel-behoerde.de/de/news"]

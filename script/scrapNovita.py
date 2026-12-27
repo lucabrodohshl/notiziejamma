@@ -21,6 +21,7 @@ from urllib.parse import urlparse
 import re
 from google import genai
 import config
+from inviojammaontuscia.services.email_service import connect_smtp, smtp_password
 from inviojammaontuscia.services.pending_mail import PendingMail
 
 client = genai.Client(api_key=config.GOOGLE_API_KEY)
@@ -53,9 +54,11 @@ def send_article_via_email(article, website, file_url=""):
     msg["From"] = config.ontuscia_sender_email
     msg["To"] = config.ontuscia_receiver_email
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
-        smtp.login(config.ontuscia_sender_email, config.ontuscia_sender_password)
-        smtp.send_message(msg)
+    with connect_smtp("smtp.gmail.com", 465) as smtp:
+        smtp.login(config.ontuscia_sender_email.strip(), smtp_password("smtp.gmail.com", config.ontuscia_sender_password))
+        refused = smtp.send_message(msg)
+        if refused:
+            raise smtplib.SMTPRecipientsRefused(refused)
 def save_article_to_file(article, website, useless=""):
     filename = f"{website.replace('://', '_').replace('.', '_')}_{datetime.now().strftime('%Y%m%d%H%M%S')}.txt"
     with open(filename, "w", encoding="utf-8") as f:

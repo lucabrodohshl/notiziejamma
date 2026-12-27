@@ -376,7 +376,7 @@ class SettingsFrame(tk.Frame):
         self._create_section_header(parent, "Impostazioni Jamma")
         
         self.jamma_sender_email = self._create_entry_field(parent, "Email Mittente:")
-        self.jamma_sender_password = self._create_entry_field(parent, "Password Mittente:", show="•")
+        self.jamma_sender_password = self._create_entry_field(parent, "Password per app Gmail:", show="•")
         self._add_smtp_test_button("jamma", self.jamma_sender_password)
         self.jamma_receiver_email = self._create_entry_field(parent, "Email Destinatario:")
         self.jamma_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")
@@ -389,7 +389,7 @@ class SettingsFrame(tk.Frame):
         self._create_section_header(parent, "Impostazioni Ontuscia")
         
         self.ontuscia_sender_email = self._create_entry_field(parent, "Email Mittente:")
-        self.ontuscia_sender_password = self._create_entry_field(parent, "Password Mittente:", show="•")
+        self.ontuscia_sender_password = self._create_entry_field(parent, "Password per app Gmail:", show="•")
         self._add_smtp_test_button("ontuscia", self.ontuscia_sender_password)
         self.ontuscia_receiver_email = self._create_entry_field(parent, "Email Destinatario:")
         self.ontuscia_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")
@@ -402,7 +402,7 @@ class SettingsFrame(tk.Frame):
         self._create_section_header(parent, "Impostazioni Giustizia Amministrativa")
         
         self.giustizia_sender_email = self._create_entry_field(parent, "Email Mittente:")
-        self.giustizia_sender_password = self._create_entry_field(parent, "Password Mittente:", show="•")
+        self.giustizia_sender_password = self._create_entry_field(parent, "Password per app Gmail:", show="•")
         self._add_smtp_test_button("giustizia", self.giustizia_sender_password)
         self.giustizia_receiver_email = self._create_entry_field(parent, "Email Destinatario:")
         self.giustizia_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")

@@ -1,4 +1,5 @@
 import smtplib
+import socket
 import ssl
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
@@ -9,6 +10,58 @@ from ..config import EmailConfig
 
 
 logger = logging.getLogger(__name__)
+
+
+def smtp_password(server: str, password: str) -> str:
+    """Accept Gmail app passwords copied in their four groups of characters."""
+    if server.lower() == "smtp.gmail.com":
+        compact = "".join(password.split())
+        if len(compact) == 16:
+            return compact
+    return password.strip()
+
+
+def connect_smtp(server: str, port: int):
+    """Connect securely with SSL or STARTTLS, including Gmail's alternate port."""
+    context = ssl.create_default_context()
+
+    def starttls_connection():
+        smtp = smtplib.SMTP(server, 587, timeout=30)
+        try:
+            smtp.ehlo()
+            smtp.starttls(context=context)
+            smtp.ehlo()
+            return smtp
+        except Exception:
+            smtp.close()
+            raise
+
+    if port == 587:
+        return starttls_connection()
+    try:
+        return smtplib.SMTP_SSL(server, port, context=context, timeout=30)
+    except (TimeoutError, ConnectionRefusedError, ConnectionResetError, smtplib.SMTPServerDisconnected):
+        if server.lower() == "smtp.gmail.com" and port == 465:
+            return starttls_connection()
+        raise
+
+
+def smtp_error_message(error: Exception) -> str:
+    if isinstance(error, smtplib.SMTPAuthenticationError):
+        return f"Autenticazione SMTP rifiutata ({error.smtp_code}). Usa una password per app Gmail valida."
+    if isinstance(error, socket.gaierror):
+        return "Impossibile risolvere l'indirizzo DNS del server SMTP."
+    if isinstance(error, ssl.SSLCertVerificationError):
+        return "Errore di verifica del certificato TLS del server SMTP."
+    if isinstance(error, TimeoutError):
+        return "Tempo di connessione SMTP scaduto. Verifica la rete e le porte 465/587."
+    if isinstance(error, ConnectionRefusedError):
+        return "Connessione SMTP rifiutata. Verifica la rete e le porte 465/587."
+    if isinstance(error, smtplib.SMTPResponseException):
+        return f"Il server SMTP ha restituito l'errore {error.smtp_code}."
+    if isinstance(error, smtplib.SMTPException):
+        return "Il server SMTP ha interrotto o rifiutato la comunicazione."
+    return "Impossibile raggiungere il server SMTP. Verifica la connessione."
 
 
 class EmailService:
@@ -24,10 +77,10 @@ class EmailService:
         self.config = config
 
     def _connect(self):
-        return smtplib.SMTP_SSL(
-            self.config.smtp_server, self.config.smtp_port,
-            context=ssl.create_default_context(), timeout=30
-        )
+        return connect_smtp(self.config.smtp_server, self.config.smtp_port)
+
+    def _login(self, smtp):
+        smtp.login(self.config.sender_email.strip(), smtp_password(self.config.smtp_server, self.config.sender_password))
 
     def test_authentication(self) -> tuple[bool, str]:
         """Check the configured SMTP connection and login without sending a message."""
@@ -35,14 +88,10 @@ class EmailService:
             return False, "Inserisci l'indirizzo del mittente e la password per app."
         try:
             with self._connect() as smtp:
-                smtp.login(self.config.sender_email, self.config.sender_password)
+                self._login(smtp)
             return True, "Connessione SMTP e autenticazione riuscite."
-        except smtplib.SMTPAuthenticationError as error:
-            return False, f"Autenticazione SMTP rifiutata ({error.smtp_code}). Verifica la password per app Gmail."
-        except OSError:
-            return False, "Impossibile raggiungere il server SMTP. Verifica la connessione."
-        except smtplib.SMTPException:
-            return False, "Il server SMTP ha rifiutato la connessione. Verifica le impostazioni del mittente."
+        except (OSError, smtplib.SMTPException) as error:
+            return False, smtp_error_message(error)
         
     def send_article(
         self, 
@@ -79,10 +128,7 @@ class EmailService:
             
             # Send email
             with self._connect() as smtp:
-                smtp.login(
-                    self.config.sender_email, 
-                    self.config.sender_password
-                )
+                self._login(smtp)
                 refused = smtp.send_message(msg)
                 if refused:
                     logger.error("Invio SMTP rifiutato per %d destinatari", len(refused))
@@ -91,11 +137,8 @@ class EmailService:
             logger.info(f"Email sent successfully for article from {source_url}")
             return True
             
-        except smtplib.SMTPAuthenticationError as e:
-            logger.error("Autenticazione SMTP rifiutata (%s). Verifica la password per app Gmail.", e.smtp_code)
-            return False
-        except smtplib.SMTPException as e:
-            logger.error(f"SMTP error sending email: {e}")
+        except (OSError, smtplib.SMTPException) as e:
+            logger.error("%s", smtp_error_message(e))
             return False
         except Exception as e:
             logger.error(f"Unexpected error sending email: {e}")
