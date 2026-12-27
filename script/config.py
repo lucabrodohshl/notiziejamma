@@ -22,7 +22,7 @@ PROMPT_GIUSTIZIA = "Usa il contenuto di questo documento per creare un articolo 
 
 
 
-TERMINI_RICERCA_GIUSTIZIA = ["BINGO", "Scommesse" "awp", "vlt", "gioco", "azzardo", "lotteria", "lotterie", "intrattenimento", "pvr", "ctd", "preu", "tabaccheria" "sala giochi"]
+TERMINI_RICERCA_GIUSTIZIA = ["BINGO", "Scommesse", "awp", "vlt", "gioco", "azzardo", "lotteria", "lotterie", "intrattenimento", "pvr", "ctd", "preu", "tabaccheria", "sala giochi"]
 
 
 

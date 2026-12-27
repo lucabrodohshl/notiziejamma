@@ -58,6 +58,17 @@ pip install requests beautifulsoup4 google-generativeai tqdm
 
 ## Usage
 
+### Giustizia Amministrativa
+
+Il motore di ricerca aggiornato del portale può richiedere JavaScript. Installa
+le dipendenze nell'ambiente Python usato dall'applicazione e prepara Chromium
+per il fallback automatico di Giustizia Amministrativa:
+
+```bash
+python -m pip install -r requirements.txt
+python -m playwright install chromium
+```
+
 ### GUI Application (Recommended)
 
 The easiest way to use this tool is with the graphical interface:

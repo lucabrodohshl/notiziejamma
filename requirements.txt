@@ -16,6 +16,7 @@ pyasn1_modules==0.4.2
 pydantic==2.11.5
 pydantic_core==2.33.2
 PyPDF2==3.0.1
+playwright>=1.51
 PySocks 
 requests 
 rsa==4.9.1
