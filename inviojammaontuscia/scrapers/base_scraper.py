@@ -16,6 +16,7 @@ from ..config import ScraperConfig, get_config_manager
 from ..services.ai_processor import AIProcessor
 from ..services.email_service import EmailService
 from ..services.http_client import HttpClient
+from ..services.pending_mail import PendingMail
 
 
 logger = logging.getLogger(__name__)
@@ -382,77 +383,60 @@ class BaseScraper(ABC):
             index: The website index.
             storico: If True, only record articles without sending emails.
         """
-        # Load checkpoint
-        checkpoint = self.load_checkpoint(index)
-        
-        # Fetch current HTML
-        response = self.http_client.get(website)
-        if not response:
-            return
-            
-        new_html = BeautifulSoup(response.content, "html.parser")
-        new_html_str = str(new_html)
-        
-        # Load old HTML and compute diff
-        old_html = self.load_old_html(index)
-        diff = self.get_html_diff(old_html, new_html_str)
-        
-        # Save current state
-        self.save_html(index, new_html_str)
-        self.save_diff(index, diff)
-        
-        # Extract news links
-        news_links = self.extract_news_links(
-            website, response.text, diff, checkpoint, index
-        )
-        
-        # Salva il conteggio delle notizie trovate
-        self.save_news_count(index, len(news_links))
-        
-        tqdm.write(f"Trovate {len(news_links)} notizie per {self.get_website_name(website)}")
-        
-        # Process each news article
-        for news_id, news_url in tqdm(news_links, position=1, leave=False):
-            # Check if we should stop
-            if self.should_stop():
-                tqdm.write("Elaborazione articoli interrotta")
-                return
-                
-            if "rss" in news_url:
-                continue
-                
+        pending = PendingMail(self.config.data_folder, website)
+        with pending.lock:
+            pending.load()
+            checkpoint = self.load_checkpoint(index)
+            response = self.http_client.get(website)
+            if response:
+                new_html_str = str(BeautifulSoup(response.content, "html.parser"))
+                diff = self.get_html_diff(self.load_old_html(index), new_html_str)
+                news_links = self.extract_news_links(
+                    website, response.text, diff, checkpoint, index
+                )
+
+                # Persist the new work before advancing either discovery checkpoint.
+                if not storico:
+                    pending.add(url for _, url in news_links)
+                if news_links and self.has_vue_news_component(response.text):
+                    self.save_checkpoint(index, news_links[0][0])
+                self.save_html(index, new_html_str)
+                self.save_diff(index, diff)
+                self.save_news_count(index, len(news_links))
+                tqdm.write(f"Trovate {len(news_links)} notizie per {self.get_website_name(website)}")
+
             if storico:
-                tqdm.write(f"[Storico mode] Skipping article: {news_url}")
-                continue
-                
-            self.process_article(news_url)
-            
-    def process_article(self, url: str) -> None:
-        """
-        Fetch, process with AI, and send an article via email.
-        
-        Args:
-            url: The article URL.
-        """
-        response = self.http_client.get(url)
-        if not response:
-            return
-            
-        article_html = BeautifulSoup(response.content, "html.parser")
-        
-        # Process with AI
-        article = self.ai_processor.create_article(
-            str(article_html), 
-            self.config.prompt
-        )
-        
-        if article:
-            success = self.email_service.send_article(article, url)
-            if not success:
-                tqdm.write(f"Failed to send email for article: {url}")
-        else:
-            tqdm.write(f"Failed to process article with AI: {url}")
-            
+                return
+            if pending.articles:
+                tqdm.write(f"{len(pending.articles)} email da inviare per {self.get_website_name(website)}")
+            for news_url in tqdm(list(pending.articles), position=1, leave=False):
+                if self.should_stop():
+                    tqdm.write("Elaborazione articoli interrotta")
+                    return
+                if self.process_article(news_url, pending):
+                    pending.complete(news_url)
+
+    def process_article(self, url: str, pending: Optional[PendingMail] = None) -> bool:
+        """Prepare and send an article, retaining it in the queue on failure."""
+        article = pending.articles.get(url) if pending else None
+        if not article:
+            response = self.http_client.get(url)
+            if not response:
+                return False
+            article_html = BeautifulSoup(response.content, "html.parser")
+            article = self.ai_processor.create_article(str(article_html), self.config.prompt)
+            if not article:
+                tqdm.write(f"Elaborazione articolo non riuscita: {url}")
+                return False
+            if pending:
+                pending.remember(url, article)
+
+        if self.email_service.send_article(article, url):
+            tqdm.write(f"Email inviata: {url}")
+            return True
+        tqdm.write(f"Email in attesa di invio: {url}")
+        return False
+
     def run(self, storico: bool = False) -> None:
         """
         Run the scraper on all configured websites.

@@ -5,3 +5,4 @@ __pycache__/
 /inviojammaontuscia/data/secrets.json
 .env
 .env.*
+pending_mail/

@@ -47,7 +47,7 @@ def send_article_via_email(article, website, file_url=""):
     msg["To"] = config.jamma_receiver_email
 
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
         smtp.login(config.jamma_sender_email, config.jamma_sender_password)
         smtp.send_message(msg)
 

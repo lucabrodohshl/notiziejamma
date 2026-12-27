@@ -63,16 +63,12 @@ class JammaScraper(BaseScraper):
             vue_links = self.extract_news_from_vue_component(html_content)
             
             for title, url in vue_links:
-                news_id = self.extract_news_id(url)
+                news_id = self.extract_news_id(url) or url
                 if news_id != checkpoint:
-                    news_links.append((news_id or "NO", url))
+                    news_links.append((news_id, url))
                 else:
                     break
                     
-            # Update checkpoint with first (newest) item
-            if news_links:
-                self.save_checkpoint(index, news_links[0][0])
-                
             return news_links
             
         # Handle sites that don't require keyword filtering

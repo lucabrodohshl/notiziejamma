@@ -9,7 +9,8 @@ import threading
 
 from .styles import ModernStyle, setup_mousewheel_scrolling
 from .components import ModernButton
-from ..config import DEFAULT_AI_MODEL, get_config_manager, ConfigManager
+from ..config import DEFAULT_AI_MODEL, EmailConfig, get_config_manager, ConfigManager
+from ..services.email_service import EmailService
 
 
 # Text-generation models from the Google AI Studio catalog (December 2026).
@@ -321,6 +322,34 @@ class SettingsFrame(tk.Frame):
     def _model_fetch_error(self, message):
         self.ai_model_refresh_btn.config(text="Aggiorna", state=tk.NORMAL)
         messagebox.showerror("Errore Gemini", message)
+
+    def _add_smtp_test_button(self, source, password_entry):
+        button = tk.Button(password_entry.master, text="Verifica SMTP", font=ModernStyle.get_font(10), padx=8)
+        button.configure(command=lambda: self._test_smtp(source, button))
+        button.pack(side=tk.LEFT, padx=(6, 0))
+
+    def _test_smtp(self, source, button):
+        email_settings = self.config_manager.get(source, "email", default={})
+        config = EmailConfig(
+            smtp_server=email_settings.get("smtp_server", "smtp.gmail.com"),
+            smtp_port=email_settings.get("smtp_port", 465),
+            sender_email=getattr(self, f"{source}_sender_email").get().strip(),
+            sender_password=getattr(self, f"{source}_sender_password").get().strip(),
+        )
+        button.configure(text="Verifica...", state=tk.DISABLED)
+
+        def finish(success, message):
+            button.configure(text="Verifica SMTP", state=tk.NORMAL)
+            if success:
+                messagebox.showinfo("SMTP", message)
+            else:
+                messagebox.showerror("Errore SMTP", message)
+
+        def check():
+            success, message = EmailService(config).test_authentication()
+            self.after(0, lambda: finish(success, message))
+
+        threading.Thread(target=check, daemon=True).start()
     
     def _update_model_list(self, models: List[str]):
         """Aggiorna la lista dei modelli nel dropdown."""
@@ -348,6 +377,7 @@ class SettingsFrame(tk.Frame):
         
         self.jamma_sender_email = self._create_entry_field(parent, "Email Mittente:")
         self.jamma_sender_password = self._create_entry_field(parent, "Password Mittente:", show="•")
+        self._add_smtp_test_button("jamma", self.jamma_sender_password)
         self.jamma_receiver_email = self._create_entry_field(parent, "Email Destinatario:")
         self.jamma_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")
         self.jamma_prompt = self._create_text_field(parent, "Prompt AI:", height=8)
@@ -360,6 +390,7 @@ class SettingsFrame(tk.Frame):
         
         self.ontuscia_sender_email = self._create_entry_field(parent, "Email Mittente:")
         self.ontuscia_sender_password = self._create_entry_field(parent, "Password Mittente:", show="•")
+        self._add_smtp_test_button("ontuscia", self.ontuscia_sender_password)
         self.ontuscia_receiver_email = self._create_entry_field(parent, "Email Destinatario:")
         self.ontuscia_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")
         self.ontuscia_prompt = self._create_text_field(parent, "Prompt AI:", height=8)
@@ -372,6 +403,7 @@ class SettingsFrame(tk.Frame):
         
         self.giustizia_sender_email = self._create_entry_field(parent, "Email Mittente:")
         self.giustizia_sender_password = self._create_entry_field(parent, "Password Mittente:", show="•")
+        self._add_smtp_test_button("giustizia", self.giustizia_sender_password)
         self.giustizia_receiver_email = self._create_entry_field(parent, "Email Destinatario:")
         self.giustizia_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")
         self.giustizia_prompt = self._create_text_field(parent, "Prompt AI:", height=8)

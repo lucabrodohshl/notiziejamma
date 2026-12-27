@@ -1,4 +1,5 @@
 import smtplib
+import ssl
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 import logging
@@ -21,6 +22,27 @@ class EmailService:
             config: Email configuration containing SMTP settings and credentials.
         """
         self.config = config
+
+    def _connect(self):
+        return smtplib.SMTP_SSL(
+            self.config.smtp_server, self.config.smtp_port,
+            context=ssl.create_default_context(), timeout=30
+        )
+
+    def test_authentication(self) -> tuple[bool, str]:
+        """Check the configured SMTP connection and login without sending a message."""
+        if not self.config.sender_email or not self.config.sender_password:
+            return False, "Inserisci l'indirizzo del mittente e la password per app."
+        try:
+            with self._connect() as smtp:
+                smtp.login(self.config.sender_email, self.config.sender_password)
+            return True, "Connessione SMTP e autenticazione riuscite."
+        except smtplib.SMTPAuthenticationError as error:
+            return False, f"Autenticazione SMTP rifiutata ({error.smtp_code}). Verifica la password per app Gmail."
+        except OSError:
+            return False, "Impossibile raggiungere il server SMTP. Verifica la connessione."
+        except smtplib.SMTPException:
+            return False, "Il server SMTP ha rifiutato la connessione. Verifica le impostazioni del mittente."
         
     def send_article(
         self, 
@@ -56,21 +78,21 @@ class EmailService:
             msg.attach(MIMEText(body, "plain", "utf-8"))
             
             # Send email
-            with smtplib.SMTP_SSL(
-                self.config.smtp_server, 
-                self.config.smtp_port
-            ) as smtp:
+            with self._connect() as smtp:
                 smtp.login(
                     self.config.sender_email, 
                     self.config.sender_password
                 )
-                smtp.send_message(msg)
+                refused = smtp.send_message(msg)
+                if refused:
+                    logger.error("Invio SMTP rifiutato per %d destinatari", len(refused))
+                    return False
                 
             logger.info(f"Email sent successfully for article from {source_url}")
             return True
             
         except smtplib.SMTPAuthenticationError as e:
-            logger.error(f"SMTP authentication failed: {e}")
+            logger.error("Autenticazione SMTP rifiutata (%s). Verifica la password per app Gmail.", e.smtp_code)
             return False
         except smtplib.SMTPException as e:
             logger.error(f"SMTP error sending email: {e}")

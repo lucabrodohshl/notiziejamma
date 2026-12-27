@@ -21,6 +21,7 @@ from urllib.parse import urlparse
 import re
 from google import genai
 import config
+from inviojammaontuscia.services.pending_mail import PendingMail
 
 client = genai.Client(api_key=config.GOOGLE_API_KEY)
 
@@ -52,7 +53,7 @@ def send_article_via_email(article, website, file_url=""):
     msg["From"] = config.ontuscia_sender_email
     msg["To"] = config.ontuscia_receiver_email
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
         smtp.login(config.ontuscia_sender_email, config.ontuscia_sender_password)
         smtp.send_message(msg)
 def save_article_to_file(article, website, useless=""):
@@ -176,9 +177,6 @@ def check_for_new_articles(websites_file, lookback_hours=1, storico=False):
         
 
             diff = get_html_diff(old_html, str(new_html))
-            filename = f"ontuscia/old_html/web{i}.txt"
-            with open(filename, "w", encoding="utf-8") as f:
-                f.write(str(new_html))
 
             filename = f"ontuscia/diff/web{i}.txt"
             with open(filename, "w", encoding="utf-8") as f:
@@ -189,15 +187,12 @@ def check_for_new_articles(websites_file, lookback_hours=1, storico=False):
                 temp = []
                 news_links = extract_news_from_vue_component(response.text)
                 for title, url in news_links:
-                    news_id = extract_news_id(url)
+                    news_id = extract_news_id(url) or url
                     if news_id != checkpoint_line:
                         temp.append(( news_id, url))
                     else:
                         break
                 news_links=temp
-                if(len(temp)>0):
-                    with open(f"ontuscia/checkpoints_novita/{i+1}.txt", "w+") as file:
-                        file.write(str(temp[0][0]))
                 
             else:
                 diff_html = BeautifulSoup(diff, "html.parser")
@@ -218,27 +213,34 @@ def check_for_new_articles(websites_file, lookback_hours=1, storico=False):
                                 news_links.append(("NO",full_url))  
             tqdm.write(f"Trovate {str(len(news_links))} news per {name}")
 
-            for _,news_link in tqdm(news_links, position=1, leave=False):
-                if "rss" in news_link:
-                                continue
-                headers = {
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                                "Chrome/114.0.0.0 Safari/537.36"
-                }
-
+            pending = PendingMail("ontuscia", website)
+            with pending.lock:
+                pending.load()
                 if not storico:
-                    response = requests.get(news_link, headers=headers)
-                    response.raise_for_status()
-                    new_html = BeautifulSoup(response.content, "html.parser")
-                    seo_article = process_with_ai(file_content=new_html)  # Pass the content directly
-                    if seo_article:
-                        try:
-                    	    send_article_via_email(seo_article, "tests/test", news_link)
-                        except Exception as e:
-                    	    tqdm.write("Errore nel mandare email", e) 
-                else:
-                    tqdm.write("Sto facendo lo storico, non invierò la notizia")
+                    pending.add(url for _, url in news_links)
+                if has_vue and news_links:
+                    with open(f"ontuscia/checkpoints_novita/{i+1}.txt", "w", encoding="utf-8") as file:
+                        file.write(str(news_links[0][0]))
+                with open(f"ontuscia/old_html/web{i}.txt", "w", encoding="utf-8") as file:
+                    file.write(str(new_html))
+                if storico:
+                    continue
+                for news_link in tqdm(list(pending.articles), position=1, leave=False):
+                    try:
+                        seo_article = pending.articles[news_link]
+                        if not seo_article:
+                            response = requests.get(news_link, headers=headers, timeout=config.timeoutOntuscia)
+                            response.raise_for_status()
+                            article_html = BeautifulSoup(response.content, "html.parser")
+                            seo_article = process_with_ai(file_content=article_html)
+                            if not seo_article:
+                                continue
+                            pending.remember(news_link, seo_article)
+                        send_article_via_email(seo_article, "tests/test", news_link)
+                        pending.complete(news_link)
+                        tqdm.write(f"Email inviata: {news_link}")
+                    except Exception as exc:
+                        tqdm.write(f"Email in attesa di invio: {news_link} ({type(exc).__name__})")
         except requests.exceptions.RequestException as e:
             tqdm.write(f"Error fetching website: {website} - {e}")
 
