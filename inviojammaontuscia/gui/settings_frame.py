@@ -9,19 +9,23 @@ import threading
 
 from .styles import ModernStyle, setup_mousewheel_scrolling
 from .components import ModernButton
-from ..config import get_config_manager, ConfigManager
+from ..config import DEFAULT_AI_MODEL, get_config_manager, ConfigManager
 
 
-# Fallback models in case API is unavailable
+# Text-generation models from the Google AI Studio catalog (December 2026).
 FALLBACK_MODELS = [
-    "gemini-2.5-flash",
-    "gemini-2.5-pro",
-    "gemini-2.0-flash",
-    "gemini-2.0-flash-lite",
-    "gemini-1.5-flash",
-    "gemini-1.5-pro",
+    "gemini-helium",
+    "gemini-4-carbon",
+    "gemini-4-neon",
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.1-pro-preview",
+    "gemini-3-flash-preview",
+    "gemini-2.5-flash-lite",
     "gemini-flash-latest",
-    "gemini-pro-latest",
 ]
 
 
@@ -37,12 +41,15 @@ def fetch_available_models(api_key: str) -> List[str]:
     """
     from google import genai
 
-    with genai.Client(api_key=api_key) as client:
-        return [
+    multimedia = ("-tts", "-audio", "-image", "-live", "nano-banana", "-omni-", "-transcribe")
+    with genai.Client(api_key=api_key.strip()) as client:
+        models = {
             model.name.removeprefix("models/")
             for model in client.models.list()
             if model.name and "generateContent" in (model.supported_actions or [])
-        ]
+            and not any(marker in model.name.lower() for marker in multimedia)
+        }
+    return [model for model in FALLBACK_MODELS if model in models] + sorted(models.difference(FALLBACK_MODELS))
 
 
 class SettingsFrame(tk.Frame):
@@ -205,6 +212,12 @@ class SettingsFrame(tk.Frame):
         self._create_section_header(parent, "Impostazioni AI")
         
         self.ai_api_key = self._create_entry_field(parent, "Chiave API Google:", show="•")
+        self.ai_api_key.configure(width=30)
+        for label, command in (("Incolla", self._paste_api_key), ("Salva chiave", self._save_api_key)):
+            tk.Button(self.ai_api_key.master, text=label, command=command,
+                      font=ModernStyle.get_font(10), padx=8).pack(side=tk.LEFT, padx=(6, 0))
+        paste_shortcut = "<Command-v>" if self.tk.call("tk", "windowingsystem") == "aqua" else "<Control-v>"
+        self.ai_api_key.bind(paste_shortcut, self._paste_api_key)
         
         # Model dropdown
         self.ai_model, self.ai_model_refresh_btn = self._create_model_dropdown(parent)
@@ -212,6 +225,29 @@ class SettingsFrame(tk.Frame):
         self.ai_retry_max_attempts = self._create_entry_field(parent, "Max Tentativi Retry:")
         self.ai_retry_min_wait = self._create_entry_field(parent, "Attesa Min Retry (sec):")
         self.ai_retry_max_wait = self._create_entry_field(parent, "Attesa Max Retry (sec):")
+
+    def _paste_api_key(self, event=None):
+        try:
+            api_key = self.clipboard_get().strip()
+        except tk.TclError:
+            messagebox.showwarning("Appunti vuoti", "Copia prima la chiave API da Google AI Studio.")
+        else:
+            self.ai_api_key.delete(0, tk.END)
+            self.ai_api_key.insert(0, api_key)
+            self.ai_api_key.focus_set()
+        return "break"
+
+    def _save_api_key(self):
+        api_key = self.ai_api_key.get().strip()
+        if not api_key:
+            messagebox.showwarning("Chiave mancante", "Inserisci la chiave API Google.")
+            return
+        try:
+            self.config_manager.save_gemini_key(api_key)
+        except (OSError, ValueError):
+            messagebox.showerror("Errore", "Impossibile salvare la chiave nel file locale.")
+        else:
+            messagebox.showinfo("Chiave salvata", "Chiave salvata localmente. Premi Aggiorna per verificare i modelli disponibili.")
     
     def _create_model_dropdown(self, parent):
         """Crea un dropdown per la selezione del modello."""
@@ -253,7 +289,7 @@ class SettingsFrame(tk.Frame):
     
     def _refresh_models(self):
         """Aggiorna la lista dei modelli disponibili dall'API."""
-        api_key = self.ai_api_key.get()
+        api_key = self.ai_api_key.get().strip()
         if not api_key:
             messagebox.showwarning("API Key Mancante", 
                                   "Inserisci prima la chiave API Google.")
@@ -267,7 +303,14 @@ class SettingsFrame(tk.Frame):
                 models = fetch_available_models(api_key)
             except Exception as error:
                 code = getattr(error, "code", None)
-                message = f"Impossibile verificare la chiave API (errore {code})." if code else "Impossibile collegarsi all'API Gemini."
+                if "leaked" in str(error).lower():
+                    message = "Google ha bloccato questa chiave perché risulta esposta. Inserisci una nuova chiave."
+                elif code in (401, 403):
+                    message = f"Google ha rifiutato la chiave API (errore {code}). Verifica la chiave e il progetto in AI Studio."
+                elif code == 429:
+                    message = "Google ha segnalato un limite di utilizzo della API (429)."
+                else:
+                    message = "Impossibile collegarsi all'API Gemini. Verifica la connessione."
                 self.after(0, lambda: self._model_fetch_error(message))
             else:
                 self.after(0, lambda: self._update_model_list(models))
@@ -282,13 +325,18 @@ class SettingsFrame(tk.Frame):
     def _update_model_list(self, models: List[str]):
         """Aggiorna la lista dei modelli nel dropdown."""
         current_value = self.model_var.get()
+        if not models:
+            self._model_fetch_error("Google non ha restituito modelli compatibili con la generazione di testo.")
+            return
         self.ai_model['values'] = models
         
         # Keep current selection if it's in the new list
         if current_value in models:
             self.model_var.set(current_value)
-        elif models:
-            self.model_var.set(models[0])
+        elif DEFAULT_AI_MODEL in models:
+            self.model_var.set(DEFAULT_AI_MODEL)
+        else:
+            self.model_var.set("")
         
         self.ai_model_refresh_btn.config(text="Aggiorna", state=tk.NORMAL, fg=ModernStyle.BG_LIGHT, bg=ModernStyle.BG_DARK)
         messagebox.showinfo("Modelli Aggiornati", 
@@ -346,7 +394,7 @@ class SettingsFrame(tk.Frame):
         self.ai_api_key.insert(0, ai.get("google_api_key", ""))
         
         # Set model in dropdown
-        current_model = ai.get("model", "gemini-1.5-flash")
+        current_model = ai.get("model", DEFAULT_AI_MODEL)
         current_values = list(self.ai_model['values'])
         if current_model not in current_values:
             current_values.insert(0, current_model)
@@ -421,9 +469,12 @@ class SettingsFrame(tk.Frame):
         
     def _save_settings(self):
         """Salva i valori del form nel file delle impostazioni."""
+        if not self.model_var.get().strip():
+            messagebox.showwarning("Modello mancante", "Seleziona un modello Gemini dalle impostazioni AI.")
+            return
         try:
             self.config_manager.settings["ai"] = {
-                "google_api_key": self.ai_api_key.get(),
+                "google_api_key": self.ai_api_key.get().strip(),
                 "model": self.model_var.get(),  # Get from StringVar
                 "retry_max_attempts": int(self.ai_retry_max_attempts.get() or 5),
                 "retry_min_wait": float(self.ai_retry_min_wait.get() or 2.0),

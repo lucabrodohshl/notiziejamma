@@ -14,13 +14,14 @@ from .credentials import get_credential, get_gemini_key, load_credentials, save_
 BASE_DIR = Path(__file__).parent.resolve()
 DATA_DIR = BASE_DIR / "data"
 SETTINGS_FILE = DATA_DIR / "settings.json"
+DEFAULT_AI_MODEL = "gemini-3.5-flash-lite"
 
 
 @dataclass
 class AIConfig:
     """Configuration for AI processing."""
     google_api_key: str = field(default_factory=get_gemini_key, repr=False)
-    model: str = "gemini-2.5-flash"  # Options: gemini-1.5-flash, gemini-1.5-pro, gemini-2.0-flash-exp
+    model: str = DEFAULT_AI_MODEL
     retry_max_attempts: int = 5  # Max retry attempts on 503 errors
     retry_min_wait: float = 2.0  # Minimum wait time (seconds) before retry
     retry_max_wait: float = 30.0  # Maximum wait time (seconds) before retry
@@ -241,7 +242,7 @@ class ConfigManager:
         return {
             "ai": {
                 "google_api_key": "",
-                "model": "gemini-1.5-flash",
+                "model": DEFAULT_AI_MODEL,
                 "retry_max_attempts": 5,
                 "retry_min_wait": 2.0,
                 "retry_max_wait": 30.0,
@@ -363,6 +364,18 @@ class ConfigManager:
         with open(self.settings_file, 'w', encoding='utf-8') as f:
             json.dump(public_settings, f, indent=2, ensure_ascii=False)
             f.write("\n")
+
+    def save_gemini_key(self, api_key: str) -> None:
+        """Save the Gemini credential independently of the other preferences."""
+        api_key = api_key.strip()
+        if not api_key:
+            raise ValueError("Inserisci la chiave API Google.")
+        private_path = self.settings_file.with_name("secrets.json")
+        credentials = load_credentials(private_path)
+        credentials["gemini_api_key"] = api_key
+        save_credentials(credentials, private_path)
+        self.settings["ai"]["google_api_key"] = api_key
+        ConfigManager.reset_instance()
             
     def get(self, *keys, default=None):
         """Get a nested setting value."""
@@ -394,7 +407,7 @@ class ConfigManager:
         ai_data = self.get("ai", default={})
         return AIConfig(
             google_api_key=ai_data.get("google_api_key", ""),
-            model=ai_data.get("model", "gemini-1.5-flash"),
+            model=ai_data.get("model", DEFAULT_AI_MODEL),
             retry_max_attempts=ai_data.get("retry_max_attempts", 5),
             retry_min_wait=ai_data.get("retry_min_wait", 2.0),
             retry_max_wait=ai_data.get("retry_max_wait", 30.0),
