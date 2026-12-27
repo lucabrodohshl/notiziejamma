@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-gb">
+<head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="/images/favicons/android-chrome-192x192-1.png" rel="icon" sizes="any"/>
+<link href="/images/favicons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta charset="utf-8"/>
+<meta content="MYOB" name="generator"/>
+<title>News - European Casino Association</title>
+<link href="/news?format=feed&amp;type=rss" rel="alternate" title="News - European Casino Association" type="application/rss+xml"/>
+<link href="/news?format=feed&amp;type=atom" rel="alternate" title="News - European Casino Association" type="application/atom+xml"/>
+<link as="style" href="/media/system/css/joomla-fontawesome.min.css?4.5.33" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<link href="/templates/yootheme/css/theme.12.css?1767628394" rel="stylesheet"/>
+<link href="/media/vendor/awesomplete/css/awesomplete.css?1.1.7" rel="stylesheet"/>
+<link href="/media/vendor/joomla-custom-elements/css/joomla-alert.min.css?0.4.1" rel="stylesheet"/>
+<link href="/media/plg_system_jcepro/site/css/content.min.css?86aa0286b6232c4a5b58f892ce080277" rel="stylesheet"/>
+<script defer="" src="/plugins/system/fs_loadmore/modules/element/assets/js/fs-loadmore.lib.min.js?v=5.0.0"></script>
+<script defer="" src="/plugins/system/fs_loadmore/modules/element/assets/js/fs-loadmore.init.min.js?v=1.3.5"></script>
+<script defer="" src="/templates/yootheme/packages/theme-cookie/app/cookie.min.js?4.5.33"></script>
+<script src="/templates/yootheme/vendor/assets/uikit/dist/js/uikit.min.js?4.5.33"></script>
+<script src="/templates/yootheme/vendor/assets/uikit/dist/js/uikit-icons-framerate.min.js?4.5.33"></script>
+<script src="/templates/yootheme/js/theme.js?4.5.33"></script>
+<script defer="" src="/templates/yootheme/packages/builder-newsletter/app/newsletter.min.js?4.5.33"></script>
+<script defer="" src="/media/vendor/awesomplete/js/awesomplete.min.js?1.1.7"></script>
+<script class="joomla-script-options new" type="application/json">{"joomla.jtext":{"JLIB_JS_AJAX_ERROR_OTHER":"An error has occurred while fetching the JSON data: HTTP %s status code.","JLIB_JS_AJAX_ERROR_PARSE":"A parse error has occurred while processing the following JSON data:<br><code style=\"color:inherit;white-space:pre-wrap;padding:0;margin:0;border:0;background:inherit;\">%s<\/code>","ERROR":"Error","MESSAGE":"Message","NOTICE":"Notice","WARNING":"Warning","JCLOSE":"Close","JOK":"OK","JOPEN":"Open"},"finder-search":{"url":"\/component\/finder\/?task=suggestions.suggest&amp;format=json&amp;tmpl=component&amp;Itemid=101"},"system.paths":{"root":"","rootFull":"https:\/\/www.europeancasinoassociation.org\/","base":"","baseFull":"https:\/\/www.europeancasinoassociation.org\/"},"csrf.token":"5ef3fb86de5f1beeeff2022abe518487","system.keepalive":{"interval":840000,"uri":"\/component\/ajax\/?format=json"}}</script>
+<script src="/media/system/js/core.min.js?46db5a256fd050b422d449017b9f8c50"></script>
+<script defer="" nomodule="" src="/media/vendor/webcomponentsjs/js/webcomponents-bundle.min.js?2.8.0"></script>
+<script src="/media/system/js/keepalive.min.js?46db5a256fd050b422d449017b9f8c50" type="module"></script>
+<script src="/media/com_finder/js/finder.min.js?46db5a256fd050b422d449017b9f8c50" type="module"></script>
+<script src="/media/system/js/joomla-hidden-mail.min.js?46db5a256fd050b422d449017b9f8c50" type="module"></script>
+<script src="/media/system/js/messages.min.js?46db5a256fd050b422d449017b9f8c50" type="module"></script>
+<script>(window.$load ||= []).push(function(c,n) {try {window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-0Y09G8B8T2');
+} catch (e) {console.error(e)} n()});
+</script>
+<script>window.yootheme ||= {}; var $theme = yootheme.theme = {"cookie":{"mode":"consent","template":"<div class=\"tm-cookie-banner uk-notification uk-notification-bottom-center\">\n        <div class=\"uk-notification-message uk-notification-message-primary uk-panel\">\n\n            <p>By using this website, you agree to the use of cookies as described in our <a href=\"index.php?option=com_content&amp;view=article&amp;id=55&amp;Itemid=117\" target=\"_blank\" class=\"uk-link-muted\" rel=\"noopener noreferrer\">Privacy Policy<\/a>.<\/p>\n            \n                        <p class=\"uk-margin-small-top\">\n\n                                <button type=\"button\" class=\"js-accept uk-button uk-button-secondary\" data-uk-toggle=\"target: !.uk-notification; animation: uk-animation-fade\">Ok<\/button>\n                \n                                <button type=\"button\" class=\"js-reject uk-button uk-button-default uk-margin-small-left\" data-uk-toggle=\"target: !.uk-notification; animation: uk-animation-fade\">No, Thanks<\/button>\n                \n            <\/p>\n            \n        <\/div>\n    <\/div>","position":"bottom"},"i18n":{"close":{"label":"Close"},"totop":{"label":"Back to top"},"marker":{"label":"Open"},"navbarToggleIcon":{"label":"Open Menu"},"paginationPrevious":{"label":"Previous page"},"paginationNext":{"label":"Next Page"},"searchIcon":{"toggle":"Open Search","submit":"Submit Search"},"slider":{"next":"Next slide","previous":"Previous slide","slideX":"Slide %s","slideLabel":"%s of %s"},"slideshow":{"next":"Next slide","previous":"Previous slide","slideX":"Slide %s","slideLabel":"%s of %s"},"lightboxPanel":{"next":"Next slide","previous":"Previous slide","slideLabel":"%s of %s","close":"Close"}}};</script>
+</head>
+<body class="">
+<div class="uk-hidden-visually uk-notification uk-notification-top-left uk-width-auto">
+<div class="uk-notification-message">
+<a class="uk-link-reset" href="#tm-main">Skip to main content</a>
+</div>
+</div>
+<div class="tm-page">
+<header class="tm-header-mobile uk-hidden@m">
+<div class="uk-navbar-container">
+<div class="uk-container uk-container-expand">
+<nav class="uk-navbar" uk-navbar='{"align":"center","container":".tm-header-mobile","boundary":".tm-header-mobile .uk-navbar-container"}'>
+<div class="uk-navbar-left">
+<a aria-label="Back to home" class="uk-logo uk-navbar-item" href="https://www.europeancasinoassociation.org/">
+<picture>
+<source sizes="(min-width: 50px) 50px" srcset="/templates/yootheme/cache/e5/ECA_2016_aw_rgb_logotype-e5389af8.webp 50w, /templates/yootheme/cache/43/ECA_2016_aw_rgb_logotype-43b22bde.webp 100w" type="image/webp"/>
+<img alt="European Casino Association" height="50" loading="eager" src="/templates/yootheme/cache/85/ECA_2016_aw_rgb_logotype-85ebdb67.png" width="50"/>
+</picture></a>
+</div>
+<div class="uk-navbar-right">
+<a class="uk-navbar-toggle" href="#tm-dialog-mobile" uk-toggle="">
+<div uk-navbar-toggle-icon=""></div>
+</a>
+</div>
+</nav>
+</div>
+</div>
+<div class="uk-modal uk-modal-full" id="tm-dialog-mobile" uk-modal="">
+<div class="uk-modal-dialog uk-flex">
+<button class="uk-modal-close-full uk-close-large" type="button" uk-close="" uk-toggle="cls: uk-modal-close-full uk-close-large uk-modal-close-default; mode: media; media: @s"></button>
+<div class="uk-modal-body uk-padding-large uk-margin-auto uk-flex uk-flex-column uk-box-sizing-content uk-width-auto@s" uk-height-viewport="" uk-toggle='{"cls":"uk-padding-large","mode":"media","media":"@s"}'>
+<div class="uk-margin-auto-bottom">
+<div class="uk-grid uk-child-width-1-1" uk-grid=""> <div>
+<div class="uk-panel" id="module-menu-dialog-mobile">
+<ul class="uk-nav uk-nav-default">
+<li class="item-102 uk-parent"><a href="/the-association">The Association</a>
+<ul class="uk-nav-sub">
+<li class="item-111"><a href="/the-association#Team">The Team</a></li>
+<li class="item-112"><a href="/the-association#Board">Board of Directors</a></li>
+<li class="item-113"><a href="/the-association#HONORARY">Honorary Positions</a></li>
+<li class="item-114"><a href="/the-association#Members">Our Members</a></li>
+<li class="item-115"><a href="/the-association#Partners">Our Partners</a></li>
+<li class="item-116"><a href="/the-association/code-of-conduct">Code of Conduct</a></li>
+<li class="item-117"><a href="/the-association/privacy-policy">Privacy Policy</a></li>
+<li class="item-118"><a href="/the-association/disclaimer">Disclaimer</a></li></ul></li>
+<li class="item-103 uk-active"><a href="/news">News</a></li>
+<li class="item-125 uk-parent"><a href="/events">Events</a>
+<ul class="uk-nav-sub">
+<li class="item-985"><a href="/events/slot-floor-excellence-awards">Slot Floor Excellence Awards</a></li>
+<li class="item-128"><a href="/events#ECAEVENTS">Upcoming ECA Events</a></li>
+<li class="item-129"><a href="/events#PASTEVENTS">Past Events</a></li></ul></li>
+<li class="item-104"><a href="/country-reports">Country Reports</a></li>
+<li class="item-119 uk-parent"><a href="/advocacy">Advocacy</a>
+<ul class="uk-nav-sub">
+<li class="item-767"><a href="/advocacy/manifesto">Manifesto</a></li>
+<li class="item-120"><a href="/advocacy#POSITIONS">Positions</a></li>
+<li class="item-121"><a href="/advocacy#SUBMISSIONS">Submissions</a></li>
+<li class="item-122"><a href="/advocacy#CAMPAIGNS">Campaigns</a></li></ul></li>
+<li class="item-124 uk-parent"><a href="/initiatives">Initiatives</a>
+<ul class="uk-nav-sub">
+<li class="item-156"><a href="/initiatives#UNGLOBALCOMPACT">UN Global Compact</a></li>
+<li class="item-329"><a href="/initiatives#DIVERSITY">ECA Diversity and Inclusion Scholarship</a></li>
+<li class="item-158"><a href="/initiatives#ALLIANCEAGAINSTILLEGALGAMBLING">Alliance Against Illegal Gambling</a></li>
+<li class="item-159"><a href="/initiatives#RESPONSIBLEGAMINGSTANDARD">Responsible Gaming Standards</a></li></ul></li></ul>
+</div>
+</div> <div>
+<div class="uk-panel" id="module-123">
+<h3>
+
+                Login        
+        </h3>
+<form action="/news/press-releases/european-casino-association-announces-its-security-and-safety-workshop-to-be-held-during-the-global-table-games-game-protection-conference" id="login-form-123" method="post">
+<div class="uk-margin">
+<input aria-label="Username" autocomplete="username" class="uk-input" name="username" placeholder="Username" size="18" type="text"/>
+</div>
+<div class="uk-margin">
+<input aria-label="Password" autocomplete="current-password" class="uk-input" name="password" placeholder="Password" size="18" type="password"/>
+</div>
+<div class="uk-margin">
+<label>
+<input checked="" name="remember" type="checkbox" value="yes"/>
+            Remember Me        </label>
+</div>
+<div class="uk-margin">
+<button class="uk-button uk-button-primary" name="Submit" type="submit" value="Log in">Log in</button>
+</div>
+<ul class="uk-list uk-margin-remove-bottom">
+<li><a href="/component/users/reset?Itemid=101">Forgot your password?</a></li>
+<li><a href="/component/users/remind?Itemid=101">Forgot your username?</a></li>
+</ul>
+<input name="option" type="hidden" value="com_users"/>
+<input name="task" type="hidden" value="user.login"/>
+<input name="return" type="hidden" value="aW5kZXgucGhwP0l0ZW1pZD0xMDE="/>
+<input name="5ef3fb86de5f1beeeff2022abe518487" type="hidden" value="1"/>
+</form>
+</div>
+</div> <div>
+<div class="uk-panel" id="module-tm-3">
+<form action="/component/finder/search?Itemid=101" class="uk-search js-finder-searchform uk-search-default uk-width-1-1" id="search-tm-3" method="get" role="search"><span uk-search-icon=""></span><input aria-label="Search" class="js-finder-search-query uk-search-input" name="q" placeholder="Search" required="" type="search"/><input name="Itemid" type="hidden" value="101"/></form>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<header class="tm-header uk-visible@m">
+<div animation="uk-animation-slide-top" cls-active="uk-navbar-sticky" media="@m" sel-target=".uk-navbar-container" show-on-up="" uk-sticky="">
+<div class="uk-navbar-container">
+<div class="uk-container uk-container-expand">
+<nav class="uk-navbar" uk-navbar='{"align":"center","container":".tm-header &gt; [uk-sticky]","boundary":".tm-header .uk-navbar-container"}'>
+<div class="uk-navbar-left">
+<a aria-label="Back to home" class="uk-logo uk-navbar-item" href="https://www.europeancasinoassociation.org/">
+<picture>
+<source sizes="(min-width: 292px) 292px" srcset="/templates/yootheme/cache/26/ECA_logo-Web2021-neg-26aa5a6b.webp 292w, /templates/yootheme/cache/cd/ECA_logo-Web2021-neg-cdadf58c.webp 584w" type="image/webp"/>
+<img alt="European Casino Association" height="65" loading="eager" src="/templates/yootheme/cache/4c/ECA_logo-Web2021-neg-4c75beaa.png" width="292"/>
+</picture></a>
+</div>
+<div class="uk-navbar-right">
+<ul class="uk-navbar-nav">
+<li class="item-102 uk-parent"><a href="/the-association">The Association</a>
+<div class="uk-drop uk-navbar-dropdown"><div><ul class="uk-nav uk-navbar-dropdown-nav">
+<li class="item-111"><a href="/the-association#Team" uk-scroll="">The Team</a></li>
+<li class="item-112"><a href="/the-association#Board" uk-scroll="">Board of Directors</a></li>
+<li class="item-113"><a href="/the-association#HONORARY" uk-scroll="">Honorary Positions</a></li>
+<li class="item-114"><a href="/the-association#Members" uk-scroll="">Our Members</a></li>
+<li class="item-115"><a href="/the-association#Partners" uk-scroll="">Our Partners</a></li>
+<li class="item-116"><a href="/the-association/code-of-conduct">Code of Conduct</a></li>
+<li class="item-117"><a href="/the-association/privacy-policy">Privacy Policy</a></li>
+<li class="item-118"><a href="/the-association/disclaimer">Disclaimer</a></li></ul></div></div></li>
+<li class="item-103 uk-active"><a href="/news">News</a></li>
+<li class="item-125 uk-parent"><a href="/events">Events</a>
+<div class="uk-drop uk-navbar-dropdown"><div><ul class="uk-nav uk-navbar-dropdown-nav">
+<li class="item-985"><a href="/events/slot-floor-excellence-awards">Slot Floor Excellence Awards</a></li>
+<li class="item-128"><a href="/events#ECAEVENTS" uk-scroll="">Upcoming ECA Events</a></li>
+<li class="item-129"><a href="/events#PASTEVENTS" uk-scroll="">Past Events</a></li></ul></div></div></li>
+<li class="item-104"><a href="/country-reports">Country Reports</a></li>
+<li class="item-119 uk-parent"><a href="/advocacy">Advocacy</a>
+<div class="uk-drop uk-navbar-dropdown"><div><ul class="uk-nav uk-navbar-dropdown-nav">
+<li class="item-767"><a href="/advocacy/manifesto">Manifesto</a></li>
+<li class="item-120"><a href="/advocacy#POSITIONS" uk-scroll="">Positions</a></li>
+<li class="item-121"><a href="/advocacy#SUBMISSIONS" uk-scroll="">Submissions</a></li>
+<li class="item-122"><a href="/advocacy#CAMPAIGNS" uk-scroll="">Campaigns</a></li></ul></div></div></li>
+<li class="item-124 uk-parent"><a href="/initiatives">Initiatives</a>
+<div class="uk-drop uk-navbar-dropdown"><div><ul class="uk-nav uk-navbar-dropdown-nav">
+<li class="item-156"><a href="/initiatives#UNGLOBALCOMPACT" uk-scroll="">UN Global Compact</a></li>
+<li class="item-329"><a href="/initiatives#DIVERSITY" uk-scroll="">ECA Diversity and Inclusion Scholarship</a></li>
+<li class="item-158"><a href="/initiatives#ALLIANCEAGAINSTILLEGALGAMBLING" uk-scroll="">Alliance Against Illegal Gambling</a></li>
+<li class="item-159"><a href="/initiatives#RESPONSIBLEGAMINGSTANDARD" uk-scroll="">Responsible Gaming Standards</a></li></ul></div></div></li></ul>
+<div class="uk-navbar-item" id="module-16">
+<a class="uk-icon-button uk-icon" href="#" uk-icon="lock"></a>
+<div uk-dropdown="">
+<form action="/news/press-releases/european-casino-association-announces-its-security-and-safety-workshop-to-be-held-during-the-global-table-games-game-protection-conference" id="login-form-16" method="post">
+<div class="uk-margin">
+<input class="uk-input" name="username" placeholder="Username" size="18" type="text"/>
+</div>
+<div class="uk-margin">
+<input class="uk-input" name="password" placeholder="Password" size="18" type="password"/>
+</div>
+<div class="uk-margin">
+<label>
+<input checked="" name="remember" type="checkbox" value="yes"/>
+            Remember Me        </label>
+</div>
+<div class="uk-margin">
+<button class="uk-button uk-button-primary" name="Submit" type="submit" value="Log in">Log in</button>
+</div>
+<ul class="uk-list uk-margin-remove-bottom uk-text-small">
+<li><a href="/component/users/reset?Itemid=101">Forgot your password?</a></li>
+<li><a href="/component/users/remind?Itemid=101">Forgot your username?</a></li>
+</ul>
+<input name="option" type="hidden" value="com_users"/>
+<input name="task" type="hidden" value="user.login"/>
+<input name="return" type="hidden" value="aW5kZXgucGhwP0l0ZW1pZD0xMDE="/>
+<input name="5ef3fb86de5f1beeeff2022abe518487" type="hidden" value="1"/>
+</form>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</header>
+<main id="tm-main">
+<div aria-live="polite" id="system-message-container"></div>
+<!-- Builder #template-c_56sR7F -->
+<div class="uk-section-default uk-preserve-color uk-light" uk-scrollspy="target: [uk-scrollspy-class]; cls: uk-animation-fade; delay: false;">
+<div class="uk-background-norepeat uk-background-cover uk-background-center-center uk-section" data-sources='[{"type":"image\/webp","srcset":"\/component\/ajax\/?p=image&amp;src=%7B%22file%22%3A%22images%2Fillustration-photos%2FAdobeStock_278095720-1200x787-1.jpg%22%2C%22type%22%3A%22webp%2C85%22%2C%22thumbnail%22%3A%22768%2C504%2C%22%7D&amp;hash=81babed1 768w, \/component\/ajax\/?p=image&amp;src=%7B%22file%22%3A%22images%2Fillustration-photos%2FAdobeStock_278095720-1200x787-1.jpg%22%2C%22type%22%3A%22webp%2C85%22%2C%22thumbnail%22%3A%221024%2C672%2C%22%7D&amp;hash=79c10f7b 1024w, \/component\/ajax\/?p=image&amp;src=%7B%22file%22%3A%22images%2Fillustration-photos%2FAdobeStock_278095720-1200x787-1.jpg%22%2C%22type%22%3A%22webp%2C85%22%2C%22thumbnail%22%3A%221366%2C896%2C%22%7D&amp;hash=f97eafc9 1366w, \/templates\/yootheme\/cache\/58\/AdobeStock_278095720-1200x787-1-58cf10eb.webp 1600w, \/templates\/yootheme\/cache\/e0\/AdobeStock_278095720-1200x787-1-e04f17c2.webp 1920w, \/templates\/yootheme\/cache\/9a\/AdobeStock_278095720-1200x787-1-9a840fe3.webp 2560w","sizes":"(max-aspect-ratio: 2560\/1679) 152vh"}]' data-src="/component/ajax/?p=image&amp;src=%7B%22file%22%3A%22images%2Fillustration-photos%2FAdobeStock_278095720-1200x787-1.jpg%22%2C%22thumbnail%22%3A%222560%2C%2C%22%7D&amp;hash=58b8a14e" uk-img="">
+<div class="uk-container">
+<div class="uk-grid tm-grid-expand uk-child-width-1-1 uk-grid-margin">
+<div class="uk-width-1-1@m">
+<h1 class="uk-heading-medium uk-margin uk-text-center" uk-scrollspy-class="">        NEWS    </h1>
+</div></div>
+</div>
+</div>
+</div>
+<div class="uk-section-default uk-section uk-section-large" uk-scrollspy="target: [uk-scrollspy-class]; cls: uk-animation-fade; delay: false;">
+<div class="uk-container uk-container-large">
+<div class="uk-grid tm-grid-expand uk-grid-column-large uk-grid-margin" uk-grid="">
+<div class="uk-width-2-3@m">
+<h2 class="uk-h3 uk-heading-divider" uk-scrollspy-class="">        LATEST NEWS    </h2>
+<div uk-scrollspy-class="">
+<ul class="uk-margin-remove-bottom uk-tab" uk-margin=""> <li class="el-item">
+<a class="el-link" href="/news">All</a></li>
+<li class="el-item">
+<a class="el-link" href="/news/news">News</a></li>
+<li class="el-item">
+<a class="el-link" href="/news/press-releases">Press Releases</a></li>
+<li class="el-item">
+<a class="el-link" href="/news/eca-in-the-news">ECA in the News</a></li>
+</ul>
+</div>
+<div class="uk-margin-medium uk-margin-remove-top" id="more">
+<div class="uk-grid uk-child-width-1-1 uk-child-width-1-2@s uk-grid-column-medium uk-grid-match" uk-grid=""> <div>
+<div class="el-item uk-panel uk-margin-remove-first-child" uk-scrollspy-class="">
+<a href="/news/press-releases/european-casino-association-announces-finalists-for-inaugural-slot-floor-excellence-awards-at-ice-2026">
+<picture>
+<source sizes="(min-width: 610px) 610px" srcset="/templates/yootheme/cache/86/AdobeStock_375563566-scaled-86f778ef.webp 610w, /templates/yootheme/cache/c7/AdobeStock_375563566-scaled-c7a5f0f6.webp 768w, /templates/yootheme/cache/0b/AdobeStock_375563566-scaled-0bcd5287.webp 1024w, /templates/yootheme/cache/b0/AdobeStock_375563566-scaled-b024f6d6.webp 1220w" type="image/webp"/>
+<img alt="Slot machines" class="el-image" height="365" loading="lazy" src="/templates/yootheme/cache/18/AdobeStock_375563566-scaled-188418b6.jpeg" width="610"/>
+</picture>
+</a>
+<div class="el-meta uk-text-meta uk-margin-top"><a href="/component/tags/tag/events">Events</a>, <a href="/component/tags/tag/slot-floor-excellence-awards">Slot Floor Excellence Awards</a></div>
+<h3 class="el-title uk-h4 uk-link-reset uk-margin-small-top uk-margin-remove-bottom"> <a href="/news/press-releases/european-casino-association-announces-finalists-for-inaugural-slot-floor-excellence-awards-at-ice-2026">ECA Announces Finalists for inaugural Slot Floor Excellence Awards at ICE 2026</a> </h3>
+<div class="uk-margin-small-top"><a class="el-link uk-button uk-button-text" href="/news/press-releases/european-casino-association-announces-finalists-for-inaugural-slot-floor-excellence-awards-at-ice-2026">Read more</a></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-margin-remove-first-child" uk-scrollspy-class="">
+<a href="/news/press-releases/the-european-casino-association-releases-a-yield-sec-report-on-illegal-online-gambling-uncovering-annual-loss-of-eur20-billion-of-eu-tax-money">
+<picture>
+<source sizes="(min-width: 610px) 610px" srcset="/templates/yootheme/cache/88/Yield-sec-sharks-88884d85.webp 610w, /templates/yootheme/cache/c9/Yield-sec-sharks-c9dac59c.webp 768w, /templates/yootheme/cache/89/Yield-sec-sharks-891b1ba5.webp 1024w, /templates/yootheme/cache/32/Yield-sec-sharks-32f2bff4.webp 1220w" type="image/webp"/>
+<img alt="A shark" class="el-image" height="365" loading="lazy" src="/templates/yootheme/cache/a1/Yield-sec-sharks-a1158792.jpeg" width="610"/>
+</picture>
+</a>
+<div class="el-meta uk-text-meta uk-margin-top"><a href="/component/tags/tag/illegal-online-gambling">Illegal online gambling</a></div>
+<h3 class="el-title uk-h4 uk-link-reset uk-margin-small-top uk-margin-remove-bottom"> <a href="/news/press-releases/the-european-casino-association-releases-a-yield-sec-report-on-illegal-online-gambling-uncovering-annual-loss-of-eur20-billion-of-eu-tax-money">The European Casino Association releases a Yield Sec report on illegal online gambling, uncovering annual loss of €20 billion of EU tax money</a> </h3>
+<div class="uk-margin-small-top"><a class="el-link uk-button uk-button-text" href="/news/press-releases/the-european-casino-association-releases-a-yield-sec-report-on-illegal-online-gambling-uncovering-annual-loss-of-eur20-billion-of-eu-tax-money">Read more</a></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-margin-remove-first-child" uk-scrollspy-class="">
+<a href="/news/press-releases/european-casino-association-announces-2025-edp-scholarship-recipients">
+<picture>
+<source sizes="(min-width: 610px) 610px" srcset="/templates/yootheme/cache/c1/EDP-2025-recipients-web-c106cf2f.webp 610w, /templates/yootheme/cache/80/EDP-2025-recipients-web-80544736.webp 768w, /templates/yootheme/cache/fa/EDP-2025-recipients-web-fae5df91.webp 935w, /templates/yootheme/cache/10/EDP-2025-recipients-web-106302f3.webp 936w" type="image/webp"/>
+<img alt="The two recipients in front of Hyatt Regency Lake Tahoe Resort, Spa &amp; Casino" class="el-image" height="365" loading="lazy" src="/templates/yootheme/cache/f1/EDP-2025-recipients-web-f1b9359c.jpeg" width="610"/>
+</picture>
+</a>
+<div class="el-meta uk-text-meta uk-margin-top"><a href="/component/tags/tag/edp">EDP</a></div>
+<h3 class="el-title uk-h4 uk-link-reset uk-margin-small-top uk-margin-remove-bottom"> <a href="/news/press-releases/european-casino-association-announces-2025-edp-scholarship-recipients">ECA Announces 2025 EDP Scholarship Recipients</a> </h3>
+<div class="uk-margin-small-top"><a class="el-link uk-button uk-button-text" href="/news/press-releases/european-casino-association-announces-2025-edp-scholarship-recipients">Read more</a></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-margin-remove-first-child" uk-scrollspy-class="">
+<a href="/news/press-releases/eca-industry-forum-2025-showcases-innovation-and-addresses-regulatory-challenges-in-european-casino-sector">
+<picture>
+<source sizes="(min-width: 610px) 610px" srcset="/templates/yootheme/cache/e5/slide_rw_externalviews_nov2022_0009-e57d6218.webp 610w, /templates/yootheme/cache/a4/slide_rw_externalviews_nov2022_0009-a42fea01.webp 768w, /templates/yootheme/cache/7d/slide_rw_externalviews_nov2022_0009-7dbd1197.webp 1024w, /templates/yootheme/cache/c6/slide_rw_externalviews_nov2022_0009-c654b5c6.webp 1220w" type="image/webp"/>
+<img alt="Resorts world Birmingham" class="el-image" height="365" loading="lazy" src="/component/ajax/?p=image&amp;src=%7B%22file%22%3A%22images%2FECA-events%2FECA-industry-forum-2025%2FSlides-RW%2Fslide_rw_externalviews_nov2022_0009.jpg%22%2C%22thumbnail%22%3A%22610%2C365%2C%22%7D&amp;hash=0ac09859" width="610"/>
+</picture>
+</a>
+<div class="el-meta uk-text-meta uk-margin-top"><a href="/component/tags/tag/events">Events</a>, <a href="/component/tags/tag/eca-industry-forum">ECA Industry Forum</a></div>
+<h3 class="el-title uk-h4 uk-link-reset uk-margin-small-top uk-margin-remove-bottom"> <a href="/news/press-releases/eca-industry-forum-2025-showcases-innovation-and-addresses-regulatory-challenges-in-european-casino-sector">ECA Industry Forum 2025 Showcases Innovation and Addresses Regulatory Challenges in European Casino Sector</a> </h3>
+<div class="uk-margin-small-top"><a class="el-link uk-button uk-button-text" href="/news/press-releases/eca-industry-forum-2025-showcases-innovation-and-addresses-regulatory-challenges-in-european-casino-sector">Read more</a></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-margin-remove-first-child" uk-scrollspy-class="">
+<a href="/news/press-releases/mathew-taylor-harrison-crowned-european-dealer-champion-2025-at-the-17th-championship-in-bregenz">
+<picture>
+<source sizes="(min-width: 610px) 610px" srcset="/templates/yootheme/cache/6b/slide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3650_edc-6b045310.webp 610w, /templates/yootheme/cache/2a/slide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3650_edc-2a56db09.webp 768w, /templates/yootheme/cache/c6/slide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3650_edc-c6ea86dc.webp 1024w, /templates/yootheme/cache/7d/slide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3650_edc-7d03228d.webp 1220w" type="image/webp"/>
+<img alt="" class="el-image" height="365" loading="lazy" src="/component/ajax/?p=image&amp;src=%7B%22file%22%3A%22images%2FECA-events%2FEDC2025-Bregenz%2FSlides%2Fslide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3650_edc.jpg%22%2C%22thumbnail%22%3A%22610%2C365%2C%22%7D&amp;hash=894b3a85" width="610"/>
+</picture>
+</a>
+<div class="el-meta uk-text-meta uk-margin-top"><a href="/component/tags/tag/european-dealer-championship">European Dealer Championship</a>, <a href="/component/tags/tag/events">Events</a></div>
+<h3 class="el-title uk-h4 uk-link-reset uk-margin-small-top uk-margin-remove-bottom"> <a href="/news/press-releases/mathew-taylor-harrison-crowned-european-dealer-champion-2025-at-the-17th-championship-in-bregenz">Mathew Taylor-Harrison Crowned European Dealer Champion 2025</a> </h3>
+<div class="uk-margin-small-top"><a class="el-link uk-button uk-button-text" href="/news/press-releases/mathew-taylor-harrison-crowned-european-dealer-champion-2025-at-the-17th-championship-in-bregenz">Read more</a></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-margin-remove-first-child" uk-scrollspy-class="">
+<a href="/news/news/eca-announces-the-2025-winners-of-the-european-dealer-championship-hosted-by-casino-bregenz">
+<picture>
+<source sizes="(min-width: 610px) 610px" srcset="/templates/yootheme/cache/26/slide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3642_edc-2685291e.webp 610w, /templates/yootheme/cache/67/slide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3642_edc-67d7a107.webp 768w, /component/ajax/?p=image&amp;src=%7B%22file%22%3A%22images%2FECA-events%2FEDC2025-Bregenz%2FSlides%2Fslide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3642_edc.jpg%22%2C%22type%22%3A%22webp%2C85%22%2C%22thumbnail%22%3A%221024%2C613%2C%22%7D&amp;hash=5a6caf78 1024w, /templates/yootheme/cache/9a/slide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3642_edc-9af68ef0.webp 1220w" type="image/webp"/>
+<img alt="" class="el-image" height="365" loading="lazy" src="/component/ajax/?p=image&amp;src=%7B%22file%22%3A%22images%2FECA-events%2FEDC2025-Bregenz%2FSlides%2Fslide_capt_bregenz_2025_capt_bregenz_2025-06-18_sunday_nz7_3642_edc.jpg%22%2C%22thumbnail%22%3A%22610%2C365%2C%22%7D&amp;hash=c64457bb" width="610"/>
+</picture>
+</a>
+<div class="el-meta uk-text-meta uk-margin-top"><a href="/component/tags/tag/european-dealer-championship">European Dealer Championship</a>, <a href="/component/tags/tag/events">Events</a></div>
+<h3 class="el-title uk-h4 uk-link-reset uk-margin-small-top uk-margin-remove-bottom"> <a href="/news/news/eca-announces-the-2025-winners-of-the-european-dealer-championship-hosted-by-casino-bregenz">ECA announces the 2025 winners of the EDC</a> </h3>
+<div class="uk-margin-small-top"><a class="el-link uk-button uk-button-text" href="/news/news/eca-announces-the-2025-winners-of-the-european-dealer-championship-hosted-by-casino-bregenz">Read more</a></div>
+</div></div>
+</div>
+</div>
+<nav aria-label="Load more pagination" class="fs-loadmore fs-loadmore--scroll uk-margin-top uk-margin-bottom" uk-scrollspy-class=""><div class="fs-loadmore__container" data-container="#more &gt; div" data-debug="true" data-direction="next" data-fs-loadmore="" data-item="#more &gt; div &gt; div" data-load-method="scroll" data-scroll-threshold="100" data-scroll-trigger="immediately" data-uid="template-c_56sR7F">
+<div class="fs-loadmore__button-container uk-margin-top uk-hidden" data-fs-loadmore-button-container=""> <a aria-label="Load More Button" class="fs-loadmore__button uk-button uk-button-default uk-inline" data-fs-loadmore-button="" href="/news?start=6"> <span class="fs-loadmore__button-text uk-animation-fade" data-fs-loadmore-button-text="">Load more</span> <span aria-hidden="true" class="fs-loadmore__spinner uk-animation-fade fs-loadmore__spinner--button uk-position-center uk-hidden" data-fs-loadmore-spinner="" data-fs-loadmore-spinner-button="" uk-spinner="ratio: 1;"></span> </a> </div>
+<div class="fs-loadmore__status uk-animation-fade uk-margin-remove" data-fs-loadmore-status="" style="display:none;"> <div class="fs-loadmore__spinner-container uk-margin-top" data-fs-loadmore-spinner-container=""><span aria-hidden="true" class="fs-loadmore__spinner uk-animation-fade fs-loadmore__spinner--scroll uk-text-center infinite-scroll-request" data-fs-loadmore-spinner="" data-fs-loadmore-spinner-scroll="" uk-spinner="ratio: 1;"></span></div><div aria-live="polite" class="fs-loadmore__status-text uk-margin-top infinite-scroll-last" data-nosnippet="" role="status" uk-alert="">No more content to load</div></div>
+</div></nav>
+</div>
+<div class="uk-width-1-3@m">
+<h2 class="uk-h3 uk-heading-divider" uk-scrollspy-class="">        MOST READ    </h2>
+<div class="uk-margin-medium">
+<div class="uk-grid uk-child-width-1-1 uk-child-width-1-2@s uk-child-width-1-1@m uk-grid-row-small uk-grid-divider uk-grid-match" uk-grid=""> <div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/the-ecas-european-dealer-championship-crowns-its-champion-in-brussels">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/09/Main-European-Dealer-Champion-2023-Sasha-Mesina-UK-Les-Ambassadeurs-Casino-09e45748.webp 70w, /templates/yootheme/cache/36/Main-European-Dealer-Champion-2023-Sasha-Mesina-UK-Les-Ambassadeurs-Casino-36107e36.webp 140w" type="image/webp"/>
+<img alt="" class="el-image" height="70" loading="lazy" src="/component/ajax/?p=image&amp;src=%7B%22file%22%3A%22images%2FECA-events%2FEDC2023-Brussels%2Fpictures%2FMain-European-Dealer-Champion-2023-Sasha-Mesina-UK-Les-Ambassadeurs-Casino.jpg%22%2C%22thumbnail%22%3A%2270%2C70%2C%22%7D&amp;hash=83d32edb" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/the-ecas-european-dealer-championship-crowns-its-champion-in-brussels">The ECA’s European Dealer Championship crowns its champion in Brussels</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">19 June 2023</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/save-the-date-eca-european-dealer-championship-at-holland-casino-venlo-june-3-6-2024">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/09/HC_Venlo_Interior01-090bafce.webp 70w, /templates/yootheme/cache/6c/HC_Venlo_Interior01-6c2fd20f.webp 140w" type="image/webp"/>
+<img alt="Holland Casino Venlo" class="el-image" height="70" loading="lazy" src="/component/ajax/?p=image&amp;src=%7B%22file%22%3A%22images%2FECA-events%2FEDC2024-Venlo%2FHC_Venlo_Interior01.jpg%22%2C%22thumbnail%22%3A%2270%2C70%2C%22%7D&amp;hash=0e619ed9" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/save-the-date-eca-european-dealer-championship-at-holland-casino-venlo-june-3-6-2024">Save the date - ECA European Dealer Championship at Holland Casino Venlo, June 3-6, 2024</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">18 December 2023</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/edc-2023-relocates-to-grand-casino-brussels-dates-remain-the-same-june-12-15">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/a6/Brussels-outside-a62461e7.webp 70w, /templates/yootheme/cache/ff/Brussels-outside-ffbe9089.webp 140w" type="image/webp"/>
+<img alt="Grand Casino Brussels street view" class="el-image" height="70" loading="lazy" src="/templates/yootheme/cache/f0/Brussels-outside-f0527f58.jpeg" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/edc-2023-relocates-to-grand-casino-brussels-dates-remain-the-same-june-12-15">EDC 2023 relocates to Grand Casino Brussels - dates remain the same (June 12 - 15)</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">26 March 2023</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/the-european-casino-association-appoints-erwin-van-lambaart-as-the-new-eca-chairman">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/2a/Erwin-van-Lambaart-c-Casinos-Austria-2a6b8e65.webp 70w, /templates/yootheme/cache/70/Erwin-van-Lambaart-c-Casinos-Austria-70f0b588.webp 140w" type="image/webp"/>
+<img alt="Erwin van Lambaart" class="el-image" height="70" loading="lazy" src="/component/ajax/?p=image&amp;src=%7B%22file%22%3A%22images%2FNews-content%2FErwin-van-Lambaart-Chairman%2FErwin-van-Lambaart-c-Casinos-Austria.jpg%22%2C%22thumbnail%22%3A%2270%2C70%2C%22%7D&amp;hash=05efd721" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/the-european-casino-association-appoints-erwin-van-lambaart-as-the-new-eca-chairman">The European Casino Association appoints Erwin van Lambaart as the new ECA Chairman</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">07 February 2023</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/promoting-inclusion-and-diversity-eca-announces-2023-edp-diversity-scholarship-recipients">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/06/Hyatt-Lake-Tahoe-065bb3bc.webp 70w, /templates/yootheme/cache/dc/Hyatt-Lake-Tahoe-dc3fb45c.webp 140w" type="image/webp"/>
+<img alt="Hyatt Regency Lake Tahoe Resort, Spa And Casino" class="el-image" height="70" loading="lazy" src="/templates/yootheme/cache/c2/Hyatt-Lake-Tahoe-c276b9f9.jpeg" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/promoting-inclusion-and-diversity-eca-announces-2023-edp-diversity-scholarship-recipients">Promoting Inclusion and Diversity: ECA Announces 2023 EDP Diversity Scholarship Recipients</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">04 September 2023</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/eca-announces-the-2023-winners-of-the-european-dealer-championship-2023-hosted-by-the-grand-casino-brussels-viage">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/b6/2-European-Dealer-Champion-2023-Sasha-Mesina-UK-Les-Ambassadeurs-Casino-b6b79e74.webp 70w, /templates/yootheme/cache/0a/2-European-Dealer-Champion-2023-Sasha-Mesina-UK-Les-Ambassadeurs-Casino-0a0d0cef.webp 140w" type="image/webp"/>
+<img alt="European Dealer Champion 2023 - Alessandro Mesina - Les Ambassadeurs Casino, UK" class="el-image" height="70" loading="lazy" src="/templates/yootheme/cache/40/2-European-Dealer-Champion-2023-Sasha-Mesina-UK-Les-Ambassadeurs-Casino-40866291.jpeg" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/eca-announces-the-2023-winners-of-the-european-dealer-championship-2023-hosted-by-the-grand-casino-brussels-viage">ECA announces the 2023 winners of the European Dealer Championship 2023 hosted by the Grand Casino Brussels VIAGE</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">14 June 2023</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/the-european-casino-association-appoints-tiina-siltanen-as-vice-chair">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/72/20221215_Veikkaus_Casino_Tampere_one_year_148-scaled-729129c8.webp 70w, /templates/yootheme/cache/06/20221215_Veikkaus_Casino_Tampere_one_year_148-scaled-06e8faae.webp 140w" type="image/webp"/>
+<img alt="Per Jaldung, Tina Siltanen and Pascal Camia" class="el-image" height="70" loading="lazy" src="/templates/yootheme/cache/07/20221215_Veikkaus_Casino_Tampere_one_year_148-scaled-079aa156.jpeg" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/the-european-casino-association-appoints-tiina-siltanen-as-vice-chair">The European Casino Association appoints Tiina Siltanen as Vice Chair</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">20 December 2022</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/european-casino-association-applauds-clarion-gamings-commitment-to-continue-the-ice-show-in-barcelona-from-2025">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/d8/d-jonez-qiH16d5SRxg-unsplash-web-d88d3e56.webp 70w, /templates/yootheme/cache/5b/d-jonez-qiH16d5SRxg-unsplash-web-5bd7e1d9.webp 140w" type="image/webp"/>
+<img alt="Gaudi Barcelona" class="el-image" height="70" loading="lazy" src="/templates/yootheme/cache/aa/d-jonez-qiH16d5SRxg-unsplash-web-aa45f755.jpeg" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/european-casino-association-applauds-clarion-gamings-commitment-to-continue-the-ice-show-in-barcelona-from-2025">European Casino Association Applauds Clarion Gaming's Commitment to Continue the ICE Show in Barcelona from 2025</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">02 August 2023</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/noemie-serra-crowned-european-dealer-champion-2024-at-the-16th-championship-in-venlo">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/e6/2024-EDC-Noemie-1-e6a28ddc.webp 70w, /templates/yootheme/cache/90/2024-EDC-Noemie-1-907957bc.webp 140w" type="image/webp"/>
+<img alt="Noemie Serra European Dealer Champion 2024" class="el-image" height="70" loading="lazy" src="/templates/yootheme/cache/af/2024-EDC-Noemie-1-af74b90f.jpeg" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/noemie-serra-crowned-european-dealer-champion-2024-at-the-16th-championship-in-venlo">Noemie Serra Crowned European Dealer Champion 2024 at the 16th Championship in Venlo</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">07 June 2024</div>
+</div>
+</div>
+</div></div>
+<div>
+<div class="el-item uk-panel" uk-scrollspy-class="">
+<div class="uk-grid-column-medium" uk-grid="">
+<div class="uk-width-auto uk-flex-last">
+<a href="/news/press-releases/eca-chairman-per-jaldung-to-leave-his-position-as-ceo-of-casino-cosmopol-in-2023">
+<picture>
+<source sizes="(min-width: 70px) 70px" srcset="/templates/yootheme/cache/48/Per_Jaldung_CC_Stockholm-48ace688.webp 70w, /templates/yootheme/cache/fd/Per_Jaldung_CC_Stockholm-fd4a50b7.webp 140w" type="image/webp"/>
+<img alt="Per Jaldung" class="el-image" height="70" loading="lazy" src="/templates/yootheme/cache/81/Per_Jaldung_CC_Stockholm-81c8dc88.jpeg" width="70"/>
+</picture>
+</a>
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<h3 class="el-title uk-h5 uk-link-reset uk-margin-top uk-margin-remove-bottom"> <a href="/news/press-releases/eca-chairman-per-jaldung-to-leave-his-position-as-ceo-of-casino-cosmopol-in-2023">ECA Chairman Per Jaldung to leave his position as CEO of Casino Cosmopol in 2023</a> </h3>
+<div class="el-meta uk-text-meta uk-margin-small-top">30 September 2022</div>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+</main>
+<footer>
+<!-- Builder #footer -->
+<div class="uk-section-primary uk-section uk-section-small" uk-scrollspy="target: [uk-scrollspy-class]; cls: uk-animation-slide-left-small; delay: false;">
+<div class="uk-container uk-container-xlarge">
+<div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid="">
+<div class="uk-width-2-5@m">
+<h3 class="uk-h2 uk-margin-remove-top uk-text-left@m uk-text-center" uk-scrollspy-class="">        Stay up to date with us    </h3>
+</div>
+<div class="uk-width-2-5@m">
+<div class="uk-margin-remove-top" uk-scrollspy-class="">
+<form action="/component/ajax/?p=theme%2Fnewsletter%2Fsubscribe&amp;hash=4df41e2b&amp;templateStyle=12" class="uk-form uk-panel js-form-newsletter" method="post">
+<div class="uk-child-width-expand@s" uk-grid="">
+<div><input aria-label="Your Email Address" class="el-input uk-input uk-form-small" name="email" placeholder="Your Email Address" required="" type="email"/></div>
+<div class="uk-width-auto@s"><button class="el-button uk-button uk-button-default uk-button-small" type="submit">Subscribe</button></div>
+</div>
+<input name="settings" type="hidden" value="eyJuYW1lIjoiY21vbml0b3IiLCJhZnRlcl9zdWJtaXQiOiJtZXNzYWdlIiwibWVzc2FnZSI6IldlIGhhdmUgcmVjZWl2ZWQgeW91ciBhcHBsaWNhdGlvbiwgeW91IHdpbGwgcmVjZWl2ZSBzaG9ydGx5IGFuIGUtbWFpbCB3aXRoIGEgbGluayB0byBjbGljayBpbiBvcmRlciB0byBjb25maXJtIHlvdXIgc3Vic2NyaXB0aW9uLiIsInJlZGlyZWN0IjoiIiwiY2xpZW50X2lkIjoiMTk3NjM1MzFjMzdiNDQ4ZDllNDIzY2Y2NTZjYTViMjMiLCJsaXN0X2lkIjoiMjgwZWJjZmExOGE1NjEyNDI5ZDJjZDU2NDNlNWQyOTYifQ=="/>
+<div class="message uk-margin uk-hidden"></div>
+</form>
+</div><div class="uk-panel uk-text-meta uk-margin-small" uk-scrollspy-class=""><p>By clicking on the subscribe button, you accept our <a class="uk-link-muted" href="/the-association/privacy-policy" rel="noopener">privacy policy</a></p></div>
+</div>
+<div class="uk-width-1-5@m">
+<div class="uk-margin-remove-top uk-text-right@m uk-text-center" uk-scrollspy-class=""> <div class="uk-child-width-expand uk-grid-small uk-flex-inline uk-flex-middle" uk-grid=""> <div>
+<a href="#" uk-scroll="" uk-totop=""></a> </div>
+<div class="uk-flex-first uk-width-auto"><div class="el-title">Back to top</div></div> </div></div><div uk-scrollspy-class=""><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-0Y09G8B8T2"></script>
+</div>
+</div></div>
+</div>
+</div>
+<div class="uk-section-default uk-section uk-section-xsmall">
+<div class="uk-container uk-container-xlarge">
+<div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid="">
+<div class="uk-width-1-2@s uk-width-1-5@m">
+<div class="uk-margin">
+<a class="el-link" href="/"><picture>
+<source sizes="(min-width: 120px) 120px" srcset="/templates/yootheme/cache/f6/ECA_2016_aw_rgb_logotype-f65e72f2.webp 120w, /templates/yootheme/cache/80/ECA_2016_aw_rgb_logotype-8028d341.webp 240w" type="image/webp"/>
+<img alt="" class="el-image" height="120" loading="lazy" src="/templates/yootheme/cache/96/ECA_2016_aw_rgb_logotype-968d336d.png" width="120"/>
+</picture></a>
+</div>
+<div class="uk-margin uk-width-small uk-text-right uk-hidden@s">
+<img alt="" class="el-image" height="48" loading="lazy" sizes="(min-width: 70px) 70px" src="/templates/yootheme/cache/60/IAGA-Member_2025-606119ee.webp" srcset="/templates/yootheme/cache/60/IAGA-Member_2025-606119ee.webp 70w, /templates/yootheme/cache/21/IAGA-Member_2025-21169805.webp 140w" width="70"/>
+</div>
+</div>
+<div class="uk-width-1-2@s uk-width-1-5@m">
+<div class="uk-margin-medium uk-text-left@m uk-text-left" uk-scrollspy="target: [uk-scrollspy-class];"> <ul class="uk-child-width-auto uk-grid-medium uk-flex-inline uk-flex-middle" uk-grid="">
+<li class="el-item">
+<a class="el-link uk-icon-button" href="https://www.facebook.com/EuropeanCasinoAssociation" rel="noreferrer" target="_blank"><span uk-icon="icon: facebook;"></span></a></li>
+<li class="el-item">
+<a class="el-link uk-icon-button" href="https://www.linkedin.com/company/european-casino-association" rel="noreferrer" target="_blank"><span uk-icon="icon: linkedin;"></span></a></li>
+<li class="el-item">
+<a class="el-link uk-icon-button" href="https://twitter.com/ecassociation" rel="noreferrer" target="_blank"><span uk-icon="icon: twitter;"></span></a></li>
+</ul></div>
+<div class="uk-margin uk-visible@s">
+<img alt="" class="el-image" height="48" loading="lazy" sizes="(min-width: 70px) 70px" src="/templates/yootheme/cache/60/IAGA-Member_2025-606119ee.webp" srcset="/templates/yootheme/cache/60/IAGA-Member_2025-606119ee.webp 70w, /templates/yootheme/cache/21/IAGA-Member_2025-21169805.webp 140w" width="70"/>
+</div>
+</div>
+<div class="uk-width-1-2@s uk-width-2-5@m">
+<div class="uk-panel uk-margin"><p>EUROPEAN CASINO ASSOCIATION</p>
+<p>Rue du Commerce, 31<br/>1000 Brussels · Belgium<br/><a class="uk-link-heading" href="tel:+322496309988">+32 (0)496 30 99 88</a><br/><a class="uk-link-heading" href="mailto:secretary.general@europeancasinoassociation"><joomla-hidden-mail base="" first="c2VjcmV0YXJ5LmdlbmVyYWw=" is-email="1" is-link="1" last="ZXVyb3BlYW5jYXNpbm9hc3NvY2lhdGlvbi5vcmc=" text="c2VjcmV0YXJ5LmdlbmVyYWxAZXVyb3BlYW5jYXNpbm9hc3NvY2lhdGlvbi5vcmc=">This email address is being protected from spambots. You need JavaScript enabled to view it.</joomla-hidden-mail></a></p></div>
+</div>
+<div class="uk-width-1-2@s uk-width-1-5@m">
+<div class="uk-text-uppercase uk-margin uk-text-right@s uk-text-left">
+<div class="uk-flex-middle uk-grid-small uk-child-width-1-1" uk-grid="">
+<div class="el-item">
+<a class="el-content uk-width-1-1 uk-link-text" href="/the-association/privacy-policy">
+    
+        Privacy Policy    
+    
+</a>
+</div>
+<div class="el-item">
+<a class="el-content uk-width-1-1 uk-link-text" href="/the-association/disclaimer">
+    
+        Disclaimer    
+    
+</a>
+</div>
+<div class="el-item">
+<a class="el-content uk-width-1-1 uk-link-text" href="mailto:info@europeancasinoassociation.org">
+    
+        Contact us    
+    
+</a>
+</div>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<div class="uk-section-muted uk-section uk-section-xsmall" uk-scrollspy="target: [uk-scrollspy-class]; cls: uk-animation-slide-left-small; delay: false;">
+<div class="uk-container uk-container-xlarge">
+<div class="uk-grid tm-grid-expand uk-child-width-1-1 uk-grid-margin">
+<div class="uk-grid-item-match uk-flex-middle uk-width-1-1">
+<div class="uk-panel uk-width-1-1">
+<div class="uk-panel uk-text-meta uk-text-primary uk-margin uk-text-right" uk-scrollspy-class="">© <script> document.currentScript.insertAdjacentHTML('afterend', '<time datetime="' + new Date().toJSON() + '">' + new Intl.DateTimeFormat(document.documentElement.lang, {year: 'numeric'}).format() + '</time>');     </script> European Casino Association. All rights reserved. Powered by <a class="uk-link-reset" href="https://www.grab-it.com/" target="_Blank">Grab it</a></div>
+</div>
+</div></div>
+</div>
+</div> </footer>
+</div>
+</body>
+</html>

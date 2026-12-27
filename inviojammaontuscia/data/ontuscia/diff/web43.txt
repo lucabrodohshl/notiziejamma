@@ -1,0 +1,5 @@
+<script nonce="3MyuHm4QimuLFNRm1BXERNL6dHxep3Yp">
+<meta content="jPal2JAGDEN3odxiRI0tYVaaVZ18PMvJMPUNWhi4" name="csrf-token"/>
+<script async="" src="/js/frontend/agid4/layout.js?id=d291dae4549c61050249e7ddf768e6b5"></script>
+<script async="" nonce="3MyuHm4QimuLFNRm1BXERNL6dHxep3Yp" src="https://comune.farnese.vt.it/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<script nonce="3MyuHm4QimuLFNRm1BXERNL6dHxep3Yp">

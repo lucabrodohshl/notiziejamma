@@ -1,0 +1,54 @@
+                                        Ondate di calore Estate 2026
+                     27-06-2026
+                 </span>
+<picture>
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/news.svg"/>
+</picture>
+</div>
+<div class="image-container" style="background-image: url(https://www.asl.vt.it/uploads/immagini/newsEventiAggiornamenti/img_6a3f6d4425fbb0.63677319_25132125729246265.jpeg);">
+</div>
+<span class="title-single-news">
+                 Dalla "Fatica di crescere" ai cammini che costruiscono futuro: la Asl di Viterbo a Santiago con la carovana di Juppiter
+             </span>
+<a class="read-more" href="https://asl.vt.it/news/620">
+<picture class="text-right">
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/arrow-right-dark.svg"/>
+</picture>
+</a>
+</div>
+</div>
+<div class="single-news" data-id="news-1">
+<div class="single-news-content">
+<div class="single-news-content-top">
+<span class="date-news">
+                     15-06-2026
+                 </span>
+<picture>
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/news.svg"/>
+</picture>
+</div>
+<div class="image-container" style="background-image: url(https://www.asl.vt.it/uploads/immagini/newsEventiAggiornamenti/img_6a2fdc7c28ced1.70185843_24112021740817910.png);">
+</div>
+<span class="title-single-news">
+                 Estate 2026: attivi i servizi di Guardia turistica a Tarquinia e Montalto Marina
+             </span>
+<a class="read-more" href="https://asl.vt.it/news/612">
+<picture class="text-right">
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/arrow-right-dark.svg"/>
+</picture>
+</a>
+</div>
+</div>
+<div class="single-news" data-id="news-2">
+<div class="single-news-content">
+<div class="single-news-content-top">
+<span class="date-news">
+<div class="single-news" data-id="news-3">
+<div class="single-news" data-id="news-4">
+<div class="single-news" data-id="news-5">
+<li class="page-item"><a class="page-link" href="https://asl.vt.it/news?page=39">39</a></li>
+<div class="useful-info-single-box Ondate di calore Estate 2026" style="background-color:#efbea3">
+<a href="https://www.asl.vt.it/estate-sicura" target="_blank">
+<img alt="Leggi di più su Ondate di calore Estate 2026" src="/storage/featured-categories/7f345b423b2f970fd286e76d4dfe76e6.png"/>
+                    Ondate di calore Estate 2026
+                        formData.append('_token', '2a43bOEHhwsmMIqnP7yHMJ9ZE9STCRu8aElSjhML')

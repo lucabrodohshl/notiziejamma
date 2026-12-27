@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html class="no-skrollr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<meta content="initial-scale=1.0,user-scalable=no,maximum-scale=1" name="viewport"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="True" name="HandheldFriendly"/>
+<link crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.4.1/css/all.css" integrity="sha384-5sAR7xN1Nv6T6+dT2mhtzEpVJvfS3NScPQTrOxhwjIuvcA67KV2R5Jz6kr4abQsz" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slideout/1.0.1/slideout.min.js"></script>
+<meta content="EGBA - News &amp; Media" property="og:title">
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots">
+<!-- This site is optimized with the Yoast SEO plugin v17.4 - https://yoast.com/wordpress/plugins/seo/ -->
+<title>News &amp; Media - EGBA</title>
+<meta content="The European Gaming and Betting Association (EGBA) is the Brussels-based trade association representing the leading online gambling operators established, licensed, and regulated within the EU. EGBA collaborates with national and EU authorities and other stakeholders to foster a well-regulated online gambling market that ensures high consumer protection standards while acknowledging internet realities and evolving consumer preferences. As part of its commitment to safer gambling, EGBA organises and coordinates the annual European Safer Gambling Week, bringing together industry stakeholders to promote safer gambling practices." name="description">
+<link href="https://www.egba.eu/news-media/" rel="canonical">
+<meta content="en_GB" property="og:locale">
+<meta content="article" property="og:type"/>
+<meta content="News &amp; Media - EGBA" property="og:title"/>
+<meta content="The European Gaming and Betting Association (EGBA) is the Brussels-based trade association representing the leading online gambling operators established, licensed, and regulated within the EU. EGBA collaborates with national and EU authorities and other stakeholders to foster a well-regulated online gambling market that ensures high consumer protection standards while acknowledging internet realities and evolving consumer preferences. As part of its commitment to safer gambling, EGBA organises and coordinates the annual European Safer Gambling Week, bringing together industry stakeholders to promote safer gambling practices." property="og:description"/>
+<meta content="https://www.egba.eu/news-media/" property="og:url"/>
+<meta content="EGBA" property="og:site_name"/>
+<meta content="2025-04-02T16:20:30+00:00" property="article:modified_time"/>
+<meta content="https://www.egba.eu/uploads/2020/01/egba-og-image.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<script class="yoast-schema-graph" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.egba.eu/#website","url":"https://www.egba.eu/","name":"EGBA","description":"European Gaming and Betting Association","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.egba.eu/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-GB"},{"@type":"WebPage","@id":"https://www.egba.eu/news-media/#webpage","url":"https://www.egba.eu/news-media/","name":"News &amp; Media - EGBA","isPartOf":{"@id":"https://www.egba.eu/#website"},"datePublished":"2018-10-19T11:51:11+00:00","dateModified":"2025-04-02T16:20:30+00:00","description":"The European Gaming and Betting Association (EGBA) is the Brussels-based trade association representing the leading online gambling operators established, licensed, and regulated within the EU. EGBA collaborates with national and EU authorities and other stakeholders to foster a well-regulated online gambling market that ensures high consumer protection standards while acknowledging internet realities and evolving consumer preferences. As part of its commitment to safer gambling, EGBA organises and coordinates the annual European Safer Gambling Week, bringing together industry stakeholders to promote safer gambling practices.","breadcrumb":{"@id":"https://www.egba.eu/news-media/#breadcrumb"},"inLanguage":"en-GB","potentialAction":[{"@type":"ReadAction","target":["https://www.egba.eu/news-media/"]}]},{"@type":"BreadcrumbList","@id":"https://www.egba.eu/news-media/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.egba.eu/"},{"@type":"ListItem","position":2,"name":"News &amp; Media"}]}]}</script>
+<!-- / Yoast SEO plugin. -->
+<link href="https://www.egba.eu/feed/" rel="alternate" title="EGBA » Feed" type="application/rss+xml"/>
+<link href="https://www.egba.eu/comments/feed/" rel="alternate" title="EGBA » Comments Feed" type="application/rss+xml"/>
+<link href="https://www.egba.eu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.egba.eu%2Fnews-media%2F" rel="alternate" title="oEmbed (JSON)" type="application/json+oembed"/>
+<link href="https://www.egba.eu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.egba.eu%2Fnews-media%2F&amp;format=xml" rel="alternate" title="oEmbed (XML)" type="text/xml+oembed"/>
+<style id="wp-img-auto-sizes-contain-inline-css" type="text/css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css" type="text/css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=wp-block-library-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link href="https://www.egba.eu/wp-json/" rel="https://api.w.org/"/><link href="https://www.egba.eu/wp-json/wp/v2/pages/13" rel="alternate" title="JSON" type="application/json"/><link href="https://www.egba.eu/wordpress/xmlrpc.php?rsd" rel="EditURI" title="RSD" type="application/rsd+xml"/>
+<meta content="WordPress 6.9.4" name="generator"/>
+<link href="https://www.egba.eu/?p=13" rel="shortlink"/>
+<link href="https://www.egba.eu/uploads/2018/10/cropped-egba_chip-e1540207575293-32x32.png" rel="icon" sizes="32x32"/>
+<link href="https://www.egba.eu/uploads/2018/10/cropped-egba_chip-e1540207575293-192x192.png" rel="icon" sizes="192x192"/>
+<link href="https://www.egba.eu/uploads/2018/10/cropped-egba_chip-e1540207575293-180x180.png" rel="apple-touch-icon"/>
+<meta content="https://www.egba.eu/uploads/2018/10/cropped-egba_chip-e1540207575293-270x270.png" name="msapplication-TileImage"/>
+<!-- DEFINE ALL YOUR GOOGLE FONTS HERE AND NOT IN SCSS FILES E.g. -->
+<!-- <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,800" rel="stylesheet"> -->
+<link href="https://www.egba.eu/themes/egba/assets/css/app.css?id=c92577ebaebd16d6e92d" rel="stylesheet"/>
+<script src="https://www.egba.eu/themes/egba/assets/js/app.js?id=5ba50e4dcc034de1fa26"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6E6ZKMV4QV"></script>
+<!-- Google Analytics -->
+<script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/082a28cb9fc83e0a178a5ca55/d9283e1146ad9b97d6171eded.js");</script>
+</meta></link></meta></meta></meta></head>
+<body class="wp-singular page-template-default page page-id-13 page-parent wp-theme-egba">
+<div class="wrapper">
+<nav class="slideout-menu slideout-menu-right" id="right-menu"><div class="menu-page-menu-container" id="egba-mobile-nav-wrapper"><ul class="nav justify-content-end" id="egba-mobile-nav"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-35" id="menu-item-35"><a href="https://www.egba.eu/about-us/">About Us</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-230" id="menu-item-230"><a href="https://www.egba.eu/about-us/egba-team/">Our Team</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-954" id="menu-item-954"><a href="https://www.egba.eu/about-us/standards/">Standards and Codes</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-514" id="menu-item-514"><a href="https://www.egba.eu/about-us/membership/">Our members</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2989" id="menu-item-2989"><a href="https://www.egba.eu/about-us/benefits-of-membership/">Benefits of membership</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2422" id="menu-item-2422"><a href="https://egba.eu/subscribe/"><p style="margin-left:-605px; margin-top:-195px; font-size: 2rem; color:white">Stay in the know</p> <p style="margin-left:-605px; color:white; font-size: 1.2rem;">Sign up for our newsletter</p></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-223" id="menu-item-223"><a href="https://www.egba.eu/eu-market/">EU Market</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29" id="menu-item-29"><a href="https://www.egba.eu/eu-market/info-maps/">Info Maps</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-959" id="menu-item-959"><a href="https://www.egba.eu/eu-market/licensing/">Licensing</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2423" id="menu-item-2423"><a href="https://egba.eu/subscribe/"><p style="margin-left:-700px; margin-top:-130px; font-size: 2rem; color:white">Stay in the know</p> <p style="margin-left:-700px; color:white; font-size: 1.2rem;">Sign up for our newsletter</p></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-31" id="menu-item-31"><a href="https://www.egba.eu/resources/">Resources</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-251" id="menu-item-251"><a href="https://www.egba.eu/resources/eu-policy-documents/">EU Policy &amp; Law</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-969" id="menu-item-969"><a href="https://www.egba.eu/resources/factsheets-infographics/">Factsheets &amp; Infographics</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-252" id="menu-item-252"><a href="https://www.egba.eu/resources/positions/">Position Papers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-970" id="menu-item-970"><a href="https://www.egba.eu/resources/statistics/">Statistics</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-249" id="menu-item-249"><a href="https://www.egba.eu/resources/studies/">Studies</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2424" id="menu-item-2424"><a href="https://egba.eu/subscribe/"><p style="margin-left:-803px; margin-top:-322px; font-size: 2rem; color:white">Stay in the know</p> <p style="margin-left:-803px; color:white; font-size: 1.2rem;">Sign up for our newsletter</p></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-13 current_page_item menu-item-has-children menu-item-30" id="menu-item-30"><a aria-current="page" href="https://www.egba.eu/news-media/">News &amp; Media</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-256" id="menu-item-256"><a href="https://www.egba.eu/news-media/events/">Events</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-146" id="menu-item-146"><a href="https://www.egba.eu/news-media/newsletters/">Newsletters</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-145" id="menu-item-145"><a href="https://www.egba.eu/news-media/press-releases/">Press Releases</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-144" id="menu-item-144"><a href="https://www.egba.eu/news-media/videos/">Videos</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2425" id="menu-item-2425"><a href="https://egba.eu/subscribe/"><p style="margin-left:-907px; margin-top:-259px; font-size: 2rem; color:white">Stay in the know</p> <p style="margin-left:-907px; color:white; font-size: 1.2rem;">Sign up for our newsletter</p></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-253" id="menu-item-253"><a href="https://www.egba.eu/about-us/contact-us/">Contact Us</a></li>
+</ul></div> </nav>
+<main class="w-100 slideout-panel slideout-panel-right" id="main-panel">
+<header class="pt-md-2">
+<div class="container">
+<div class="row row-logo-nav">
+<div class="navbar navbar-light navbar-toggleable-md bd-navbar" id="mobile-menu-icon">
+<button class="navbar-toggler toggle-button" type="button">
+<a class="hamburger-icon htx" href="#" id="right-nav-icon"><span></span></a>
+</button>
+</div>
+<div class="col-sm-12 text-sm-center col-md-5 col-lg-4" id="logo-col">
+<a href="https://www.egba.eu/" title="EGBA"><img alt="EGBA" class="img-fluid EGBA_main_logo" src="https://www.egba.eu/themes/egba/assets/images/EGBA_Logo_red_RGB.svg"/></a>
+</div>
+<div class="col-sm-12 col-md-7 pt-3 col-lg-8 text-center text-md-right mobile-nav-padding">
+<div class="row row-top-utility-nav">
+<div class="col-search col-sm-12 col-md-12 col-lg-8 text-sm-center text-md-right text-lg-right px-0">
+<form action="https://www.egba.eu/" id="search_form" method="get" role="search">
+<a class="icon-link" href="https://www.linkedin.com/company/european-gaming-and-betting-association" target="_blank">
+<img alt="EGBA" class="img-fluid" src="https://www.egba.eu/uploads/2018/10/LinkedIn_Grey.png" width="30px"/>
+</a>
+<a class="icon-link" href="https://x.com/EUgambling/" target="_blank">
+<img alt="EGBA" class="img-fluid" src="https://www.egba.eu/uploads/2024/10/xtwitter_Grey-150x150-1.png" width="30px"/>
+</a>
+<a class="icon-link" href="https://www.youtube.com/channel/UCmF5TYQTMCzfdF7J3WnpV5A" target="_blank">
+<img alt="EGBA" class="img-fluid" src="https://www.egba.eu/uploads/2018/10/YouTube_Grey.png" width="30px"/>
+</a>
+<img alt="Search" class="icon-link img-fluid" id="search_icon" src="https://www.egba.eu/themes/egba/assets/images/icon-search.jpg">
+<input id="search_box" name="s" placeholder="enter keyword..." title="Search for:" type="search" value=""/>
+<button id="search_form_submit" type="submit" value="Search"></button>
+<!--<a class="button-download py-2 px-3 newsletter-header" href="/subscribe">Sign up for our newsletter</a>-->
+</img></form>
+</div>
+<div class="col-search col-sm-12 col-md-12 col-lg-4 text-sm-center text-md-right text-lg-right px-0">
+<a class="button-download py-2 px-3 newsletter-header" href="/subscribe">Sign up for our newsletter</a>
+</div>
+<div class="clr30"></div>
+<div class="col-md-12 p-0"><div class="menu-page-menu-container" id="egba-main-nav-wrapper"><ul class="nav justify-content-end" id="egba-main-nav"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-35"><a href="https://www.egba.eu/about-us/">About Us</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-230"><a href="https://www.egba.eu/about-us/egba-team/">Our Team</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-954"><a href="https://www.egba.eu/about-us/standards/">Standards and Codes</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-514"><a href="https://www.egba.eu/about-us/membership/">Our members</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2989"><a href="https://www.egba.eu/about-us/benefits-of-membership/">Benefits of membership</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2422"><a href="https://egba.eu/subscribe/"><p style="margin-left:-605px; margin-top:-195px; font-size: 2rem; color:white">Stay in the know</p> <p style="margin-left:-605px; color:white; font-size: 1.2rem;">Sign up for our newsletter</p></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-223"><a href="https://www.egba.eu/eu-market/">EU Market</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29"><a href="https://www.egba.eu/eu-market/info-maps/">Info Maps</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-959"><a href="https://www.egba.eu/eu-market/licensing/">Licensing</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2423"><a href="https://egba.eu/subscribe/"><p style="margin-left:-700px; margin-top:-130px; font-size: 2rem; color:white">Stay in the know</p> <p style="margin-left:-700px; color:white; font-size: 1.2rem;">Sign up for our newsletter</p></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-31"><a href="https://www.egba.eu/resources/">Resources</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-251"><a href="https://www.egba.eu/resources/eu-policy-documents/">EU Policy &amp; Law</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-969"><a href="https://www.egba.eu/resources/factsheets-infographics/">Factsheets &amp; Infographics</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-252"><a href="https://www.egba.eu/resources/positions/">Position Papers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-970"><a href="https://www.egba.eu/resources/statistics/">Statistics</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-249"><a href="https://www.egba.eu/resources/studies/">Studies</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2424"><a href="https://egba.eu/subscribe/"><p style="margin-left:-803px; margin-top:-322px; font-size: 2rem; color:white">Stay in the know</p> <p style="margin-left:-803px; color:white; font-size: 1.2rem;">Sign up for our newsletter</p></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-13 current_page_item menu-item-has-children menu-item-30"><a aria-current="page" href="https://www.egba.eu/news-media/">News &amp; Media</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-256"><a href="https://www.egba.eu/news-media/events/">Events</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-146"><a href="https://www.egba.eu/news-media/newsletters/">Newsletters</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-145"><a href="https://www.egba.eu/news-media/press-releases/">Press Releases</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-144"><a href="https://www.egba.eu/news-media/videos/">Videos</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2425"><a href="https://egba.eu/subscribe/"><p style="margin-left:-907px; margin-top:-259px; font-size: 2rem; color:white">Stay in the know</p> <p style="margin-left:-907px; color:white; font-size: 1.2rem;">Sign up for our newsletter</p></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-253"><a href="https://www.egba.eu/about-us/contact-us/">Contact Us</a></li>
+</ul></div> </div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- <div id="signup_nav" class="py-3">
+                <p class="signup-text">Stay in the know</p>
+            </div> -->
+<!--SLIDER !!-->
+<div class="gradient-background mb-5 py-4">
+<div class="container">
+<div class="row chris-extra-padding">
+<div class="col-sm-12">
+<h1 class="page-title pb-4 pt-5 m-0">
+                            News &amp; Media                        </h1>
+</div>
+</div>
+</div>
+</div>
+<div id="latest-news"> <div class="container">
+<div class="row news-row">
+<div class="col-sm-4">
+<img alt="European Standard on Markers of Harm Now Published – EGBA Members Commit to Alignment" class="featured-image" src="https://www.egba.eu/uploads/2026/06/CEN.png"/>
+</div>
+<div class="col-sm-8">
+<a class="news-title-link" href="https://www.egba.eu/news-post/european-standard-on-markers-of-harm-now-published-egba-members-commit-to-alignment/"><h3 class="news-title">European Standard on Markers of Harm Now Published – EGBA Members Commit to Alignment</h3></a>
+<p class="publish-date">1 June 2026</p>
+<p class="post-excerpt">Europe's leading online gambling operators support the new CEN standard on markers of harm as voluntary baseline for identifying risky gambling behaviour.  BRUSSELS, 1 JUNE 2026 – The European Gaming...</p>
+<a class="read-more-link" href="https://www.egba.eu/news-post/european-standard-on-markers-of-harm-now-published-egba-members-commit-to-alignment/">Read More <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+<div class="row news-row">
+<div class="col-sm-4">
+<img alt="Job Vacancy: Regulatory Affairs and Policy Manager" class="featured-image" src="https://www.egba.eu/uploads/2026/05/Job-Advert-Regulatory-Affairs.png"/>
+</div>
+<div class="col-sm-8">
+<a class="news-title-link" href="https://www.egba.eu/news-post/job-vacancy-regulatory-affairs-and-policy-manager/"><h3 class="news-title">Job Vacancy: Regulatory Affairs and Policy Manager</h3></a>
+<p class="publish-date">20 May 2026</p>
+<p class="post-excerpt">The European Gaming and Betting Association (EGBA) is the Brussels-based trade association representing the leading online gambling operators established, licensed, and regulated within the EU. The Role We are seeking...</p>
+<a class="read-more-link" href="https://www.egba.eu/news-post/job-vacancy-regulatory-affairs-and-policy-manager/">Read More <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+<div class="row news-row">
+<div class="col-sm-4">
+<img alt="Statement: European Parliament Opinion on Potential EU Online Gambling Levy" class="featured-image" src="https://www.egba.eu/uploads/2026/04/EGBA-Statement.png"/>
+</div>
+<div class="col-sm-8">
+<a class="news-title-link" href="https://www.egba.eu/news-post/statement-european-parliament-opinion-on-potential-eu-online-gambling-levy/"><h3 class="news-title">Statement: European Parliament Opinion on Potential EU Online Gambling Levy</h3></a>
+<p class="publish-date">15 April 2026</p>
+<p class="post-excerpt">EGBA warns that a potential EU online gambling levy would be fundamentally unworkable, would benefit illegal operators at the expense of consumer protection, and would reduce tax revenues for Member...</p>
+<a class="read-more-link" href="https://www.egba.eu/news-post/statement-european-parliament-opinion-on-potential-eu-online-gambling-levy/">Read More <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+<div class="row news-row">
+<div class="col-sm-4">
+<img alt="EGBA urges European Commission to tackle rising online fraud in gambling sector" class="featured-image" src="https://www.egba.eu/uploads/2026/03/EGBA-Urges-European-Commission-To-Tackle-Rising-Online-Fraud-In-Gambling-Sector-.png"/>
+</div>
+<div class="col-sm-8">
+<a class="news-title-link" href="https://www.egba.eu/news-post/egba-urges-european-commission-to-tackle-rising-online-fraud-in-gambling-sector/"><h3 class="news-title">EGBA urges European Commission to tackle rising online fraud in gambling sector</h3></a>
+<p class="publish-date">26 March 2026</p>
+<p class="post-excerpt">European consumers are at risk from the growing threat of fraudulent gambling websites and apps that impersonate licensed operators  EGBA has provided evidence to the European Commission's recent call for...</p>
+<a class="read-more-link" href="https://www.egba.eu/news-post/egba-urges-european-commission-to-tackle-rising-online-fraud-in-gambling-sector/">Read More <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+<div class="row news-row">
+<div class="col-sm-4">
+<img alt="Finland: End of Last Fully Exclusive Online Gambling Monopoly in the EU" class="featured-image" src="https://www.egba.eu/uploads/2026/01/Finland.png"/>
+</div>
+<div class="col-sm-8">
+<a class="news-title-link" href="https://www.egba.eu/news-post/finland-end-of-last-online-gambling-monopoly-in-the-eu/"><h3 class="news-title">Finland: End of Last Fully Exclusive Online Gambling Monopoly in the EU</h3></a>
+<p class="publish-date">23 January 2026</p>
+<p class="post-excerpt">Finland becomes the last EU country to transition to multi-licensing, marking a significant milestone in European gambling regulation. A European Milestone The era of fully exclusive online gambling monopolies in...</p>
+<a class="read-more-link" href="https://www.egba.eu/news-post/finland-end-of-last-online-gambling-monopoly-in-the-eu/">Read More <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+<div class="row news-row">
+<div class="col-sm-4">
+<img alt="[Watch] EGBA Webinars from European Safer Gambling Week 2025" class="featured-image" src="https://www.egba.eu/uploads/2025/10/ESGW24-1080x1080px-GENERIC-BANNER-scaled.jpg"/>
+</div>
+<div class="col-sm-8">
+<a class="news-title-link" href="https://www.egba.eu/news-post/watch-egba-webinars-from-european-safer-gambling-week-2025/"><h3 class="news-title">[Watch] EGBA Webinars from European Safer Gambling Week 2025</h3></a>
+<p class="publish-date">27 November 2025</p>
+<p class="post-excerpt">Last week, EGBA hosted six webinars during European Safer Gambling Week 2025 (17-23 November), bringing together operators, technology providers, support organisations, and industry experts to discuss the latest developments in...</p>
+<a class="read-more-link" href="https://www.egba.eu/news-post/watch-egba-webinars-from-european-safer-gambling-week-2025/">Read More <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+<div class="egba-pagination">
+<span aria-current="page" class="page-numbers current">1</span>
+<a class="page-numbers" href="https://www.egba.eu/news-media/page/2/">2</a>
+<a class="page-numbers" href="https://www.egba.eu/news-media/page/3/">3</a>
+<span class="page-numbers dots">…</span>
+<a class="page-numbers" href="https://www.egba.eu/news-media/page/34/">34</a>
+<a class="next page-numbers" href="https://www.egba.eu/news-media/page/2/">Next »</a> </div>
+</div></div>
+</main>
+<footer id="footer">
+<div class="container social-media-links">
+<div class="row mobile-padding">
+<div class="col-xs-2 pb-3 pt-5">
+<div>
+<a href="https://www.linkedin.com/company/european-gaming-and-betting-association" target="_blank">
+<img alt="EGBA" class="footer-icons" src="https://www.egba.eu/uploads/2018/10/LinkedIn_Grey.png" width="40px"/>
+</a>
+</div>
+</div>
+<div class="col-xs-2 pb-3 pt-5">
+<div>
+<a href="https://x.com/EUgambling/" target="_blank">
+<img alt="EGBA" class="footer-icons" src="https://www.egba.eu/uploads/2024/10/xtwitter_Grey-150x150-1.png" width="40px"/>
+</a>
+</div>
+</div>
+<div class="col-xs-2 pb-3 pt-5">
+<div>
+<a href="https://www.youtube.com/channel/UCmF5TYQTMCzfdF7J3WnpV5A" target="_blank">
+<img alt="EGBA" class="footer-icons" src="https://www.egba.eu/uploads/2018/10/YouTube_Grey.png" width="40px"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="row egba-footer">
+<div class="container my-4 mobile-padding">
+<img alt="EGBA Logo" class="d-block mx-auto img-fluid" src="https://www.egba.eu/themes/egba/assets/images/EGBA_Logo_white_RGB.svg" width="400px"/>
+<p class="footer-text mt-2 mb-3"></p>
+<p class="footer-text">EGBA is registered in the European Parliament and Commission Transparency Registry</p>
+<p class="footer-text">
+<span>© 2026</span> | <a href="https://www.egba.eu/wordpress/terms-of-use">Terms of Use</a> | <a href="https://www.egba.eu/wordpress/privacy-cookie-policy">Privacy &amp; Cookie Policy</a>
+</p>
+<p class="footer-text small mt-2">Designed and developed by <a href="http://acw.uk.com" target="_blank">ACW</a></p>
+</div>
+</div>
+</footer>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 21.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg class="d-none" height="0" version="1.1" width="0" x="0px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" y="0px">
+<defs>
+<g id="egba-icon--arrow">
+<polygon points="73.701,51.024 0,11.44 6.118,0 73.701,36.298 141.284,0 147.402,11.44 "></polygon>
+</g>
+</defs>
+</svg><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wordpress/wp-*.php","/wordpress/wp-admin/*","/uploads/*","/*","/plugins/*","/themes/egba/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.egba.eu/wordpress/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://www.egba.eu/wordpress/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+<!-- Cookie consent banner -->
+<div class="hidden" id="open_consent_container"><i aria-hidden="true" class="fa fa-arrow-left"></i> Cookie Policy</div>
+<div class="" id="cookieconsent_container">
+<div class="container-fluid">
+<div class="row">
+<div class="col-xs-12 col-sm-8">
+                We use cookies in order improve your browsing experience on https://www.egba.eu, not to collect personal information. By continuing to use the site, you agree that that is OK.
+                                    You can read more about our privacy policy <a href="https://www.egba.eu/privacy-cookie-policy/">here</a>.
+                            </div>
+<div class="col-xs-12 col-sm-4">
+<a class="consent-decision" data-consent="0" href="#" id="decline_cookies">Decline</a>
+<a class="btn consent-decision" data-consent="1" data-url="https://www.egba.eu" href="#" id="allow_cookies">Allow Cookies</a>
+</div>
+</div>
+</div>
+</div>
+<!--//Cookie consent banner -->
+<script>
+    jQuery(document).ready(function($) {
+
+        let x = $(window).height() - $("#footer").outerHeight();
+        $('main').css({"min-height": x});
+
+
+        $( ".menu-item-has-children" ).mouseover(function() {
+           $('#signup_nav').show();
+           $( "#signup_nav, .newsletter-header, .signup-text" ).mouseover(function() {
+                $('.sub-menu').css({"visibility": visible});
+            });
+        });
+
+        $( ".menu-item-has-children" ).mouseleave(function() {
+            $('#signup_nav').hide();
+        });
+
+
+
+
+
+
+        let $open_consent_container = $('#open_consent_container');
+        let $cookie_consent_container = $('#cookieconsent_container');
+        let $consent_decision = $('.consent-decision');
+        let url = $('#allow_cookies').data('url');
+
+
+        $consent_decision.click(function(event) {
+            event.preventDefault();
+
+            let decision = $(this).data('consent');
+
+            $.get(url, {  consenting: '1', consent: decision }).done(function(response) {
+                let jsonResponse = JSON.parse(response);
+
+                if (typeof jsonResponse === 'object' && typeof jsonResponse['message'] !== 'undefined' ) {
+                    if ( jsonResponse.message === 'consented' )
+                        location.reload(true);
+                    else if ( jsonResponse.message === 'not_consented' ) {
+                        // They will eventually consent. Trust me
+                        location.reload(true);
+                    }
+                    else
+                        alert('Please enable cookies and try again');
+                }
+            });
+        });
+
+        $open_consent_container.click(function(event) {
+            event.preventDefault();
+            $(this).addClass('hidden');
+            $cookie_consent_container.removeClass('hidden');
+        });
+    });
+</script>
+</div>
+</body>
+</html>

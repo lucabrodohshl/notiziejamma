@@ -1,0 +1,128 @@
+            return 'available_languages.jsp?browserId=other&themeId=anactheme_WAR_anactheme&colorSchemeId=01&minifierType=js&languageId=it_IT&t=1780484596764';
+    Liferay.authToken = 'e7SAZrRp';
+<script src="/o/js_loader_modules?t=1780103915076" type="text/javascript"></script>
+<script src="/o/js_loader_config?t=1780103916778" type="text/javascript"></script>
+<script data-senna-track="temporary" src="/o/js_bundle_config?t=1780104083644" type="text/javascript"></script>
+<nav class="quick-access-nav" id="alwa_quickAccessNav">
+<div class="clearfix journal-content-article" data-analytics-asset-id="401376207" data-analytics-asset-title="Avviso: indisponibilità dei servizi dal 22 al 25 maggio 2026" data-analytics-asset-type="web-content">
+<div class="wd-card-text">
+<div class="card-wrapper">
+<div class="card">
+<div class="card-body">
+<div class="category-top">
+<svg class="icon icon-sm">
+<use xlink:href="https://www.anticorruzione.it/o/anac-theme/images/wd-sprite.svg#wd-newspaper-fold"></use>
+</svg>
+<span class="category">Notizie</span>
+<span class="data">— 19 mag 2026</span>
+</div>
+<div class="text-zone">
+<div class="text-top">
+<h3 class="card-title">
+<a href="/-/avviso.19.05.2026" title="Avviso: indisponibilità dei servizi dal 22 al 25 maggio 2026">
+                                    Avviso: indisponibilità dei servizi dal 22 al 25 maggio 2026
+                            </a>
+</h3>
+<div class="free-text">
+                                Intervento di manutenzione straordinaria dalle 16 di venerdì 22 maggio
+                        </div>
+</div>
+<a class="read-more" href="/-/avviso.19.05.2026">
+<span>Leggi tutto
+                        <span class="sr-only">
+                            Avviso: indisponibilità dei servizi dal 22 al 25 maggio 2026
+                        </span>
+</span><span class="arrow">→</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-4">
+<div class="clearfix journal-content-article" data-analytics-asset-id="399035343" data-analytics-asset-title="Organismi Interni di Valutazione: serve l’attestazione sugli obblighi di pubblicazione" data-analytics-asset-type="web-content">
+<div class="wd-card-text">
+<div class="card-wrapper">
+<div class="card">
+<div class="card-body">
+<div class="category-top">
+<svg class="icon icon-sm">
+<use xlink:href="https://www.anticorruzione.it/o/anac-theme/images/wd-sprite.svg#wd-newspaper-fold"></use>
+</svg>
+<span class="category">Notizie</span>
+<span class="data">— 14 mag 2026</span>
+</div>
+<div class="text-zone">
+<div class="text-top">
+<h3 class="card-title">
+<a href="/-/oiv.14.05.2026" title="Organismi Interni di Valutazione: serve l’attestazione sugli obblighi di pubblicazione">
+                                    Organismi Interni di Valutazione: serve l’attestazione sugli obblighi di pubblicazione
+                            </a>
+</h3>
+<div class="free-text">
+                                Il monitoraggio sarà rilevato al15 giugno 2026
+                        </div>
+</div>
+<a class="read-more" href="/-/oiv.14.05.2026">
+<span>Leggi tutto
+                        <span class="sr-only">
+                            Organismi Interni di Valutazione: serve l’attestazione sugli obblighi di pubblicazione
+                        </span>
+</span><span class="arrow">→</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-4">
+<div class="clearfix journal-content-article" data-analytics-asset-id="398195650" data-analytics-asset-title="Avviso alle stazioni appaltanti" data-analytics-asset-type="web-content">
+<div class="wd-card-text">
+<div class="card-wrapper">
+<div class="card">
+<div class="card-body">
+<div class="category-top">
+<svg class="icon icon-sm">
+<use xlink:href="https://www.anticorruzione.it/o/anac-theme/images/wd-sprite.svg#wd-newspaper-fold"></use>
+</svg>
+<span class="category">Notizie</span>
+<span class="data">— 12 mag 2026</span>
+</div>
+<div class="text-zone">
+<div class="text-top">
+<h3 class="card-title">
+<a href="/-/news.12.05.26.avviso.sa" title="Avviso alle stazioni appaltanti">
+                                    Avviso alle stazioni appaltanti
+                            </a>
+</h3>
+<div class="free-text">
+                                Generazione avvisi di pagamento pagoPA per le gare pubblicate da marzo ad aprile 2026
+                        </div>
+</div>
+<a class="read-more" href="/-/news.12.05.26.avviso.sa">
+<span>Leggi tutto
+                        <span class="sr-only">
+                            Avviso alle stazioni appaltanti
+                        </span>
+</span><span class="arrow">→</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-4">
+			Mostrati 1 - 21 su 1.510 risultati.
+<li>
+<a class="list-item" href="https://www.anticorruzione.it/atti-di-notifica" title="Vai alla pagina: Atti di notifica">Atti di notifica</a>
+</li>
+<a class="list-item" href="https://www.anticorruzione.it/-/whistleblowing" title="Vai alla pagina: Whistleblowing">Whistleblowing</a>
+</li>
+<li>
+		var form = AUI.$(document.xivd__com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_afI977BJQWPo_pageIteratorFm);

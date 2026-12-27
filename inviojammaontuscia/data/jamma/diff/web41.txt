@@ -1,0 +1,22 @@
+<link href="/sites/mbll-ca/files/css/css_u4ym_Qk4Olq5WYq6gmM0GkTw3kKnH0EPUO58HpFQ2j4.css?delta=0&amp;language=en&amp;theme=mbll_ca_subtheme&amp;include=eJx9z8FqAzEMBNAfcuJL6e8YeT3pmsrW4pF3079vUgI9lO5FMMNjQFJ26QtK4mrDFytgzGZOH7KFPFk7yDTAzTrrjuQrGn7N2wm6Ke7UWjDOkHWXA7SG9xP2oZZFL4u1R4_uPLFsMryhTwbcXWv_jGXMTfT6iqFl1bRI4sz_zf8hz-KyTLq1wOo4Ho8lUQyPtVcPnBvGrXJ9xS86WsxChL3iYPy512ZlKr4B5giWqg" media="all" rel="stylesheet"/>
+<div class="views-element-container"><div class="view-id-news-releases js-view-dom-id-f26e87db3fdb692ee41f3ebea10df6b966862d734cfe75116a48aab1931ab909">
+<script src="/core/misc/drupalSettingsLoader.js?v=11.2.12"></script>
+<script src="/core/misc/drupal.js?v=11.2.12"></script>
+<script src="/core/misc/drupal.init.js?v=11.2.12"></script>
+<script src="/core/misc/debounce.js?v=11.2.12"></script>
+<script src="/modules/contrib/advanced_shortcodes/js/accordion-a11y.js?tg0i5q"></script>
+<script src="/core/misc/progress.js?v=11.2.12"></script>
+<script src="/core/misc/announce.js?v=11.2.12"></script>
+<script src="/core/misc/message.js?v=11.2.12"></script>
+<script src="/core/misc/ajax.js?v=11.2.12"></script>
+<script src="/themes/contrib/business_responsive_theme/js/custom.js?tg0i5q"></script>
+<script src="/modules/contrib/extlink/js/extlink.js?v=11.2.12"></script>
+<script src="/modules/contrib/google_analytics/js/google_analytics.js?v=11.2.12"></script>
+<script src="/themes/custom/mbll_ca_subtheme/js/a11y-fix.js?tg0i5q"></script>
+<script src="/modules/custom/miniorange_saml/js/testconfig.js?v=11.2.12"></script>
+<script src="/modules/contrib/sitewide_alert/js/init.js?v=11.2.12"></script>
+<script src="/libraries/drupal-superfish/superfish.js?tg0i5q"></script>
+<script src="/libraries/drupal-superfish/jquery.hoverIntent.minified.js?tg0i5q"></script>
+<script src="/libraries/drupal-superfish/sfsmallscreen.js?tg0i5q"></script>
+<script src="/libraries/drupal-superfish/supersubs.js?tg0i5q"></script>
+<script src="/libraries/drupal-superfish/supposition.js?tg0i5q"></script>

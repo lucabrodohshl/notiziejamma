@@ -1,0 +1,276 @@
+<p class="mb-4"><strong id="novita-size">187 </strong>notizie trovate in ordine alfabetico</p>
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="GLI EVENTI DI GIUGNO E LUGLIO 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2026/Giugno/eventi-viterbo.jpg/jcr:content/eventi-viterbo~2026-06-23-10-30-30-049~cache.jpg" title="GLI EVENTI DI GIUGNO E LUGLIO 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">23 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">23 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/GLI-EVENTI-DI-GIUGNO-E-LUGLIO-2026.html">
+                          GLI EVENTI DI GIUGNO E LUGLIO 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          I PROSSIMI EVENTI PATROCINATI DAL COMUNE!!
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'GLI EVENTI DI GIUGNO E LUGLIO 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/GLI-EVENTI-DI-GIUGNO-E-LUGLIO-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">GLI EVENTI DI GIUGNO E LUGLIO 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Solstizio d'estate presso l'Abbazia Santa Maria in Falleri" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2026/Giugno/images.jpg/jcr:content/images~2026-06-17-10-40-24-798~cache.jpg" title="Solstizio d'estate presso l'Abbazia Santa Maria in Falleri"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">17 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">17 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Solstizio-d-estate-presso-l-Abbazia-Santa-Maria-in-Falleri.html">
+                          Solstizio d'estate presso l'Abbazia Santa Maria in Falleri
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                           Luci e storia in un luogo unico!! Domenica 21 Giugno 2026 ore 5:10
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Solstizio d'estate presso l'Abbazia Santa Maria in Falleri'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Solstizio-d-estate-presso-l-Abbazia-Santa-Maria-in-Falleri.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Solstizio d'estate presso l'Abbazia Santa Maria in Falleri}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="AVVISO DISINFESTAZIONE ZANZARE" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2025/Giugno/disinfestazione_reference.jpg/jcr:content/disinfestazione_reference~2025-06-18-07-22-14-364~cache.jpg" title="AVVISO DISINFESTAZIONE ZANZARE"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">17 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">17 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/AVVISO-DISINFESTAZIONE.html">
+                          AVVISO DISINFESTAZIONE ZANZARE
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Giovedì 25 GIUGNO 2026 dalle ore 02:00 alle ore 06:00 (notte fra il 24 e il 25 giugno)
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'AVVISO DISINFESTAZIONE ZANZARE'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/AVVISO-DISINFESTAZIONE.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">AVVISO DISINFESTAZIONE ZANZARE}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2025/Giugno/images.jpeg/jcr:content/images~2025-06-19-17-34-23-735~cache.jpeg" title="MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">12 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">12 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/MISURE-DI-PREVENZIONE-IN-VISTA-DEL-PERIODO-DI-MASSIMA-PERICOLOSIT--PER-GLI-INCENDI-BOSCHIVI.html">
+                          MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          ORDINANZA SINDACALE Numero Registro Generale 67 del 12-06-2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/MISURE-DI-PREVENZIONE-IN-VISTA-DEL-PERIODO-DI-MASSIMA-PERICOLOSIT--PER-GLI-INCENDI-BOSCHIVI.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Nuove aliquote IMU in vigore dall'anno 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2026/Giugno/download.jpg/jcr:content/download~2026-06-08-08-54-00-745~cache.jpg" title="Nuove aliquote IMU in vigore dall'anno 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">08 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">08 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Nuove-aliquote-IMU-in-vigore-dall-anno-2026.html">
+                          Nuove aliquote IMU in vigore dall'anno 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Scadenza pagamento 16/06/2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Nuove aliquote IMU in vigore dall'anno 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Nuove-aliquote-IMU-in-vigore-dall-anno-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Nuove aliquote IMU in vigore dall'anno 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img "="" alt="ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2026/Giugno/Acqua-non-potabile_001_001.JPG/jcr:content/Acqua%20non%20potabile_001_001~2026-06-08-19-30-24-994~cache.JPG" title="ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">08 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">08 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/ORDINANZA-SINDACALE---NON-POTABILITA--DELL-ACQUA-PUBBLICA-PER-LAVORI-DI-MANUTENZIONE-IMPIANTI--RETE-QUARTACCIO-.html">
+                          ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO"
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          ORDINANZA n. 63 del 08-06-2026
+
+                      </p>
+<div class="it-card-footer">
+<a '"="" aria-label="Leggi altro 'ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/ORDINANZA-SINDACALE---NON-POTABILITA--DELL-ACQUA-PUBBLICA-PER-LAVORI-DI-MANUTENZIONE-IMPIANTI--RETE-QUARTACCIO-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO"}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<img alt="EVENTI GIUGNO 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2026/Maggio/Screenshot-2026-05-26-125206.png/jcr:content/Screenshot%202026-05-26%20125206~2026-05-26-10-53-15-838~cache.png" title="EVENTI GIUGNO 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">26 maggio 2026</span>
+<span class="data d-md-none d-sm-inline-block">26 mag 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/EVENTI-GIUGNO-2026.html">
+                          EVENTI GIUGNO 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          GLI EVENTI PATROCINATI DAL COMUNE AL MOMENTO IN PROGRAMMA PER IL MESE DI GIUGNO 2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'EVENTI GIUGNO 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/EVENTI-GIUGNO-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">EVENTI GIUGNO 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+  const total = 187;

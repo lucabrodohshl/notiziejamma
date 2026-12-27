@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="de-de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Die Gemeinsame Glücksspielbehörde der Länder informiert über Neuigkeiten, Erfolge, Vorgehensweisen, Forschungsergebnisse." name="description"/>
+<title>Presse | GGL – Gemeinsame Glücksspielbehörde der Länder (AöR)</title>
+<link href="/de/news?format=feed&amp;type=rss" rel="alternate" title="Presse | GGL – Gemeinsame Glücksspielbehörde der Länder (AöR)" type="application/rss+xml"/>
+<link href="/de/news?format=feed&amp;type=atom" rel="alternate" title="Presse | GGL – Gemeinsame Glücksspielbehörde der Länder (AöR)" type="application/atom+xml"/>
+<link href="/images/favicon_.png" rel="icon" sizes="any"/>
+<link href="/images/favicon_.png#2" rel="apple-touch-icon"/>
+<link href="/media/vendor/joomla-custom-elements/css/joomla-alert.min.css?0.4.1" nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" rel="stylesheet"/>
+<link as="style" href="/media/system/css/joomla-fontawesome.min.css?5.0.34" nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<link href="/templates/yootheme/css/theme.12.css?1780491216" nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" rel="stylesheet"/>
+<link href="/media/plg_system_jcemediabox/css/jcemediabox.min.css?f646e5445d3791b94e8b9282903afc4f" nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" rel="stylesheet"/>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/media/vendor/jquery/js/jquery.min.js?3.7.1"></script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/media/legacy/js/jquery-noconflict.min.js?504da4"></script>
+<script class="joomla-script-options new" nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" type="application/json">{"joomla.jtext":{"ERROR":"Fehler","MESSAGE":"Nachricht","NOTICE":"Hinweis","WARNING":"Warnung","JCLOSE":"Schließen","JOK":"OK","JOPEN":"Öffnen"},"system.paths":{"root":"","rootFull":"https:\/\/www.gluecksspiel-behoerde.de\/","base":"","baseFull":"https:\/\/www.gluecksspiel-behoerde.de\/"},"csrf.token":"6d7161f3bd78c24c9d0daca838e9d91e","accessibility-options":{"labels":{"menuTitle":"Bedienungshilfen","increaseText":"Schrift vergrößern","decreaseText":"Schrift verkleinern","increaseTextSpacing":"Zeichenabstand erhöhen","decreaseTextSpacing":"Zeichenabstand verringern","invertColors":"Farben umkehren","grayHues":"Graue Farbtöne","underlineLinks":"Links unterstreichen","bigCursor":"Großer Mauszeiger","readingGuide":"Zeilenlineal","textToSpeech":"Text vorlesen","speechToText":"Sprache zu Text","resetTitle":"Zurücksetzen","closeTitle":"Schließen"},"icon":{"position":{"left":{"size":"0","units":"px"}},"useEmojis":true},"hotkeys":{"enabled":true,"helpTitles":true},"textToSpeechLang":["de-DE"],"speechToTextLang":["de-DE"]}}</script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/media/system/js/core.min.js?a3d8f8"></script>
+<script defer="" nomodule="" nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/media/vendor/webcomponentsjs/js/webcomponents-bundle.min.js?2.8.0"></script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/media/system/js/joomla-hidden-mail.min.js?80d9c7" type="module"></script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/media/system/js/messages.min.js?9a4811" type="module"></script>
+<script defer="" nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/media/vendor/accessibility/js/accessibility.min.js?3.0.17"></script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/templates/yootheme/vendor/assets/uikit/dist/js/uikit.min.js?5.0.34"></script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/templates/yootheme/vendor/assets/uikit/dist/js/uikit-icons-fjord.min.js?5.0.34"></script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/templates/yootheme/assets/site/js/theme.js?5.0.34"></script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" src="/media/plg_system_jcemediabox/js/jcemediabox.min.js?f646e5445d3791b94e8b9282903afc4f"></script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=" type="module">window.addEventListener("load", function() {new Accessibility(Joomla.getOptions("accessibility-options") || {});});</script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=">window.yootheme ||= {}; yootheme.theme = {"i18n":{"close":{"label":"Schlie\u00dfen"},"totop":{"label":"Zur\u00fcck nach oben"},"marker":{"label":"\u00d6ffnen"},"navbarToggleIcon":{"label":"Men\u00fc \u00f6ffnen"},"paginationPrevious":{"label":"Vorherige Seite"},"paginationNext":{"label":"N\u00e4chste Seite"},"searchIcon":{"toggle":"Suche \u00f6ffnen","submit":"Suche ausf\u00fchren"},"slider":{"next":"N\u00e4chste Folie","previous":"Vorherige Folie","slideX":"Folie %s","slideLabel":"%s von %s"},"slideshow":{"next":"N\u00e4chste Folie","previous":"Vorherige Folie","slideX":"Folie %s","slideLabel":"%s von %s"},"lightboxPanel":{"next":"N\u00e4chste Folie","previous":"Vorherige Folie","slideLabel":"%s von %s","close":"Schlie\u00dfen"}}};</script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=">
+            (function () {
+                if (window.self === window.parent) {
+                    return;
+                }
+
+                try {
+                    //if (typeof window.parent.location.host === 'undefined' || window.self.location.host === window.parent.location.host) {
+                    if (window.self.location.host === window.parent.location.host) {
+                        return;
+                    }
+                    window.parent.location = window.self.location;
+                    return;
+                } catch (error) {
+                }
+
+                if (window.self.location.href.indexOf('tbxiframeredirect') > 0) {
+                    return;
+                }
+                var link = window.self.location.href + (window.self.location.href.indexOf('?') < 0 ? '?' : '&') + 'tbxiframeredirect=' + decodeURI(escape(window.self.location.href));
+                window.self.location.href = link;
+            })();</script>
+<script nonce="YjU5NjA5NGRiMDc5OTA5M2VhZmRiOWQ0Y2ZlN2UwMjI0NjJkYjczYjVjOWExMWQ1YzE3YzVmNjU1MDk2MGM1OTg5ZTNmOTY5YWEwZWZkMmM1OWZkNmU1NTU4NjcyOWFhY2FiMmQ5ZmRjNGJkMWY0M2YyZGEyYmI1NDI3ZDZlN2E=">jQuery(document).ready(function(){WfMediabox.init({"base":"\/","theme":"standard","width":"","height":"","lightbox":0,"shadowbox":0,"icons":1,"overlay":1,"overlay_opacity":0,"overlay_color":"","transition_speed":500,"close":2,"labels":{"close":"Close","next":"Next","previous":"Previous","cancel":"Cancel","numbers":"{{numbers}}","numbers_count":"{{current}} of {{total}}","download":"Download"},"swipe":true,"expand_on_click":true,"display_mode":"fit"});});</script>
+<script>/* global UIkit */
+
+UIkit.mixin({
+    data: {
+//        delayHide: 10000,
+        delayShow: 500
+    }
+}, 'drop');
+
+jQuery(function () {
+    var left = null;
+    var right = null;
+    var width = null;
+
+    const setDropPosition = function () {
+//        uk-drop uk-navbar-dropdown
+        if (left === null) {
+            jQuery('.tm-header .uk-dropbar').css('--tbx-left', '');
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').css('--tbx-left', '');
+        } else {
+            jQuery('.tm-header .uk-dropbar').css('--tbx-left', left + 'px');
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').css('--tbx-left', left + 'px');
+        }
+        if (right === null) {
+            jQuery('.tm-header .uk-dropbar').css('--tbx-right', '');
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').css('--tbx-right', '');
+        } else {
+            jQuery('.tm-header .uk-dropbar').css('--tbx-right', right + 'px');
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').css('--tbx-right', right + 'px');
+        }
+        if (width === null) {
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').css('--tbx-width', '');
+        } else {
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').css('--tbx-width', width + 'px');
+        }
+        jQuery('.tm-header .uk-dropbar').attr('data-tbx-left', left);
+        jQuery('.tm-header .uk-dropbar').attr('data-tbx-right', right);
+        jQuery('.tm-header .uk-drop.uk-navbar-dropdown').attr('data-tbx-left', left);
+        jQuery('.tm-header .uk-drop.uk-navbar-dropdown').attr('data-tbx-right', right);
+        jQuery('.tm-header .uk-drop.uk-navbar-dropdown').attr('data-tbx-width', width);
+        if (left === null && right === null) {
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').css('--tbx-max-width', '');
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').attr('data-tbx-max-width', null);
+        } else {
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').css('--tbx-max-width', 'auto');
+            jQuery('.tm-header .uk-drop.uk-navbar-dropdown').attr('data-tbx-max-width', 'auto');
+        }
+    };
+    jQuery('.tm-header .uk-drop').on('beforeshow', function () {
+        setDropPosition();
+    });
+    jQuery('.tm-header .uk-drop').on('show', function () {
+        setDropPosition();
+    });
+    const setNewValues = function (nl = null, nr = null, nw = null) {
+        if (nl !== null && !jQuery.isNumeric(nl)) {
+            nl = null;
+        }
+        if (nr !== null && !jQuery.isNumeric(nr)) {
+            nr = null;
+        }
+        if (nw !== null && !jQuery.isNumeric(nw)) {
+            nw = null;
+        }
+        if (nl !== null && (nr === null || nw === null)) {
+            nl = null;
+        }
+        if (nr !== null && (nl === null || nw === null)) {
+            nr = null;
+        }
+        if (nw !== null && (nr === null || nl === null)) {
+            nw = null;
+        }
+        var recheck = (left !== nl || right !== nr || width !== nw);
+        left = nl;
+        right = nr;
+        width = nw;
+        if (recheck) {
+            setDropPosition();
+    }
+    };
+    const getMenuPosition = function (restart = true) {
+        if (jQuery('.tm-header ul.uk-navbar-nav').length === 0 ||
+                jQuery('.tm-header ul.uk-navbar-nav').is(":hidden")) {
+            setNewValues();
+            if (restart) {
+                setTimeout(function () {
+                    getMenuPosition(false);
+                }, 100);
+            }
+            return;
+        }
+        var posIsSet = false;
+        jQuery('.tm-header ul.uk-navbar-nav').each(function () {
+            var dWidth = jQuery(document).width();
+//            if (dWidth < 1180) {
+//                return;
+//            }
+            var nw = jQuery(this).width();
+            var nl = jQuery(this).offset().left;
+            var nr = dWidth - (nl + nw);
+            setNewValues(nl, nr, nw);
+            posIsSet = true;
+        });
+        if (!posIsSet) {
+            setNewValues();
+        }
+        if (restart) {
+            setTimeout(function () {
+                getMenuPosition(false);
+            }, 100);
+    }
+    };
+    getMenuPosition();
+    jQuery(document).on('resize', getMenuPosition);
+    jQuery(window).on('resize', getMenuPosition);
+    jQuery(document).on('scroll', getMenuPosition);
+    jQuery(window).on('scroll', getMenuPosition);
+
+});
+
+jQuery(function () {
+    const maxNmb = 10;
+    const timeoutMax = 200;
+    const timeoutBase = Math.pow(timeoutMax, 1 / (maxNmb - 1));
+    const headerDropsShowHide = function (nmb = 0) {
+        if (nmb >= maxNmb) {
+            return;
+        }
+        var dropsOpen = jQuery('.tm-header .uk-drop.uk-open');
+        if (dropsOpen.length > 0) {
+            if (!jQuery('body').hasClass('tbx-menu-drop-open')) {
+                jQuery('body').addClass('tbx-menu-drop-open');
+            }
+        } else {
+            if (jQuery('body').hasClass('tbx-menu-drop-open')) {
+                jQuery('body').removeClass('tbx-menu-drop-open');
+            }
+        }
+        setTimeout(function () {
+            headerDropsShowHide(nmb + 1);
+        }, Math.pow(timeoutBase, nmb));
+    };
+    jQuery('.tm-header .uk-drop').on('show hide', headerDropsShowHide);
+});
+jQuery(function () {
+    var interval = null;
+    var icount = 0;
+    const getAccess = function () {
+        icount++;
+        var acc = jQuery('body > i._access-icon._access');
+        if (acc.length === 0) {
+            if (icount > 100) {
+                clearInterval(interval);
+                interval = null;
+            }
+            return;
+        }
+        if (interval !== null) {
+//            console.log('icount', icount);
+//            console.log('interval', interval);
+            clearInterval(interval);
+            interval = null;
+        }
+        jQuery(acc).html('&nbsp;');
+    };
+    interval = setInterval(getAccess, 1);
+});</script>
+<link href="https://www.gluecksspiel-behoerde.de/de/news" rel="canonical">
+</link></head>
+<body class="">
+<div class="uk-hidden-visually uk-notification uk-notification-top-left uk-width-auto">
+<div class="uk-notification-message">
+<a class="uk-link-reset" href="#tm-main">Zum Hauptinhalt springen</a>
+</div>
+</div>
+<div class="tm-page">
+<header class="tm-header-mobile uk-hidden@m">
+<div class="uk-navbar-container">
+<div class="uk-container uk-container-expand">
+<nav class="uk-navbar" uk-navbar='{"align":"left","container":".tm-header-mobile","boundary":".tm-header-mobile .uk-navbar-container","target-y":".tm-header-mobile .uk-navbar-container","dropbar":true,"dropbar-anchor":".tm-header-mobile .uk-navbar-container","dropbar-transparent-mode":"remove"}'>
+<div class="uk-navbar-center">
+<a aria-label="Zurück zur Startseite" class="uk-logo uk-navbar-item" href="https://www.gluecksspiel-behoerde.de/de/">
+<picture><source sizes="(min-width: 150px) 150px" srcset="/media/yootheme/cache/82/logo_ggl_transp_small-82b20718.webp 150w, /media/yootheme/cache/bc/logo_ggl_transp_small-bc28cd34.webp 300w" type="image/webp"/><img alt="Logo Glücksspielbehörde" height="37" src="/media/yootheme/cache/4a/logo_ggl_transp_small-4a6793d5.png" width="150"/></picture><picture><source sizes="(min-width: 150px) 150px" srcset="/media/yootheme/cache/82/logo_ggl_weiss-82cdcde7.webp 150w, /media/yootheme/cache/cb/logo_ggl_weiss-cb041f63.webp 300w" type="image/webp"/><img alt="Logo Glücksspielbehörde" class="uk-logo-inverse" height="56" src="/media/yootheme/cache/6b/logo_ggl_weiss-6b846a6f.png" width="150"/></picture></a>
+</div>
+<div class="uk-navbar-right">
+<a aria-controls="tm-dialog-mobile" class="uk-navbar-toggle" href="#tm-dialog-mobile" uk-toggle="">
+<div uk-navbar-toggle-icon=""></div>
+</a>
+</div>
+</nav>
+</div>
+</div>
+<div id="tm-dialog-mobile" mode="slide" uk-offcanvas="container: true; overlay: true">
+<div class="uk-offcanvas-bar uk-flex uk-flex-column">
+<button class="uk-offcanvas-close uk-close-large" type="button" uk-close="" uk-toggle="cls: uk-close-large; mode: media; media: @s"></button>
+<div class="uk-margin-auto-bottom">
+<div class="uk-grid uk-child-width-1-1" uk-grid=""> <div>
+<div class="uk-panel" id="module-161">
+<ul class="uk-nav uk-nav-default uk-nav-divider uk-nav-accordion" uk-nav="targets: &gt; .js-accordion">
+<li class="item-1044 js-accordion uk-parent"><a href="">Für Glücksspielanbieter <span uk-nav-parent-icon=""></span></a>
+<ul class="uk-nav-sub">
+<li class="item-1048"><a class="menu2024" href="/de/fuer-gluecksspielanbieter/ueberblick-und-faqs"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="85" src="/images/icons/menu-2024/svg/noun-overview.svg" width="76"/></div><div class="uk-width-expand">Erlaubnisfähiges Glücksspiel<div class="uk-nav-subtitle">Welche Glücksspielarten sind erlaubnisfähig?</div></div></div></a></li>
+<li class="item-1072"><a href="/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist"><img alt="" class="uk-margin-xsmall-right" height="87" src="/images/icons/menu-2024/svg/noun-correct-list-paper.svg" width="63"/> Übersicht erlaubter Anbieter (Whitelist)</a></li>
+<li class="item-1074"><a href="/de/fuer-spielende/oeffentliche-abmahnungen"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="83" src="/images/icons/menu-2024/svg/noun-stamp.svg" width="82"/></div><div class="uk-width-expand">Öffentliche Abmahnungen<div class="uk-nav-subtitle">Welche Erlaubnisinhaber wurden abgemahnt?</div></div></div></a></li>
+<li class="item-1071"><a href="/de/fuer-gluecksspielanbieter/gesetzliche-regelungen"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><picture><source sizes="(min-width: 500px) 500px" srcset="/media/yootheme/cache/03/icon-section2-03a0c391.webp 500w" type="image/webp"/><img alt="" height="500" src="/images/icons/menu-2024/icon-section2.png" width="500"/></picture></div><div class="uk-width-expand">Gesetzliche Regelungen<div class="uk-nav-subtitle">Glücksspielstaatsvertrag 2021 <br/>Informationen zur Glücksspielregulierung nach dem GlüStV 2021</div></div></div></a></li>
+<li class="item-1376"><a href="/de/fuer-gluecksspielanbieter/downloadbereich-fuer-gluecksspielanbieter"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="79" src="/images/icons/menu-2024/svg/downloads2.svg" width="96"/></div><div class="uk-width-expand">Downloadbereich für Glücksspielanbieter<div class="uk-nav-subtitle">Anträge, Erklärungen, Merkblätter, Muster etc.</div></div></div></a></li>
+<li class="item-1049"><a href="/de/fuer-gluecksspielanbieter/online-poker-und-virtuelle-automatenspiele"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="87" src="/images/icons/menu-2024/svg/noun-slotmachine.svg" width="96"/></div><div class="uk-width-expand">Online-Poker und virtuelle Automatenspiele<div class="uk-nav-subtitle">Informationen zur Antragstellung<br/> Musternebenbestimmungen und Downloads</div></div></div></a></li>
+<li class="item-1050"><a href="/de/fuer-gluecksspielanbieter/sport-und-pferdewetten-im-internet"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="98" src="/images/icons/menu-2024/svg/noun-hand-euro.svg" width="98"/></div><div class="uk-width-expand">Sport- und Pferdewetten im Internet<div class="uk-nav-subtitle">Informationen zur Antragstellung Musternebenbestimmungen und Downloads</div></div></div></a></li>
+<li class="item-1051"><a href="/de/fuer-gluecksspielanbieter/bundesweite-soziallotterien"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="87" src="/images/icons/menu-2024/svg/noun-shamrock.svg" width="92"/></div><div class="uk-width-expand">Bundesweite Soziallotterien<div class="uk-nav-subtitle">Informationen zur Antragstellung Musterbestimmungen und Downloads</div></div></div></a></li>
+<li class="item-1052"><a href="/de/fuer-gluecksspielanbieter/gewerbliche-spielvermittlung-in-mehreren-laendern"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="83" src="/images/icons/menu-2024/svg/noun-expand.svg" width="86"/></div><div class="uk-width-expand">Gewerbliche Spielvermittlung in mehreren Ländern<div class="uk-nav-subtitle">Informationen zur Antragstellung Musterbestimmungen und Downloads</div></div></div></a></li>
+<li class="item-1053"><a href="/de/fuer-gluecksspielanbieter/klassenlotterien"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="95" src="/images/icons/menu-2024/svg/noun-lottery-machine.svg" width="75"/></div><div class="uk-width-expand">Klassenlotterien<div class="uk-nav-subtitle">Informationen zur Antragstellung Musterbestimmungen und Downloads</div></div></div></a></li>
+<li class="item-1054"><a href="/de/fuer-gluecksspielanbieter/aufsichtssysteme"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="79" src="/images/icons/menu-2024/svg/noun-observation-skills.svg" width="96"/></div><div class="uk-width-expand">Aufsichtssysteme<div class="uk-nav-subtitle">Verpflichtende IT-Systeme<br/> Technische Richtlinien<br/> Zugang zum Testsystem<br/> Spielersperrdatei</div></div></div></a></li></ul></li>
+<li class="item-1045 js-accordion uk-parent"><a href="">Für Spielende <span uk-nav-parent-icon=""></span></a>
+<ul class="uk-nav-sub">
+<li class="item-1058"><a href="/de/fuer-spielende/informationen-fuer-spielende-faqs"><img alt="" class="uk-margin-xsmall-right" height="86" src="/images/icons/menu-2024/svg/noun-info.svg" width="86"/> Informationen für Spielende (FAQs)</a></li>
+<li class="item-1075"><a href="/de/fuer-spielende/erlaubnisfaehiges-gluecksspiel"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="90" src="/images/icons/menu-2024/svg/noun-approval.svg" width="86"/></div><div class="uk-width-expand">Erlaubnisfähiges Glücksspiel<div class="uk-nav-subtitle">Welche Glücksspielarten sind erlaubt?</div></div></div></a></li>
+<li class="item-1055"><a href="/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist"><img alt="" class="uk-margin-xsmall-right" height="87" src="/images/icons/menu-2024/svg/noun-correct-list-paper.svg" width="63"/> Übersicht erlaubter Anbieter (Whitelist)</a></li>
+<li class="item-1073"><a href="/de/fuer-spielende/oeffentliche-abmahnungen"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="83" src="/images/icons/menu-2024/svg/noun-stamp.svg" width="82"/></div><div class="uk-width-expand">Öffentliche Abmahnungen<div class="uk-nav-subtitle">Welche Erlaubnisinhaber wurden abgemahnt?</div></div></div></a></li>
+<li class="item-1076"><a href="/de/fuer-spielende/die-spielerschutzmassnahmen-des-gluestv21-im-ueberblick"><img alt="" class="uk-margin-xsmall-right" height="85" src="/images/icons/menu-2024/svg/noun-overview.svg" width="76"/> Die Spielerschutzmaßnahmen des GlüStV 2021 im Überblick</a></li>
+<li class="item-1059"><a href="/de/fuer-spielende/gluecksspielsucht-beratungs-und-hilfsangebote"><img alt="" class="uk-margin-xsmall-right" height="67" src="/images/icons/menu-2024/svg/noun-hands-holding.svg" width="93"/> Glücksspielsucht: Hilfe und Beratung</a></li>
+<li class="item-1060"><a href="/de/fuer-spielende/anlaufstellen-gluecksspielsucht"><img alt="" class="uk-margin-xsmall-right" height="80" src="/images/icons/menu-2024/svg/noun-hands-caring.svg" width="88"/> Übersicht der Anlaufstellen rund um das Thema Glücksspielsucht</a></li>
+<li class="item-1057"><a href="/de/fuer-spielende/beschwerden-verstoss-melden"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="98" src="/images/icons/menu-2024/svg/noun-whisper.svg" width="69"/></div><div class="uk-width-expand">Beschwerden / Verstoß melden<div class="uk-nav-subtitle">Hinweisgebersystem</div></div></div></a></li></ul></li>
+<li class="item-1078 js-accordion uk-parent"><a href="">Bekämpfung illegales Glücksspiel <span uk-nav-parent-icon=""></span></a>
+<ul class="uk-nav-sub">
+<li class="item-1056"><a href="/de/bekaempfung-illegales-gluecksspiel/unerlaubtes-gluecksspiel"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="83" src="/images/icons/menu-2024/svg/stop-sign.svg" width="95"/></div><div class="uk-width-expand">Unerlaubtes Glücksspiel<div class="uk-nav-subtitle">Informationen zum Vorgehen und zu Vollzugsinstrumenten.</div></div></div></a></li>
+<li class="item-1080"><a href="/de/bekaempfung-illegales-gluecksspiel/geldwaeschepraevention"><img alt="" class="uk-margin-xsmall-right" height="84" src="/images/icons/menu-2024/svg/noun-money.svg" width="96"/> Geldwäscheprävention</a></li>
+<li class="item-1181"><a href="/de/fuer-spielende/beschwerden-verstoss-melden"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="98" src="/images/icons/menu-2024/svg/noun-whisper.svg" width="69"/></div><div class="uk-width-expand">Beschwerden / Verstoß melden<div class="uk-nav-subtitle">Hinweisgebersystem</div></div></div></a></li></ul></li>
+<li class="item-1061 js-accordion uk-parent"><a href="">Forschung und Publikationen <span uk-nav-parent-icon=""></span></a>
+<ul class="uk-nav-sub">
+<li class="item-1077"><a href="/de/forschung-und-publikationen/gluecksspielforschung-in-deutschland"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="77" src="/images/icons/menu-2024/svg/noun-research.svg" width="82"/></div><div class="uk-width-expand">Glücksspielforschung in Deutschland<div class="uk-nav-subtitle">Überblick der Forschungs­land­schaft und Forschungs­einrichtungen.</div></div></div></a></li>
+<li class="item-1063"><a href="/de/forschung-und-publikationen/publikationen-der-ggl"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="64" src="/images/icons/menu-2024/svg/noun-publication.svg" width="86"/></div><div class="uk-width-expand">Publikationen der GGL<div class="uk-nav-subtitle">Marktmonitor<br/>Jährliche Berichte<br/>Weitere Publikationen</div></div></div></a></li>
+<li class="item-1062"><a href="/de/forschung-und-publikationen/publikationen-studien-statistiken-aus-forschung-und-verwaltung"><div class="uk-grid uk-grid-small uk-flex-middle"><div class="uk-width-auto"><img alt="" height="98" src="/images/icons/menu-2024/svg/noun-publication-akten.svg" width="98"/></div><div class="uk-width-expand">Publikationen / Studien / Statistiken aus Forschung und Verwaltung<div class="uk-nav-subtitle">GlücksspielSurvey <br/>Deutsche Suchthilfestatistik <br/>Jahresreport der Glücksspiel­aufsichts­behörden</div></div></div></a></li></ul></li></ul>
+</div>
+</div> <div>
+<div class="uk-panel" id="module-133">
+<ul class="uk-nav uk-nav-default uk-nav-divider">
+<li class="item-1084"><a class="ggs" href="/de/gemeinsame-geschaeftsstelle">GGS</a></li>
+<li class="item-1092"><a href="/de/ueber-die-gemeinsame-gluecksspielbehoerde/ueber-die-ggl">Über die GGL</a></li>
+<li class="item-1085"><a href="/de/karriere/arbeiten-bei-der-ggl">Karriere</a></li>
+<li class="item-1099 uk-active"><a href="/de/news">Presse</a></li>
+<li class="item-1101"><a href="/de/kontakt">Kontakt</a></li></ul>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</header>
+<div class="tm-toolbar tm-toolbar-default uk-visible@m">
+<div class="uk-container uk-flex uk-flex-middle">
+<div class="uk-margin-auto-left">
+<div class="uk-grid-medium uk-child-width-auto uk-flex-middle" uk-grid="margin: uk-margin-small-top">
+<div>
+<div class="uk-panel" id="module-159">
+<ul class="uk-subnav" uk-dropnav='{"boundary":"false","container":"body"}'>
+<li class="item-1084"><a class="ggs" href="/de/gemeinsame-geschaeftsstelle">GGS</a></li>
+<li class="item-1092"><a href="/de/ueber-die-gemeinsame-gluecksspielbehoerde/ueber-die-ggl">Über die GGL</a></li>
+<li class="item-1085"><a href="/de/karriere/arbeiten-bei-der-ggl">Karriere</a></li>
+<li class="item-1099 uk-active"><a href="/de/news">Presse</a></li>
+<li class="item-1101"><a href="/de/kontakt">Kontakt</a></li></ul>
+</div>
+</div><div>
+<div class="uk-panel" id="module-154">
+<style class="uk-margin-remove-adjacent">#module-154\#0{color: #fff;}</style>
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1">
+<div class="uk-margin" id="module-154#0">
+<a aria-label="Suche" class="uk-icon-link" href="/de/suchen"><span uk-icon="icon: search; width: 20; height: 20;"></span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<header class="tm-header uk-visible@m">
+<div cls-active="uk-navbar-sticky" media="@m" sel-target=".uk-navbar-container" uk-sticky="">
+<div class="uk-navbar-container">
+<div class="uk-container">
+<nav class="uk-navbar" uk-navbar='{"align":"left","container":".tm-header &gt; [uk-sticky]","boundary":".tm-header .uk-navbar-container","target-y":".tm-header .uk-navbar-container","dropbar":true,"delay-hide":"200","dropbar-anchor":".tm-header .uk-navbar-container","dropbar-transparent-mode":"remove"}'>
+<div class="uk-navbar-left">
+<a aria-label="Zurück zur Startseite" class="uk-logo uk-navbar-item" href="https://www.gluecksspiel-behoerde.de/de/">
+<picture><source sizes="(min-width: 409px) 409px" srcset="/media/yootheme/cache/f2/logo_ggl_transp_small-f28a8d20.webp 409w" type="image/webp"/><img alt="Logo Glücksspielbehörde" height="100" src="/images/logos/logo_ggl_transp_small.png" width="409"/></picture><picture><source sizes="(min-width: 586px) 586px" srcset="/media/yootheme/cache/99/logo_ggl_weiss-998ede4f.webp 586w" type="image/webp"/><img alt="Logo Glücksspielbehörde" class="uk-logo-inverse" height="220" src="/images/logos/logo_ggl_weiss.png" width="586"/></picture></a>
+</div>
+<div class="uk-navbar-right">
+<div class="uk-navbar-item" id="module-160">
+<ul class="uk-navbar-nav">
+<li class="item-1044 uk-parent"><a class="menu2024" role="button">Für Glücksspielanbieter</a>
+<div class="uk-drop uk-navbar-dropdown" mode="hover" pos="bottom-left" style="width: 750px;">
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1@m">
+<nav class="ggl-submenu-2024 uk-text-left">
+<div class="uk-child-width-expand uk-grid-medium" uk-grid="">
+<div>
+<ul class="uk-margin-remove-bottom uk-nav uk-nav-default"> <li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/ueberblick-und-faqs">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Erlaubnisfähiges Glücksspiel" class="el-image" height="28" loading="lazy" src="/images/icons/menu-2024/svg/noun-overview.svg" width="25"/></div> <div>
+                Erlaubnisfähiges Glücksspiel                <div class="uk-nav-subtitle">Welche Glücksspielarten sind erlaubnisfähig?</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist">
+<img alt="Übersicht erlaubter Anbieter (Whitelist)" class="el-image uk-margin-xsmall-right" height="35" loading="lazy" src="/images/icons/menu-2024/svg/noun-correct-list-paper.svg" width="25"/>
+                    Übersicht erlaubter Anbieter (Whitelist)        
+    
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/oeffentliche-abmahnungen">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Öffentliche Abmahnungen" class="el-image" height="25" loading="lazy" src="/images/icons/menu-2024/svg/noun-stamp.svg" width="25"/></div> <div>
+                Öffentliche Abmahnungen                <div class="uk-nav-subtitle">Welche Erlaubnisinhaber wurden abgemahnt?</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/gesetzliche-regelungen">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><picture><source sizes="(min-width: 25px) 25px" srcset="/media/yootheme/cache/d4/icon-section2-d4718bc2.webp 50w" type="image/webp"/><img alt="Gesetzliche Regelungen" class="el-image" height="25" loading="lazy" src="/media/yootheme/cache/d3/icon-section2-d33e9ee2.png" width="25"/></picture></div> <div>
+                Gesetzliche Regelungen                <div class="uk-nav-subtitle">Glücksspielstaatsvertrag 2021 <br/>Informationen zur Glücksspielregulierung nach dem GlüStV 2021</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/downloadbereich-fuer-gluecksspielanbieter">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Downloadbereich für Glücksspielanbieter" class="el-image" height="20" loading="lazy" src="/images/icons/menu-2024/svg/downloads2.svg" width="25"/></div> <div>
+                Downloadbereich für Glücksspielanbieter                <div class="uk-nav-subtitle">Anträge, Erklärungen, Merkblätter, Muster etc.</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/online-poker-und-virtuelle-automatenspiele">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Online-Poker und virtuelle Automatenspiele" class="el-image" height="23" loading="lazy" src="/images/icons/menu-2024/svg/noun-slotmachine.svg" width="25"/></div> <div>
+                Online-Poker und virtuelle Automatenspiele                <div class="uk-nav-subtitle">Informationen zur Antragstellung<br/> Musternebenbestimmungen und Downloads</div> </div>
+</div>
+</a></li>
+</ul>
+</div>
+<div>
+<ul class="uk-margin-remove-bottom uk-nav uk-nav-default"> <li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/sport-und-pferdewetten-im-internet">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Sport- und Pferdewetten im Internet" class="el-image" height="25" loading="lazy" src="/images/icons/menu-2024/svg/noun-hand-euro.svg" width="25"/></div> <div>
+                Sport- und Pferdewetten im Internet                <div class="uk-nav-subtitle">Informationen zur Antragstellung Musternebenbestimmungen und Downloads</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/bundesweite-soziallotterien">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Bundesweite Soziallotterien" class="el-image" height="24" loading="lazy" src="/images/icons/menu-2024/svg/noun-shamrock.svg" width="25"/></div> <div>
+                Bundesweite Soziallotterien                <div class="uk-nav-subtitle">Informationen zur Antragstellung Musterbestimmungen und Downloads</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/gewerbliche-spielvermittlung-in-mehreren-laendern">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Gewerbliche Spielvermittlung in mehreren Ländern" class="el-image" height="24" loading="lazy" src="/images/icons/menu-2024/svg/noun-expand.svg" width="25"/></div> <div>
+                Gewerbliche Spielvermittlung in mehreren Ländern                <div class="uk-nav-subtitle">Informationen zur Antragstellung Musterbestimmungen und Downloads</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/klassenlotterien">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Klassenlotterien" class="el-image" height="32" loading="lazy" src="/images/icons/menu-2024/svg/noun-lottery-machine.svg" width="25"/></div> <div>
+                Klassenlotterien                <div class="uk-nav-subtitle">Informationen zur Antragstellung Musterbestimmungen und Downloads</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-gluecksspielanbieter/aufsichtssysteme">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Aufsichtssysteme" class="el-image" height="20" loading="lazy" src="/images/icons/menu-2024/svg/noun-observation-skills.svg" width="25"/></div> <div>
+                Aufsichtssysteme                <div class="uk-nav-subtitle">Verpflichtende IT-Systeme<br/> Technische Richtlinien<br/> Zugang zum Testsystem<br/> Spielersperrdatei</div> </div>
+</div>
+</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div></div></li>
+<li class="item-1045 uk-parent"><a role="button">Für Spielende</a>
+<div class="uk-drop uk-navbar-dropdown" mode="hover" pos="bottom-left" style="width: 600px;">
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1@m">
+<nav class="ggl-submenu-2024 uk-text-left">
+<div class="uk-child-width-expand uk-grid-medium" uk-grid="">
+<div>
+<ul class="uk-margin-remove-bottom uk-nav uk-nav-default"> <li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/informationen-fuer-spielende-faqs">
+<img alt="Informationen für Spielende (FAQs)" class="el-image uk-margin-xsmall-right" height="25" loading="lazy" src="/images/icons/menu-2024/svg/noun-info.svg" width="25"/>
+                    Informationen für Spielende (FAQs)        
+    
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/erlaubnisfaehiges-gluecksspiel">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Erlaubnisfähiges Glücksspiel" class="el-image" height="26" loading="lazy" src="/images/icons/menu-2024/svg/noun-approval.svg" width="25"/></div> <div>
+                Erlaubnisfähiges Glücksspiel                <div class="uk-nav-subtitle">Welche Glücksspielarten sind erlaubt?</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist">
+<img alt="Übersicht erlaubter Anbieter (Whitelist)" class="el-image uk-margin-xsmall-right" height="35" loading="lazy" src="/images/icons/menu-2024/svg/noun-correct-list-paper.svg" width="25"/>
+                    Übersicht erlaubter Anbieter (Whitelist)        
+    
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/oeffentliche-abmahnungen">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Öffentliche Abmahnungen" class="el-image" height="25" loading="lazy" src="/images/icons/menu-2024/svg/noun-stamp.svg" width="25"/></div> <div>
+                Öffentliche Abmahnungen                <div class="uk-nav-subtitle">Welche Erlaubnisinhaber wurden abgemahnt?</div> </div>
+</div>
+</a></li>
+</ul>
+</div>
+<div>
+<ul class="uk-margin-remove-bottom uk-nav uk-nav-default"> <li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/die-spielerschutzmassnahmen-des-gluestv21-im-ueberblick">
+<img alt="Die Spielerschutzmaßnahmen des GlüStV 2021 im Überblick" class="el-image uk-margin-xsmall-right" height="28" loading="lazy" src="/images/icons/menu-2024/svg/noun-overview.svg" width="25"/>
+                    Die Spielerschutzmaßnahmen des GlüStV 2021 im Überblick        
+    
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/gluecksspielsucht-beratungs-und-hilfsangebote">
+<img alt="Glücksspielsucht: Hilfe und Beratung" class="el-image uk-margin-xsmall-right" height="18" loading="lazy" src="/images/icons/menu-2024/svg/noun-hands-holding.svg" width="25"/>
+                    Glücksspielsucht: Hilfe und Beratung        
+    
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/anlaufstellen-gluecksspielsucht">
+<img alt="Übersicht der Anlaufstellen rund um das Thema Glücksspielsucht" class="el-image uk-margin-xsmall-right" height="23" loading="lazy" src="/images/icons/menu-2024/svg/noun-hands-caring.svg" width="25"/>
+                    Übersicht der Anlaufstellen rund um das Thema Glücksspielsucht        
+    
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/beschwerden-verstoss-melden">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Beschwerden / Verstoß melden" class="el-image" height="36" loading="lazy" src="/images/icons/menu-2024/svg/noun-whisper.svg" width="25"/></div> <div>
+                Beschwerden / Verstoß melden                <div class="uk-nav-subtitle">Hinweisgebersystem</div> </div>
+</div>
+</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div></div></li>
+<li class="item-1078 uk-parent"><a role="button">Bekämpfung illegales Glücksspiel</a>
+<div class="uk-drop uk-navbar-dropdown" mode="hover" pos="bottom-left" style="width: 400px;">
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1@m">
+<nav class="ggl-submenu-2024 uk-text-left">
+<div class="uk-child-width-expand uk-grid-medium" uk-grid="">
+<div>
+<ul class="uk-margin-remove-bottom uk-nav uk-nav-default"> <li class="el-item">
+<a class="uk-flex-left el-link" href="/de/bekaempfung-illegales-gluecksspiel/unerlaubtes-gluecksspiel">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Unerlaubtes Glücksspiel" class="el-image" height="22" loading="lazy" src="/images/icons/menu-2024/svg/stop-sign.svg" width="25"/></div> <div>
+                Unerlaubtes Glücksspiel                <div class="uk-nav-subtitle">Informationen zum Vorgehen und zu Vollzugsinstrumenten.</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/bekaempfung-illegales-gluecksspiel/geldwaeschepraevention">
+<img alt="Geldwäscheprävention" class="el-image uk-margin-xsmall-right" height="22" loading="lazy" src="/images/icons/menu-2024/svg/noun-money.svg" width="25"/>
+                    Geldwäscheprävention        
+    
+</a></li>
+</ul>
+</div>
+<div>
+<ul class="uk-margin-remove-bottom uk-nav uk-nav-default"> <li class="el-item">
+<a class="uk-flex-left el-link" href="/de/fuer-spielende/beschwerden-verstoss-melden">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Beschwerden / Verstoß melden" class="el-image" height="36" loading="lazy" src="/images/icons/menu-2024/svg/noun-whisper.svg" width="25"/></div> <div>
+                Beschwerden / Verstoß melden                <div class="uk-nav-subtitle">Hinweisgebersystem</div> </div>
+</div>
+</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div></div></li>
+<li class="item-1061 uk-parent"><a role="button">Forschung und Publikationen</a>
+<div class="uk-drop uk-navbar-dropdown" mode="hover" pos="bottom-left" style="width: 350px;">
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1@m">
+<nav class="ggl-submenu-2024 uk-text-left">
+<div class="uk-child-width-expand uk-grid-medium" uk-grid="">
+<div>
+<ul class="uk-margin-remove-bottom uk-nav uk-nav-default"> <li class="el-item">
+<a class="uk-flex-left el-link" href="/de/forschung-und-publikationen/gluecksspielforschung-in-deutschland">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Glücksspielforschung in Deutschland" class="el-image" height="23" loading="lazy" src="/images/icons/menu-2024/svg/noun-research.svg" width="25"/></div> <div>
+                Glücksspielforschung in Deutschland                <div class="uk-nav-subtitle">Überblick der Forschungs­land­schaft und Forschungs­einrichtungen.</div> </div>
+</div>
+</a></li>
+<li class="el-item">
+<a class="uk-flex-left el-link" href="/de/forschung-und-publikationen/publikationen-der-ggl">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Publikationen der GGL" class="el-image" height="18" loading="lazy" src="/images/icons/menu-2024/svg/noun-publication.svg" width="25"/></div> <div>
+                Publikationen der GGL                <div class="uk-nav-subtitle">Marktmonitor<br/>Jährliche Berichte<br/>Weitere Publikationen</div> </div>
+</div>
+</a></li>
+</ul>
+</div>
+<div>
+<ul class="uk-margin-remove-bottom uk-nav uk-nav-default"> <li class="el-item">
+<a class="uk-flex-left el-link" href="/de/forschung-und-publikationen/publikationen-studien-statistiken-aus-forschung-und-verwaltung">
+<div class="uk-grid uk-grid-small uk-child-width-expand uk-flex-nowrap"> <div class="uk-width-auto"><img alt="Publikationen / Studien / Statistiken aus Forschung und Verwaltung" class="el-image" height="25" loading="lazy" src="/images/icons/menu-2024/svg/noun-publication-akten.svg" width="25"/></div> <div>
+                Publikationen / Studien / Statistiken aus Forschung und Verwaltung                <div class="uk-nav-subtitle">GlücksspielSurvey <br/>Deutsche Suchthilfestatistik <br/>Jahresreport der Glücksspiel­aufsichts­behörden</div> </div>
+</div>
+</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div></div></li></ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</header>
+<main id="tm-main">
+<div aria-live="polite" id="system-message-container"></div>
+<!-- Builder #template-OJsn-8Sb --><style class="uk-margin-remove-adjacent">#template-OJsn-8Sb\#0 .el-title,#template-OJsn-8Sb\#0 .el-meta{margin-left: 11%;}#template-OJsn-8Sb\#0 .el-title{line-height: 1.2em; font-weight: 700;}#template-OJsn-8Sb\#0 .el-meta{font-size: 1.6em;}#template-OJsn-8Sb\#0{background-color: #1f4e79;}#template-OJsn-8Sb\#1 .el-image{max-width: 20px;}#template-OJsn-8Sb\#1 .el-item{background-image: none;}#template-OJsn-8Sb\#2 .el-image{max-width: 20px;}#template-OJsn-8Sb\#2 .el-item{background-image: none;}#template-OJsn-8Sb\#2 .el-meta{color: #527189 !important; /* font-weight: 500;*/}</style>
+<div class="tbx-header-image-section uk-section-default uk-section-overlap uk-section uk-padding-remove-vertical" uk-scrollspy="target: [uk-scrollspy-class]; cls: uk-animation-fade; delay: false;">
+<div class="uk-container uk-padding-remove-horizontal">
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="js-sticky uk-width-1-1@m">
+<div class="uk-panel uk-position-z-index" uk-sticky="end: !.js-sticky; media: @m;">
+<div class="uk-dark uk-margin uk-text-left" id="template-OJsn-8Sb#0" uk-scrollspy-class="">
+<div class="uk-inline-clip">
+<picture><source sizes="(min-width: 1383px) 1383px" srcset="/media/yootheme/cache/71/header_news1_sq-711c6574.webp 768w, /media/yootheme/cache/50/header_news1_sq-50a954ce.webp 1024w, /media/yootheme/cache/44/header_news1_sq-4448c4ac.webp 1383w" type="image/webp"/><img alt="" class="el-image uk-transition-opaque" height="552" loading="lazy" src="/images/headers/header_news1_sq.jpg" width="1383"/></picture>
+<div class="uk-position-bottom-left"><div class="uk-panel uk-padding uk-width-2xlarge uk-margin-remove-first-child">
+<h1 class="el-title uk-h2 uk-font-tertiary uk-text-emphasis uk-margin-remove-top uk-margin-remove-bottom">        Presse    </h1>
+</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="uk-section-default uk-section">
+<div class="uk-container">
+<div class="uk-grid tm-grid-expand uk-child-width-1-1 uk-margin-xlarge">
+<div class="uk-width-1-1@m">
+<h2 class="uk-h2">
+    
+        
+                    Ansprechpartnerin Presse        
+        
+    
+</h2>
+<div class="uk-margin uk-text-left" id="template-OJsn-8Sb#1">
+<div class="uk-grid uk-child-width-1-1 uk-child-width-1-2@s uk-child-width-1-2@m" uk-grid="masonry: next;"> <div>
+<div class="el-item uk-panel uk-tile-muted uk-padding uk-margin-remove-first-child">
+<picture><source sizes="(min-width: 52px) 52px" srcset="/media/yootheme/cache/6b/rote-ecke-6b5f27ad.webp 52w" type="image/webp"/><img alt="" class="el-image" height="610" loading="lazy" src="/media/yootheme/cache/bc/rote-ecke-bce81aca.png" width="610"/></picture>
+<div class="el-content uk-panel uk-margin-top"><div data-id="template-OJsn-8Sb#1-0-0-1-0"><strong>Franciska Quaiser<br/></strong></div>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0">Pressesprecherin</div>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0">E-Mail: <joomla-hidden-mail base="" first="cHJlc3Nl" is-email="1" is-link="1" last="Z2x1ZWNrc3NwaWVsLWJlaG9lcmRlLmRl" text="cHJlc3NlQGdsdWVja3NzcGllbC1iZWhvZXJkZS5kZQ=="><joomla-hidden-mail base="" first="cHJlc3Nl" is-email="1" is-link="1" last="Z2x1ZWNrc3NwaWVsLWJlaG9lcmRlLmRl" text="cHJlc3NlQGdsdWVja3NzcGllbC1iZWhvZXJkZS5kZQ==">Diese E-Mail-Adresse ist vor Spambots geschützt! Zur Anzeige muss JavaScript eingeschaltet sein.</joomla-hidden-mail></joomla-hidden-mail></div>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0">Tel: +49 345 52352 123</div>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0"></div>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0"></div>
+<p></p></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-tile-muted uk-padding uk-margin-remove-first-child">
+<picture><source sizes="(min-width: 52px) 52px" srcset="/media/yootheme/cache/6b/rote-ecke-6b5f27ad.webp 52w" type="image/webp"/><img alt="" class="el-image" height="610" loading="lazy" src="/media/yootheme/cache/bc/rote-ecke-bce81aca.png" width="610"/></picture>
+<div class="el-content uk-panel uk-margin-top"><div data-id="template-OJsn-8Sb#1-0-0-1-0"><strong><strong>Gemeinsame </strong></strong><strong>Glücksspielbehörde der Länder</strong>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0">Anstalt öffentlichen Rechts</div>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0">Hansering 15</div>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0">06108 Halle (Saale)</div>
+</div>
+<div data-id="template-OJsn-8Sb#1-0-0-1-0"></div></div>
+</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="uk-section-default uk-section uk-padding-remove-top uk-section-medium-bottom">
+<div class="uk-container">
+<div class="uk-grid tm-grid-expand uk-child-width-1-1 uk-margin-xlarge">
+<div class="uk-width-1-1@m">
+<h2 class="uk-h2">
+    
+        
+                    Pressemitteilungen | News        
+        
+    
+</h2>
+<div class="uk-margin uk-text-left" id="template-OJsn-8Sb#2">
+<div class="uk-grid uk-child-width-1-1 uk-child-width-1-2@s uk-child-width-1-2@m" uk-grid="masonry: next;"> <div>
+<div class="el-item uk-panel uk-tile-muted uk-padding uk-margin-remove-first-child">
+<picture><source sizes="(min-width: 52px) 52px" srcset="/media/yootheme/cache/6b/rote-ecke-6b5f27ad.webp 52w" type="image/webp"/><img alt="" class="el-image" height="610" loading="lazy" src="/media/yootheme/cache/bc/rote-ecke-bce81aca.png" width="610"/></picture>
+<div class="uk-child-width-expand uk-margin-top" uk-grid=""> <div class="uk-width-2xlarge@m uk-margin-remove-first-child">
+<div class="el-title uk-h3 uk-text-secondary uk-margin-top uk-margin-remove-bottom">                        GGL stärkt europäische Zusammenarbeit zur Bekämpfung illegalen Glücksspiels auf GREF-Konferenz                    </div>
+<div class="el-meta uk-text-meta uk-text-primary uk-margin-small-top">03. Juni 2026</div>
+</div> <div class="uk-margin-remove-first-child">
+<div class="el-content uk-panel uk-margin-top">Die Gemeinsame Glücksspielbehörde der Länder (GGL) hat sich vom 1. bis 3. Juni 2026 auf der Jahreskonferenz des Gambling Regulators European Forum (GREF) in Sofia mit europäischen Glücksspielaufsichtsbehörden über zentrale Entwicklungen der Glücksspielregulierung ausgetauscht. Im Mittelpunkt standen die Bekämpfung illegaler Angebote, der Schutz von Spielerinnen und Spielern sowie die Weiterentwicklung datenbasierter Aufsicht im digitalen Markt.
+Die GREF-Konferenz gilt als wichtiges Forum für d…</div>
+<div class="uk-margin-top"><a aria-label="GGL stärkt europäische Zusammenarbeit zur Bekämpfung illegalen Glücksspiels auf GREF-Konferenz" class="el-link uk-button uk-button-primary uk-width-1-1" href="/de/news/ggl-staerkt-europaeische-zusammenarbeit-zur-bekaempfung-illegalen-gluecksspiels-auf-gref-konferenz">Weiterlesen</a></div>
+</div></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-tile-muted uk-padding uk-margin-remove-first-child">
+<picture><source sizes="(min-width: 52px) 52px" srcset="/media/yootheme/cache/6b/rote-ecke-6b5f27ad.webp 52w" type="image/webp"/><img alt="" class="el-image" height="610" loading="lazy" src="/media/yootheme/cache/bc/rote-ecke-bce81aca.png" width="610"/></picture>
+<div class="uk-child-width-expand uk-margin-top" uk-grid=""> <div class="uk-width-2xlarge@m uk-margin-remove-first-child">
+<div class="el-title uk-h3 uk-text-secondary uk-margin-top uk-margin-remove-bottom">                        GGL nimmt an internationalen Austausch, dem Europe Regulators Roundtable in Rom, teil                    </div>
+<div class="el-meta uk-text-meta uk-text-primary uk-margin-small-top">29. Mai 2026</div>
+</div> <div class="uk-margin-remove-first-child">
+<div class="el-content uk-panel uk-margin-top">Europäischer Austausch zu Prognosemärkten, Spielmanipulation und Bekämpfung des illegalen Glücksspiels schafft neue Erkenntnisse und festigt internationale Zusammenarbeit
+Als Vertreterin der Gemeinsamen Glücksspielbehörde der Länder nahm Nadja Wierzejewski, Leiterin der Abteilung „Bekämpfung illegales Glücksspiel“ an dem am 21. und 22. Mai 2026 stattfindenden Europe Regulators Roundtable teil.
+Bei der  Veranstaltung handelt es sich um ein informelles Arbeits- und Austauschtreffen führend…</div>
+<div class="uk-margin-top"><a aria-label="GGL nimmt an internationalen Austausch, dem Europe Regulators Roundtable in Rom, teil" class="el-link uk-button uk-button-primary uk-width-1-1" href="/de/news/ggl-nimmt-an-internationalen-austausch-dem-europe-regulators-roundtable-in-rom-teil">Weiterlesen</a></div>
+</div></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-tile-muted uk-padding uk-margin-remove-first-child">
+<picture><source sizes="(min-width: 52px) 52px" srcset="/media/yootheme/cache/6b/rote-ecke-6b5f27ad.webp 52w" type="image/webp"/><img alt="" class="el-image" height="610" loading="lazy" src="/media/yootheme/cache/bc/rote-ecke-bce81aca.png" width="610"/></picture>
+<div class="uk-child-width-expand uk-margin-top" uk-grid=""> <div class="uk-width-2xlarge@m uk-margin-remove-first-child">
+<div class="el-title uk-h3 uk-text-secondary uk-margin-top uk-margin-remove-bottom">                        GGL geht gegen Rapper Capital Bra wegen Werbung für illegales Glücksspiel vor                    </div>
+<div class="el-meta uk-text-meta uk-text-primary uk-margin-small-top">20. April 2026</div>
+</div> <div class="uk-margin-remove-first-child">
+<div class="el-content uk-panel uk-margin-top">Zwangsgeldbescheid in Höhe von 250.000 € auf Konzert zugestellt
+Die Gemeinsame Glücksspielbehörde der Länder (GGL) informiert über ein laufendes Verfahren gegen den als Capital Bra bekannten Rapper, der auf seinen Social-Media-Kanälen wiederholt Inhalte veröffentlichte, in denen er illegales Online-Glücksspiel spielt und bewirbt.
+Nach Erkenntnissen der GGL filmte sich der Rapper dabei, wie er an unerlaubten Online-Glücksspielangeboten teilnimmt, und verbreitete diese Aufnahmen in Livestreams…</div>
+<div class="uk-margin-top"><a aria-label="GGL geht gegen Rapper Capital Bra wegen Werbung für illegales Glücksspiel vor" class="el-link uk-button uk-button-primary uk-width-1-1" href="/de/news/ggl-geht-gegen-rapper-capital-bra-wegen-werbung-fuer-illegales-gluecksspiel-vor">Weiterlesen</a></div>
+</div></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-tile-muted uk-padding uk-margin-remove-first-child">
+<picture><source sizes="(min-width: 52px) 52px" srcset="/media/yootheme/cache/6b/rote-ecke-6b5f27ad.webp 52w" type="image/webp"/><img alt="" class="el-image" height="610" loading="lazy" src="/media/yootheme/cache/bc/rote-ecke-bce81aca.png" width="610"/></picture>
+<div class="uk-child-width-expand uk-margin-top" uk-grid=""> <div class="uk-width-2xlarge@m uk-margin-remove-first-child">
+<div class="el-title uk-h3 uk-text-secondary uk-margin-top uk-margin-remove-bottom">                        23. Glücksspiel-Symposium der Universität Hohenheim:  GGL-Vorstand bezieht Position zur Evaluierung                    </div>
+<div class="el-meta uk-text-meta uk-text-primary uk-margin-small-top">17. März 2026</div>
+</div> <div class="uk-margin-remove-first-child">
+<div class="el-content uk-panel uk-margin-top">Auf dem 23. Symposium Glücksspiel an der Universität Hohenheim sprach Ronald Benter, Vorstand der Gemeinsamen Glücksspielbehörde der Länder (GGL), über die Evaluierung des Glücksspielstaatsvertrags in diesem Jahr.
+Glücksspielstaatsvertrag 2021 erfolgreich
+Wie schon bei der Vorlage des Zwischenberichts im Frühjahr 2024 richten auch in diesem Jahr viele den Blick auf die nächste Etappe des Evaluierungsprozesses des Glücksspielstaatsvertrags 2021. Bis zum Jahresende soll der Endbericht der Lände…</div>
+<div class="uk-margin-top"><a aria-label="23. Glücksspiel-Symposium der Universität Hohenheim:  GGL-Vorstand bezieht Position zur Evaluierung" class="el-link uk-button uk-button-primary uk-width-1-1" href="/de/news/23-gluecksspiel-symposium-der-universitaet-hohenheim-ggl-vorstand-bezieht-position-zur-evaluierung">Weiterlesen</a></div>
+</div></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-tile-muted uk-padding uk-margin-remove-first-child">
+<picture><source sizes="(min-width: 52px) 52px" srcset="/media/yootheme/cache/6b/rote-ecke-6b5f27ad.webp 52w" type="image/webp"/><img alt="" class="el-image" height="610" loading="lazy" src="/media/yootheme/cache/bc/rote-ecke-bce81aca.png" width="610"/></picture>
+<div class="uk-child-width-expand uk-margin-top" uk-grid=""> <div class="uk-width-2xlarge@m uk-margin-remove-first-child">
+<div class="el-title uk-h3 uk-text-secondary uk-margin-top uk-margin-remove-bottom">                        „Schwarzmarkt“-Studie bestätigt: Regulierte Online-Angebote machen den Großteil des Marktes aus                    </div>
+<div class="el-meta uk-text-meta uk-text-primary uk-margin-small-top">16. März 2026</div>
+</div> <div class="uk-margin-remove-first-child">
+<div class="el-content uk-panel uk-margin-top">Die Gemeinsame Glücksspielbehörde der Länder (GGL) veröffentlicht heute die Ergebnisse der Studie „Untersuchung des Schwarzmarktes und der Kanalisierung von Glücksspielen im Internet anhand einer Befragung von Glücksspielenden“. Die Studie wurde von der GGL in Auftrag gegeben und vom Blockchain Research Lab gGmbH durchgeführt.
+Die Untersuchung kommt zu dem Ergebnis, dass das Marktvolumen unerlaubter und damit nicht regulierter Online-Glücksspiele bei 22,97 % liegt. Daraus ergibt sich eine…</div>
+<div class="uk-margin-top"><a aria-label="„Schwarzmarkt“-Studie bestätigt: Regulierte Online-Angebote machen den Großteil des Marktes aus" class="el-link uk-button uk-button-primary uk-width-1-1" href="/de/news/schwarzmarkt-studie-bestaetigt-regulierte-online-angebote-machen-den-grossteil-des-marktes-aus">Weiterlesen</a></div>
+</div></div>
+</div></div>
+<div>
+<div class="el-item uk-panel uk-tile-muted uk-padding uk-margin-remove-first-child">
+<picture><source sizes="(min-width: 52px) 52px" srcset="/media/yootheme/cache/6b/rote-ecke-6b5f27ad.webp 52w" type="image/webp"/><img alt="" class="el-image" height="610" loading="lazy" src="/media/yootheme/cache/bc/rote-ecke-bce81aca.png" width="610"/></picture>
+<div class="uk-child-width-expand uk-margin-top" uk-grid=""> <div class="uk-width-2xlarge@m uk-margin-remove-first-child">
+<div class="el-title uk-h3 uk-text-secondary uk-margin-top uk-margin-remove-bottom">                        GGL auf der ICE Barcelona: Mehr Engagement legaler Anbieter beim Kampf gegen illegales Glücksspiel gefordert                    </div>
+<div class="el-meta uk-text-meta uk-text-primary uk-margin-small-top">23. Januar 2026</div>
+</div> <div class="uk-margin-remove-first-child">
+<div class="el-content uk-panel uk-margin-top">Die GGL war vom 19. bis 21. Januar 2026 auf der internationalen Fachmesse ICE in Barcelona vertreten. Die ICE zählt zu den weltweit wichtigsten Branchenveranstaltungen für den Glücksspielsektor.
+Internationaler Austausch und Vernetzung Vernetzung ist ein zentrales Anliegen der GGL im Kampf gegen illegales Online-Glücksspiel. Auf der ICE Barcelona informierte sich die Behörde in Vorträgen und Round-Table-Formaten über aktuelle Branchenthemen und tauschte sich mit europäischen Regulierungsbehörd…</div>
+<div class="uk-margin-top"><a aria-label="GGL auf der ICE Barcelona: Mehr Engagement legaler Anbieter beim Kampf gegen illegales Glücksspiel gefordert" class="el-link uk-button uk-button-primary uk-width-1-1" href="/de/news/ggl-auf-der-ice-barcelona-mehr-engagement-legaler-anbieter-beim-kampf-gegen-illegales-gluecksspiel-gefordert">Weiterlesen</a></div>
+</div></div>
+</div></div>
+</div>
+</div>
+<nav aria-label="Paginierung" class="uk-margin-large uk-text-center">
+<ul class="uk-pagination uk-margin-remove-bottom uk-flex-center" uk-margin="">
+<li class="uk-active"><span aria-current="page">1</span></li>
+<li>
+<a href="/de/news?start=6">2</a>
+</li>
+<li>
+<a href="/de/news?start=12">3</a>
+</li>
+<li>
+<a href="/de/news?start=18">4</a>
+</li>
+<li class="uk-disabled"><span>…</span></li>
+<li>
+<a href="/de/news?start=90">16</a>
+</li>
+<li>
+<a aria-label="Weiter" href="/de/news?start=6">
+<span uk-pagination-next=""></span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="builder" id="module-140"><!-- Builder #module-140 --><style class="uk-margin-remove-adjacent">#module-140\#0{/*background-color: #6283a1;*/ border-bottom: 1px solid #ffffff;}#module-140\#0::before{display: none;}#module-140\#1{color: #ffffff !important; background: #1e4e7a;}#module-140\#2{color: #ffffff !important; background: #1e4e7a;}#module-140\#3 p a{border-bottom: none;}#module-140\#3 p a:hover{border-bottom: 1px dotted #fff;}#module-140\#4 p a{border-bottom: none;}#module-140\#4 p a:hover{border-bottom: 1px dotted #fff;}#module-140\#5 p a{border-bottom: none;}#module-140\#5 p a:hover{border-bottom: 1px dotted #fff;}#module-140\#5{font-size: 11px; text-transform: uppercase; letter-spacing: 0.2em; f}#module-140\#6 p a{border-bottom: none;}#module-140\#6 p a:hover{border-bottom: 1px dotted #fff;}</style>
+<div class="uk-section-secondary uk-section uk-padding-remove-vertical" id="module-140#0">
+<div class="uk-container">
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1">
+<nav aria-label="Breadcrumb">
+<ul class="uk-breadcrumb uk-margin-remove-bottom" typeof="BreadcrumbList" vocab="https://schema.org/">
+<li property="itemListElement" typeof="ListItem"> <a href="/de/" property="item" typeof="WebPage"><span property="name">Startseite</span></a>
+<meta content="1" property="position"/>
+</li>
+<li property="itemListElement" typeof="ListItem"> <span aria-current="page" property="name">Presse</span> <meta content="2" property="position"/>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<div class="uk-section-secondary uk-section uk-section-medium-top uk-padding-remove-bottom" id="module-140#4" uk-scrollspy="target: [uk-scrollspy-class]; cls: uk-animation-slide-bottom-small; delay: 200;">
+<div class="uk-container uk-container-xlarge">
+<div class="uk-grid-margin uk-grid tm-grid-expand" id="module-140#3" role="contentinfo" uk-grid="">
+<div class="uk-width-1-1@s uk-width-2-5@m">
+<div class="uk-margin uk-text-left@m uk-text-center" uk-scrollspy-class="">
+<a class="el-link" href="/index.php"><img alt="GGL Logo" class="el-image" height="113" loading="lazy" src="/images/logo_ggl.svg" width="300"/></a>
+</div>
+</div>
+<div class="uk-width-1-3@s uk-width-1-5@m">
+</div>
+<div class="uk-width-1-3@s uk-width-1-5@m">
+<h3 class="uk-h4 uk-text-emphasis" id="module-140#1" uk-scrollspy-class="">
+<span style="color: #ffffff;">Adresse</span>
+</h3><div class="uk-panel uk-text-muted uk-margin" uk-scrollspy-class=""><p><span style="color: #ffffff;">Hansering 15<br/>06108 Halle (Saale)</span></p></div>
+</div>
+<div class="uk-width-1-3@s uk-width-1-5@m">
+<h3 class="uk-h4 uk-text-emphasis" id="module-140#2" uk-scrollspy-class="">
+<span style="color: #ffffff;">Telefon</span>
+</h3><div class="uk-panel uk-text-muted uk-margin" uk-scrollspy-class=""><p><a href="tel:+49345523520">+49 345 52352 0</a></p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="uk-section-secondary uk-section uk-section-medium-top uk-padding-remove-bottom" id="module-140#6" uk-scrollspy="target: [uk-scrollspy-class]; cls: uk-animation-slide-bottom-small; delay: 200;">
+<div class="uk-container uk-container-xlarge">
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1">
+<hr uk-scrollspy-class=""/>
+</div>
+</div>
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1">
+<div class="uk-panel uk-margin uk-text-left" id="module-140#5"><p style="text-align: center;"><a href="/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist">Whitelist</a>   |   <a href="/de/fuer-spielende/informationen-fuer-spielende-faqs">Informationen für Spielende</a>   |   <a href="/de/kontakt">Verstoß melden / Beschwerden</a>   |   <a href="/de/suchen">Suche</a><br/><br/><br/><br/><a href="/de/kontakt">Kontakt</a>   |   <a href="/de/impressum">Impressum</a>   |   <a href="/de/datenschutzhinweise">Datenschutzhinweise</a>    |   <a href="/de/erklaerung-zur-barrierefreiheit">Barrierefreiheit</a></p></div>
+</div>
+</div>
+<div class="uk-grid-margin uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1">
+<div uk-scrollspy-class=""><br/></div>
+</div>
+</div>
+</div>
+</div></div>
+</div>
+</body>
+</html>

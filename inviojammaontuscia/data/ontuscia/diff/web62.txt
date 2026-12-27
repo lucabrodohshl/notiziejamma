@@ -1,0 +1,45 @@
+<link href="/core/modules/system/css/components/align.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/container-inline.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/clearfix.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/hidden.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/js.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/css/bootstrap-italia.min.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/themes/custom/regionelaziotheme/libraries/fontawesome/font-awesome.min.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/themes/custom/regionelaziotheme/css/regionelazio.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/themes/custom/regionelaziotheme/css/print.css?thcnwd" media="print" rel="stylesheet"/>
+<a class="list-item icon-right pl-0" href="/notizie/anagnina-casa-ospedale-comunita-frosinone-pronto-soccorso" title="Sanità, ad Anagni inaugurati la Casa e l'Ospedale di Comunità. A Frosinone nuova holding area del Pronto Soccorso">
+<span class="list-item-title">26/06/2026 -
+                                    Sanità, ad Anagni inaugurati la Casa e l'Ospedale di Comunità. A Frosinone nuova holding area del Pronto Soccorso
+<a class="list-item icon-right pl-0" href="/notizie/formazione/avviso-pubblico-per-accedere-buoni-per-persone-non-autosufficienti" title="Avviso Pubblico per accedere a buoni per le persone non autosufficienti nel territorio della Regione Lazio, Edizione 2026 ">
+<span class="list-item-title">26/06/2026 -
+                                    Avviso Pubblico per accedere a buoni per le persone non autosufficienti nel territorio della Regione Lazio, Edizione 2026 
+<a class="list-item icon-right pl-0" href="/notizie/lavoro/1-scorrimento-graduatoria-definitiva-pubblicazione-elenco-n-1-posto-residuo-al-10-06-2026-avviamento-presso-datori-lavoro-pubblici-persone-disabilita" title="1° scorrimento graduatoria definitiva – pubblicazione elenco n. 1 posto residuo al 10.06.2026 per l’avviamento, presso datori di lavoro pubblici - delle persone con disabilità">
+<span class="list-item-title">26/06/2026 -
+                                    1° scorrimento graduatoria definitiva – pubblicazione elenco n. 1 posto residuo al 10.06.2026 per l’avviamento, presso datori di lavoro pubblici - delle persone con disabilità
+<a class="list-item icon-right pl-0" href="/notizie/cpi-day-giornata-informativa-sui-servizi-erogati" title="CPI Day, grande partecipazione alla giornata informativa sulle attività e le opportunità offerte dai Centri per l’Impiego">
+<span class="list-item-title">25/06/2026 -
+                                    CPI Day, grande partecipazione alla giornata informativa sulle attività e le opportunità offerte dai Centri per l’Impiego
+<a class="list-item icon-right pl-0" href="/notizie/agricoltura/promozione-prodotti-qualita-csr" title="Intervento SRG10  - Promozione  dei prodotti di qualità, del CSR 2023-2027 del Lazio">
+<span class="list-item-title">25/06/2026 -
+                                    Intervento SRG10  - Promozione  dei prodotti di qualità, del CSR 2023-2027 del Lazio
+<a class="list-item icon-right pl-0" href="/notizie/sanita-inaugurate-la-casa-della-comunita-di-cerveteri-e-ospedale-casa-comunita-ladispoli" title="Sanità, inaugurate la Casa della Comunità di Cerveteri e l’Ospedale e Casa della Comunità di Ladispoli">
+<span class="list-item-title">24/06/2026 -
+                                    Sanità, inaugurate la Casa della Comunità di Cerveteri e l’Ospedale e Casa della Comunità di Ladispoli
+<a class="list-item icon-right pl-0" href="/notizie/cinema/Avviso-pubblico-Lazio-Terra-di-Cinema-edizione-2026" title="Avviso pubblico Lazio Terra di Cinema edizione 2026 ">
+<span class="list-item-title">23/06/2026 -
+                                    Avviso pubblico Lazio Terra di Cinema edizione 2026 
+<a class="list-item icon-right pl-0" href="/notizie/turismo/avviso-pubblico-rete-cammini-lazio" title="Avviso pubblico Rete dei Cammini del Lazio (RCL)">
+<span class="list-item-title">23/06/2026 -
+                                    Avviso pubblico Rete dei Cammini del Lazio (RCL)
+<a class="list-item icon-right pl-0" href="/notizie/cimice-asiatica-torna-la-campagna-di-lancio-della-vespa-samurai-per-la-difesa-delle-produzioni-agricole" title="Cimice asiatica, torna la campagna di lancio della vespa samurai per la difesa delle produzioni agricole">
+<span class="list-item-title">23/06/2026 -
+                                    Cimice asiatica, torna la campagna di lancio della vespa samurai per la difesa delle produzioni agricole
+<a class="list-item icon-right pl-0" href="/notizie/trasporti-per-lestate-2026-torna-lazio-in-tour-bus-e-treni-regionali-gratuiti-per-i-giovani" title="Trasporti, per l'estate 2026 torna &quot;Lazio in Tour&quot;: bus e treni regionali gratuiti per i giovani">
+<span class="list-item-title">23/06/2026 -
+                                    Trasporti, per l'estate 2026 torna "Lazio in Tour": bus e treni regionali gratuiti per i giovani
+<p>Numero pagine: <b>624</b> per <b>6239 risultati</b>.</p>
+<script src="/sites/default/files/languages/it_y59LYZSrZKwiBqPr_QR9b-5vG-GXjPGNcTK2RnhfWY4.js?thcnwd"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=11.3.13"></script>
+<script src="/core/misc/drupal.js?v=11.3.13"></script>
+<script src="/core/misc/drupal.init.js?v=11.3.13"></script>
+<script src="/modules/custom/mostrabancadati/js/bancadati.js?thcnwd"></script>

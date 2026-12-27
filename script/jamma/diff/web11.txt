@@ -1,0 +1,31 @@
+<article class="archive-post post-style-a post-4751 post type-post status-publish format-standard has-post-thumbnail hentry category-iagr-news category-industry-news" id="post-4751">
+<figure>
+<a href="https://iagr.org/industry-news/intergaming-magazine-iagr-opinion-piece/">
+<img alt="" class="attachment-blog-thumb-a size-blog-thumb-a wp-post-image" decoding="async" fetchpriority="high" height="250" sizes="(max-width: 360px) 100vw, 360px" src="https://iagr.org/wp-content/uploads/2026/01/Intergaming-Philip-Crawford-360x250.jpg" srcset="https://iagr.org/wp-content/uploads/2026/01/Intergaming-Philip-Crawford-360x250.jpg 360w, https://iagr.org/wp-content/uploads/2026/01/Intergaming-Philip-Crawford-480x332.jpg 480w" width="360">
+</img></a>
+</figure>
+<header>
+<h3 class="entry-title"><a href="https://iagr.org/industry-news/intergaming-magazine-iagr-opinion-piece/">Intergaming magazine: IAGR opinion piece</a></h3>
+<div class="post-meta">
+<time class="post-date updated" datetime="2026-01-07T12:27:33+10:30">7 January 2026</time> <span>|</span> <div class="category"><a href="https://iagr.org/category/iagr-news/" rel="category tag">IAGR News</a>, <a href="https://iagr.org/category/industry-news/" rel="category tag">Industry News</a></div>
+</div>
+</header>
+</article>
+<article class="archive-post post-style-a post-4737 post type-post status-publish format-standard has-post-thumbnail hentry category-conference category-iagr-news category-industry-news" id="post-4737">
+<figure>
+<a href="https://iagr.org/conference/call-for-speakers-now-open/">
+<img alt="" class="attachment-blog-thumb-a size-blog-thumb-a wp-post-image" decoding="async" height="250" sizes="(max-width: 360px) 100vw, 360px" src="https://iagr.org/wp-content/uploads/2026/01/Call-for-speakers-IAGR2026-360x250.jpg" srcset="https://iagr.org/wp-content/uploads/2026/01/Call-for-speakers-IAGR2026-360x250.jpg 360w, https://iagr.org/wp-content/uploads/2026/01/Call-for-speakers-IAGR2026-480x332.jpg 480w" width="360"/>
+</a>
+</figure>
+<header>
+<h3 class="entry-title"><a href="https://iagr.org/conference/call-for-speakers-now-open/">Call for speakers – now open</a></h3>
+<div class="post-meta">
+<time class="post-date updated" datetime="2026-01-05T13:29:50+10:30">5 January 2026</time> <span>|</span> <div class="category"><a href="https://iagr.org/category/conference/" rel="category tag">Conference</a>, <a href="https://iagr.org/category/iagr-news/" rel="category tag">IAGR News</a>, <a href="https://iagr.org/category/industry-news/" rel="category tag">Industry News</a></div>
+</div>
+</header>
+</article>
+<img alt="" class="attachment-blog-thumb-a size-blog-thumb-a wp-post-image" decoding="async" height="250" sizes="(max-width: 360px) 100vw, 360px" src="https://iagr.org/wp-content/uploads/2025/11/VP-comments-Nov-2025-360x250.jpg" srcset="https://iagr.org/wp-content/uploads/2025/11/VP-comments-Nov-2025-360x250.jpg 360w, https://iagr.org/wp-content/uploads/2025/11/VP-comments-Nov-2025-480x332.jpg 480w" width="360"/>
+</a>
+<img alt="" class="attachment-blog-thumb-a size-blog-thumb-a wp-post-image" decoding="async" height="250" loading="lazy" sizes="auto, (max-width: 360px) 100vw, 360px" src="https://iagr.org/wp-content/uploads/2025/11/New-Board-appointments-360x250.jpg" srcset="https://iagr.org/wp-content/uploads/2025/11/New-Board-appointments-360x250.jpg 360w, https://iagr.org/wp-content/uploads/2025/11/New-Board-appointments-480x332.jpg 480w" width="360"/>
+<img alt="" class="attachment-blog-thumb-a size-blog-thumb-a wp-post-image" decoding="async" height="250" loading="lazy" sizes="auto, (max-width: 360px) 100vw, 360px" src="https://iagr.org/wp-content/uploads/2025/11/Regulators-panel-360x250.jpg" srcset="https://iagr.org/wp-content/uploads/2025/11/Regulators-panel-360x250.jpg 360w, https://iagr.org/wp-content/uploads/2025/11/Regulators-panel-480x332.jpg 480w" width="360"/>
+<div class="copyright">© 2026 IAGR <span>|</span> <a href="http://www.argondesign.com.au" target="_blank">Website by Argon</a></div>

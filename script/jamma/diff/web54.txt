@@ -1,0 +1,41 @@
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">86</span>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">7</span>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">249</span>
+<span>Risultati trovati:<strong> 786</strong></span>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 22-12-2025
+				</div>
+<h2 class="card-title">
+<a aria-label="Atto di indirizzo in materia di riporto delle perdite fiscali in presenza di proventi esenti" href="/it/archivi/notizie/dettaglio-notizie/Atto-di-indirizzo-in-materia-di-riporto-delle-perdite-fiscali-in-presenza-di-proventi-esenti/" title="Atto di indirizzo in materia di riporto delle perdite fiscali in presenza di proventi esenti">Atto di indirizzo in materia di riporto delle perdite fiscali in presenza di proventi esenti</a>
+</h2>
+<p class="card-text">
+					
+						
+							
+							
+								
+								
+									È pubblicato l'atto di indirizzo del 22 dicembre 2025 concernente le modalità di riporto delle perdite fiscali in presenza di proventi esenti. Con il provvedimento si stabilisce che non possono essere considerati né proventi esenti né esclusi i contributi...
+								
+							
+						
+						
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: Fiscalità Nazionale" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/FiscalitaNazionale/" href="#" title="Fiscalità Nazionale">Fiscalità Nazionale</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>

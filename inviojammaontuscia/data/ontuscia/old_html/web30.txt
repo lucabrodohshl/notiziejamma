@@ -1,0 +1,1831 @@
+
+<!DOCTYPE html>
+
+<!--[if IE 8]><html class="no-js ie89 ie8" xml:lang="it" lang="it"><![endif]-->
+<!--[if IE 9]><html class="no-js ie89 ie9" xml:lang="it" lang="it"><![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!-->
+<html class="no-js" lang="it" xml:lang="it">
+<!--<![endif]-->
+<head>
+<script>
+    window['ga-disable-MEASUREMENT_ID'] = true;
+  </script>
+<!-- HTMLHEADER START -->
+<title>Comune di Bassano in Teverina - Novità</title>
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="Le novità del tuo Comune" name="description"/>
+<meta content="" name="keywords"/>
+<!-- facebook -->
+<meta content="article" property="og:type">
+<meta content="" property="article:publisher">
+<meta content="Novità" property="og:title">
+<meta content="Le novità del tuo Comune" property="og:description">
+<meta content="http://www.comune.bassanointeverina.vt.it/home/novita.html" property="og:url">
+<meta content="http://www.comune.bassanointeverina.vt.it/dam/jcr:b239104e-91bd-43fa-8b72-9d46e1e32e1e/facebook.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="2026-06-19T11:16:20.657+02:00" property="article:published_time"/>
+<meta content="2026-06-19T11:16:50.802+02:00" property="article:modified_time"/>
+<!-- facebook -->
+<!-- twitter -->
+<meta content="summary" name="twitter:card"/>
+<meta content="Novità" name="twitter:title"/>
+<meta content="http://www.comune.bassanointeverina.vt.it/home/novita.html" name="twitter:url"/>
+<!-- twitter -->
+<!-- THEME_COLOR definito come meta e nel manifest.json -->
+<meta content="#FFFFFF" name="theme-color"/>
+<link href="/.resources/kibernetes/webresources/manifest.json" rel="manifest"/>
+<link href="/.imaging/mte/kibernetes/stemma/dam/icons/loghi-statici/Homepage---Logo-del-Comune.webp/jcr:content/logo_ente~2023-08-04-12-54-24-197~cache.webp" rel="apple-touch-icon"/>
+<!-- CSS definiti nella pagina HIGH priority -->
+<!-- -->
+<!-- CSS definiti nel tema del sito -->
+<link fetchpriority="high" href="/.resources/kibernetes/webresources/css/kibernetes-bootstrap-italia.min~2026-03-23-14-16-36-171~cache.css" rel="stylesheet"/>
+<link as="style" fetchpriority="low" href="/.resources/kibernetes/webresources/css/style.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/custom/resources/custom~2022-12-07-11-02-31-000~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/custom/resources/istance~2022-08-24-15-36-46-000~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/kibernetes/webresources/libs/Oct8ne/Oct8ne~2024-01-17-10-12-13-345~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" onload="this.rel='stylesheet'" rel="preload"/>
+<!-- -->
+<!-- CSS definiti nella pagina LOW priority -->
+<!-- -->
+<!-- JS definiti nel tema del sito -->
+<!-- -->
+<!-- JS definiti nella pagina -->
+<!-- -->
+<link href="/dam/icons/favicon.ico" rel="shortcut icon" type="image/ico">
+<style media="screen, print">
+/* titillium-web-300 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 300;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-300italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 300;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-regular - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-700 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-600 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 600;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-600italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 600;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* Lora:400,700 */
+/* lora-regular - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-700 - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-italic - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* Roboto+Mono:400,700 */
+/* roboto-mono-regular - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-700 - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-italic - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+</style>
+<!-- HTMLHEADER END -->
+</link></meta></meta></meta></meta></meta></head>
+<body class="" id="ente_generico">
+<section aria-live="polite" class="kib-cookiebar cookiebar fade neutral-1-bg d-none" style="display:none" tabindex="-1">
+<p class="white-color">
+    Questo sito utilizza cookie tecnici necessari e funzionali alla navigazione. Per assicurare agli utenti la migliore esperienza di navigazione, potremmo utilizzare cookie analytics per monitorare l’utilizzo del nostro sito con Google Analytics.<br/>Se clicchi su "Rifiuta" non verranno installati cookie diversi da quelli tecnici. Cliccando su "Accetta" esprimi il tuo consenso all'uso di cookie per tutte le predette finalità.
+      <br/>Potrai sempre modificare la scelta fatta cliccando su <a class="font-weight-bold link-underline text-white" href="/home/info/cookies.html">Preferenze cookie</a>.
+      <br/>Per maggiori informazioni consulta <a class="font-weight-bold link-underline text-white" href="/home/info/privacy-policy.html">l'informativa sulla privacy</a>.
+  </p>
+<div class="cookiebar-buttons">
+<button class="cookiebar-btn border border-white ms-0 w-100" href="#" onclick="cookieBar.cookieRefused();">
+<svg class="icon icon-white">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close"></use>
+</svg>Rifiuta <span class="sr-only">i cookie</span>
+</button>
+<button class="cookiebar-btn cookiebar-confirm border border-white ms-0 mt-2 w-100" onclick="cookieBar.cookieAccepted();">
+<svg class="icon icon-white">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-check"></use>
+</svg>Accetta <span class="sr-only">i cookie</span>
+</button>
+</div>
+</section>
+<script>
+  var cookieBar;
+  window.addEventListener('load', function() {
+    const ga = '';
+    const wai = 'jLp6zGdpWQ';
+    const at = '';
+    cookieBar = kibernetes.manageCookieBar('section.kib-cookiebar',ga,wai,at);
+  });
+</script>
+<div class="skiplink">
+<a class="visually-hidden-focusable" href="#main">Vai al contenuto</a>
+<a class="visually-hidden-focusable" href="#menu">accedi al menu</a>
+<a class="visually-hidden-focusable" href="#footer">footer.enter</a>
+</div>
+<!-- HEADER AREA START -->
+<header class="it-header-wrapper it-header-sticky" data-bs-position-type="fixed" data-bs-sticky-class-name="is-sticky" data-bs-target="#header-nav-wrapper" data-bs-toggle="sticky">
+<!-- HEADER_BANNER START -->
+<div class="it-header-slim-wrapper" id="header-slim">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<a class="d-none d-lg-block navbar-brand" href="https://www.regione.lazio.it/" title="Regione Lazio">
+              Regione Lazio
+            </a>
+<div class="nav-mobile">
+<nav>
+<a aria-controls="menu-principale" aria-expanded="false" class="it-opener d-lg-none" data-toggle="collapse" href="#menu-principale" role="button">
+<span>
+                    Regione Lazio
+                  </span>
+</a>
+</nav>
+</div>
+<div class="header-slim-right-zone">
+<a class="btn btn-primary btn-icon btn-full d-none" data-element="personal-area-login" data-focus-mouse="false" href="https://servizi.comune.bassanointeverina.vt.it/Account/Profile" id="loginLink" title="Accedi all'area personale">
+<span aria-hidden="true" class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-user"></use>
+</svg>
+</span>
+<span class="d-none d-lg-block" id="nomeUtente">Accedi all'area personale</span>
+<style>
+                   #divMegamenu {
+                     z-index: 4;
+                   }
+                   #userMenu {
+                     background: #f5f6f7;
+                     padding-top: 9px;
+                     margin: -8px -0px -8px -6px;
+                   }
+                   #userMenu a.list-item:hover {
+                     text-decoration: underline !important;
+                     color: inherit !important;
+                   }
+                 </style>
+<script>
+                    function logoutUser() {
+                      window.sessionStorage.removeItem('mvInfo');
+                      window.location.href = "https://servizi.comune.bassanointeverina.vt.it/Account/Logout";
+                    }
+                    window.addEventListener('load',function() {
+                      var ll = document.getElementById("loginLink");
+                      var mi = window.sessionStorage.getItem('mvInfo');
+                      if (mi) {
+                        var mvInfo = JSON.parse(mi);
+                        var nu = document.getElementById("nomeUtente");
+                        nu.textContent = mvInfo.nomeUtente;
+
+                        var p = ll.parentElement;
+
+                        var link = document.createElement("link");
+                        link.type = 'text/css';
+                        link.rel = 'stylesheet';
+                        link.href = mvInfo.mainCss.replace("http://","https://");
+                        //p.appendChild( link );
+
+                        var div = document.createElement("div");
+                        div.innerHTML = atob(mvInfo.menuUtente);
+                        divMU = div.firstChild;
+                        divMU.classList.remove("d-none");
+                        divMU.querySelectorAll('div.avatar img').forEach(n => {
+                          n.src = "https://servizi.comune.bassanointeverina.vt.it/img/SPID/spid-ico-circle-bb.svg";
+                        });
+                        divMU.querySelectorAll('use[href*="/bootstrap-italia/dist/svg/sprites.svg#"]').forEach(n => {
+                           var x = n.getAttribute("href").replace("\/bootstrap-italia\/dist\/svg\/sprites\.svg#", "/.resources/kibernetes/webresources/svg/sprites.svg#");
+                           n.setAttribute("href",x);
+                        });
+                        divMU.querySelectorAll('a[href*="/"]').forEach(n => {
+                          n.href = n.href.replace(n.origin, "https://servizi.comune.bassanointeverina.vt.it");
+                        });
+
+                        p.appendChild( divMU );
+                      } else {
+                        ll.classList.remove("d-none");
+                      }
+                    });
+                  </script>
+</a>
+<div id="loginMegaMenu"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- HEADER_BANNER END -->
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper theme-light" id="header-center">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="/home.html">
+<img alt="Comune di Bassano in Teverina" fetchpriority="high" height="82px" src="/.imaging/mte/kibernetes/stemma/dam/icons/loghi-statici/Homepage---Logo-del-Comune.webp/jcr:content/logo_ente~2023-08-04-12-54-24-197~cache.webp" width="82px"/>
+<div class="it-brand-text">
+<h2 class="no_toc">Comune di Bassano in Teverina</h2>
+<h3 class="no_toc d-none d-md-block"></h3>
+</div>
+</a>
+</div>
+<div class="it-right-zone">
+<div class="it-socials d-none d-md-flex">
+<span>Seguici su</span>
+<ul>
+<li class="">
+<a aria-label="Facebook" class="" href="https://www.facebook.com/comunedibassanointeverina" target="_blank" title="Facebook">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-facebook"></use>
+</svg>
+</a>
+</li>
+<li class="">
+<a aria-label="Youtube" class="" href="https://www.youtube.com/@comunedibassanointeverina" target="_blank" title="Youtube">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-youtube"></use>
+</svg>
+</a>
+</li>
+<li class="">
+<a aria-label="Instagram" class="" href="https://www.instagram.com/comunedibassanointeverina" target="_blank" title="Instagram">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-instagram"></use>
+</svg>
+</a>
+</li>
+</ul>
+</div>
+<div class="it-search-wrapper">
+<span class="d-none d-md-block">Cerca</span>
+<button aria-label="Cerca nel sito" class="search-link" data-bs-target="#header-modal-search" data-bs-toggle="modal" data-focus-mouse="false" type="button">
+<span class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper" id="header-nav-wrapper">
+<div class="container" id="menu">
+<div class="row">
+<div class="col-12">
+<!-- AREA_HEADER_MENU START -->
+<nav aria-label="Navigazione principale" class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav1" aria-expanded="false" aria-label="Mostra/Nasconde la navigazione" class="custom-navbar-toggler" data-bs-target="#nav1" data-bs-toggle="navbarcollapsible" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav1" style="display: none;">
+<div class="overlay" style="display: none;"></div>
+<div class="close-div">
+<button class="btn close-menu" type="button">
+<span class="visually-hidden">Chiudi</span>
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+<div class="menu-wrapper">
+<ul class="navbar-nav" data-element="main-navigation">
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="management" href="/home/amministrazione.html">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="news" href="/home/novita.html">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="all-services" href="/home/servizi.html">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="live" href="/home/vivere.html">
+<span>Vivere il Comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-secondary">
+<li class="nav-item">
+<a class="nav-link" href="/home/info/argomenti/034.html">
+            Lavoro
+          </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-element="all-topics" href="/home/info/argomenti.html">
+<span class="font-weight-bold">Tutti gli argomenti...</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-nav-auth d-sm-none">
+<li class="nav-item">
+<a class="nav-link" data-element="personal-area-login" data-focus-mouse="false" href="https://servizi.comune.bassanointeverina.vt.it/Account/Profile" target="_blank" title="Accedi all'area personale">
+<span>Accedi all'area personale</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<!-- AREA_HEADER_MENU END -->
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- HEADER AREA END -->
+<main id="main">
+<!-- AREA_BREADCRUMBS START -->
+<div class="container">
+<div class="row">
+<div class="col-12 col-lg-10">
+<div class="cmp-breadcrumbs" role="navigation">
+<nav aria-label="breadcrumb" class="breadcrumb-container">
+<ol class="breadcrumb p-0" data-element="breadcrumb">
+<li class="breadcrumb-item"><a href="/home.html">Home</a><span class="separator">/</span></li>
+<li class="breadcrumb-item active">Novità</li>
+</ol>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<!-- AREA_BREADCRUMBS END -->
+<!-- EVIDENCE AREA START -->
+<div class="section py-0" id="areaEvidence">
+<div class="section-content">
+<div class="container">
+<div class="row">
+<div class="col-12">
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- EVIDENCE AREA END -->
+<!-- NOVITA CNT AREA START -->
+<!-- CONTENT AREA START -->
+<div class="container mb-30">
+<div class="row">
+<div class="col-lg-8 px-lg-4 py-lg-2">
+<!-- CONTENT_INTRO_LEFT AREA START -->
+<h1 data-element="page-name">Novità</h1>
+<p>Le novità del tuo Comune</p>
+<!-- CONTENT_INTRO_LEFT AREA END -->
+</div>
+<div class="col-lg-3 offset-lg-1">
+<!-- CONTENT_INTRO_RIGHT AREA START -->
+<!-- SOCIAL AREA START -->
+<div class="row">
+<div class="col-4 dropdown d-inline">
+<button aria-expanded="false" aria-haspopup="true" class="btn btn-dropdown dropdown-toggle text-decoration-underline d-inline-flex align-items-center fs-0" data-bs-target="dropdown-actions" data-bs-toggle="dropdown" id="shareActions" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-share"></use>
+</svg>
+<small>Condividi</small>
+</button>
+<div aria-labelledby="shareActions" class="dropdown-menu shadow-lg" id="dropdown-actions" style="position: absolute; transform: translate3d(0px, -210px, 0px); top: 0px; left: 0px; will-change: transform;" x-placement="top-start">
+<div class="link-list-wrapper">
+<ul class="link-list">
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="facebook" onclick="kibernetes.share(document.location.href,document.title,'facebook');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-facebook"></use>
+</svg>facebook
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="twitter" onclick="kibernetes.share(document.location.href,document.title,'twitter');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-twitter"></use>
+</svg>twitter
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="linkedin" onclick="kibernetes.share(document.location.href,document.title,'linkedin');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-linkedin"></use>
+</svg>linkedin
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="whatsapp" onclick="kibernetes.share(document.location.href,document.title,'whatsapp');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-whatsapp"></use>
+</svg>whatsapp
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="telegram" onclick="kibernetes.share(document.location.href,document.title,'telegram');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-telegram"></use>
+</svg>telegram
+    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-8 dropdown d-inline">
+<button aria-expanded="false" aria-haspopup="true" class="btn btn-dropdown dropdown-toggle text-decoration-underline d-inline-flex align-items-center fs-0" data-bs-target="dropdown-actions" data-bs-toggle="dropdown" id="execActions" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-more-items"></use>
+</svg>
+<small>Azioni</small>
+</button>
+<div aria-labelledby="execActions" class="dropdown-menu shadow-lg" id="dropdown-actions" style="position: absolute; transform: translate3d(0px, -210px, 0px); top: 0px; left: 0px; will-change: transform;" x-placement="top-start">
+<div class="link-list-wrapper">
+<ul class="link-list addthis_share_toolbox addthis_toolbox addthis_default_style addthis_32x32_style">
+<li class="">
+<a class="text-capitalize text-decoration-none ps-2" data-service="print" onclick="window.print();return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-print"></use>
+</svg>Stampa
+      </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- SOCIAL AREA END -->
+<!-- CONTENT_INTRO_RIGHT AREA END -->
+</div>
+</div>
+</div>
+<!-- NOVITA IN EVIDENZA START -->
+<!-- NOVITA IN EVIDENZA END -->
+<!-- NOVITA TUTTE START -->
+<div class="container novitaTutte">
+<h2 class="title-xxlarge mb-4 mt-5 mb-lg-10">
+    Esplora tutte le novità
+  </h2>
+<form class="cmp-input-search" method="GET">
+<div class="form-group autocomplete-wrapper mb-0">
+<div class="input-group">
+<label class="visually-hidden" for="novita-keywords">inserisci il testo da cercare</label>
+<input class="form-control" data-focus-mouse="false" id="novita-keywords" name="q" placeholder="inserisci il testo da cercare" type="search" value=""/>
+<div class="input-group-append">
+<button class="btn btn-primary" id="button-3" type="submit">Cerca</button>
+</div>
+<span aria-hidden="true" class="autocomplete-icon">
+<svg class="icon icon-sm icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+</div>
+<p class="mb-4"><strong id="novita-size">53 </strong>notizie trovate in ordine alfabetico</p>
+</div>
+</form>
+<div class="row g-4 novita-elenco">
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Assenza dell'Assistente Sociale " class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--3-.png/jcr:content/AVVISO%20(3)~2026-06-26-10-46-32-890~cache.png" title="Assenza dell'Assistente Sociale "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">26 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">26 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Assenza-dell-Assistente-sociale-.html">
+                          Assenza dell'Assistente Sociale 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Il servizio di Assistenza Sociale riprenderà regolarmente mercoledì 8 luglio. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Assenza dell'Assistente Sociale '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Assenza-dell-Assistente-sociale-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Assenza dell'Assistente Sociale }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--1-.jpg/jcr:content/AVVISO%20(1)~2026-06-03-10-43-36-066~cache.jpg" title="Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">19 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">19 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Avviso-contributo-parrucche-.html">
+                          Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Domande entro il 30 giugno 2026 per ottenere un contributo fino a 350 euro destinato all'acquisto di una parrucca da parte dei cittadini residenti nel Lazio in possesso dei requisiti previsti.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Avviso-contributo-parrucche-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Convocazione Consiglio Comunale in data 22/06/2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/CONVOCAZIONE-CONSIGLIO-COMUNALE--1-.jpg/jcr:content/CONVOCAZIONE%20CONSIGLIO%20COMUNALE%20(1)~2026-05-18-09-35-28-223~cache.jpg" title="Convocazione Consiglio Comunale in data 22/06/2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">19 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">19 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Convocazione-Consiglio-Comunale-in-data-22-06-2026.html">
+                          Convocazione Consiglio Comunale in data 22/06/2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Il Consiglio comunale è convocato per il giorno 22 giugno 2026 alle ore 18:00 in seduta straordinaria.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Convocazione Consiglio Comunale in data 22/06/2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Convocazione-Consiglio-Comunale-in-data-22-06-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Convocazione Consiglio Comunale in data 22/06/2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="PREVENZIONE INCENDI BOSCHIVI" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--2-.png/jcr:content/AVVISO%20(2)~2026-06-19-10-31-14-948~cache.png" title="PREVENZIONE INCENDI BOSCHIVI"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">15 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">15 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/MISURE-DI-PREVENZIONE-DEL-RISCHIO-DI-INCENDI-BOSCHIVI-.html">
+                          PREVENZIONE INCENDI BOSCHIVI
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          In vigore le misure di sicurezza dal 15 giugno al 15 ottobre 2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'PREVENZIONE INCENDI BOSCHIVI'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/MISURE-DI-PREVENZIONE-DEL-RISCHIO-DI-INCENDI-BOSCHIVI-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">PREVENZIONE INCENDI BOSCHIVI}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Centri Estivi 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/IMG-20260611-WA0008.jpg/jcr:content/IMG-20260611-WA0008~2026-06-12-08-15-12-214~cache.jpg" title="Centri Estivi 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">12 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">12 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Centri-Estivi-2026.html">
+                          Centri Estivi 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Sono aperte le iscrizioni ai Centri Estivi 2026 del Comune di Bassano in Teverina. Due settimane di attività educative, sportive e laboratoriali per bambini e ragazzi dai 3 ai 14 anni, dal 6 al 17 luglio. Iscrizioni entro il 3 luglio. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Centri Estivi 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Centri-Estivi-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Centri Estivi 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="BONUS SOCIALE RIFIUTI " class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--1-.png/jcr:content/AVVISO%20(1)~2026-06-10-11-49-22-598~cache.png" title="BONUS SOCIALE RIFIUTI "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">10 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">10 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/BONUS-TARI-.html">
+                          BONUS SOCIALE RIFIUTI 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          È prevista una riduzione del 25% della tassa sui rifiuti per le famiglie in possesso dei requisiti previsti dalla normativa. L'agevolazione è riconosciuta automaticamente senza necessità di presentare domanda. Maggiori informazioni nell'avviso. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'BONUS SOCIALE RIFIUTI '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/BONUS-TARI-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">BONUS SOCIALE RIFIUTI }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="AVVISO DISINFESTAZIONE 11 GIUGNO 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--1-.jpg/jcr:content/AVVISO%20(1)~2026-06-03-10-43-36-066~cache.jpg" title="AVVISO DISINFESTAZIONE 11 GIUGNO 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">03 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">03 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/AVVISO-DISINFESTAZIONE.html">
+                          AVVISO DISINFESTAZIONE 11 GIUGNO 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Giovedì 11 giugno 2026 dalle ore 01:00 alle ore 05:00 del mattino verrà effettuata la disinfestazione lungo le vie del paese 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'AVVISO DISINFESTAZIONE 11 GIUGNO 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/AVVISO-DISINFESTAZIONE.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">AVVISO DISINFESTAZIONE 11 GIUGNO 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Servizi vacanza in favore dei minori con disabilità - anno 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO.jpg0/jcr:content/AVVISO~2026-05-18-16-14-23-076~cache.jpg" title="Servizi vacanza in favore dei minori con disabilità - anno 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">18 maggio 2026</span>
+<span class="data d-md-none d-sm-inline-block">18 mag 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Servizi-vacanza-in-favore-dei-minori-con-disabilit----anno-2026.html">
+                          Servizi vacanza in favore dei minori con disabilità - anno 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          È stato pubblicato l'avviso pubblico per l’individuazione degli utenti interessati a partecipare ai servizi vacanza in favore dei minori con disabilità per l’anno 2026. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Servizi vacanza in favore dei minori con disabilità - anno 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Servizi-vacanza-in-favore-dei-minori-con-disabilit----anno-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Servizi vacanza in favore dei minori con disabilità - anno 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="BORSE DI STUDIO A.S. 2025/26" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/immagini/educazione-e-formazione/scuola.2.jpg/jcr:content/scuola.2~2022-12-13-12-10-45-519~cache.jpg" title="BORSE DI STUDIO A.S. 2025/26"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">11 marzo 2026</span>
+<span class="data d-md-none d-sm-inline-block">11 mar 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/iostudio.html">
+                          BORSE DI STUDIO A.S. 2025/26
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          EROGAZIONE DI BORSE DI STUDIO IN FAVORE DEGLI STUDENTI DELLE SCUOLE SECONDARIE DI SECONDO GRADO STATALI E PARITARIE DELLA REGIONE LAZIO PER L'ANNO SCOLASTICO 2025-2026 (ART. n° 9 	D.Lgs.  63/2017) 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'BORSE DI STUDIO A.S. 2025/26'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/iostudio.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">BORSE DI STUDIO A.S. 2025/26}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Contributo per l'acquisto di sostituti del latte materno" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/argomenti/039.jpg/jcr:content/039~2023-10-02-15-31-40-882~cache.jpg" title="Contributo per l'acquisto di sostituti del latte materno"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">28 febbraio 2026</span>
+<span class="data d-md-none d-sm-inline-block">28 feb 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Contributo-latte.html">
+                          Contributo per l'acquisto di sostituti del latte materno
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Contributo per l'acquisto di sostituti del latte materno (formule per lattanti) alle donne affette da condizioni patologiche che impediscono la pratica naturale dell'allattamento.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Contributo per l'acquisto di sostituti del latte materno'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Contributo-latte.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Contributo per l'acquisto di sostituti del latte materno}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Misure di sostegno alla natalità nei piccolissimi comuni DGR n. 913/202 e Det. N. G14299/2025”" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/argomenti/039.jpg/jcr:content/039~2023-10-02-15-31-40-882~cache.jpg" title="Misure di sostegno alla natalità nei piccolissimi comuni DGR n. 913/202 e Det. N. G14299/2025”"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">04 febbraio 2026</span>
+<span class="data d-md-none d-sm-inline-block">04 feb 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/10.html">
+                          Misure di sostegno alla natalità nei piccolissimi comuni DGR n. 913/202 e Det. N. G14299/2025”
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          In esecuzione della determinazione n. 10 del 19/01/2026 si pubblica di seguito la graduatoria definitiva relativa all’Avviso pubblico “misure di sostegno alla natalità nei piccolissimi comuni DGR n. 913/2025 e Det. N. G14299/2025”
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Misure di sostegno alla natalità nei piccolissimi comuni DGR n. 913/202 e Det. N. G14299/2025”'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/10.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Misure di sostegno alla natalità nei piccolissimi comuni DGR n. 913/202 e Det. N. G14299/2025”}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Contributi integrativi canoni di locazione 2025" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/argomenti/049.jpg/jcr:content/049~2023-10-02-15-33-56-057~cache.jpg" title="Contributi integrativi canoni di locazione 2025"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">30 gennaio 2026</span>
+<span class="data d-md-none d-sm-inline-block">30 gen 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/canoni-di-locazione.html">
+                          Contributi integrativi canoni di locazione 2025
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Graduatoria beneficiari al contributo conone di locazione 2025. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Contributi integrativi canoni di locazione 2025'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/canoni-di-locazione.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Contributi integrativi canoni di locazione 2025}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+</div>
+<div class="row pb-30 justify-content-end">
+<button class="col-xl-4 col-lg-6 btn btn-outline-primary pt-15 pb-15 pl-90 pr-90 mb-30 mt-3 mb-lg-50 full-mb text-button" data-element="load-other-cards" data-focus-mouse="false" id="novita-altre" type="button">
+<span class="">Carica altre novità</span>
+</button>
+</div>
+</div>
+<script>
+  const url = "/.rest/kibernetes/v1/novita/rendered";
+  const query = "";
+  const tipo = "";
+  const total = 53;
+  const actual = 12;
+  const pageSize = 12;
+
+  var pager;
+
+  function getFilters() {
+    const query = document.querySelector('input[name="q"]').value;
+
+    var p = {
+      q: query,
+      tipo: tipo
+    };
+    return p;
+  }
+
+  window.addEventListener('load', function() {
+    const elenco = kibernetes.createObject({selector:'div.novita-elenco'} );
+    btnAltri = kibernetes.createObject({ selector: 'button#novita-altre'});
+
+    pager = kibernetes.createPager( url, elenco, total, pageSize );
+
+    btnAltri.addEventListener( "click", function() {
+      const filters = getFilters();
+      pager.nextPage( filters );
+    });
+
+    elenco.addEventListener( "kib.pagination.lastPageLoaded", function() {
+      btnAltri.hide();
+    }, false);
+  });
+</script>
+<!-- NOVITA TUTTE END -->
+<!-- NOVITA CATEGORIE START -->
+<div class="container mb-30 novitaCategorie">
+<h2 class="title-xxlarge mb-4 mt-5 mb-lg-10">Esplora per categoria</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="/home/novita.html?q=&amp;categoria=001">
+<h3 class="card-title t-primary title-xlarge">
+                  Notizie
+                </h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="/home/novita.html?q=&amp;categoria=003">
+<h3 class="card-title t-primary title-xlarge">
+                  Avvisi
+                </h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CATEGORIE END -->
+<!-- NOVITA CNT AREA END -->
+<!-- FEEDBACK AREA START -->
+<script>
+  window.addEventListener('load', (event) => {
+    kibernetes.createValutazioni({
+    	answer: "",
+    	rating: 0,
+    	page: "/home/novita.html",
+    	urlPageRating: "/.rest/kibernetes/v1/valutazioni"
+    });
+  });
+</script>
+<div class="bg-primary" id="areaFeedback">
+<div class="container">
+<div class="row d-flex justify-content-center bg-primary">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-lg-80 pb-lg-80" id="">
+<div class="card shadow card-wrapper" data-element="feedback">
+<div class="cmp-rating__card-first">
+<div class="card-header border-0">
+<h2 class="title-medium-2-semi-bold mb-0" data-element="feedback-title">
+                  Quanto sono chiare le informazioni su questa pagina?
+                </h2>
+</div>
+<div class="card-body">
+<fieldset class="rating">
+<label class="visually-hidden" for="domanda">Domanda</label>
+<input aria-describedby="altro_lbl" class="visually-hidden" id="domanda" name="domanda" type="text"/>
+<legend class="visually-hidden">Valuta da 1 a 5 stelle la pagina</legend>
+<input id="star5a" name="ratingStar" type="radio" value="5"/>
+<label class="full rating-star" data-element="feedback-rate-5" for="star5a">
+<svg aria-labelledby="first-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="first-star">Valuta 5 stelle su 5</span>
+</label>
+<input id="star4a" name="ratingStar" type="radio" value="4"/>
+<label class="full rating-star" data-element="feedback-rate-4" for="star4a">
+<svg aria-labelledby="second-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="second-star">Valuta 4 stelle su 5</span>
+</label>
+<input id="star3a" name="ratingStar" type="radio" value="3"/>
+<label class="full rating-star" data-element="feedback-rate-3" for="star3a">
+<svg aria-labelledby="third-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="third-star">Valuta 3 stelle su 5</span>
+</label>
+<input id="star2a" name="ratingStar" type="radio" value="2"/>
+<label class="full rating-star" data-element="feedback-rate-2" for="star2a">
+<svg aria-labelledby="fourth-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="fourth-star">Valuta 2 stelle su 5</span>
+</label>
+<input id="star1a" name="ratingStar" type="radio" value="1"/>
+<label class="full rating-star" data-element="feedback-rate-1" for="star1a">
+<svg aria-labelledby="fifth-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="fifth-star">Valuta 1 stelle su 5</span>
+</label>
+</fieldset>
+</div>
+</div>
+<div class="cmp-rating__card-second d-none" data-step="3">
+<div class="card-header border-0 mb-0">
+<h2 class="title-medium-2-bold mb-0" id="rating-feedback">Grazie, il tuo parere ci aiuterà a migliorare il servizio !</h2>
+</div>
+</div>
+<div class="form-rating d-none">
+<div class="d-none" data-step="1">
+<div class="cmp-steps-rating high-rating d-none">
+<fieldset class="question" data-element="feedback-rating-positive">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                          Quali sono stati gli aspetti che hai preferito?
+                        </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-1" name="answer" type="radio" value="4"/>
+<label data-element="feedback-rating-answer" for="radio-high-1">Le indicazioni erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-2" name="answer" type="radio" value="5"/>
+<label data-element="feedback-rating-answer" for="radio-high-2">Le indicazioni erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-3" name="answer" type="radio" value="6"/>
+<label data-element="feedback-rating-answer" for="radio-high-3">Capivo sempre che stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-4" name="answer" type="radio" value="7"/>
+<label data-element="feedback-rating-answer" for="radio-high-4">Non ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-5" name="answer" type="radio" value="7"/>
+<label for="radio-high-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+<div class="cmp-steps-rating low-rating d-none">
+<fieldset class="question" data-element="feedback-rating-negative">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                          Dove hai incontrato le maggiori difficoltà?
+                        </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-1" name="answer" type="radio" value="0"/>
+<label data-element="feedback-rating-answer" for="radio-low-1">A volte le indicazioni non erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-2" name="answer" type="radio" value="1"/>
+<label data-element="feedback-rating-answer" for="radio-low-2">A volte le indicazioni non erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-3" name="answer" type="radio" value="2"/>
+<label data-element="feedback-rating-answer" for="radio-low-3">A volte non capivo se stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-4" name="answer" type="radio" value="3"/>
+<label data-element="feedback-rating-answer" for="radio-low-4">Ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-5" name="answer" type="radio" value="3"/>
+<label for="radio-low-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-none" data-step="2">
+<div class="cmp-steps-rating">
+<fieldset>
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow mb-5">
+<legend class="d-block d-lg-inline">
+                          Vuoi aggiungere altri dettagli?
+                        </legend>
+<span class="step">2/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="form-group">
+<label for="altro">Dettaglio</label>
+<input aria-describedby="altro_lbl" class="form-control" data-element="feedback-input-text" id="altro" maxlength="200" name="altro" type="text"/>
+<small class="form-text" id="altro_lbl">Inserire massimo 200 caratteri</small>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow">
+<button class="btn btn-outline-primary fw-bold me-4 btn-back" type="button">Indietro</button>
+<button class="btn btn-primary fw-bold btn-next" form="rating" type="submit">Avanti</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- FEEDBACK AREA END -->
+<!-- CONTATTA AREA START -->
+<div class="bg-grey-card shadow-contacts">
+<div class="container">
+<div class="row d-flex justify-content-center p-contacts">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" href="/home/FAQ.html">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="https://servizi.comune.bassanointeverina.vt.it/ServiziOnLine/Assistenza/Assistenza.aspx">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" href="tel:0761 407012">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il numero</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://servizi.comune.bassanointeverina.vt.it/ServiziOnLine/Appuntamenti/Appuntamento.aspx">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota appuntamento</span>
+</a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in Città</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" data-element="report-inefficiency" href="https://servizi.comune.bassanointeverina.vt.it/ServiziOnLine/Segnalazioni/NuovaSegnalazione">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CONTATTA AREA END -->
+</main>
+<footer class="it-footer" id="footer">
+<!-- FOOTER AREA START -->
+<div class="it-footer-main">
+<div class="container">
+<!-- FOOTER_LOGO AREA START -->
+<div class="row">
+<div class="col-12 footer-items-wrapper logo-wrapper">
+<a aria-label="Unione Europea (Collegamento esterno - Apre su nuova scheda)" class="footerLogo-0-2-82 footer-logo" href="https://ec.europa.eu/info/index_it" rel="noreferrer" target="_blank">
+<img alt="Unione Europea" height="56px" loading="lazy" src="/dam/jcr:44ed0014-9d11-4efd-be05-de00d8435c93/logo-eu-inverted.svg" width="178px"/>
+</a>
+<div class="it-brand-wrapper">
+<a href="/home.html">
+<img alt="Comune di Bassano in Teverina" loading="lazy" src="/.imaging/mte/kibernetes/stemmaFooter/dam/icons/loghi-statici/Homepage---Logo-del-Comune.webp/jcr:content/logo_ente~2023-08-04-12-54-24-197~cache.webp"/>
+<div class="it-brand-text">
+<h2 class="no_toc">Comune di Bassano in Teverina</h2>
+<h3 class="no_toc d-none d-md-block"></h3>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- FOOTER_LOGO AREA END -->
+<!-- FOOTER_AGID AREA START -->
+<div class="row mv">
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Amministrazione</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/amministrazione/organi_politici.html">Organi di governo</a>
+</li>
+<li>
+<a href="/home/amministrazione/aree_amministrative.html">Aree amministrative</a>
+</li>
+<li>
+<a href="/home/amministrazione/uffici.html">Uffici</a>
+</li>
+<li>
+<a href="/home/amministrazione/politici.html">Politici</a>
+</li>
+<li>
+<a href="/home/amministrazione/personale.html">Personale Amministrativo</a>
+</li>
+<li>
+<a href="/home/amministrazione/documenti.html">Documenti e Dati</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6 footer-items-wrapper">
+<h3 class="footer-heading-title">Categorie di servizio</h3>
+<div class="row">
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/105">Catasto e urbanistica</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/103">Vita lavorativa</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/106">Anagrafe e stato civile</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/113">Autorizzazioni</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/108">Giustizia e sicurezza pubblica</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/111">Ambiente</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/109">Tributi, finanze e contravvenzioni</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/114">Appalti pubblici</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/102">Salute, benessere e assistenza</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/112">Imprese e commercio</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Novità</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/novita.html?categoria=/TipiNotizia/001">Notizie</a>
+</li>
+<li>
+<a href="/home/novita.html?categoria=/TipiNotizia/003">Avvisi</a>
+</li>
+</ul>
+<h3 class="footer-heading-title">Vivere il comune</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/vivere/luoghi.html">Luoghi</a>
+</li>
+<li>
+<a href="/home/vivere/eventi.html">Eventi</a>
+</li>
+</ul>
+</div>
+</div>
+<!-- FOOTER_AGID AREA END -->
+<!-- FOOTER_CONTACTS AREA START -->
+<div class="row pt-30 pb-30 mv">
+<div class="col-md-9 footer-items-wrapper">
+<h3 class="footer-heading-title">Contatti</h3>
+<div class="row">
+<!-- FOOTER RECAPITO_COMPONENT START -->
+<div class="col-md-4 footer-items-wrapper">
+<p class="footer-info mb-0"> Via Cesare Battisti, 14, 01030, Bassano in Teverina (VT)</p>
+<ul class="footer-list link-list clearfix">
+<li class="footer-info">Tel. <a href="tel:0761407012" style="display: inline;" title="tel:0761 407012">0761 407012</a></li>
+<li class="footer-info">E-mail <a href="mailto:uffici@comune.bassanointeverina.vt.it" style="display: inline;" title="uffici@comune.bassanointeverina.vt.it">uffici@comune.bassanointeverina.vt.it</a></li>
+<li class="footer-info">PEC <a href="mailto:uffici@pec.comune.bassanointeverina.vt.it" style="display: inline;" title="uffici@pec.comune.bassanointeverina.vt.it">uffici@pec.comune.bassanointeverina.vt.it</a></li>
+</ul>
+<div>CF. 80004730562</div>
+</div>
+<!-- FOOTER RECAPITO_COMPONENT END -->
+<!-- FOOTER SPECIAL START -->
+<div class="col-md-4 footer-items-wrapper">
+<ul class="footer-list link-list clearfix">
+<li>
+<a class="list-item" data-element="faq" href="/home/FAQ.html">
+<span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="https://servizi.comune.bassanointeverina.vt.it/ServiziOnLine/Assistenza/Assistenza.aspx">
+<span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://servizi.comune.bassanointeverina.vt.it/ServiziOnLine/Appuntamenti/Appuntamento.aspx">
+<span>Prenota appuntamento</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="report-inefficiency" href="https://servizi.comune.bassanointeverina.vt.it/ServiziOnLine/Segnalazioni/NuovaSegnalazione">
+<span>Segnala disservizio</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- FOOTER SPECIAL END -->
+<!-- FOOTERLINKS COMPONENT START -->
+<div class="col-md-4 footer-items-wrapper">
+<ul class="footer-list">
+<li>
+<a href="https://www.halleyweb.com/c056006/zf/index.php/trasparenza/index/index" title="Amministrazione trasparente">Amministrazione trasparente</a>
+</li>
+<li>
+<a data-element="privacy-policy-link" href="/home/info/privacy-policy.html" title="Informativa privacy">Informativa privacy</a>
+</li>
+<li>
+<a data-element="legal-notes" href="/home/info/note-legali.html" title="Note legali">Note legali</a>
+</li>
+<li>
+<a data-element="accessibility-link" href="https://form.agid.gov.it/view/a5d5ba90-94f5-11ee-806a-516fd90a6e39" title="Dichiarazione di accessibilità">Dichiarazione di accessibilità</a>
+</li>
+<li>
+<a href="/home/Area-riservata.html" title="Area riservata">Area riservata</a>
+</li>
+<li>
+<a href="/home/info/Miglioramento.html" title="Piano di Miglioramento dei servizi">Piano di Miglioramento dei servizi</a>
+</li>
+</ul>
+</div>
+<!-- FOOTERLINKS COMPONENT END -->
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Seguici su</h3>
+<div class="row">
+<!-- FOOTER_IMAGE COMPONENT START -->
+<div class="image-responsive">
+<div class="image-wrapper">
+<a href="https://designers.italia.it/" title="https://designers.italia.it/">
+<img alt="Logo AGID Agenzia per l'Italia Digitale" class="" height="50" loading="lazy" src="/dam/jcr:9d0e542f-1181-4860-8869-963023b4b88b/Logo%20AGID%20Agenzia%20per%20l&amp;%23039;Italia%20Digitale.svg" style="max-width: 100%" title="Linee guida di design per la PA" width="400"/>
+</a>
+<div class="text-left">
+        https://designers.italia.it/
+      </div>
+</div>
+</div>
+<!-- FOOTER_IMAGE COMPONENT END -->
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">RICONOSCIMENTI</h3>
+<div class="row">
+<!-- FOOTER_IMAGE COMPONENT START -->
+<div class="image-responsive">
+<div class="image-wrapper">
+<a href="https://borghipiubelliditalia.it/" title="https://borghipiubelliditalia.it/">
+<img alt="I_borghi_più_belli_d’Italia" class="" height="124" loading="lazy" src="/.imaging/mte/kibernetes/footerImage/dam/I_borghi_pi-_belli_d-Italia.png/jcr:content/I_borghi_pi%C3%B9_belli_d%E2%80%99Italia~2026-05-07-07-55-35-393~cache.png" style="max-width: 100%" title="I_borghi_più_belli_d’Italia" width="243"/>
+</a>
+<div class="text-left">
+        https://borghipiubelliditalia.it/
+      </div>
+</div>
+</div>
+<!-- FOOTER_IMAGE COMPONENT END -->
+<!-- FOOTER_IMAGE COMPONENT START -->
+<div class="image-responsive">
+<div class="image-wrapper">
+<a href="https://www.touringclub.it/" title="https://www.touringclub.it/">
+<img alt="Bandiera arancione touring club" class="" height="120" loading="lazy" src="/.imaging/mte/kibernetes/footerImage/dam/bandiera-arancione-touring-club.png/jcr:content/bandiera%20arancione%20touring%20club~2026-05-07-08-25-24-460~cache.png" style="max-width: 100%" title="Bandiera arancione touring club" width="120"/>
+</a>
+<div class="text-left">
+        https://www.touringclub.it/
+      </div>
+</div>
+</div>
+<!-- FOOTER_IMAGE COMPONENT END -->
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">SOCIAL MEDIA</h3>
+<div class="row">
+<!-- FOOTER_SOCIAL COMPONENT START -->
+<div class="">
+<ul class="list-inline text-left social">
+<li class="list-inline-item">
+<a aria-label="Facebook" class="p-2 text-white" href="https://www.facebook.com/comunedibassanointeverina" target="_blank" title="Facebook">
+<svg class="icon icon-sm icon-white align-top">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-facebook"></use>
+</svg>
+</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Youtube" class="p-2 text-white" href="https://www.youtube.com/@comunedibassanointeverina" target="_blank" title="Youtube">
+<svg class="icon icon-sm icon-white align-top">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-youtube"></use>
+</svg>
+</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Instagram" class="p-2 text-white" href="https://www.instagram.com/comunedibassanointeverina" target="_blank" title="Instagram">
+<svg class="icon icon-sm icon-white align-top">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-instagram"></use>
+</svg>
+</a>
+</li>
+</ul>
+</div>
+<!-- FOOTER_SOCIAL COMPONENT END -->
+</div>
+</div>
+</div>
+<!-- FOOTER_CONTACTS AREA END -->
+</div>
+</div>
+<div class="it-footer-small-prints clearfix">
+<div class="container">
+<!-- FOOTER_LEGAL AREA START -->
+<!--<h3 class="sr-only">Sezione Link Utili</h3>-->
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row">
+<li class="list-inline-item">
+<a class="page" href="/home/info/sitemap.html" title="Mappa del sito">Mappa del sito <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/cookies.html" title="Preferenze cookie">Preferenze cookie <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/siti-tematici.html" title="Elenco Siti Tematici">Elenco Siti Tematici <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/credits.html" title="Credits">Credits <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" data-element="privacy-policy-link" href="/home/info/privacy-policy.html" title="Privacy">Privacy <span class="Icon-link"></span></a>
+</li>
+</ul>
+<!-- FOOTER_LEGAL AREA END -->
+</div>
+</div>
+<!-- FOOTER AREA END -->
+</footer>
+<!-- RICERCA MODALE START -->
+<div aria-hidden="true" aria-labelledby="header-modal-search-title" class="modal fade search-modal bs-is-fixed" data-focus-mouse="false" id="header-modal-search" role="dialog" tabindex="-1">
+<div class="modal-dialog modal-dialog-lg m-0" role="document">
+<div class="modal-content perfect-scrollbar">
+<div class="modal-body">
+<form action="/home/info/risultati-ricerca.html" method="get">
+<div class="container">
+<div class="row variable-gutters">
+<div class="col">
+<div class="modal-title">
+<button aria-label="Chiudi" class="search-link d-md-none" data-bs-target="#header-modal-search" data-bs-toggle="modal" type="button">
+<svg class="icon icon-md">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-left-circle"></use>
+</svg>
+</button>
+<h2 id="header-modal-search-title">Cerca</h2>
+<button aria-label="Chiudi" class="search-link d-none d-md-block" data-bs-target="#header-modal-search" data-bs-toggle="modal" data-focus-mouse="false" type="button">
+<svg class="icon icon-md">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+<div class="form-group autocomplete-wrapper">
+<label class="visually-hidden" for="searchPhrase">Cerca</label>
+<span aria-hidden="true" class="autocomplete-icon">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+<input class="autocomplete ps-5" data-focus-mouse="false" id="searchPhrase" name="searchPhrase" placeholder="cerca" type="search"/>
+<button class="btn btn-primary" type="submit">
+<span class="">Cerca</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</form>
+</div>
+<div class="modal-footer">
+</div>
+</div>
+</div>
+</div>
+<!-- RICERCA MODALE END -->
+<!-- SCRIPTS AT END START -->
+<script async="" defer="" src="/.resources/kibernetes/webresources/js/bootstrap-italia.bundle.min~1985-10-26-08-15-00-000~cache.js"></script>
+<script async="" defer="" src="/.resources/kibernetes/webresources/js/kibernetes-bundle.min~2023-04-14-14-19-22-000~cache.js"></script>
+<!-- SCRIPTS AT END END -->
+<!-- START Modal -->
+<!-- END Modal -->
+<a aria-label="Torna su" class="back-to-top" data-bs-toggle="backtotop" href="#" id="torna">
+<svg class="icon icon-light">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-up"></use>
+</svg>
+</a>
+</body>
+</html>

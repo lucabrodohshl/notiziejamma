@@ -1,0 +1,694 @@
+ <!DOCTYPE html>
+
+<html lang="it">
+<head id="header">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="Sito istituzionale Comune di Lubriano" name="description"/>
+<meta content="index" name="robots"/>
+<title>Comune di Lubriano - Homepage</title>
+<link href="https://www.comune.lubriano.vt.it" rel="canonical"/>
+<link href="https://www.comune.lubriano.vt.it/assets/bootstrap-italia/css/bootstrap-italia.min.css" rel="stylesheet"/>
+<link href="https://www.comune.lubriano.vt.it/assets/css/color.css" rel="stylesheet"/>
+<link href="https://www.comune.lubriano.vt.it/assets/css/primary.min.css" rel="stylesheet"/>
+<link href="https://www.comune.lubriano.vt.it/assets/css/credits.css" rel="stylesheet"/>
+<link href="https://www.comune.lubriano.vt.it/assets/css/font.css" rel="stylesheet"/>
+<link href="https://www.comune.lubriano.vt.it/assets/css/widget.css" rel="stylesheet"/>
+</head>
+<body onload="modificaLoginCookie(); linkFooter()">
+<header class="header it-header-wrapper it-header-sticky" data-bs-position-type="fixed" data-bs-sticky-class-name="is-sticky" data-bs-target="#header-nav-wrapper" data-bs-toggle="sticky" id="headd">
+</header>
+<script src="https://www.comune.lubriano.vt.it/header.html"></script>
+<div class="skiplink">
+<a class="visually-hidden-focusable" href="#main-container">Vai ai contenuti</a>
+<a class="visually-hidden-focusable" href="#footer">Vai al footer</a>
+</div>
+<main class="main">
+<section id="head-section">
+<h2 class="visually-hidden">Contenuti in evidenza</h2>
+<div class="container">
+<div class="row">
+<div class="col-lg-5 order-2 order-lg-1">
+<div class="card mb-5">
+<div class="card-body pb-5">
+<div class="category-top">
+<svg aria-hidden="true" aria-label="Notizia in evidenza" class="icon icon-sm icon-secondary">
+<use xlink:href="https://www.comune.lubriano.vt.it/assets/bootstrap-italia/svg/sprites.svg#it-calendar"></use>
+</svg>
+<span class="title-xsmall-semi-bold fw-semibold text-secondary">
+                                             Notizie
+                                        </span>
+<span class="data fw-normal text-secondary">02-05-2026</span>
+</div>
+<a class="text-decoration-none" href="https://www.comune.lubriano.vt.it/novita/notizie/novita_84.html">
+<h3 class="h4 card-title title-xlarge u-main-primary">
+                                            AVVISO PUBBLICO ISTANZE PER GLI INTERVENTI IN FAVORE DEI CAREGIVER FAMILIARI FORMALMENTE RICONOSCIUTI
+                                        </h3>
+</a>
+<p class="mb-4 subtitle-small pt-3">
+                                        PRESENTAZIONE DOMANDE PER CONTRIBUTO CAREGIVER
+                                    </p>
+<a class="read-more pb-3" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST6.HBL?en=eg106&amp;MESSA=PUBBLICA">
+<span class="text u-main-primary">Tutte le novità</span>
+<svg aria-label="Tutte le novitï¿½" class="icon">
+<use xlink:href="https://www.comune.lubriano.vt.it/assets/bootstrap-italia/svg/sprites.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<div class="col-lg-6 offset-lg-1 order-1 order-lg-2 px-0 px-lg-2">
+<img alt="AVVISO PUBBLICO ISTANZE PER GLI INTERVENTI IN FAVORE DEI CAREGIVER FAMILIARI FORMALMENTE RICONOSCIUTI" class="img-fluid" height="100%" src="https://www.comune.lubriano.vt.it/immagini/OIP.jpeg" title="AVVISO PUBBLICO ISTANZE PER GLI INTERVENTI IN FAVORE DEI CAREGIVER FAMILIARI FORMALMENTE RICONOSCIUTI" width="100%"/>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-muted px-lg-5 pt-0 py-5">
+<div class="container">
+<div class="row">
+<div class="card-wrapper px-0 card-overlapping card-teaser-wrapper card-teaser-wrapper-equal card-teaser-block-3 text-break text-break">
+<div class="card card-teaser card-teaser-image card-flex no-after rounded shadow-sm border border-light mb-0">
+<div class="card-body p-3 pb-2">
+<div class="category-top">
+<svg aria-label="Novità in evidenza" class="icon icon-dark icon-sm">
+<use xlink:href="https://www.comune.lubriano.vt.it/assets/bootstrap-italia/svg/sprites.svg#it-calendar"></use>
+</svg>
+<span class="fw-semibold text-secondary">Notizia</span>
+<span class="data fw-normal text-secondary">28-04-2026</span>
+</div>
+<a class="text-decoration-none" href="https://www.comune.lubriano.vt.it/novita/notizie/novita_83.html">
+<h3 class="card-title text-paragraph-medium u-main-primary">
+                                                DGR n. 997/2022  D.D.  n. G03338/2024  DD n. G06506/2025 - Potenziamento e innovazione della raccolta differenziata dei rifiuti
+                                            </h3>
+</a>
+<p class="text-paragraph-card u-grey-light m-0">
+                                            Realizzazione isola ecologica loc Camporena
+                                        </p>
+</div>
+</div>
+<div class="card card-teaser card-teaser-image card-flex no-after rounded shadow-sm border border-light mb-0">
+<div class="card-body p-3 pb-2">
+<div class="category-top">
+<svg aria-label="Novità in evidenza" class="icon icon-dark icon-sm">
+<use xlink:href="https://www.comune.lubriano.vt.it/assets/bootstrap-italia/svg/sprites.svg#it-calendar"></use>
+</svg>
+<span class="fw-semibold text-secondary">Notizia</span>
+<span class="data fw-normal text-secondary">02-05-2026</span>
+</div>
+<a class="text-decoration-none" href="https://www.comune.lubriano.vt.it/novita/notizie/novita_84.html">
+<h3 class="card-title text-paragraph-medium u-main-primary">
+                                                AVVISO PUBBLICO ISTANZE PER GLI INTERVENTI IN FAVORE DEI CAREGIVER FAMILIARI FORMALMENTE RICONOSCIUTI
+                                            </h3>
+</a>
+<p class="text-paragraph-card u-grey-light m-0">
+                                            PRESENTAZIONE DOMANDE PER CONTRIBUTO CAREGIVER
+                                        </p>
+</div>
+</div>
+<div class="card card-teaser card-teaser-image card-flex no-after rounded shadow-sm border border-light mb-0">
+<div class="card-body p-3 pb-2">
+<div class="category-top">
+<svg aria-label="Novità in evidenza" class="icon icon-dark icon-sm">
+<use xlink:href="https://www.comune.lubriano.vt.it/assets/bootstrap-italia/svg/sprites.svg#it-calendar"></use>
+</svg>
+<span class="fw-semibold text-secondary">Avviso</span>
+<span class="data fw-normal text-secondary">25-06-2026</span>
+</div>
+<a class="text-decoration-none" href="https://www.comune.lubriano.vt.it/novita/avvisi/novita_89.html">
+<h3 class="card-title text-paragraph-medium u-main-primary">
+                                                Raccolta rifiuti ingombranti di sabato 27 giugno 2026
+                                            </h3>
+</a>
+<p class="text-paragraph-card u-grey-light m-0">
+                                            Raccolta rifiuti ingombranti
+                                        </p>
+</div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-center align-items-center mt-4">
+<button class="btn btn-outline-primary bg-white" data-focus-mouse="false" onclick="location.href='https://www.comune.lubriano.vt.it/EG0/EGSCHTST6.HBL?en=eg106&amp;MESSA=PUBBLICA'" type="button">
+                                Vedi tutte le novità
+                            </button>
+</div>
+</div>
+</section>
+<div class="desktop-bg bg-primary">
+<div class="container p-4">
+<div class="row text-center d-flex justify-content-center">
+<div class="col-lg-3 col-md-4 col-sm-12 text-center my-2">
+<a class="text-decoration-none" onclick="V01('https://www.comune.lubriano.vt.it','eg106','','MC09')">
+<img alt="Albo pretorio" class="icon icon-xl" src="https://www.comune.lubriano.vt.it/assets/img/bank.svg" style="filter: brightness(0) invert(1);" title="Albo pretorio"/>
+<p class="text-white mt-2 h6">Albo pretorio</p>
+</a>
+</div>
+<div class="col-lg-3 col-md-4 col-sm-12 text-center my-2">
+<a class="text-decoration-none" href="https://www.comune.lubriano.vt.it/amministrazione/trasparenza/trasparenza.html" target="_self">
+<img alt="Amministrazione trasparente" class="icon icon-xl" src="https://www.comune.lubriano.vt.it/assets/img/search.svg" style="filter: brightness(0) invert(1);" title="Amministrazione trasparente"/>
+<p class="text-white mt-2 h6">Amministrazione trasparente</p>
+</a>
+</div>
+<div class="col-lg-3 col-md-4 col-sm-12 text-center my-2">
+<a class="text-decoration-none" onclick="V01('https://www.comune.lubriano.vt.it','eg106','','PAG11')">
+<img alt="Pagamenti" class="icon icon-xl" src="https://www.comune.lubriano.vt.it/assets/img/pagoPA-black.svg" style="filter: brightness(0) invert(1);" title="Pagamenti"/>
+<p class="text-white mt-2 h6">Pagamenti</p>
+</a>
+</div>
+</div>
+</div>
+</div>
+<section class="section px-lg-5 pt-0 py-5">
+<div class="container">
+<div class="row row-title pt-5 pt-lg-60 pb-3">
+<div class="col-12 d-lg-flex justify-content-between">
+<h3 class="mb-lg-0 title-xxlarge">Calendario eventi</h3>
+</div>
+</div>
+<div class="row row-calendar">
+<div class="it-carousel-wrapper it-carousel-landscape-abstract-four-cols it-calendar-wrapper splide splide--slide splide--ltr splide--draggable is-active is-initialized" data-bs-carousel-splide="">
+<div class="it-header-block">
+<div class="it-header-block-title bg-primary">
+</div>
+</div>
+<div class="splide__track">
+<ul class="splide__list it-carousel-all">
+<div class="row pt-4 mt-lg-2 pb-lg-4">
+<div class="text">
+    Nessun evento presente
+    </div>
+</div>
+</ul>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="mt-4 d-flex justify-content-center">
+<button class="btn btn-outline-primary" onclick="window.location.href='https://www.comune.lubriano.vt.it/EG0/EGSCHTST38.HBL?en=eg106&amp;MESSA=PUBBLICA'" type="button">Tutti gli eventi</button>
+</div>
+</div>
+</div>
+</section>
+<section class="section px-lg-5 pt-0 py-5">
+<div class="container mt-5 pb-5">
+<h2 class="title-xxlarge mb-40">Luoghi in evidenza</h2>
+<div class="row g-4">
+<div class="col-lg-6 col-xl-4">
+<div class="card-wrapper shadow-sm rounded cmp-list-card-img text-break">
+<div class="card card-img no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper">
+<img alt="Municipio" class="rounded-top img-fluid" height="100%" src="https://www.comune.lubriano.vt.it/immagini/sedecomunalelubriano13.png" title="Municipio" width="100%"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<div class="text-decoration-none fw-bold cmp-list-card-img__body-heading-title">
+                                            Palazzo
+                                    </div>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="t-primary text-decoration-none" href="https://www.comune.lubriano.vt.it/vivere_il_comune/luoghi/luogo_1.html">
+                                            Municipio
+                                        </a>
+</h3>
+<p class="cmp-list-card-img__body-description titillium">
+                                        Sede comunale
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-lg-6 col-xl-4">
+<div class="card-wrapper shadow-sm rounded cmp-list-card-img text-break">
+<div class="card card-img no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper">
+<img alt="Torre Monaldeschi" class="rounded-top img-fluid" height="100%" src="https://www.comune.lubriano.vt.it/immagini/torre1.jpg" title="Torre Monaldeschi" width="100%"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<div class="text-decoration-none fw-bold cmp-list-card-img__body-heading-title">
+                                            Mura
+                                    </div>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="t-primary text-decoration-none" href="https://www.comune.lubriano.vt.it/vivere_il_comune/luoghi/luogo_8.html">
+                                            Torre Monaldeschi
+                                        </a>
+</h3>
+<p class="cmp-list-card-img__body-description titillium">
+                                        Punto di riferimento storico
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-lg-6 col-xl-4">
+<div class="card-wrapper shadow-sm rounded cmp-list-card-img text-break">
+<div class="card card-img no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper">
+<img alt="Palazzo Monaldeschi" class="rounded-top img-fluid" height="100%" src="https://www.comune.lubriano.vt.it/immagini/monaldeschi2.jpg" title="Palazzo Monaldeschi" width="100%"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<div class="text-decoration-none fw-bold cmp-list-card-img__body-heading-title">
+                                            Palazzo
+                                    </div>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="t-primary text-decoration-none" href="https://www.comune.lubriano.vt.it/vivere_il_comune/luoghi/luogo_6.html">
+                                            Palazzo Monaldeschi
+                                        </a>
+</h3>
+<p class="cmp-list-card-img__body-description titillium">
+                                        Location per matrimoni, un luogo di serenità ed una casa accogliente
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="mt-4 d-flex justify-content-center">
+<button class="btn btn-outline-primary" onclick="window.location.href='https://www.comune.lubriano.vt.it/EG0/EGSCHTST40.HBL?en=eg106&amp;MESSA=PUBBLICA'" type="button">Tutti i luoghi</button>
+</div>
+</div>
+</div>
+</section>
+<div class="bg-grey-card shadow-contacts">
+<div class="container pb-5">
+<h2 class="title-xxlarge py-4">Galleria</h2>
+<div class="row g-4" id="gallerie">
+<script src="https://www.comune.lubriano.vt.it/vivere_il_comune/gallerie/card/card_galleria_1.html"></script>
+<script src="https://www.comune.lubriano.vt.it/vivere_il_comune/gallerie/card/card_galleria_2.html"></script>
+<script src="https://www.comune.lubriano.vt.it/vivere_il_comune/gallerie/card/card_galleria_4.html"></script>
+</div>
+<div class="d-flex justify-content-center align-items-center mt-4">
+<button class="btn btn-outline-primary bg-white" data-focus-mouse="false" onclick="location.href='https://www.comune.lubriano.vt.it/EG0/EGSCHTST61.HBL?en=eg106&amp;MESSA=PUBBLICA'" type="button">
+                            Tutte le gallerie
+                        </button>
+</div>
+</div>
+</div>
+<section class="section py-5" id="argomenti_evidenza">
+<div class="px-lg-5 pt-0">
+<div class="container">
+<div class="row">
+<h2 class="title-xxlarge mb-4">Argomenti in evidenza</h2>
+</div>
+<div class="row g-4">
+<div class="col-md-6 col-lg-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light shadow-sm text-break">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a data-element="topic-element" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=1">
+<h3 class="card-title t-primary title-xlarge">
+                                                    Accesso all'informazione
+                                                </h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light shadow-sm text-break">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a data-element="topic-element" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=7">
+<h3 class="card-title t-primary title-xlarge">
+                                                    Lavoro
+                                                </h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-lg-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light shadow-sm text-break">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a data-element="topic-element" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=4">
+<h3 class="card-title t-primary title-xlarge">
+                                                    Gestione rifiuti
+                                                </h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row pt-4 mt-3">
+<div class="col-lg-10 col-xl-12 offset-lg-12 offset-xl-12">
+<div class="row d-flex">
+<div class="col-lg-12 text-center">
+<h3 class="text-uppercase mb-3 title-xsmall-bold text u-grey-light">
+                                            Altri argomenti
+                                        </h3>
+</div>
+<div class="col-lg-12 argomenti text-center">
+<div class="chip chip-primary chip-simple">
+<a class="chip-label" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=2">Assistenza sociale</a>
+</div>
+<div class="chip chip-primary chip-simple">
+<a class="chip-label" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=10">Commercio nazionale</a>
+</div>
+<div class="chip chip-primary chip-simple">
+<a class="chip-label" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=15">Elezioni</a>
+</div>
+<div class="chip chip-primary chip-simple">
+<a class="chip-label" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=17">Imposte</a>
+</div>
+<div class="chip chip-primary chip-simple">
+<a class="chip-label" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=20">Istruzione</a>
+</div>
+<div class="chip chip-primary chip-simple">
+<a class="chip-label" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=5">Matrimonio</a>
+</div>
+<div class="chip chip-primary chip-simple">
+<a class="chip-label" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=16">Morte</a>
+</div>
+<div class="chip chip-primary chip-simple">
+<a class="chip-label" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST45.HBL?ARG=8">Patrimonio culturale</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-lg-10 col-xl-8 offset-lg-1 offset-xl-2 text-center">
+<a class="btn btn-outline-primary bg-white mt-4" href="https://www.comune.lubriano.vt.it/EG0/EGSCHTST44.HBL?en=eg106&amp;MESSA=PUBBLICA">Vedi tutti</a>
+</div>
+</div>
+</div>
+</div>
+
+</section>
+<section class="section pt-0 pb-5">
+<div class="container">
+<div class="row">
+<h3 class="title-xxlarge mb-0">Siti tematici</h3>
+<div class="pt-0">
+<div class="row pt-4 mt-lg-2 pb-lg-4">
+<div class="col-12 col-md-6 col-lg-4 mb-2">
+<div class="card-wrapper">
+<a class="card card-teaser card-flex primary-bg-a7 rounded mt-0 p-3" href="https://www.normattiva.it/" target="_blank">
+<div class="card-body">
+<h4 class="card-title text-white sito-tematico">
+                                                    Normativa
+                                                </h4>
+<p class="card-text titillium text-white">
+                                                    Accedi al portale
+                                                </p>
+</div>
+</a>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4 mb-2">
+<div class="card-wrapper">
+<a class="card card-teaser card-flex complementary-1-bg-a8 rounded mt-0 p-3" href="https://www.museonaturalisticolubriano.it/" target="_blank">
+<div class="card-body">
+<h4 class="card-title text-white sito-tematico">
+                                                    Museo Naturalistico
+                                                </h4>
+<p class="card-text titillium text-white">
+                                                    Accedi al portale
+                                                </p>
+</div>
+</a>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4 mb-2">
+<div class="card-wrapper">
+<a class="card card-teaser card-flex complementary-2-bg-b2 rounded mt-0 p-3" href="https://viaromeagermanica.com/" target="_blank">
+<div class="card-body">
+<h4 class="card-title text-white sito-tematico">
+                                                    Via Romea Germanica
+                                                </h4>
+<p class="card-text titillium text-white">
+                                                    Accedi al portale
+                                                </p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div class="bg-primary">
+<div class="container">
+<div class="row d-flex justify-content-center bg-primary">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-lg-80 pb-lg-80" data-id="1" id="valutazioneId">
+<div class="card shadow card-wrapper" data-element="feedback">
+<div class="cmp-rating__card-first">
+<div class="card-header border-0">
+<h2 class="title-medium-2-semi-bold mb-0" data-element="feedback-title">
+                                            Quanto sono chiare le informazioni su questa pagina?
+                                        </h2>
+</div>
+<div class="card-body">
+<fieldset class="rating">
+<legend class="visually-hidden">
+                                                Valuta da 1 a 5 stelle la pagina
+                                            </legend>
+<input id="star5a" name="ratingA" onclick="leggiStella(this)" type="radio" value="5"/>
+<label class="full rating-star active" data-element="feedback-rate-5" for="star5a">
+<svg aria-labelledby="first-star" class="icon icon-sm" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+<span class="visually-hidden" id="first-star">
+                                                    Valuta 5 stelle su 5
+                                                </span>
+</label>
+<input id="star4a" name="ratingA" onclick="leggiStella(this)" type="radio" value="4"/>
+<label class="full rating-star active" data-element="feedback-rate-4" for="star4a">
+<svg aria-labelledby="second-star" class="icon icon-sm" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+<span class="visually-hidden" id="second-star">
+                                                    Valuta 4 stelle su 5
+                                                </span>
+</label>
+<input id="star3a" name="ratingA" onclick="leggiStella(this)" type="radio" value="3"/>
+<label class="full rating-star active" data-element="feedback-rate-3" for="star3a">
+<svg aria-labelledby="third-star" class="icon icon-sm" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+<span class="visually-hidden" id="third-star">
+                                                    Valuta 3 stelle su 5
+                                                </span>
+</label>
+<input id="star2a" name="ratingA" onclick="leggiStella(this)" type="radio" value="2"/>
+<label class="full rating-star active" data-element="feedback-rate-2" for="star2a">
+<svg aria-labelledby="fourth-star" class="icon icon-sm" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+<span class="visually-hidden" id="fourth-star">
+                                                    Valuta 2 stelle su 5
+                                                </span>
+</label>
+<input id="star1a" name="ratingA" onclick="leggiStella(this)" type="radio" value="1"/>
+<label class="full rating-star active" data-element="feedback-rate-1" for="star1a">
+<svg aria-labelledby="fifth-star" class="icon icon-sm" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+<span class="visually-hidden" id="fifth-star">
+                                                    Valuta 1 stelle su 5
+                                                </span>
+</label>
+</fieldset>
+</div>
+</div>
+<div class="cmp-rating__card-second d-none" data-step="3">
+<div class="card-header border-0 mb-0">
+<h2 class="title-medium-2-bold mb-0" id="rating-feedback">
+                                            Grazie, il tuo parere ci aiuterà a migliorare il servizio!
+                                        </h2>
+</div>
+</div>
+<form id="myForm">
+<div class="form-rating d-none">
+<div class="d-none" data-step="1">
+<div class="cmp-steps-rating">
+<fieldset class="fieldset-rating-one d-none" data-element="feedback-rating-positive">
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                                                                                    Quali sono stati gli aspetti che hai preferito?
+                                                                                </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-1" name="rating1" type="radio" value="5"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-1">
+                                                                                Le indicazioni erano chiare
+                                                                            </label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-2" name="rating1" type="radio" value="6"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-2">
+                                                                                Le indicazioni erano complete
+                                                                            </label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-3" name="rating1" type="radio" value="7"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-3">
+                                                                                Capivo sempre che stavo procedendo correttamente
+                                                                            </label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-4" name="rating1" type="radio" value="8"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-4">
+                                                                                Non ho avuto problemi tecnici
+                                                                            </label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-9" name="rating1" type="radio" value="9"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-9">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+<fieldset class="fieldset-rating-two d-none" data-element="feedback-rating-negative">
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                                                                                    Dove hai incontrato le maggiori difficoltà?
+                                                                                </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-5" name="rating2" type="radio" value="1"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-5">
+                                                                                A volte le indicazioni non erano chiare
+                                                                            </label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-6" name="rating2" type="radio" value="2"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-6">
+                                                                                A volte le indicazioni non erano complete
+                                                                            </label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-7" name="rating2" type="radio" value="3"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-7">
+                                                                                A volte non capivo se stavo procedendo correttamente
+                                                                            </label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-8" name="rating2" type="radio" value="4"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-8">
+                                                                                Ho avuto problemi tecnici
+                                                                            </label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-10" name="rating2" type="radio" value="9"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-10">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-none" data-step="2">
+<div class="cmp-steps-rating">
+<fieldset>
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow mb-3">
+<legend class="d-block d-lg-inline">
+                                                                Vuoi aggiungere altri dettagli?
+                                                            </legend>
+<span class="step">2/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="form-group">
+<label class="" for="formGroupExampleInputWithHelp">
+                                                                Dettaglio
+                                                            </label>
+<input aria-describedby="formGroupExampleInputWithHelpDescription" autocomplete="dettagli-valutazione" class="form-control" data-element="feedback-input-text" id="formGroupExampleInputWithHelp" maxlength="140" type="text"/>
+<small class="form-text" id="formGroupExampleInputWithHelpDescription">
+                                                                Inserire massimo 140 caratteri
+                                                            </small>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow">
+<button class="btn btn-primary fw-bold btn-next" data-passo="0" form="rating" id="invia" onclick="bottone('en=eg106&amp;MESSA=VALUTAZIONE&amp;SRL=1')" type="submit">
+                                                Avanti
+                                            </button>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="contatta_comune">
+</div>
+<script src="https://www.comune.lubriano.vt.it/contatta_inclusione.html"></script>
+<div id="footer1"></div>
+<script src="https://www.comune.lubriano.vt.it/schiocciola.js"></script>
+<script src="https://www.comune.lubriano.vt.it/footer.html"></script>
+<script src="https://www.comune.lubriano.vt.it/Footer_js.js"></script>
+<script src="https://www.comune.lubriano.vt.it/linkfooter.js"></script>
+<script>
+        var passo = 0;
+        function bottone(valmessa) {
+            passo++;
+            if (passo ==2) {
+                inviaValutazione(valmessa);
+            }
+        }
+        
+        let stella;
+        function leggiStella(star) {
+                stella = star.value;
+            }
+        
+        function inviaValutazione(valmessa) {  
+            let valpos = document.forms.myForm.rating1.value;
+            let valneg = document.forms.myForm.rating2.value;
+            let dettaglio = document.getElementById('formGroupExampleInputWithHelp').value;
+            var valmessa= valmessa += "&VALPOS=" + valpos + "&VALNEG=" + valneg + "&STAR=" + stella + "&DETT=" + dettaglio ; 
+            SCHIOCCIOLA(valmessa,'EG0/EGVALPG.HBL');
+        }
+        </script>
+</body></html>

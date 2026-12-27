@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head dir="ltr" lang="it" prefix="og: https://ogp.me/ns#">
+<meta charset="utf-8"/>
+<link href="https://www.regione.lazio.it/notizie" rel="canonical"/>
+<meta content="max-image-preview:large" name="robots"/>
+<link href="https://www.regione.lazio.it/sites/default/files/2023-12/Logo-RL-og.jpeg" rel="image_src"/>
+<meta content="Regione Lazio" property="og:site_name"/>
+<meta content="Archivio notizie" property="og:title"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Archivio notizie" name="twitter:title"/>
+<meta content="Drupal 11 (https://www.drupal.org)" name="Generator"/>
+<meta content="width" name="MobileOptimized"/>
+<meta content="true" name="HandheldFriendly"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/sites/default/files/favicon.ico" rel="icon" type="image/vnd.microsoft.icon"/>
+<title> | Regione Lazio | Archivio notizie </title>
+<link href="/core/modules/system/css/components/align.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/container-inline.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/clearfix.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/hidden.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/js.module.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/css/bootstrap-italia.min.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/themes/custom/regionelaziotheme/libraries/fontawesome/font-awesome.min.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/themes/custom/regionelaziotheme/css/regionelazio.css?thcnwd" media="all" rel="stylesheet"/>
+<link href="/themes/custom/regionelaziotheme/css/print.css?thcnwd" media="print" rel="stylesheet"/>
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//analytics.regione.lazio.it/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '34p2p425AO']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+</head>
+<body>
+<!--includo header -->
+<div class="container-fluid main-header">
+<ul class="js-fr-bypasslinks u-hiddenPrint Skiplinks hidden-print">
+<li>
+<a class="skip-main" href="#main-content">Contenuto della pagina</a>
+</li>
+<li>
+<a class="skip-main" href="#MainHeaderNav">Menù globale</a>
+</li>
+<li>
+<a class="skip-main" href="#navigazione-secondaria">Menù contestuale</a>
+</li>
+<li>
+<a class="skip-main" href="#MainFooter">Footer</a>
+</li>
+</ul>
+<div class="container">
+<div class="row d-lg-none border-bottom pb-2 mt-3 hidden-print">
+<div class="col-12">
+<p class="small font-weight-bold mb-0 ps-2"><i class="fas fa-phone"></i> NUR 06 99 500</p>
+</div>
+</div>
+<div class="row pt-lg-2 mt-lg-4 pt-4" id="">
+<div class="col-2 d-lg-none hidden-print">
+<button aria-controls="navbarNavC" aria-expanded="false" class="btn ps-2" data-bs-target="#navbarNavC" data-bs-toggle="collapse" id="MainMenuButtonResponsive" title="Mostra/nascondi menù principale" type="button">
+<svg aria-label="Pulsante menù principale" class="icon icon-sm"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-list"></use></svg>
+</button>
+</div>
+<div class="col-6 col-lg-7 pt-lg-72">
+<a class="" href="/" title="home">
+<img alt="regione lazio" class="header-logo w-sm-100" src="/themes/custom/regionelaziotheme/assets/images/logo.png"/>
+</a>
+</div>
+<div class="col-4 col-lg-5 pt-lg-3 pb-3 text-regionelazio-blu hidden-print">
+<div class="it-right-zone">
+<div class="text-right mt-lg-12">
+<div class="it-socials d-none d-sm-block small">
+<span class="font-weight-bold d-inline-block small">Seguici su:</span>
+<ul class="d-inline-block display-7 ps-2 align-baseline">
+<li class="me-2 d-inline-block">
+<a aria-label="Facebook" class="text-regionelazio-blu" href="https://www.facebook.com/RegioneLazio" target="_blank">
+<i class="fab fa-facebook-square"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Instagram" class="text-regionelazio-blu" href="https://www.instagram.com/regionelazio.official/" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Twitter" class="text-regionelazio-blu" href="https://www.twitter.com/regionelazio" target="_blank">
+<i class="fab fa-square-x-twitter"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Youtube" class="text-regionelazio-blu" href="https://www.youtube.com/regionelazio" target="_blank">
+<i class="fab fa-youtube"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Linkedin" class="text-regionelazio-blu" href="https://www.linkedin.com/company/regione-lazio" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="telegram" class="text-regionelazio-blu" href="https://t.me/info_regionelazio" target="_blank">
+<i class="fab fa-telegram"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Whatsapp" class="text-regionelazio-blu" href="https://whatsapp.com/channel/0029VaFlSKD9sBI2VS4mw52h" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="rss" class="text-regionelazio-blu" href="/rss" target="_blank">
+<i class="fa fa-rss"></i>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="text-right mt-lg-12 d-none d-lg-block">
+<p class="small font-weight-bold">Numero Unico Regionale (NUR) 06 99 500</p>
+</div>
+<div class="text-right mt-lg-12">
+<div class="it-search-wrapper-regione-lazio justify-content-end">
+<span class="d-none d-md-block">Cerca</span>
+<a class="search-link rounded-icon" data-bs-target="#modalSearchFullScreen" data-bs-toggle="modal" href="#" type="button">
+<svg aria-label="Cerca" class="icon">
+<use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-search"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="modalSearchFullScreen" aria-modal="true" class="modal sfs-modal fade" id="modalSearchFullScreen" role="search" style="display: none;" tabindex="-1">
+<div class="modal-dialog w-100 mw-100 m-0" role="document">
+<div class="modal-content">
+<div class="container">
+<!-- Header -->
+<div class="row mt-5 mb-5">
+<div class="col-12 d-flex justify-content-between align-items-center">
+<h1 class="text-secondary">Cerca</h1>
+<button class="btn-close" data-bs-dismiss="modal" title="Chiudi" type="button">
+<svg aria-label="Chiudi" class="icon icon-lg">
+<use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-close"></use>
+</svg>
+</button>
+</div>
+</div>
+<!-- Input -->
+<form action="#" class="block-form mw-100 m-100" id="form_rl_search" method="get" name="form_rl_search">
+<div class="row">
+<div class="form-group col-6 pe-0">
+<label class="d-none" for="form_rl_search_keyword">Cerca</label>
+<input class="d-inline form-control border" id="form_rl_search_keyword" name="keyword" placeholder="cerca" type="search" value=""/>
+</div>
+<div class="form-group col-6">
+<button class="input-group-append d-inline border-0 bg-white" id="button-search-form-2" onclick="event.preventDefault();" type="submit">
+<svg class="icon-fix"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-search"></use></svg>
+</button>
+</div>
+</div>
+<!-- Filters -->
+<div class="row">
+<div class="form-group col-md-12">
+<div class="form-check form-check-inline">
+<input checked="" class="form-control" data-keyword="keys" data-urlsubmit="/search/pagina" id="pagine" name="cerca_sezione" type="radio" value="pagine"/>
+<label for="pagine">Cerca nel sito</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-control" data-keyword="keyword_abstract" data-urlsubmit="/documenti" id="Documentazione" name="cerca_sezione" type="radio" value="Documentazione"/>
+<label for="Documentazione">Documentazione</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-control" data-keyword="keyword" data-urlsubmit="/bandi-di-concorso-avvisi/ricerca" id="Bandi_di_concorso" name="cerca_sezione" type="radio" value="Bandi_di_concorso"/>
+<label for="Bandi_di_concorso">Bandi di concorso</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-control" data-keyword="keyword" data-urlsubmit="/modulistica" id="Modulistica" name="cerca_sezione" type="radio" value="Modulistica"/>
+<label for="Modulistica">Modulistica</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-control" data-keyword="keyword" data-urlsubmit="/regolamenti-regionali-testo-vigente" id="Regolamenti" name="cerca_sezione" type="radio" value="Regolamenti"/>
+<label for="Regolamenti">Regolamenti</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-control" data-keyword="keyword" data-urlsubmit="/amministrazione-trasparente/atti-procedure-affidamento" id="Bandi_e_avvisi" name="cerca_sezione" type="radio" value="Bandi_e_avvisi"/>
+<label for="Bandi_e_avvisi">Bandi e avvisi</label>
+</div>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div aria-labelledby="link-esterno" class="modal fade" id="avvisoLinkEsterno" role="dialog" style="z-index: 99999;" tabindex="-1">
+<div class="modal-dialog" role="document">
+<div class="modal-content">
+<div class="modal-header">
+<h2 class="modal-title h5" id="link-esterno">LINK ESTERNO</h2>
+</div>
+<div class="modal-body">
+<p>Attenzione, hai cliccato su un link esterno al portale, il sito di destinazione potrebbe contenere degli strumenti di tracciamento. Link di destinazione: <strong id="addresslink"></strong></p>
+</div>
+<div class="modal-footer">
+<button class="btn btn-success btn-sm" data-bs-dismiss="modal" id="openExternalLink" title="Apre un collegamento esterno">Apri il nuovo sito</button>
+<button class="btn btn-primary btn-sm" data-bs-dismiss="modal" title="Chiudi e rimani sul sito" type="button">Rimani sul sito</button>
+</div>
+</div>
+</div>
+</div>
+<div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+<div class="clearfix">
+<nav aria-labelledby="block-regionelaziotheme-main-menu-menu" id="block-regionelaziotheme-main-menu" role="navigation">
+<h2 class="visually-hidden" id="block-regionelaziotheme-main-menu-menu">Navigazione principale</h2>
+<div class="container-fluid background-regionelazio-blu p-0 hidden-print">
+<div class="container" id="MainHeaderNav">
+<h2 class="d-none">Menù Principale</h2>
+<nav class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="navbarNavC" aria-expanded="false" class="custom-navbar-toggler d-none" data-bs-target="#navbarNavC" data-bs-toggle="navbarcollapsible" id="MainMenuButton" type="button">
+<svg aria-label="Mostra/nascondi menù di navigazione" class="icon icon-sm icon-light">
+<use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-list"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="navbarNavC">
+<div class="overlay"></div>
+<div class="close-div sr-only">
+<button class="btn close-menu" type="button">
+<span class="it-close">
+<svg aria-label="Chiudi" class="icon icon-sm icon-light">
+<use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-close"></use>
+</svg>
+</span>
+            close
+          </button>
+</div>
+<div class="menu-wrapper">
+<div class="background-regionelazio-blu pt-5 pb-5 ps-4" id="responsive-menu-header">
+<a href="index.php" title="home"><img alt="regione lazio" class="header-logo w-75" src="/themes/custom/regionelaziotheme/assets/images/logo-2.png"/></a>
+</div>
+<ul class="navbar-nav pt-0" id="MainNavList">
+<li class="nav-item dropdown megamenu pt-3 pb-3 ps-3 me-lg-4 menu-link-la-regione">
+<a class="nav-link me-2 p-0 p-lg-2 d-inline-block" href="/la-regione">La Regione</a>
+<a aria-expanded="false" aria-haspopup="true" class="text-lg-white dropdown-toggle" data-bs-toggle="dropdown" type="button">
+<svg aria-label="mostra" class="icon-expand icon icon-sm icon-white">
+<use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-expand"></use>
+</svg>
+</a>
+<div class="dropdown-menu drop-shadowed">
+<div class="row">
+<div class="col-12 col-lg-12">
+<ul class="container_menu_dif">
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/la-regione/presidente" title="Presidente"><span class="">Presidente</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/bur" title="BUR - Bollettino Ufficiale"><span class="">BUR - Bollettino Ufficiale</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://organizzazione-ext.regione.lazio.it/" title="Organizzazione"><span class="">Organizzazione</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/bandi-di-concorso-avvisi" title="Bandi di concorso e Avvisi"><span class="">Bandi di concorso e Avvisi</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.consiglio.regione.lazio.it/consiglio-regionale/?vw=leggiregionali&amp;sv=vigente" title="Leggi regionali"><span class="">Leggi regionali</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/la-regione/regolamenti-regionali" title="Regolamenti Regionali"><span class="">Regolamenti Regionali</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/delibere" title="Delibere della Giunta regionale"><span class="">Delibere della Giunta regionale</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.consiglio.regione.lazio.it/consiglio-regionale/?vw=contenutidettaglio&amp;id=7" title="Statuto della Regione Lazio"><span class="">Statuto della Regione Lazio</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/la-regione/sedute-giunta-regionale" title="Sedute della Giunta regionale"><span class="">Sedute della Giunta regionale</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/urp" title="Ufficio Relazioni con il Pubblico"><span class="">Ufficio Relazioni con il Pubblico</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://centraleacquisti.regione.lazio.it/" title="Centrale acquisti"><span class="">Centrale acquisti</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.regione.lazio.it/conferenza-di-servizi" title="Conferenza di Servizi"><span class="">Conferenza di Servizi</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/bilancio" title="Bilancio"><span class="">Bilancio</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/tributi-regionali" title="Tributi regionali"><span class="">Tributi regionali</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/la-regione/comitati-e-osservatori" title="Comitati e Osservatori"><span class="">Comitati e Osservatori</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/Osservatorio-legalita-sicurezza" title="Osservatorio Legalità e Sicurezza"><span class="">Osservatorio Legalità e Sicurezza</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://statistica.regione.lazio.it/statistica/it" title="Statistica"><span class="">Statistica</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.consiglio.regione.lazio.it/" title="Consiglio Regionale"><span class="">Consiglio Regionale</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/autonomie-locali" title="Autonomie Locali"><span class="">Autonomie Locali</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/la-regione/giunta" title="Giunta"><span class="">Giunta</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/demanio-patrimonio" title="Demanio e Patrimonio"><span class="">Demanio e Patrimonio</span></a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown megamenu pt-3 pb-3 ps-3 me-lg-4 menu-link-per-i-cittadini">
+<a class="nav-link me-2 p-0 p-lg-2 d-inline-block" href="/per-i-cittadini">Per i cittadini</a>
+<a aria-expanded="false" aria-haspopup="true" class="text-lg-white dropdown-toggle" data-bs-toggle="dropdown" type="button">
+<svg aria-label="mostra" class="icon-expand icon icon-sm icon-white">
+<use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-expand"></use>
+</svg>
+</a>
+<div class="dropdown-menu drop-shadowed">
+<div class="row">
+<div class="col-12 col-lg-8">
+<ul class="container_menu_dif">
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/agricoltura" title="Agricoltura"><span class="">Agricoltura</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.parchilazio.it/" title="Aree protette"><span class="">Aree protette</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/casa" title="Casa"><span class="">Casa</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/cinema" title="Cinema"><span class="">Cinema</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/cultura" title="Cultura"><span class="">Cultura</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/formazione" title="Formazione"><span class="">Formazione</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/innovazione-e-ricerca" title="Innovazione e ricerca"><span class="">Innovazione e ricerca</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/lavori-pubblici-infrastrutture" title="Lavori pubblici"><span class="">Lavori pubblici</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/lavoro" title="Lavoro"><span class="">Lavoro</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/pari-opportunita" title="Pari opportunità"><span class="">Pari opportunità</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.regione.lazio.it/cittadini/politiche-giovanili-servizio-civile" title="Politiche Giovanili e Servizio Civile"><span class="">Politiche Giovanili e Servizio Civile</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://protezionecivile.regione.lazio.it/" title="Protezione civile"><span class="">Protezione civile</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/rifiuti" title="Rifiuti"><span class="">Rifiuti</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/salute" title="Salute"><span class="">Salute</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/scuola-universita" title="Scuola e Università"><span class="">Scuola e Università</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/sociale-famiglie" title="Sociale e famiglie"><span class="">Sociale e famiglie</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/sport" title="Sport"><span class="">Sport</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/sviluppo-economico" title="Sviluppo economico"><span class="">Sviluppo economico</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/trasporti-mobilita-sostenibile" title="Trasporti e mobilità"><span class="">Trasporti e mobilità</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/turismo" title="Turismo"><span class="">Turismo</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/tutela-ambientale-difesa-suolo" title="Tutela ambientale"><span class="">Tutela ambientale</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/cittadini/urbanistica" title="Urbanistica"><span class="">Urbanistica</span></a>
+</li>
+</ul>
+</div>
+<div class="col-12 col-lg-4">
+<ul class="row ps-0 ms-2 ms-lg-0 d-block">
+<li class="list-unstyled mb-2 font-weight-bold align-self-center">In Evidenza</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/elezioni-regione-lazio-2023" title="Elezioni Regionali 2023"><span class="">Elezioni Regionali 2023</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://www.salutelazio.it/" title="Servizi sanitari"><span class="">Servizi sanitari</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/cittadini/formazione/offerta-formativa" title="Corsi di Formazione"><span class="">Corsi di Formazione</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/cittadini/lavoro/offerte-lavoro" title="Offerte di lavoro"><span class="">Offerte di lavoro</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://agevolazionitariffarietpl.regione.lazio.it/" title="Agevolazioni tariffarie TPL"><span class="">Agevolazioni tariffarie TPL</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/amministrazione-condivisa-beni-comuni" title="Beni Comuni"><span class="">Beni Comuni</span></a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown megamenu pt-3 pb-3 ps-3 me-lg-4 menu-link-per-le-imprese">
+<a class="nav-link me-2 p-0 p-lg-2 d-inline-block" href="/per-le-imprese">Per le imprese</a>
+<a aria-expanded="false" aria-haspopup="true" class="text-lg-white dropdown-toggle" data-bs-toggle="dropdown" type="button">
+<svg aria-label="mostra" class="icon-expand icon icon-sm icon-white">
+<use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-expand"></use>
+</svg>
+</a>
+<div class="dropdown-menu drop-shadowed">
+<div class="row">
+<div class="col-12 col-lg-8">
+<ul class="container_menu_dif">
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/agricoltura" title="Agricoltura"><span class="">Agricoltura</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.parchilazio.it/" title="Aree protette"><span class="">Aree protette</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/casa" title="Casa"><span class="">Casa</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/cultura" title="Cultura"><span class="">Cultura</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/formazione" title="Formazione"><span class="">Formazione</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/innovazione-e-ricerca" title="Innovazione e ricerca"><span class="">Innovazione e ricerca</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/lavori-pubblici-infrastrutture" title="Lavori pubblici"><span class="">Lavori pubblici</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/lavoro" title="Lavoro"><span class="">Lavoro</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/pari-opportunita" title="Pari opportunità"><span class="">Pari opportunità</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.regione.lazio.it/imprese/politiche-giovanili" title="Politiche Giovanili e Servizio Civile"><span class="">Politiche Giovanili e Servizio Civile</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://protezionecivile.regione.lazio.it/" title="Protezione Civile"><span class="">Protezione Civile</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/rifiuti" title="Rifiuti"><span class="">Rifiuti</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/salute" title="Salute"><span class="">Salute</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/sociale-famiglie" title="Sociale e famiglie"><span class="">Sociale e famiglie</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/sport" title="Sport"><span class="">Sport</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/sviluppo-economico" title="Sviluppo economico"><span class="">Sviluppo economico</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/trasporti-mobilita-sostenibile" title="Trasporti e mobilità"><span class="">Trasporti e mobilità</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/turismo" title="Turismo"><span class="">Turismo</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/tutela-ambientale-difesa-suolo" title="Tutela ambiente"><span class="">Tutela ambiente</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/urbanistica" title="Urbanistica"><span class="">Urbanistica</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/imprese/cinema" title="Cinema "><span class="">Cinema </span></a>
+</li>
+</ul>
+</div>
+<div class="col-12 col-lg-4">
+<ul class="row ps-0 ms-2 ms-lg-0 d-block">
+<li class="list-unstyled mb-2 font-weight-bold align-self-center">In Evidenza</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://www.farelazio.it/" title="Agevolazioni e accesso al credito"><span class="">Agevolazioni e accesso al credito</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="http://www.lazioeuropa.it/" title="Finanziamenti regionali e europei"><span class="">Finanziamenti regionali e europei</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="http://www.laziointernational.it/" title=" Internazionalizzazione delle imprese"><span class=""> Internazionalizzazione delle imprese</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/avvisi-e-bandi" title="Avvisi e Bandi di gara"><span class="">Avvisi e Bandi di gara</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://stella.regione.lazio.it/" title="Sistema telematico acquisti"><span class="">Sistema telematico acquisti</span></a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown megamenu pt-3 pb-3 ps-3 me-lg-4 menu-link-per-gli-enti">
+<a class="nav-link me-2 p-0 p-lg-2 d-inline-block" href="/per-gli-enti">Per gli enti</a>
+<a aria-expanded="false" aria-haspopup="true" class="text-lg-white dropdown-toggle" data-bs-toggle="dropdown" type="button">
+<svg aria-label="mostra" class="icon-expand icon icon-sm icon-white">
+<use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-expand"></use>
+</svg>
+</a>
+<div class="dropdown-menu drop-shadowed">
+<div class="row">
+<div class="col-12 col-lg-8">
+<ul class="container_menu_dif">
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/agricoltura" title="Agricoltura"><span class="">Agricoltura</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.parchilazio.it/" title="Aree protette"><span class="">Aree protette</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/casa" title="Casa"><span class="">Casa</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/cultura" title="Cultura"><span class="">Cultura</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/formazione" title="Formazione"><span class="">Formazione</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/innovazione-e-ricerca" title="Innovazione e ricerca"><span class="">Innovazione e ricerca</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/lavori-pubblici-infrastrutture" title="Lavori pubblici"><span class="">Lavori pubblici</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/lavoro" title="Lavoro"><span class="">Lavoro</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/pari-opportunita" title="Pari opportunità"><span class="">Pari opportunità</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://www.regione.lazio.it/enti/politiche-giovanili-servizio-civile" title="Politiche Giovanili e Servizio Civile"><span class="">Politiche Giovanili e Servizio Civile</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="https://protezionecivile.regione.lazio.it/" title="Protezione civile"><span class="">Protezione civile</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/rifiuti" title="Rifiuti"><span class="">Rifiuti</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/salute" title="Salute"><span class="">Salute</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/scuola-universita" title="Scuola e Università"><span class="">Scuola e Università</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/sociale-famiglie" title="Sociale e famiglie"><span class="">Sociale e famiglie</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/sport" title="Sport"><span class="">Sport</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/sviluppo-economico" title="Sviluppo economico"><span class="">Sviluppo economico</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/trasporti-mobilita-sostenibile" title="Trasporti e mobilità"><span class="">Trasporti e mobilità</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/turismo" title="Turismo"><span class="">Turismo</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/tutela-ambientale-difesa-suolo" title="Tutela ambiente"><span class="">Tutela ambiente</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/urbanistica" title="Urbanistica"><span class="">Urbanistica</span></a>
+</li>
+<li class="container_menu_dif_item">
+<a class="list-item text-sub-menu" href="/enti/cinema" title="Cinema "><span class="">Cinema </span></a>
+</li>
+</ul>
+</div>
+<div class="col-12 col-lg-4">
+<ul class="row ps-0 ms-2 ms-lg-0 d-block">
+<li class="list-unstyled mb-2 font-weight-bold align-self-center">In Evidenza</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/enti/urbanistica/ptpr" title="Piano Territoriale Paesistico Regionale"><span class="">Piano Territoriale Paesistico Regionale</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://agevolazionitariffarietpl.regione.lazio.it/" title="Agevolazioni tariffarie TPL"><span class="">Agevolazioni tariffarie TPL</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://www.opensalutelazio.it/salute/" title="Dati sullo stato di salute"><span class="">Dati sullo stato di salute</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://protezionecivile.regione.lazio.it/gestione-emergenze/centro-funzionale/bollettini-allertamenti" title="Emergenze Protezione civile"><span class="">Emergenze Protezione civile</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://www.regione.lazio.it/rl/contrattidifiume/" title="Contratti di fiume"><span class="">Contratti di fiume</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="https://www.regione.lazio.it/rl/ossigeno/" title="Ossigeno - Per un Lazio più green"><span class="">Ossigeno - Per un Lazio più green</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/enti/Piano-Nazionale-Ripresa-Resilienza-PNRR" title="Piano Territoriale di Assistenza Tecnica"><span class="">Piano Territoriale di Assistenza Tecnica</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/amministrazione-condivisa-beni-comuni" title="Beni Comuni"><span class="">Beni Comuni</span></a>
+</li>
+<li class="list-unstyled align-self-center mb-2">
+<a class="list-item text-sub-menu" href="/uffici-di-prossimita" title="Uffici di Prossimità "><span class="">Uffici di Prossimità </span></a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown megamenu pt-3 pb-3 ps-3 me-lg-4 menu-link-avvisi-e-bandi">
+<a class="nav-link me-2 p-0 p-lg-2 d-inline-block" href="/avvisi-e-bandi" title="Avvisi e Bandi">Avvisi e Bandi</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</nav>
+</div>
+<div class="container-fluid">
+<div class="container">
+<div class="row">
+<div class="col-lg-3 hidden-print">
+</div>
+<div class="col-lg-9 ps-4" id="main-content">
+<div>
+<div id="block-breadcrumb-2">
+<div class="row">
+<div class="col-12 text-regionelazio-blu">
+<ol class="breadcrumb ms-0 ps-0">
+<li class="breadcrumb-item">
+<a href="/">Home /</a>
+</li>
+<li class="breadcrumb-item">
+<span>Archivio notizie</span>
+</li>
+</ol>
+</div>
+</div>
+</div>
+<div id="block-titolodellapagina-2">
+<h1 class="text-regionelazio-blu">
+<span>Archivio notizie</span>
+</h1>
+<div class="row mb-4 d-print-none">
+<div class="col-12 text-right">
+<div class="dropdown">
+<button aria-expanded="false" aria-haspopup="true" class="btn btn-dropdown dropdown-toggle" data-bs-toggle="dropdown" id="dropdownMenuButtonSocialShare" type="button">
+<i class="fas fa-share-alt"></i> Condividi
+
+            </button>
+<div aria-labelledby="dropdownMenuButtonSocialShare" class="dropdown-menu">
+<div class="link-list-wrapper">
+<ul class="link-list">
+<li class="ms-3"><a class="list-item" href="https://www.facebook.com/sharer/sharer.php?u=https://www.regione.lazio.it/notizie"><span> <i class="fab fa-facebook-square"></i> Facebook</span></a></li>
+<li class="ms-3"><a class="list-item" href="https://twitter.com/intent/tweet?url=https://www.regione.lazio.it/notizie"><span> <i class="fab fa-square-x-twitter"></i> Twitter</span></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="block-contenutodellapaginaprincipale-3">
+</div>
+<div id="block-mostraarchivionotizieblock">
+<form action="?keyword=&amp;pagina=1" method="get">
+<div class="row">
+<fieldset class="w-100" id="">
+<legend>Ricerca</legend>
+<div class="row mt-5">
+<div class="form-group col-md-12">
+<div class="select-wrapper">
+<label for="numero">Parola chiave:</label>
+<input class="form-control" id="keyword" name="keyword" type="text" value=""/>
+</div>
+</div>
+<div class="form-group col-md-12">
+<div class="select-wrapper">
+<label>Tematica</label>
+<select name="etichetta" title="Scegli una opzione">
+<option value="">Scegli una opzione</option>
+<option value="120">Agricoltura </option>
+<option value="2178">NUVV </option>
+<option value="1457">Cinema </option>
+<option value="1239">Amministrazione condivisa dei beni comuni </option>
+<option value="205">Amministrazione Trasparente </option>
+<option value="215">Aree protette </option>
+<option value="206">Autonomie locali </option>
+<option value="207">Bilancio </option>
+<option value="271">Casa </option>
+<option value="208">Centrale acquisti </option>
+<option value="209">Comitati e Osservatori </option>
+<option value="734">Conferenza di Servizi </option>
+<option value="203">Consiglio regionale </option>
+<option value="200">Cultura </option>
+<option value="210">Demanio e Patrimonio </option>
+<option value="121">Fauna Selvatica </option>
+<option value="217">Formazione </option>
+<option value="122">Giunta regionale </option>
+<option value="218">Innovazione e ricerca </option>
+<option value="219">Lavori pubblici e infrastrutture </option>
+<option value="201">Lavoro </option>
+<option value="211">Legalità e sicurezza </option>
+<option value="221">Pari opportunità </option>
+<option value="222">Politiche giovanili </option>
+<option value="204">Presidente </option>
+<option value="223">Protezione civile </option>
+<option value="224">Rifiuti </option>
+<option value="225">Salute </option>
+<option value="226">Scuola e Università </option>
+<option value="227">Sociale e famiglie </option>
+<option value="228">Sport </option>
+<option value="229">Sviluppo economico </option>
+<option value="230">Trasporti e mobilità sostenibile </option>
+<option value="213">Tributi regionali </option>
+<option value="231">Turismo </option>
+<option value="232">Tutela ambiente-Difesa del suolo </option>
+<option value="233">Urbanistica </option>
+<option value="214">URP - Ufficio Relazioni con il Pubblico </option>
+<option value="2052">Valorizzazione Territorio Regionale </option>
+<option value="276">Non categorizzato </option>
+</select>
+</div>
+</div>
+<div class="form-group col-md-12">
+<div class="it-datepicker-wrapper">
+<div class="form-group">
+<input class="form-control it-date-datepicker" id="date_da" name="date_da" placeholder="inserisci la data in formato gg/mm/aaaa" type="text" value=""/>
+<label for="date_da">Da</label>
+</div>
+</div>
+<div class="it-datepicker-wrapper">
+<div class="form-group">
+<input class="form-control it-date-datepicker" id="date_a" name="date_a" placeholder="inserisci la data in formato gg/mm/aaaa" type="text" value=""/>
+<label for="date_a">A</label>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="form-group col">
+<input id="action" name="action" type="hidden" value="search"/>
+<button class="btn btn-primary" name="submit" type="submit" value="Ricerca">Ricerca</button>
+</div>
+</div>
+</fieldset>
+</div>
+</form>
+<div class="link-list-wrapper multiline">
+<ul class="link-list">
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/anagnina-casa-ospedale-comunita-frosinone-pronto-soccorso" title="Sanità, ad Anagni inaugurati la Casa e l'Ospedale di Comunità. A Frosinone nuova holding area del Pronto Soccorso">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">26/06/2026 -
+
+                                    Sanità, ad Anagni inaugurati la Casa e l'Ospedale di Comunità. A Frosinone nuova holding area del Pronto Soccorso
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/formazione/avviso-pubblico-per-accedere-buoni-per-persone-non-autosufficienti" title="Avviso Pubblico per accedere a buoni per le persone non autosufficienti nel territorio della Regione Lazio, Edizione 2026 ">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">26/06/2026 -
+
+                                    Avviso Pubblico per accedere a buoni per le persone non autosufficienti nel territorio della Regione Lazio, Edizione 2026 
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/lavoro/1-scorrimento-graduatoria-definitiva-pubblicazione-elenco-n-1-posto-residuo-al-10-06-2026-avviamento-presso-datori-lavoro-pubblici-persone-disabilita" title="1° scorrimento graduatoria definitiva – pubblicazione elenco n. 1 posto residuo al 10.06.2026 per l’avviamento, presso datori di lavoro pubblici - delle persone con disabilità">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">26/06/2026 -
+
+                                    1° scorrimento graduatoria definitiva – pubblicazione elenco n. 1 posto residuo al 10.06.2026 per l’avviamento, presso datori di lavoro pubblici - delle persone con disabilità
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/cpi-day-giornata-informativa-sui-servizi-erogati" title="CPI Day, grande partecipazione alla giornata informativa sulle attività e le opportunità offerte dai Centri per l’Impiego">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">25/06/2026 -
+
+                                    CPI Day, grande partecipazione alla giornata informativa sulle attività e le opportunità offerte dai Centri per l’Impiego
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/agricoltura/promozione-prodotti-qualita-csr" title="Intervento SRG10  - Promozione  dei prodotti di qualità, del CSR 2023-2027 del Lazio">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">25/06/2026 -
+
+                                    Intervento SRG10  - Promozione  dei prodotti di qualità, del CSR 2023-2027 del Lazio
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/sanita-inaugurate-la-casa-della-comunita-di-cerveteri-e-ospedale-casa-comunita-ladispoli" title="Sanità, inaugurate la Casa della Comunità di Cerveteri e l’Ospedale e Casa della Comunità di Ladispoli">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">24/06/2026 -
+
+                                    Sanità, inaugurate la Casa della Comunità di Cerveteri e l’Ospedale e Casa della Comunità di Ladispoli
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/cinema/Avviso-pubblico-Lazio-Terra-di-Cinema-edizione-2026" title="Avviso pubblico Lazio Terra di Cinema edizione 2026 ">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">23/06/2026 -
+
+                                    Avviso pubblico Lazio Terra di Cinema edizione 2026 
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/turismo/avviso-pubblico-rete-cammini-lazio" title="Avviso pubblico Rete dei Cammini del Lazio (RCL)">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">23/06/2026 -
+
+                                    Avviso pubblico Rete dei Cammini del Lazio (RCL)
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/cimice-asiatica-torna-la-campagna-di-lancio-della-vespa-samurai-per-la-difesa-delle-produzioni-agricole" title="Cimice asiatica, torna la campagna di lancio della vespa samurai per la difesa delle produzioni agricole">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">23/06/2026 -
+
+                                    Cimice asiatica, torna la campagna di lancio della vespa samurai per la difesa delle produzioni agricole
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+<li>
+<a class="list-item icon-right pl-0" href="/notizie/trasporti-per-lestate-2026-torna-lazio-in-tour-bus-e-treni-regionali-gratuiti-per-i-giovani" title="Trasporti, per l'estate 2026 torna &quot;Lazio in Tour&quot;: bus e treni regionali gratuiti per i giovani">
+<span class="list-item-title-icon-wrapper">
+<span class="list-item-title">23/06/2026 -
+
+                                    Trasporti, per l'estate 2026 torna "Lazio in Tour": bus e treni regionali gratuiti per i giovani
+                
+
+            </span>
+<svg class="icon icon-primary icon-right"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg></span></a>
+<span class="divider"></span>
+</li>
+</ul>
+</div>
+<p>Numero pagine: <b>624</b> per <b>6239 risultati</b>.</p>
+<nav aria-label="Esempio di paginazione" class="pagination-wrapper">
+<ul class="pagination">
+<li class="page-item">
+<a aria-current="page" class="page-link" href="?pagina=1">
+<span class="d-inline-block d-sm-none">Pagina </span>1
+            </a>
+</li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=2">2</a></li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=3">3</a></li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=4">4</a></li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=5">5</a></li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=6">6</a></li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=7">7</a></li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=8">8</a></li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=9">9</a></li>
+<li class="page-item"><a class="page-link" href="/notizie?pagina=10">10</a></li>
+<li class="page-item">
+<a aria-hidden="true" class="page-link" href="/notizie?pagina=2" tabindex="-1">
+<span class="sr-only">Pagina successiva</span>
+<svg class="icon icon-primary"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-chevron-right"></use></svg>
+</a>
+</li>
+<li class="page-item">
+<a aria-hidden="true" class="page-link" href="/notizie?pagina=11" tabindex="-1">
+<svg class="icon icon-primary"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-arrow-right-triangle"></use></svg>
+<span class="sr-only">Step successivo</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<div class="container-fluid background-regionelazio-gray pt-3 pb-3 hidden-print" id="portali-della-regione">
+<div class="container">
+<h2 class="text-regionelazio-blu">I nostri portali di utilità</h2>
+<div class="row mt-3">
+<div class="col-lg-4">
+<a class="" href="https://www.salutelazio.it/">
+<img alt="Salute Lazio" class="w-100" src="/sites/default/files/styles/large/public/2023-07/banner-footer-salute-lazio.jpg?itok=CEmtqadG"/>
+</a>
+<p class="mt-3 mb-4">Portale del sistema sanitario regionale</p>
+</div>
+<div class="col-lg-4">
+<a class="" href="https://protezionecivile.regione.lazio.it/">
+<img alt="Protezione Civile Regione Lazio" class="w-100" src="/sites/default/files/styles/large/public/2024-04/banner-footer-protezione-civile.jpg?itok=_YdL4dSn"/>
+</a>
+<p class="mt-3 mb-4">Il portale della Protezione Civile della Regione Lazio</p>
+</div>
+<div class="col-lg-4">
+<a class="" href="https://www.lazioeuropa.it/">
+<img alt="Lazio Europa" class="w-100" src="/sites/default/files/styles/large/public/2023-07/banner-footer-lazioeuropa.jpg?itok=fBvQtJfR"/>
+</a>
+<p class="mt-3 mb-4">Il portale dei finanziamenti regionali ed europei</p>
+</div>
+<div class="col-lg-4">
+<a class="" href="http://visitlazio.com/">
+<img alt="Banner Visit Lazio" class="w-100" src="/sites/default/files/styles/large/public/2026-06/banner-footer-visit-lazio.png?itok=hGNCeF5E"/>
+</a>
+<p class="mt-3 mb-4">Visitlazio.com - Portale del turismo</p>
+</div>
+<div class="col-lg-4">
+<a class="" href="https://www.parchilazio.it/">
+<img alt="Parchi Lazio" class="w-100" src="/sites/default/files/styles/large/public/2023-07/banner-footer-parchi-lazio.jpg?itok=GEvUlY1n"/>
+</a>
+<p class="mt-3 mb-4">Portale delle aree naturali protette del Lazio</p>
+</div>
+<div class="col-lg-4">
+<a class="" href="https://www.arsial.it/">
+<img alt="Agenzia Regionale per lo  Sviluppo e l'Innovazione dell'Agricoltura del Lazio" class="w-100" src="/sites/default/files/styles/large/public/2023-07/banner-footer-arsial_1.jpg?itok=Sr6FDlvK"/>
+</a>
+<p class="mt-3 mb-4">Agenzia Regionale Sviluppo Innovazione Agricoltura Lazio</p>
+</div>
+<div class="col-lg-4">
+<a class="" href="https://geoportale.regione.lazio.it/">
+<img alt="Sistema Informativo Territoriale Regionale" class="w-100" src="/sites/default/files/styles/large/public/2023-07/banner-footer-geoportale.jpg?itok=qdCZAWqA"/>
+</a>
+<p class="mt-3 mb-4">Sistema Informativo Territoriale Regionale</p>
+</div>
+<div class="col-lg-4">
+<a class="" href="https://usrsisma.regione.lazio.it/">
+<img alt="Banner Ufficio Speciale Ricostruzione Lazio" class="w-100" src="/sites/default/files/styles/large/public/2024-09/ufficio-speciale-ricostruzione.jpg?itok=WDMXxULX"/>
+</a>
+<p class="mt-3 mb-4">Il portale dell'Ufficio Speciale Ricostruzione</p>
+</div>
+<div class="col-lg-4">
+<a class="" href="https://statistica.regione.lazio.it/statistica/it">
+<img alt="Statistica Lazio" class="w-100" src="/sites/default/files/styles/large/public/2023-07/banner-footer-statistica.jpg?itok=PEYm52TE"/>
+</a>
+<p class="mt-3 mb-4">Il portale della statistica della Regione Lazio</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!--includo footer -->
+<div class="container-fluid text-center background-regionelazio-blu-2 pt-4 pb-2 hidden-print">
+<p><a class="text-white" data-bs-target="#feedbackModal" data-bs-toggle="modal" href="#feedback-utente">Lascia un feedback</a></p>
+</div>
+<footer class="hidden-print" id="MainFooter"><a class="text-white" href="#"><h2 class="d-none">Footer</h2>
+</a><div class="container-fluid background-regionelazio-blu pt-5">
+<div class="container">
+<div class="row">
+<div class="col-xs-12 col-lg-12 mb-2 me-xs-2 me-lg-0">
+<img alt="Regione lazio logo" class="footer-logo" src="/themes/custom/regionelaziotheme/assets/images/regione-lazio-logo-footer.png"/>
+</div>
+</div>
+<div class="row"><div class="col-xs-12 col-lg-5 mb-2 me-xs-2 me-lg-0">
+<p><span>Via R. Raimondi Garibaldi, 7 - 00145 Roma</span></p><p><span><strong>Contatti</strong></span><br/><a href="tel:0699500"><span><strong>06 99 500</strong></span></a><br/><span>Info su iniziative e servizi</span><br/><span>lunedì-venerdì 08.00-19.00</span></p><p><a href="tel:0651681"><span><strong>06 51681</strong></span></a><br/><span>Centralino uffici regionali</span></p><p><span><strong>Scrivici</strong></span><br/><a href="https://scriviurpnur.regione.lazio.it/" title="apre il link scriviurpnur.regione.lazio.it"><span>Modulo di contatto on-line</span></a></p><p>PEC Protocollo: <strong>protocollo@pec.regione.lazio.it</strong> <br/>PEC URP: <strong>urp@pec.regione.lazio.it</strong></p><div id="live-chat-button-86616364-167f-490c-8c8a-c5e5bcd43206"> </div>
+</div>
+<div class="col-xs-12 col-lg-4 mb-2 me-xs-2 me-lg-0 text-white">
+<ul class="p-0"><li class="list-unstyled"><a href="https://organizzazione-ext.regione.lazio.it" title="collegamento a organizzazione.regione.lazio.it">Organizzazione</a></li><li class="list-unstyled"><a href="/amministrazione-trasparente">Amministrazione Trasparente</a></li><li class="list-unstyled"><a href="/note-legali">Note legali</a></li><li class="list-unstyled"><a href="/privacy">Privacy Policy</a></li><li class="list-unstyled"><a href="https://form.agid.gov.it/view/fbbc0f7f-1262-40e6-8dec-19b60eae9550/" title="collegamento a https://form.agid.gov.it/">Dichiarazione di accessibilità</a></li><li class="list-unstyled"><a href="https://form.agid.gov.it/view/88c13d40-0e0b-11f0-b943-f7cd5dd64509" title="collegamento a https://form.agid.gov.it/">Obiettivi di accessibilità</a></li><li class="list-unstyled"><a href="/dati-di-monitoraggio-sito">Dati di monitoraggio del sito</a></li></ul>
+</div>
+<div class="col-xs-12 col-lg-3 mb-2 me-xs-2 me-lg-0">
+<p class="text-white mb-0 pb-0">Seguici su</p>
+<div class="it-socials">
+<ul class="mt-3 ms-0 ps-0 display-7">
+<li class="me-2 d-inline-block">
+<a aria-label="Facebook" class="text-regionelazio-blu-2" href="https://www.facebook.com/RegioneLazio" target="_blank">
+<i class="fab fa-facebook-square"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Instagram" class="text-regionelazio-blu-2" href="https://www.instagram.com/regionelazio.official/" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Twitter" class="text-regionelazio-blu-2" href="https://www.twitter.com/regionelazio" target="_blank">
+<i class="fab fa-square-x-twitter"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Youtube" class="text-regionelazio-blu-2" href="https://www.youtube.com/regionelazio" target="_blank">
+<i class="fab fa-youtube"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Linkedin" class="text-regionelazio-blu-2" href="https://www.linkedin.com/company/regione-lazio" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Telegram" class="text-regionelazio-blu-2" href="https://t.me/info_regionelazio" target="_blank">
+<i class="fab fa-telegram"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Whatsapp" class="text-regionelazio-blu-2" href="https://whatsapp.com/channel/0029VaFlSKD9sBI2VS4mw52h" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+</li>
+<li class="me-2 d-inline-block">
+<a aria-label="Rss" class="text-regionelazio-blu-2" href="/rss">
+<i class="fa fa-rss"></i>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="row mt-4">
+<div class="col-xs-12 col-lg-12 mb-2 me-xs-2 me-lg-0 text-white">
+<h5 class="ms-0 ps-0">RECAPITI</h5>
+<div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-xs-12 col-lg-5 mb-2 me-xs-2 me-lg-0">
+<div class="text-white mb-0 pb-0"><p><span><strong>Ufficio Relazioni con il Pubblico (URP)</strong></span><br/><span>Sportelli informativi: </span><br/><span>Via R. Raimondi Garibaldi, 7 - 00145 Roma</span><br/><span>Via Francesco Veccia, 23 - 03100 Frosinone </span><br/><span>lunedì-giovedì 08.30-13.00 / 14.30-17.00</span><br/><span>venerdì 08.30-14.00</span></p></div>
+</div>
+<div class="col-xs-12 col-lg-4 mb-2 me-xs-2 me-lg-0">
+<div class="text-white mb-0 pb-0"><p><span><strong>Ufficio accettazione posta</strong></span><br/><span>Via R. Raimondi Garibaldi, 7 – 00145 Roma</span><br/><span>Via di Campo Romano, 65 – 00173 Roma</span><br/><span>lunedì-venerdì 08.00-17.00</span></p></div>
+</div>
+<div class="col-xs-12 col-lg-3 mb-2 me-xs-2 me-lg-0">
+<div class="text-white mb-0 pb-0"></div>
+</div>
+</div>
+</div>
+<div class="row background-regionelazio-blu-3 mt-3">
+<div class="col-12 text-regionelazio-blu-2 pt-3 pb-2 text-right pe-5">
+<p>© 2021 Regione Lazio</p>
+<p>
+<a aria-hidden="true" class="back-to-top back-to-top-small" data-bs-toggle="backtotop" href="#" id="back_to_top" tabindex="-1">
+<svg aria-label="Torna all'inizio della pagina" class="icon icon-light"><use xlink:href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-arrow-up"></use></svg>
+</a>
+</p>
+</div>
+</div>
+<!-- Modal ---->
+<div aria-labelledby="feedbackModalTitle" class="modal it-dialog-scrollable fade" id="feedbackModal" role="dialog" style="display: none;" tabindex="-1">
+<div class="modal-dialog modal-xl" role="document">
+<form action="/feedback-submit" class="needs-validation" id="justValidateForm" method="post" novalidate="">
+<div class="modal-content">
+<div class="modal-header">
+<h3 class="modal-title h3" id="feedbackModalTitle">Dicci cosa ne pensi</h3>
+<button aria-label="Chiudi finestra modale" class="btn-close" data-bs-dismiss="modal" type="button">
+<svg class="icon">
+<use href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-close"></use>
+</svg>
+</button>
+</div>
+<div class="modal-body">
+<!--p>Il nostro obiettivo è garantire una navigazione semplice e chiara per tutti, permettendo a ciascuno di trovare tutte le informazioni di cui ha bisogno. Puoi aiutarci a migliorare rispondendo a queste semplici domande. I punti contrassegnati con asterisco sono obbligatori.</p-->
+<div class="callout danger" id="feedbackErrors" style="display: none;">
+<div class="callout-inner">
+<div class="callout-title">
+<svg class="icon">
+<use href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-close-circle"></use>
+</svg>
+<span class="visually-hidden">Errore</span>
+<span class="text">Errore</span>
+</div>
+<p class="feedbackErrorsContent">Verificare i dati inseriti.</p>
+</div>
+</div>
+<ol class="question-list">
+<li class="question">
+<div class="question-content">
+<div class="question-title">Dai un voto alla navigazione/contenuti della pagina <span class="required">*</span></div>
+<div class="question-description">La scala va da 1 a 5: 1 identifica un livello di soddisfazione basso, 5 invece un livello molto alto.</div>
+<div class="rate">
+<fieldset class="rating">
+<legend><span class="visually-hidden">Rating</span></legend>
+<input class="form-control" id="star5a" name="ratingA" required="" type="radio" value="5">
+<label class="full" for="star5a">
+<svg class="icon icon-l">
+<use href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden">Valuta 5 stelle su 5</span>
+</label>
+<input class="form-control" id="star4a" name="ratingA" type="radio" value="4">
+<label class="full" for="star4a">
+<svg class="icon icon-l">
+<use href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden">Valuta 4 stelle su 5</span>
+</label>
+<input class="form-control" id="star3a" name="ratingA" type="radio" value="3">
+<label class="full" for="star3a">
+<svg class="icon icon-l">
+<use href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden">Valuta 3 stelle su 5</span>
+</label>
+<input class="form-control" id="star2a" name="ratingA" type="radio" value="2">
+<label class="full" for="star2a">
+<svg class="icon icon-l">
+<use href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden">Valuta 2 stelle su 5</span>
+</label>
+<input class="form-control" id="star1a" name="ratingA" type="radio" value="1">
+<label class="full" for="star1a">
+<svg class="icon icon-l">
+<use href="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden">Valuta 1 stelle su 5</span>
+</label>
+<div class="invalid-feedback">Campo obbligatorio</div>
+</input></input></input></input></input></fieldset>
+</div>
+</div>
+</li>
+</ol>
+<div class="col-12">
+<div aria-live="polite" id="errorMsgContainer"></div>
+</div>
+</div>
+<div class="modal-footer">
+<div class="info-text">
+<p>Cliccando su “Conferma e invia” dichiari di avere letto e compreso l’<a href="/privacy" target="_blank">informativa privacy</a>.</p>
+</div>
+<button class="btn btn-primary btn-sm" id="submitFeedback" type="submit">Conferma e invia</button>
+</div>
+</div>
+</form>
+<div class="modal-completed hide-element">
+<h3 class="modal-completed-title">
+          Grazie per il tuo feedback
+        </h3>
+<div class="modal-completed-subtitle">
+          ci sarà utile per continuare a migliorarci
+        </div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<!--includo footer -->
+<!--opzioni -->
+<input id="nSliderTime" type="hidden" value="">
+<script>
+    window.__PUBLIC_PATH__ = '/themes/custom/regionelaziotheme/fonts'
+</script>
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/118","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"it"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"goteamcollegamenti":{"whitelistedDomains":["regione.lazio.it","www.regione.lazio.it","scriviurpnur.regione.lazio.it","organizzazione-ext.regione.lazio.it","sicer.regione.lazio.it","webapp.regione.lazio.it"]},"user":{"uid":0,"permissionsHash":"363c14f50a72c74a2aa0793c85dfad3ca4db8c0ad4cf77c3f8225c92d686fc39"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script src="/sites/default/files/languages/it_y59LYZSrZKwiBqPr_QR9b-5vG-GXjPGNcTK2RnhfWY4.js?thcnwd"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=11.3.13"></script>
+<script src="/core/misc/drupal.js?v=11.3.13"></script>
+<script src="/core/misc/drupal.init.js?v=11.3.13"></script>
+<script src="/modules/custom/feedback/js/feedback.js?v=1.0.1"></script>
+<script src="/modules/custom/mostrabancadati/js/bancadati.js?thcnwd"></script>
+<script src="/themes/custom/regionelaziotheme/libraries/bootstrap-italia/js/bootstrap-italia.bundle.min.js?v=1.2.4.1"></script>
+<script src="/themes/custom/regionelaziotheme/libraries/jquery/jquery.once.min.js?v=1.2.4.1"></script>
+<script src="/themes/custom/regionelaziotheme/libraries/splidejs/splide.min.js?v=1.2.4.1"></script>
+<script src="/themes/custom/regionelaziotheme/js/custom-scripts.js?v=1.2.4.1"></script>
+<script src="/themes/custom/regionelaziotheme/js/pagination.js?v=1.2.4.1"></script>
+
+</input></body>
+</html>

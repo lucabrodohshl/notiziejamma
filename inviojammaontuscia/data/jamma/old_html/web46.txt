@@ -1,0 +1,745 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+
+<html><!-- InstanceBegin template="/Templates/layout_cn.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<title>澳門特別行政區 政府博彩監察協調局</title>
+<link href="../../layout.css" rel="stylesheet" type="text/css"/>
+<script language="javascript" src="../../jscript.js"></script>
+<script>
+styleText = "<style>td.content {background-size:100%; background-image: url('";
+for (i=0; i<getFolderLevel(); i++) {
+	styleText = styleText + "../";
+}
+styleText = styleText + "images/" + getCurrentSection() + "/background.jpg');}</style>"
+document.write(styleText);
+function onLoadEvent() {
+	if (document.getElementById(getCurrentSection())!=null) {
+		document.getElementById(getCurrentSection()).className = "highlight";
+	}
+	showDisclaimer();
+}
+window.onload = onLoadEvent;
+</script>
+<style type="text/css">
+		.nav_icon{
+		width:120px; height:50px; padding-left:12px !important; 
+		}
+	</style>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-LB033ZY4FC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB033ZY4FC');
+</script>
+<!-- InstanceBeginEditable name="head" -->
+<style type="text/css">
+<!--
+.style17 {font-family: "Times New Roman", Times, serif; font-size: small; }
+.style23 {font-family: "Times New Roman", Times, serif}
+.style27 {font-size: 12px}
+-->
+</style>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-LB033ZY4FC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB033ZY4FC');
+</script>
+<link href="../../css/Message.css" rel="stylesheet" type="text/css">
+<script src="../../Scripts/Message.js" type="text/javascript"></script>
+<!-- InstanceEndEditable -->
+<style type="text/css">
+<!--
+body {
+	background-image: url(../../images/frontpage/wallpaper.jpg);
+}
+-->
+</style></link></head>
+<body>
+<table height="100%" width="100%">
+<tr>
+<td align="center" valign="middle"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><img class="banner" src="../../images/banner.jpg"/></td>
+</tr>
+<tr>
+<td class="top_bar">
+<div class="text_left"> <script>document.write(getDate("cn"));</script> </div>
+<div class="text_right"> <a class="highlight" href="javascript:changeLang('cn')">中 文</a>   |   <a href="javascript:changeLang('pt')">Português</a>   |   <a href="javascript:changeLang('en')">English</a> |  <a href="index.html"><img alt="home" border="0" height="20" src="../../images/frontpage/home.jpg" width="17"/></a><a href="index.html"> 返回主頁</a> </div>
+</td>
+</tr>
+<tr>
+<td><table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td class="left_nav" id="left_nav" valign="top"><br/>
+<div class="left_nav_item">
+<a href="javascript:changePage('introduction')" id="introduction">本 局 簡 介</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('evolution')" id="evolution">本 局 發 展 沿 革</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('history')" id="history">澳 門 博 彩 業 歷 史</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('organization')" id="organization">組 織 架 構</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('legislation')" id="legislation">法 例</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('contract')" id="contract">承 批 合 同</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('rules')" id="rules">幸 運 博 彩 方 式</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('anticrime')" id="anticrime">反 清 洗 黑 錢</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('responsible')" id="responsible">負 責 任 博 彩</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('information')" id="information">資 料</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('purchase')" id="information">採 購 資 訊</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('services')" id="services">服 務</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="javascript:changePage('promise')" id="promise">服 務 承 諾</a>
+</div>
+<img src="../../images/left_nav_seperator.jpg"/>
+<div class="left_nav_item">
+<a href="https://youtu.be/rjIHioYuMdU?list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" class="nav_icon" src="../../images/frontpage/pomoIconC_2026.png"/></a>
+</div>
+<div class="left_nav_item">
+<a href="https://www.youtube.com/playlist?list=PLDnrjBM1_dFG_eteVLwV1wh4sHrhb2gps" target="_blank"><img border="0" class="nav_icon" src="../../images/frontpage/multipoly2024.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="https://www.youtube.com/watch?v=eXOYqJ6XdqA&amp;list=PLDnrjBM1_dFG1WeU7S0kq7PbAbzjuq2pY" target="_blank"><img border="0" class="nav_icon" src="../../images/frontpage/macau_image.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="https://www.dsepdr.gov.mo/zh-hant/event/plandiversification" target="_blank"><img border="0" class="nav_icon" src="../../images/frontpage/pddae_2024-2028.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="https://www.youtube.com/playlist?list=PLDnrjBM1_dFGOJpApTjQUSY9qpvJji--O" target="_blank"><img border="0" class="nav_icon" src="../../images/frontpage/pomoIconC_2022_2.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('CasinoEntry')"><img border="0" class="nav_icon" src="../../images/frontpage/casinoentry-cn.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('self_isolated')" id="self_isolated0"><img border="0" class="nav_icon" src="../../images/frontpage/iso2026.png"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('responsible/isolation')" id="reponsible0"><img border="0" class="nav_icon" src="../../images/frontpage/Exclusion%20icon.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('services/luckydraw')" id="luckydraw0"><img border="0" class="nav_icon" src="../../images/frontpage/luckydrawicon.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('services/mc')" id="mc0"><img border="0" class="nav_icon" src="../../images/frontpage/sociedadegestora.png"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('egm')" id="egm0"><img border="0" class="nav_icon" src="../../images/frontpage/EGMcn.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('news')" id="news0"><img border="0" class="nav_icon" src="../../images/frontpage/news-button(cn).jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('illegalweb')" id="illegalweb0"><img border="0" class="nav_icon" src="../../images/frontpage/illegal-web-notice.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('recruitment')" id="recruitment0"><img border="0" class="nav_icon" src="../../images/frontpage/recruitmentcn.jpg"/></a>
+</div>
+<div class="left_nav_item">
+<a href="javascript:changePage('opinion')"><img border="0" class="nav_icon" src="../../images/frontpage/icon_sugestoes.jpg"/></a>
+</div>
+<br/> </td>
+<td class="content"><div class="content_span" style="margin-bottom:360px"><!-- InstanceBeginEditable name="content" -->
+<table border="0" cellpadding="10" cellspacing="0" width="100%">
+<tr>
+<td colspan="2" valign="top"><a href="https://www.policyaddress.gov.mo/index.html?l=zh-hant" target="_blank"><img border="0" src="../../images/frontpage/2026_policy_ad_cn.png" width="760"/></a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><a href="https://www.gsef.gov.mo/zh/pages/2" target="_blank"><img border="0" src="../../images/frontpage/NSE_2026_cn.jpg" width="760"/></a></td>
+</tr>
+<tr>
+<td valign="top"><span class="title">博彩監察協調局，為澳門特別行政區負責協助制定博彩業政策、執行有關政策，以及規管、監察及協調博彩經營及活動的公共部門。</span></td>
+<td valign="top"><img src="../../images/frontpage/doorplate.jpg"/></td>
+</tr>
+</table>
+<table border="0" bordercolor="#CCCCCC" height="65" width="770">
+<tr>
+<th height="47" scope="row"><div align="center"> </div>
+<div align="center">
+<font color="#800000" size="5"><span style="font-family: 標楷體">2026年施政報告宣傳片</span></font>
+</div>
+</th>
+</tr>
+<tr>
+<th scope="row">
+<table border="0" width="100%">
+<tr>
+<th scope="row" width="126">
+<span style="font-weight: 400">發佈: 2025-11-18</span>
+</th>
+<td width="464"><b>築牢國家安全屏障 維護社會大局穩定</b></td>
+<td width="6"> </td>
+<td width="97"><a href="https://www.youtube.com/watch?v=rjIHioYuMdU&amp;list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" height="30" src="YouTube-logo.jpg" width="57"/></a></td>
+</tr>
+<tr>
+<th scope="row" width="126">
+<span style="font-weight: 400">發佈: 2025-11-18</span>
+</th>
+<td width="464"><b>深化公共行政改革 提升特區治理效能</b></td>
+<td width="6"> </td>
+<td width="97"><a href="https://www.youtube.com/watch?v=Q3ndXasUTPc&amp;list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" height="30" src="YouTube-logo.jpg" width="57"/></a></td>
+</tr>
+<tr>
+<th scope="row" width="126">
+<span style="font-weight: 400">發佈: 2025-11-18</span>
+</th>
+<td width="464"><b>鞏固經濟復甦勢頭 着力促進適度多元</b></td>
+<td width="6"> </td>
+<td width="97"><a href="https://www.youtube.com/watch?v=ANuhDo3l2tw&amp;list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" height="30" src="YouTube-logo.jpg" width="57"/></a></td>
+</tr>
+<tr>
+<th scope="row" width="126">
+<span style="font-weight: 400">發佈: 2025-11-18</span>
+</th>
+<td width="464"><b>對標“三個要看”要求 加快推進橫琴建設</b></td>
+<td width="6"> </td>
+<td width="97"><a href="https://www.youtube.com/watch?v=h1IDL-gA-ks&amp;list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" height="30" src="YouTube-logo.jpg" width="57"/></a></td>
+</tr>
+<tr>
+<th scope="row" width="126">
+<span style="font-weight: 400">發佈: 2025-11-18</span>
+</th>
+<td width="464"><b>優化民生制度體系 切實辦好民生實事</b></td>
+<td width="6"> </td>
+<td width="97"><a href="https://www.youtube.com/watch?v=286ElUrs-bE&amp;list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" height="30" src="YouTube-logo.jpg" width="57"/></a></td>
+</tr>
+<tr>
+<th scope="row" width="126">
+<span style="font-weight: 400">發佈: 2025-11-18</span>
+</th>
+<td width="464"><b>完善城市基礎設施 推動文化基地建設</b></td>
+<td width="6"> </td>
+<td width="97"><a href="https://www.youtube.com/watch?v=c5iiX8JXhek&amp;list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" height="30" src="YouTube-logo.jpg" width="57"/></a></td>
+</tr>
+<tr>
+<th scope="row" width="126">
+<span style="font-weight: 400">發佈: 2025-11-18</span>
+</th>
+<td width="464"><b>融入國家發展大局 編製特區“三五”規劃</b></td>
+<td width="6"> </td>
+<td width="97"><a href="https://www.youtube.com/watch?v=OE4f0evvU68&amp;list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" height="30" src="YouTube-logo.jpg" width="57"/></a></td>
+</tr>
+<tr>
+<th scope="row" width="126">
+<span style="font-weight: 400">發佈: 2025-11-18</span>
+</th>
+<td width="464"><b>延續惠民措施 強化精準扶助</b></td>
+<td width="6"> </td>
+<td width="97"><a href="https://www.youtube.com/watch?v=tIWDJteGlxM&amp;list=PLDnrjBM1_dFGbYcdDJxPr1bQcxAfcgGfC" target="_blank"><img border="0" height="30" src="YouTube-logo.jpg" width="57"/></a></td>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="61" scope="row">
+<div align="left">__________________________________________________________________________________</div>
+</th>
+</tr>
+<tr>
+<th height="61" scope="row">
+<div align="center">
+<font color="#800000" face="標楷體" style="font-size: 16pt">宣傳片</font>
+</div>
+</th>
+</tr>
+<tr>
+<th scope="row">
+<div align="center">
+<a href="https://youtu.be/_FNrpNZ3LvU" target="_blank"><img border="0" height="130" src="../../images/frontpage/gif_202602.jpg" width="250"/></a>
+</div>
+</th>
+</tr>
+<tr>
+<th height="61" scope="row">
+<div align="left">__________________________________________________________________________________</div>
+</th>
+</tr>
+<tr>
+<th height="61" scope="row">
+<div align="center">
+<p>
+<font color="#800000" face="標楷體" style="font-size: 16pt">
+						最新消息</font></p></div></th>
+</tr>
+</table>
+<table border="0" bordercolor="#CCCCCC" height="103" width="100%">
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								轉載微信: 2026-05-26 【來源：博彩監察協調局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 博監局持續宣傳切勿在公共地方賭博 </span><a href="https://mp.weixin.qq.com/s/0n71bUibWkb319LkMnPEfA" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								轉載微信: 2026-05-15 【來源：博彩監察協調局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 博監局組織全局人員參觀“全民國家安全教育展” </span><a href="https://mp.weixin.qq.com/s/nuqHMULD8LFqgO8sAA7F6Q" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								發佈: 2026-05-06 【來源：經濟及科技發展局 / 旅遊局 / 博彩監察協調局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 「休」遊巴士六條路線運作順暢有序 引客入區促社區經濟活力 </span><a href="https://www.gcs.gov.mo/news/detail/zh-hant/N26EFcnpgb" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								轉載微信: 2026-04-25 【來源：博彩監察協調局、司法警察局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 司警局與博監局及六間休閒企業召開會議 共商對策打擊博彩犯罪 </span><a href="https://mp.weixin.qq.com/s/gdC8ZoJ5oWzp6L7ue4Vi-w" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								發佈: 2026-04-25 【來源：博彩監察協調局 / 旅遊局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 博監局與旅遊局聯合巡查「休」遊巴士站點 確保引客入區順暢有序 </span><a href="../../files/news/Year-2026/20260425_cn.pdf" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								發佈: 2026-04-24 【來源：經濟及科技發展局 / 旅遊局 / 博彩監察協調局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 「休」遊巴士·社區探趣明開始試運行 </span><a href="https://www.gcs.gov.mo/news/detail/zh-hant/N26DXX5dwf" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								發佈: 2026-04-22 【來源：經濟及科技發展局 / 旅遊局 / 博彩監察協調局 / 交通事務局 / 治安警察局 / 市政署】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 跨部門推出「休」遊巴士·社區探趣 三主題六路線九上落點聯動三百特色商戶 </span><a href="https://www.gcs.gov.mo/news/detail/zh-hant/N26DVB11ej" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								轉載微信: 2026-04-21 【來源：博彩監察協調局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 博監局領導主管參觀2026年全民國家安全教育展 </span><a href="https://mp.weixin.qq.com/s/K1HxtV3nR2jil_kbN7W9Dw" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								轉載微信: 2026-04-10 【來源：博彩監察協調局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 五．一黃金周將至！商戶舉辦抽獎活動前，請記得向博監局申請許可 </span><a href="https://mp.weixin.qq.com/s/5xd5eJsOp6SZt1vWGTxZ7A" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								轉載微信: 2026-03-17 【來源：博彩監察協調局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 【案中學法】舉辦抽獎要留意！下集 (有片) </span><a href="https://mp.weixin.qq.com/s/-NBhXmoHG6HdrxQ4fG0HxA" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+<tr>
+<th height="47" scope="row" width="23">
+<span class="style23" style="margin-top: -2px; margin-bottom: -2px; font-size: small;">
+<p class="MsoNormal style17" style="margin: 0px 3px ">
+<img alt="" border="0" height="17" src="bullet2.gif" width="17"/></p></span></th>
+<th height="47" scope="row" width="739">
+<table border="0" bordercolor="#CCCCCC" height="60" width="740">
+<tr>
+<th height="56" scope="row" width="100%"><div align="left">
+<p class="MsoNormal style17" style="margin: 0px 3px">
+<span class="style17"><font size="3">
+<span style="font-weight: 400; text-decoration:none; text-underline:none; text-line-through:none">
+								轉載微信: 2026-03-16 【來源：博彩監察協調局】</span></font></span></p></div>
+<div align="left">
+<span lang="zh-tw"> 【案中學法】舉辦抽獎要留意！上集 (有片) </span><a href="https://mp.weixin.qq.com/s/G7hL34R_34LkZMGbM5BO2w" target="_blank">
+<span style="text-underline: none; text-line-through: none; text-decoration: underline">
+<font color="#0000FF" size="3">
+								(全文)</font></span></a></div>
+</th>
+<th height="56" scope="row" width="4"> 
+							</th>
+<th height="56" scope="row" width="152"> 
+							</th>
+</tr>
+</table>
+</th>
+</tr>
+</table>
+<p>
+<!-- InstanceEndEditable --></p></div></td>
+</tr>
+</table></td>
+</tr>
+<tr id="info_section">
+<td class="info_section"><!-- InstanceBeginEditable name="info_section" -->
+<table border="0" cellpadding="0" cellspacing="0" width="97%">
+<tr>
+<td valign="top" width="55%">
+<table border="0" cellpadding="3" cellspacing="0" width="99%">
+<tr>
+<td width="10%"><img height="32" src="../../images/frontpage/icon_links.gif" width="32"/></td>
+<td colspan="3"><span class="wtitle">相關部門網站</span></td>
+</tr>
+<tr>
+<td width="10%"><img height="30" src="../../images/frontpage/icon_desc.gif" width="30"/></td>
+<td nowrap="" width="38%"><a href="http://www.dsec.gov.mo/" target="_blank">統計暨普查局</a> </td>
+<td width="9%"><img height="30" src="../../images/frontpage/icon_mosarg.gif" width="30"/></td>
+<td nowrap="" width="43%"><a href="http://www.gif.gov.mo/" target="_blank">金融情報辦公室<br/>
+</a> </td>
+</tr>
+<tr>
+<td width="10%"><img height="30" src="../../images/frontpage/icon_dsf.gif" width="30"/></td>
+<td nowrap="" width="38%"><a href="http://www.dsf.gov.mo/" target="_blank">財政局</a></td>
+<td width="9%"><img height="30" src="../../images/frontpage/icon_amcm.gif" width="30"/></td>
+<td nowrap="" width="43%"><a href="http://www.amcm.gov.mo/" target="_blank">澳門金融管理局</a></td>
+</tr>
+<tr>
+<td width="10%"><img height="30" src="../../images/frontpage/icon_dst.gif" width="30"/></td>
+<td nowrap="" width="38%"><a href="http://www.macautourism.gov.mo/" target="_blank">旅遊局</a></td>
+<td width="9%"><img height="30" src="../../images/frontpage/icon_ias.gif" width="30"/></td>
+<td nowrap="" width="43%"><a href="http://www.ias.gov.mo/" target="_blank">社會工作局</a></td>
+</tr>
+<tr>
+<td width="9%"><img height="30" src="../../images/frontpage/icon_ca.gif" width="30"/></td>
+<td nowrap="" width="43%"><a href="http://www.ca.gov.mo/" target="_blank">審計署</a></td>
+</tr>
+</table>
+</td>
+<td bgcolor="#FFFFFF" width="1"><img src="../../images/shim.gif" width="1"/></td>
+<td valign="top" width="45%"><!--<table  border="0" cellspacing="0" cellpadding="5">
+                    <tr>
+                      <td>&nbsp;</td>
+                      <td colspan="2"><table width="100%"  border="0" cellspacing="0">
+                          <tr>
+                            <td width="1%"><img src="../../images/information/statistics.gif" width="40" height="24"></td>
+                            <td width="1%">&nbsp;</td>
+                            <td><span class="title">最新統計資料</span></td>
+                          </tr>
+                      </table></td>
+                    </tr>
+                    <tr>
+                      <td width="1%" align="center" nowrap>&nbsp;</td>
+                      <td width="1%" align="center" nowrap><img src="../../images/bullet1.gif"></td>
+                      <td width="99%" nowrap><a href="#">各類博彩項目毛收入</a></td>
+                    </tr>
+                    <tr>
+                      <td width="1%" align="center" nowrap>&nbsp;</td>
+                      <td width="1%" align="center" nowrap><img src="../../images/bullet1.gif"></td>
+                      <td width="99%" nowrap><a href="#">互相博彩及彩票投注額</a></td>
+                    </tr>
+                    <tr>
+                      <td width="1%" align="center" nowrap>&nbsp;</td>
+                      <td width="1%" align="center" nowrap><img src="../../images/bullet1.gif"></td>
+                      <td width="99%" nowrap><a href="#">各種幸運博彩方式的毛收入</a></td>
+                    </tr>
+                    <tr>
+                      <td width="1%" align="center" nowrap>&nbsp;</td>
+                      <td width="1%" align="center" nowrap><img src="../../images/bullet1.gif"></td>
+                      <td width="99%" nowrap><a href="#">幸運博彩承批公司之賭枱、角子機及彈子機數目</a></td>
+                    </tr>
+                    <tr>
+                      <td width="1%" align="center" nowrap>&nbsp;</td>
+                      <td width="1%" align="center" nowrap><img src="../../images/bullet1.gif"></td>
+                      <td nowrap><a href="#">幸運博彩娛樂場數目</a></td>
+                    </tr>
+                  </table>-->
+<table border="0" cellpadding="5" cellspacing="0" width="91%">
+<tr>
+<td align="center" nowrap=""> </td>
+<td align="center" nowrap=""> </td>
+<td nowrap=""> 
+						</td>
+</tr>
+<tr>
+<td align="center" nowrap=""> </td>
+<td align="center" nowrap=""><img alt="" src="../../images/bullet1.gif"/></td>
+<td nowrap=""><a href="../information/DadosEstat_mensal/index.html">每月幸運博彩統計資料</a> </td>
+</tr>
+<tr>
+<td align="center" nowrap="" width="1%"> </td>
+<td align="center" nowrap="" width="1%"><img src="../../images/bullet1.gif"/></td>
+<td nowrap="" width="99%"> <a href="../information/DadosEstat/index.html">每季博彩統計資料</a> </td>
+</tr>
+<tr>
+<td align="center" nowrap=""> </td>
+<td align="center" nowrap=""><img src="../../images/bullet1.gif"/></td>
+<td nowrap=""> <a href="../information/RelContas/index.html">承批公司業績報告</a> </td>
+</tr>
+<tr>
+<td align="center" nowrap="" width="1%"> </td>
+<td align="center" nowrap="" width="1%"><img src="../../images/bullet1.gif"/></td>
+<td nowrap="" width="99%">
+<a href="../egm/regulation/supplier/index.html">獲發許可的博彩機製造商名單</a></td>
+</tr>
+<tr>
+<td align="center" nowrap="" width="1%"> </td>
+<td align="center" nowrap="" width="1%"><img src="../../images/bullet1.gif"/></td>
+<td nowrap="" width="99%">
+<a href="../egm/regulation/slotapproval/index.html#1">獲核准供應本澳的博彩機/裝置/系統名單</a></td>
+</tr>
+<tr>
+<td align="center" nowrap="" width="1%"> </td>
+<td align="center" nowrap="" width="1%"><img src="../../images/bullet1.gif"/></td>
+<td nowrap="" width="99%"> <a href="../services/all-forms.html">表格下載區</a> </td>
+</tr>
+</table>
+</td>
+<td valign="top" width="45%"><div align="right">
+<img alt="wechat" border="0" height="230" src="../../images/frontpage/DICJ WeChat Logo.jpg?04072023" width="180"/> </div></td>
+</tr>
+</table>
+<!-- InstanceEndEditable --><div id="disclaimer" style="visibility:hidden ">
+<div align="center">註: 本網站如若刋登任何法例，均只僅作參考之用。官方版本請參閱澳門特別行政區公報。</div>
+</div></td>
+</tr>
+<tr>
+<td class="bottom_bar"> 澳門南灣大馬路762-804號中華廣場12樓A   電話: (853) 2856 9262    傳真: (853) 2837 0296    Email: <a href="mailto:enquiry@dicj.gov.mo">enquiry@dicj.gov.mo</a> </td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-15030865-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+</body>
+<!-- InstanceEnd --></html>

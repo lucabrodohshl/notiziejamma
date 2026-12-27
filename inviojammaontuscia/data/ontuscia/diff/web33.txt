@@ -1,0 +1,159 @@
+<p class="mb-4"><strong id="novita-size">43 </strong>notizie trovate in ordine alfabetico</p>
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Ufficio Tributi Comunali " class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Ufficio Tributi Comunali "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">23 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">23 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/comunicazione-chiusura-Tributi.html">
+                          Ufficio Tributi Comunali 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Comunicazione chiusura Ufficio lunedì 29 giugno e lunedì 6 luglio 2026. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Ufficio Tributi Comunali '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/comunicazione-chiusura-Tributi.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Ufficio Tributi Comunali }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Ufficio Anagrafe, Protocollo e Stato Civile. " class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADICAIAAABJdyC1AAAHo0lEQVR4Xu3UUXIcuxFE0dz/qrQz2uEOIkqJQnUPObKSinu+qIsEZvgcpn4BwA8hDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAVPIAAKnkAQBSyQMApJIHAEglDwCQSh4AIJU8AEAqeQCAv+rjkx/80T9Y61PbD/7R6q/2t347+w6L7/5F/jt3v7Uvuk0m/94/55s/8eRXG07l4X3Kt2o++Oeqv9df/O38SxQ+fZ//w0c8UX7X4/fxRbcJ5F/6k+/e97/Fu965tT7I+G78SvLwPuUrNR/8c4X8UvvXWKXG9/rT77/qyfd5sgmxvmr9tqcvvy+/5l3vzNan1A/6wufKw/u0X/EfEPJLtV+jjW/0p99/1ZPv82QT4vRV93LFdvyqd70ze9enyMOb/tDUR/anaiyT5uPq6ZNN/We7OQ1qbwd+VtRZO/bjd2gfv43t4LKO9tN6tBvGdrTUzWk5n15uB79e3MyzW/WdLzz15GJ5vjEv59OqLm1sR088vFs+pN//t8j+3aqbh/yJx/+xnsyebD6ezb4/+Hjxg96lfXmO5vuDy+1sDR7O/OBTecOXflDMm3VqfHfH73/y3ejJxbrZ3c5uB5fb2Ro88fBWeb7ff5z+YLX/fMn+zn5qvS3r51X2TS3rn6sM/fTzKraf+8VO1z9XeZf92fJRL//u9XQfL8PRr+20Hbfx6vXnujldmY+WeWOn83hwemeVh+rF+fo82Ptpf+oXO53HJ6/eGvZaP7WjNj5Rb+0vtM+20dimvfI8zk5XTv101MbvW8/uTkvrl/a0jUM/HVlsN6bdtHHo1bBpj9o4a6+08Yl1sfLR6++f9qd+Omrj7NUrw17rp3bUxlt2a39kL7fRPLlyG83amNPMej1q+fp7/PVPvhu/8K/DaRuHfjqy2G5Mu2nj0Kth0x61cbautHz9zO0jw9Gl3P7NaWb9dNTG2atXhr3WT+2ojbfWLbMPyqUmrrI7XXkpVmuwOy2t16OWr7/n+bPzsj1t49BPRxbbjWk3bRx6NWzaozbO1pWWr18xvHPql3LPnZbWT0dtnL16Zdhr/dSO2nhr3TL7oFzy+K7NEJf2tI1Dn4/e7vlnzcv2tI1DPx1ZbDem3bRx6NWwaY/aOPvCledOj5/66aiNQz8dtXH26pVhr/VTO2rjLbu1P7KXPb5rM8SlPW3j0Oej1qv76vndedmetnHopyOL7ca0mzYOvRo27VEbZ1+40mpfOD1+6qejNg79dNTGWy/dGsaq/7DdcG1mt/Z39rLHfbNKG4fNPjP76So12pH1y+l0L1dsx088v3u7tMGwH45+baftuI1Xrz/XzenKfLTMGzudx4PTxb0M9hfWs/s7p94erVKjHVm/2Ok8HqyL9e7pqX25qB6snfn9yo32lsUnm1p2L23qrMaq3HOnpfVLued8evfU7Pnd2+UaGN8dlvPpx/aOH396Pqh81M188dXPGvj9wqdnfrPw6WE8n17KG8flfPqxPfKEP/FpPl2umeo/9pu1P9TetfhkY/Hq9eevbWo0a3PN6s/tzHq1NvN4OLo1v1w9XK7ZvKyzdjwcLXVzWs6nVV2exvNmOHpJfedrr/n9//HRJ9/9vrRefzZl2G+Go1fVp+pr1nfXTOvCP8N+w1g/5XsCOeThp7H/w6+/Avl/CH7ElwSiyMNPU/9CVb4D8PPJww/kf6v4awX8o+QBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqeQBAFLJAwCkkgcASCUPAJBKHgAglTwAQCp5AIBU8gAAqf4D1IKMHXsUYuYAAAAASUVORK5CYII=" title="Ufficio Anagrafe, Protocollo e Stato Civile. "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">18 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">18 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/chiusura-giugno-2026.html">
+                          Ufficio Anagrafe, Protocollo e Stato Civile. 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Comunicazione chiusura Ufficio dal 26/06/2026 al 30/06/2026 ( compresi). 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Ufficio Anagrafe, Protocollo e Stato Civile. '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/chiusura-giugno-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Ufficio Anagrafe, Protocollo e Stato Civile. }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Asl Viterbo - Avviso Pubblico" class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADICAIAAABJdyC1AAAHNklEQVR4Xu3RUXLjOBZE0bf/VXlnMxGtaQQqCZKQxXY/x5zzVbpIQrSqvgB+icoA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZ/u/95295QEv+vz73i37DyvCc8St874eYH//2JV8n/xnLeHv0Yzq8w7eNl/+Z9//J7zoz/cV/yN2dnQff2uyMv/bubKIyPGf6ub7zQ8yPf/uSr5P/jGW8PXq5HXzuB77inzNe/mfe/ye/68z0F6ecXtp56q3Nzvhr784mKsNzpp/rox/i80uOjx/Lvs/f59YPfMU/Z7z8L33/bzj+vdNv8MaPsPPIzmZ4a/wrVIbnjB/rw9/r80vihg8v/PDxHT/wFf+c8fK/9P2/Yfn3LuO1nUd2NsNb41+hMjxk/FIXP1kuVpuvJ370uGF54YjL0+Vgdj2O03kQ/744fX08uh38pPlljq+0E3c2czkezXK0McuzDctnI767Gf9+fVw+Mk3Wr715ej372ltenz6lMjxkfvvl35DHf4vZvMyDbXHD8sIRl6fLwex2Nt10P8s62b/kX5GvcvLCF3FnM5fj0cXm5d3NreVTEd/aHB0fORqb4zgP/jI9+t7sZX/woMrwkPmNj29/9icdyysux/vihusLr0+/7gZxOj6OctHHv4+nxzLH5cd/xfF9/jzPl4yPy7jcDGenFz0+zrOzp64dnxplxPi4jOPjh2U46+FidnY0l9icPfKIyvCQ4x9wPN38k94an5lvuL7t9usuBsuj/TgsTyPubH7e/O3LN4k3jI/LuNwMZ6dnfbbcLOO18cjRcTM9l/GpzW0PZ7OzPltulvERleEJ8brHtx9lNk7D7WDHfMP1bbdfdzEYR0vL5RyH5WnEnc2+8eC3b/g6fPvyqqc2w9np6LOzzW28Nh4Jy81FfGpz28PZ7KzPlptlfERleMJ43fDuJpZ58I7pG25u+2QwjpaWyzkOy9OIO5t948Fv3/C1uuRlOTv+e7azeXmdLgfjKBwH00PreG3nkeUm4lOb2x7OZmd9ttws4yMqwxPG64bc/SVHh9lZf8t0/c1tnwwujsL1cnkacWezbzz47Ru+Vpe83M5isLl5uR18nd8WHy/itZ1HlpuIT21uezibnfXZcrOMj6gMT4jX3Xz7s9lZf8u45Pa2TwYXR+F6uTyNuLP5YfHtZy8z+tlgc/NyO5jFePnsMl7beWS5ifjU5raHs9lZny03y/iIyvCEeNfj2y//kuPsur9r3HN91e3menB2GuVs9jJOx+BY5rj8+PPi2y/eZxwtT192Nl/n33IsrxjjKMfBjp2njptRRnyqDGc9XMzOjuYSm7NHHlEZPrZ83Yjj49H81JCjk9m1i8fno6Xb8fXpy3RH/iBheijtzObNj1l++zLO/Xg0XGzmo6Xrzc5V8+bW5lPT9WlzsLmZ5Wjju14ubnjZHzyoMnxs+brHOMpseiLtL89cPD4fLd3uvz2I/jKfjn+/Ph7dDn7G8h2Wce7Ho+FiMx8tXcz+vOl/bgfX9p+dvueP/9w4PS6PN1xswjwby4hHFzfE6XGTZ8+pDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCr/wIIfBJM751GlwAAAABJRU5ErkJggg==" title="Asl Viterbo - Avviso Pubblico"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">18 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">18 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Contributi-parrucca-.html">
+                          Asl Viterbo - Avviso Pubblico
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Contributi per l'acquisto della parrucca finalizzati ad alleviare il disagio psicologico derivante da patologie che comportano alopecia (DGR 964/2025). 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Asl Viterbo - Avviso Pubblico'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Contributi-parrucca-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Asl Viterbo - Avviso Pubblico}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Avviso pubblico - misure di sostegno alla natalità annualità 2024" class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADICAIAAABJdyC1AAAHjElEQVR4Xu3VUXLcthZF0Tv/UWVmfq/cZQg6BEDKkp1rZ60v9sYBpS6nlPoH4A9RGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKsNv9+2HPPgP+C9/d/6bPvnffGX47T75Bfo7fMHDEU2Mf6PDP1YuVpu/VX7zu+/+cLZTGX67T36B/g5f8HDU0x/3C3/e+MqH756L1aatT/7O05d+9J7b2XlQGfhq53+AP8vf9F0+6sl3f7Lp5qt+59/znsrAVzv/A/xZ/qbv8lFPvvuTTTdf9Tv/nvdUhk8bP2/81Pl5N4vTIUebl3woLgcv42g3eCLeMD9fB3H0Ufmizas+NLjO8uy9eXkdx2kM5o9xel1e3Q6emF9yeNX59OV2Mwa3y5354vSaxXvm0+smz947L+fT4eHpbpbH741Zvd34Ivmj3jvMpndsNy/XwXTpJobng4fy/uSwmV7wAfmWH758kwfv3c7G4LD59mOWdfLkPfPmibz/Q+42/12F82achtwd5eXJk9nt4OV2NgbXZR58N11dz/L4vTGrtxtfZP4Bu+fZq1+PDn1+vm7Oce7xPJ++rS+/wMH11rXMDke3dnejxOx661pGj/KKy/FLnI6PozzZXMv11rVcBw9dr+xeteuz8+baz/ulcWW+tSzjeZTYnPvLte/2ux5uZ+dBZfi0+Yftnmevfj3a9dly8zwOy9NlPFteWcbbo1tP7i43EZebncN4eRTxd25+2u49uz57spl9dP/P5soyht1m13d2+10Pt7PzoOLzWJ+vHcy3ds+zV78ejT7bbX4uDuN0Kdd7yyvLeHt0a9yd7TaHOD7O5v3sMJhuL8RmeXH5cRmfbJ4bF8NuFn12uxmDkLu95ZVzDPNmnkUfpqvv7GbRw+3sPKj4PNbnawfzrd3z7NXPR+E6mC59IA7jdCnXe8sry3h79MS4Hq6D6dIijhKmS7nMg/1LXmKzvLj8uIxPNg+NW1e7ZfTZeTNOr3K6t7xyjaNcTffeLaO/TPfSbhk93M7Og4rPY32+djDf2j3PXn15NIxNjOPjR+NwPn1u+Z5lvD36kPGeeGF8PMQ42m12/Xw0LDcRv2rzxPLKMh767LBZHi3j2fJKxCeb2747WsZDD7ezw+D/sbJ92vzDds+zV18eXcV4efd5HM6nzy3fs4y3Rz8nXrh8/zKG3WbXz0fDchPxqzZPLK8s46HPDpvl0TKeLa9EfLK57bujZTz0cDs7DL51/oN1La84j693R5nj3Oc42w2u5WC8ZNy6ltnh6Nby1vWFUZaD8TzHmJ37y+50LrEZH69lXFnGKNfBE9dbo8wxjqLPDpvr0ShzvLW8EvG6GWWOcRR9eTTKHOMoeridHQbf/q0/WK/ng/Pm9ZLbVy1nc5xN91JOj/Ly5Hbw8v59W3lt8mR2O/i2+k1y8d359OX5Jj7u4ihhuvRI3p/kdDXOxXGTB5PpBTeWV65xlKvp3nZ5Pn2Z3rEd73o4v+TbNKi34ReZf8D5+eAwex3N4nR+vm7meDVmD/dLcX1+jtOld+86ypvf5ei782A+HXL0Q+4uyzw+DuaPcbq8Mse5X4+ei5fMz1fT9mc20efnh5ZXzvHV5+cwDReb6PPz1bR920S8ev+OxX4c1dsK/g3X/yhhpzLArxR/mN7+H+oPFg9UBviV5r9Qs9zBSmWAXyz/VvlrxWOVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFf/AzaLnRhCVTJaAAAAAElFTkSuQmCC" title="Avviso pubblico - misure di sostegno alla natalità annualità 2024"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">16 agosto 2024</span>
+<span class="data d-md-none d-sm-inline-block">16 ago 2024</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Avviso-pubblico---misure-di-sostegno-alla-natalita--annualita--2024.html">
+                          Avviso pubblico - misure di sostegno alla natalità annualità 2024
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          L'avviso è rivolto ai nuclei familiari in cui è presente un minore di 36 mesi o nei quali avverrà una nascita entro il 31.12.2024.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Avviso pubblico - misure di sostegno alla natalità annualità 2024'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Avviso-pubblico---misure-di-sostegno-alla-natalita--annualita--2024.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Avviso pubblico - misure di sostegno alla natalità annualità 2024}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+  const total = 43;
+<a data-element="accessibility-link" href="https://form.agid.gov.it/c_b388/Sito_web_istituzionale_–_Comune_di_Calcata/dichiarazione" title="Dichiarazione di accessibilità">Dichiarazione di accessibilità</a>

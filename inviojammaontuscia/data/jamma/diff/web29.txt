@@ -1,0 +1,10 @@
+<meta content="script-src 'nonce-PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=' 'self' https://www.youtube-nocookie.com https://www.youtube.com https://storage.gra.cloud.ovh.net https://ebbot.eu/api https://analytics.spelinspektionen.se; style-src 'unsafe-inline' https://storage.gra.cloud.ovh.net  https://fonts.googleapis.com  'self'; frame-src youtube-nocookie.com www.youtube-nocookie.com https://www.youtube.com https://api.screen9.com https://qcnl.tv/ https://spelinspektionen.varbi.com/ 'self'; default-src 'self'; img-src 'self' https://i.ytimg.com https://qcnl.tv/ https://storage.gra.cloud.ovh.net data:; font-src 'self' https://storage.gra.cloud.ovh.net https://fonts.gstatic.com/ data:; media-src 'self' https://api.screen9.com https://qcnl.tv/ https://storage.gra.cloud.ovh.net; connect-src 'self' https://ebbot.eu wss://ebbot.eu/api/asyngular/ https://storage.gra.cloud.ovh.net https://analytics.spelinspektionen.se;" http-equiv="Content-Security-Policy"/>
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/match-fixing/">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-1227-text">Match fixing</div>
+<script async="" defer="" nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=" src="/dist/main.bundle.js?v=RYfcYxJcXyR6iE3pu_3YeCCSWRSEcAoqUo_tByxMIxc"></script>
+<script defer="defer" nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=" src="/Util/Find/epi-util/find.js"></script>
+<script nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=">
+<script defer="" nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=">
+<script defer="" nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=">

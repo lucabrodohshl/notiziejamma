@@ -1,0 +1,11 @@
+<p class="mb-4"><strong id="novita-size">7 </strong>notizie trovate in ordine alfabetico</p>
+<img alt="Bando Fiera di Santa Cristina " class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/immagini/agricoltura-e-pesca/agricoltura.3.jpg/jcr:content/agricoltura.3~2022-12-13-12-10-45-519~cache.jpg" title="Bando Fiera di Santa Cristina "/>
+<span class="data d-none d-md-inline-block">12 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">12 giu 2026</span>
+<a class="text-decoration-none" data-element="news-link" href="/notizie/bando-fiera-Santa-Cristina.html">
+                          Bando Fiera di Santa Cristina 
+                          Pubblicazione bando Fiera di Santa Cristina
+<a aria-label="Leggi altro 'Bando Fiera di Santa Cristina '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/bando-fiera-Santa-Cristina.html">
+<span class="visually-hidden">Bando Fiera di Santa Cristina }</span>
+  const total = 7;
+  const actual = 7;

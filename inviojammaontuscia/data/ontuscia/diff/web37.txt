@@ -1,0 +1,53 @@
+                        238 notizie trovate in ordine di pubblicazione
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Cover intervento adulticida zanzare" class="rounded-top img-fluid img-responsive" src="https://comune.castelsantelia.vt.it/wp-content/uploads/2026/06/Cover-intervento-adulticida-zanzare.jpg" title="Cover-intervento-adulticida-zanzare"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">25 GIU 2026</span>
+</div>
+<a class="text-decoration-none" href="https://comune.castelsantelia.vt.it/novita/disinfestazione-adulticida-nel-territorio-comunale-e-nei-parchi-intervento-il-2-luglio-2026/">
+<h3 class="h5 card-title u-grey-light">Disinfestazione adulticida nel territorio comunale e nei parchi: intervento il 2 luglio 2026</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Intervento di disinfestazione adulticida a Castel S. Elia nella notte tra l'1 e il 2 luglio 2026 (ore 00:00 - 05:00). Istruzioni e precauzioni per la cittadinanza su finestre e indumenti.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.castelsantelia.vt.it/wp-content/uploads/2026/06/ANTEPRIMA_CASTELSANTELIA_2026_contributo-parrucca.png" title="ANTEPRIMA_CASTELSANTELIA_2026_contributo-parrucca"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">18 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.castelsantelia.vt.it/novita/pazienti-sottoposti-a-terapie-oncologiche-contributo-per-lacquisto-di-parrucca-2/">
+<h3 class="h5 card-title u-grey-light">Pazienti sottoposti a terapie oncologiche: contributo per l’acquisto di parrucca</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        La domanda deve essere presentata entro il 30 giugno 2026.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<h3 class="h5 card-title u-grey-light">Divieto assoluto di utilizzo dell’acqua proveniente dal pubblico acquedotto – Ordinanza sindacale</h3>
+var twb = {"nonce":"31ce480753","ajax_url":"https://comune.castelsantelia.vt.it/wp-admin/admin-ajax.php","plugin_url":"https://comune.castelsantelia.vt.it/wp-content/plugins/photo-gallery/booster","href":"https://comune.castelsantelia.vt.it/wp-admin/admin.php?page=twbbwg_photo-gallery"};
+var twb = {"nonce":"31ce480753","ajax_url":"https://comune.castelsantelia.vt.it/wp-admin/admin-ajax.php","plugin_url":"https://comune.castelsantelia.vt.it/wp-content/plugins/photo-gallery/booster","href":"https://comune.castelsantelia.vt.it/wp-admin/admin.php?page=twbbwg_photo-gallery"};
+</script><script data-wp-strategy="defer" defer="" id="jetpack-stats-js" src="https://stats.wp.com/e-202627.js"></script><script type="module">

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<link href="https://cloud.typography.com" rel="preconnect"/>
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<meta content="Designline, Pretty Abstract" name="author">
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://assets.juicer.io/embed.css" media="all" rel="stylesheet" type="text/css">
+<link href="https://cloud.typography.com/7541118/6090832/css/fonts.css" rel="stylesheet" type="text/css"/>
+<link href="/assets/css/app.css?v=1.20" rel="stylesheet"/>
+<link href="/assets/favicons/favicon.ico" rel="shortcut icon"/>
+<link href="/assets/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/assets/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/favicons/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/assets/favicons/manifest.json" rel="manifest"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="#fff" name="theme-color"/>
+<meta content="Betting and Gaming Council" name="application-name"/>
+<link href="/assets/favicons/apple-touch-icon-57x57.png" rel="apple-touch-icon" sizes="57x57"/>
+<link href="/assets/favicons/apple-touch-icon-60x60.png" rel="apple-touch-icon" sizes="60x60"/>
+<link href="/assets/favicons/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72"/>
+<link href="/assets/favicons/apple-touch-icon-76x76.png" rel="apple-touch-icon" sizes="76x76"/>
+<link href="/assets/favicons/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114"/>
+<link href="/assets/favicons/apple-touch-icon-120x120.png" rel="apple-touch-icon" sizes="120x120"/>
+<link href="/assets/favicons/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144"/>
+<link href="/assets/favicons/apple-touch-icon-152x152.png" rel="apple-touch-icon" sizes="152x152"/>
+<link href="/assets/favicons/apple-touch-icon-167x167.png" rel="apple-touch-icon" sizes="167x167"/>
+<link href="/assets/favicons/apple-touch-icon-180x180.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/assets/favicons/apple-touch-icon-1024x1024.png" rel="apple-touch-icon" sizes="1024x1024"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Betting and Gaming Council" name="apple-mobile-web-app-title"/>
+<link href="/assets/favicons/apple-touch-startup-image-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1136x640.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1334x750.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-1792x828.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2436x1125.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2208x1242.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2688x1242.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2048x1536.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2224x1668.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2388x1668.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2732x2048.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/apple-touch-startup-image-2160x1620.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)" rel="apple-touch-startup-image"/>
+<link href="/assets/favicons/coast-228x228.png" rel="icon" sizes="228x228" type="image/png"/>
+<meta content="#ffffff" name="msapplication-TileColor"/>
+<meta content="/assets/favicons/mstile-144x144.png" name="msapplication-TileImage"/>
+<meta content="/assets/favicons/browserconfig.xml" name="msapplication-config"/>
+<link href="/assets/favicons/yandex-browser-manifest.json" rel="yandex-tableau-widget"/> <title>News &amp; Opinions | Betting &amp; Gaming Council</title>
+<script>
+        if ((navigator.doNotTrack != "1" && 1) || !1) {
+            window.addEventListener("load", function(){
+                window.cookieconsent.initialise({
+                    "palette": {
+                        "popup": {
+                            "background": "#273476",
+                            "text": "#ffffff",
+                            "link": "#ffffff"
+                        },
+                        "button": {
+                            "background":  "block" === "wire" ? "transparent" :  "#ffffff",
+                            "text": "block" === "wire" ? "#ffffff" : "#000000",
+                            "border":  "block" === "wire" ? "#ffffff" : undefined
+                        },
+    		            "highlight": {
+    			            "background":  "block" === "wire" ? "transparent" :  "#e30613",
+                            "text": "block" === "wire" ? "#e30613" : "#ffffff",
+                            "border":  "block" === "wire" ? "#e30613" : undefined
+    			        }
+                    },
+                    "position": "bottom" === "toppush" ? "top" : "bottom",
+                    "static": "bottom" === "toppush",
+                    "theme": "block",
+                    "type": "info",
+                    "content": {
+                        "message": "This website uses cookies to ensure you get the best experience.&nbsp;",
+                        "dismiss": "Allow cookies",
+                        "link": "Read our cookie policy",
+                        "href": "/privacy-policy",
+    	                "allow":"Allow cookies",
+    	                "deny":"Decline",
+    	                "target":"_blank"
+                    },
+                    "revokable":0 === 1 ? true : false,
+                    "dismissOnScroll":500 > 0 ? 500 : false,
+                    "dismissOnTimeout":0 > 0 ? (0 * 1000) : false,
+                    "cookie": {
+    	                "expiryDays":365 !== 0 ? 365 : 365,
+    	                "secure":0 === 1 ? true : false
+    	            },
+                    onInitialise: function (status) {
+                        var type = this.options.type;
+                        var didConsent = this.hasConsented();
+                        if (type == "opt-in" && didConsent) {
+                            // enable cookies
+                            if (typeof optInCookiesConsented === "function") {
+                                optInCookiesConsented();
+                                console.log("Opt in cookies consented");
+                            } else {
+    	                        console.log("Opt in function not defined!");
+    	                    }
+                        }
+                        if (type == "opt-out" && !didConsent) {
+                            // disable cookies
+                            if (typeof optOutCookiesNotConsented === "function") {
+                                optOutCookiesNotConsented();
+                                console.log("Opt out cookies not consented");
+                            } else {
+    	                        console.log("Opt out function not defined!");
+    	                    }
+                        }
+                    },
+                    onStatusChange: function(status, chosenBefore) {
+                        var type = this.options.type;
+                        var didConsent = this.hasConsented();
+                        if (type == "opt-in" && didConsent) {
+                            // enable cookies
+                            if (typeof optInCookiesConsented === "function") {
+                                optInCookiesConsented();
+                                console.log("Opt in cookies consented");
+                            } else {
+    	                        console.log("Opt in function not defined!");
+    	                    }
+                        }
+                        if (type == "opt-out" && !didConsent) {
+                            // disable cookies
+                            if (typeof optOutCookiesNotConsented === "function") {
+                                optOutCookiesNotConsented();
+                                console.log("Opt out cookies not consented");
+                            } else {
+    	                        console.log("Opt out function not defined!");
+    	                    }
+                        }
+                    },
+                    onRevokeChoice: function() {
+                        var type = this.options.type;
+                        if (type == "opt-in") {
+                            // disable cookies
+                            if (typeof optInCookiesRevoked === "function") {
+                                optInCookiesRevoked();
+                                console.log("Opt in cookies revoked");
+                            } else {
+    	                        console.log("Opt in revoked function not defined!");
+    	                    }
+                        }
+                        if (type == "opt-out") {
+                            // enable cookies
+                            if (typeof optOutCookiesRevoked === "function") {
+                                optOutCookiesRevoked();
+                                console.log("Opt out cookies revoked");
+                            } else {
+    	                        console.log("Opt out revoked function not defined!");
+    	                    }
+                        }
+                    }
+                });
+            });
+        } else if (1) {
+	        // disable cookies
+            if (typeof optOutCookiesNotConsented === "function") {
+                optOutCookiesNotConsented();
+                console.log("Opt out cookies not consented");
+            } else {
+    	        console.log("Opt out function not defined!");
+    	    }
+	    }
+    </script>
+<script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments)};
+gtag('js', new Date());
+gtag('config', 'G-YCZFVVTGWQ', {'send_page_view': true,'anonymize_ip': false,'link_attribution': false,'allow_display_features': false});
+</script><meta content="SEOmatic" name="generator"/>
+<meta content="What's new in the UK betting and gaming industry? Find out by visiting our news pages." name="description"/>
+<meta content="no-referrer-when-downgrade" name="referrer"/>
+<meta content="all" name="robots"/>
+<meta content="en_EN" property="og:locale"/>
+<meta content="Betting &amp; Gaming Council" property="og:site_name"/>
+<meta content="website" property="og:type"/>
+<meta content="https://bettingandgamingcouncil.com/news" property="og:url"/>
+<meta content="News &amp; Opinions" property="og:title"/>
+<meta content="What's new in the UK betting and gaming industry? Find out by visiting our news pages." property="og:description"/>
+<meta content="https://bettingandgamingcouncil.com/uploads/_1200x630_fit_center-center_82_none/bgc-social-logo.png?mtime=1610629230" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="523" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@BetGameCouncil" name="twitter:site"/>
+<meta content="@BetGameCouncil" name="twitter:creator"/>
+<meta content="News &amp; Opinions" name="twitter:title"/>
+<meta content="What's new in the UK betting and gaming industry? Find out by visiting our news pages." name="twitter:description"/>
+<meta content="https://bettingandgamingcouncil.com/uploads/_800x418_fit_center-center_82_none/bgc-social-logo.png?mtime=1610629230" name="twitter:image"/>
+<meta content="800" name="twitter:image:width"/>
+<meta content="349" name="twitter:image:height"/>
+<link href="https://bettingandgamingcouncil.com/news" rel="canonical"/>
+<link href="https://bettingandgamingcouncil.com" rel="home"/>
+<link href="https://bettingandgamingcouncil.com/humans.txt" rel="author" type="text/plain"/>
+<link href="https://bettingandgamingcouncil.com/cpresources/dde3f89f/css/cookieconsent.min.css?v=1645471746" rel="stylesheet"/></link></meta></head>
+<body><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YCZFVVTGWQ"></script>
+<header>
+<div class="grid-container">
+<div class="grid-x grid-padding-y">
+<div class="cell medium-6 header-logo"><a href="/"><img alt="Betting and Gaming Council logo" data-rjs="2" src="/assets/images/bgc-cis-logo.png"/></a></div>
+<div class="cell medium-6 flex-container align-bottom header-right">
+<!--
+                <div class="signup">
+                    <button class="clear secondary button" data-open="signup-modal">BGC News signup</button>
+                </div>
+                -->
+<div class="social">
+<a href="https://twitter.com/BetGameCouncil" target="_blank"><i class="fab fa-2x fa-x-twitter"></i> </a>
+<a _blank="" href="https://www.linkedin.com/company/betting-and-gaming-council"><i class="fab fa-2x fa-linkedin"></i></a> 
+    <a href="https://www.youtube.com/channel/UC0VRdWVX4sX40GMfkrvIVeA" target="_blank"><i class="fab fa-2x fa-youtube"></i></a>
+</div> </div>
+</div>
+</div>
+</header>
+<div data-sticky-container="" id="nav-container">
+<nav class="sticky" data-options="marginTop:0;stickyOn:small;" data-sticky="" data-top-anchor="nav-container" id="nav-top" style="width:100%">
+<div class="grid-container">
+<div class="title-bar" data-hide-for="medium" data-responsive-toggle="responsive-menu">
+<div class="title-bar-left">
+<div class="title-bar-title"><a href="/" title="Home"><img alt="BGC Logo" data-rjs="2" src="/assets/images/bgc-logo-white.png"/></a></div>
+</div>
+<div class="title-bar-right">
+<button class="menu-icon" data-toggle="responsive-menu" type="button"></button>
+</div>
+</div>
+<div class="top-bar" id="responsive-menu">
+<div class="top-bar-left">
+<ul class="menu vertical medium-horizontal menu" data-parent-link="true" data-responsive-menu="accordion medium-dropdown" data-submenu-toggle="">
+<li class=""><a href="https://bettingandgamingcouncil.com/safer-gambling-initiatives">Safer Gambling Initiatives</a>
+<ul class="vertical menu">
+<li><a href="https://bettingandgamingcouncil.com/safer-gambling-initiatives/protecting-young-people">Protecting Young People</a></li>
+<li><a href="https://bettingandgamingcouncil.com/safer-gambling-initiatives/betting-and-gaming-council-code-of-conduct">Betting &amp; Gaming Council Code of Conduct</a></li>
+<li><a href="https://bettingandgamingcouncil.com/safer-gambling-initiatives/player-protection">Player Protection</a></li>
+<li><a href="https://bettingandgamingcouncil.com/safer-gambling-initiatives/safer-gambling-week">Safer Gambling Week</a></li>
+<li><a href="https://bettingandgamingcouncil.com/safer-gambling-initiatives/advertising-marketing">Responsible Advertising &amp; Marketing</a></li>
+</ul>
+</li>
+<li class=""><a href="https://bettingandgamingcouncil.com/the-black-market">The Black Market</a>
+<ul class="vertical menu">
+<li><a href="https://bettingandgamingcouncil.com/the-black-market/spot-the-black-market">Spot the Black Market</a></li>
+<li><a href="https://bettingandgamingcouncil.com/the-black-market/are-using-a-regulated-site">Are you using a regulated site?</a></li>
+</ul>
+</li>
+<li class="current"><a href="https://bettingandgamingcouncil.com/news">News &amp; Opinions</a>
+</li>
+<li class=""><a href="https://bettingandgamingcouncil.com/members">Members</a>
+<ul class="vertical menu">
+<li><a href="https://bettingandgamingcouncil.com/members/codes-of-conduct">BGC Codes of Conduct</a></li>
+<li><a href="https://bettingandgamingcouncil.com/members/membership-benefits-list">Membership Benefits &amp; List</a></li>
+<li><a href="https://bettingandgamingcouncil.com/members/diversity-equity-and-inclusion">Diversity, Equity and Inclusion</a></li>
+<li><a href="https://bettingandgamingcouncil.com/members/igrg">IGRG</a></li>
+<li><a href="https://bettingandgamingcouncil.com/members/amlg">GAMLG</a></li>
+<li><a href="https://bettingandgamingcouncil.com/members/sbif-training">SBIF Training</a></li>
+<li><a href="https://bettingandgamingcouncil.com/members/myth-busters">Myth busters</a></li>
+</ul>
+</li>
+<li class=""><a href="https://bettingandgamingcouncil.com/associate-membership">Associate Members</a>
+<ul class="vertical menu">
+<li><a href="https://bettingandgamingcouncil.com/associate-membership/current-associates">Current Associates</a></li>
+</ul>
+</li>
+<li class=""><a href="https://bettingandgamingcouncil.com/policy">Policy</a>
+<ul class="vertical menu">
+<li><a href="https://bettingandgamingcouncil.com/policy/research-and-reports">Research and Reports</a></li>
+<li><a href="https://bettingandgamingcouncil.com/policy/committees-and-working-groups">Committees</a></li>
+</ul>
+</li>
+<li class=""><a href="https://bettingandgamingcouncil.com/about-us">About Us</a>
+<ul class="vertical menu">
+<li><a href="https://bettingandgamingcouncil.com/about-us/our-people">Our People</a></li>
+<li><a href="https://bettingandgamingcouncil.com/about-us/careers">Careers</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="top-bar-right">
+<a href="/search"><i class="far fa-2x fa-search"></i></a>
+</div>
+</div>
+</div>
+</nav>
+</div>
+<div class="info bg-grey" id="hero">
+<div class="grid-container">
+<div class="grid-x grid-margin-x pagetitle">
+<div class="cell hide-for-small-only large-3 medium-3 medium-offset-1 hero-info--icon">
+<img src="https://bettingandgamingcouncil.com/uploads/icons/policy.svg"/>
+</div>
+<div class="cell medium-7 large-7">
+<div class="hero-info--title">
+                    NEWS &amp; OPINIONS
+                </div>
+<div class="hero-info--text">
+                    What's new in the UK betting and gaming industry
+                </div>
+</div>
+</div>
+</div>
+</div>
+<main>
+<div class="grid-container pb">
+<div class="grid-x grid-margin-x grid-margin-y small-up-2 medium-up-3" data-equalize-by-row="true" data-equalizer="">
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/as-the-world-cup-approaches-illegal-gambling-advertising-is-booming"><img src="/imager/common/posts/77870/World-Cup-betting_85e1e34d394e3883aeddbbdeba9eda8f.jpg" title="World Cup betting"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">3 June 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/as-the-world-cup-approaches-illegal-gambling-advertising-is-booming">As the World Cup approaches, illegal gambling advertising is booming</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/as-the-world-cup-approaches-illegal-gambling-advertising-is-booming">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/before-the-gambling-commission-makes-any-decision-on-fras-it-must-answer-these-questions"><img src="/imager/common/posts/55192/GH_0578_85e1e34d394e3883aeddbbdeba9eda8f.jpg" title="GH 0578"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">21 May 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/before-the-gambling-commission-makes-any-decision-on-fras-it-must-answer-these-questions">Before the Gambling Commission makes any decision on FRAs, it must answer these questions</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/before-the-gambling-commission-makes-any-decision-on-fras-it-must-answer-these-questions">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/black-market-betting-to-hit-33bn-by-2028-as-forecasts-show-one-in-five-stakes-could-go-illegal"><img src="/imager/common/posts/67983/STILL-HANDS_cbbc0a6a391e3d1d0a2739208c1b6068_85e1e34d394e3883aeddbbdeba9eda8f.jpg" title="STILL HANDS cbbc0a6a391e3d1d0a2739208c1b6068"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">21 May 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/black-market-betting-to-hit-33bn-by-2028-as-forecasts-show-one-in-five-stakes-could-go-illegal">BLACK MARKET BETTING TO HIT £33BN BY 2028 AS FORECASTS SHOW ONE IN FIVE STAKES COULD GO ILLEGAL</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/black-market-betting-to-hit-33bn-by-2028-as-forecasts-show-one-in-five-stakes-could-go-illegal">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/safer-gambling-week-2025-drives-record-use-of-safer-gambling-tools"><img src="/imager/common/posts/61079/SGW2025_85e1e34d394e3883aeddbbdeba9eda8f.jpg" title="SGW2025"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">14 May 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/safer-gambling-week-2025-drives-record-use-of-safer-gambling-tools">SAFER GAMBLING WEEK 2025 DRIVES RECORD USE OF SAFER GAMBLING TOOLS</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/safer-gambling-week-2025-drives-record-use-of-safer-gambling-tools">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/gambling-checks-must-be-frictionless-or-theyve-gone-too-far"><img src="/imager/common/posts/77676/Louie-French-MP_85e1e34d394e3883aeddbbdeba9eda8f.jpeg" title="Louie French MP"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">13 May 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/gambling-checks-must-be-frictionless-or-theyve-gone-too-far">Gambling checks must be frictionless or they’ve gone too far</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/gambling-checks-must-be-frictionless-or-theyve-gone-too-far">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/watch-bgc-launches-new-careers-video-series-showcasing-the-people-behind-the-betting-and-gaming-industry"><img src="/imager/common/posts/77596/Screenshot-2026-05-11-152739_85e1e34d394e3883aeddbbdeba9eda8f.png" title="Screenshot 2026 05 11 152739"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">11 May 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/watch-bgc-launches-new-careers-video-series-showcasing-the-people-behind-the-betting-and-gaming-industry">WATCH: BGC launches new careers video series showcasing the people behind the betting and gaming industry</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/watch-bgc-launches-new-careers-video-series-showcasing-the-people-behind-the-betting-and-gaming-industry">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/black-market-betting-nears-17bn-as-illegal-gambling-triples-since-2019-and-doubles-in-two-years"><img src="/imager/common/posts/60521/bmpiccy_85e1e34d394e3883aeddbbdeba9eda8f.png" title="Bmpiccy"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">8 May 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/black-market-betting-nears-17bn-as-illegal-gambling-triples-since-2019-and-doubles-in-two-years">BLACK MARKET BETTING NEARS £17BN AS ILLEGAL GAMBLING TRIPLES SINCE 2019 AND DOUBLES IN TWO YEARS</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/black-market-betting-nears-17bn-as-illegal-gambling-triples-since-2019-and-doubles-in-two-years">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/st-leger-at-250-dont-bet-against-british-racing"><img src="/imager/common/posts/77004/Sally-Portrait_85e1e34d394e3883aeddbbdeba9eda8f.jpeg" title="Sally Portrait"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">5 May 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/st-leger-at-250-dont-bet-against-british-racing">St Leger at 250: don’t bet against British racing</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/st-leger-at-250-dont-bet-against-british-racing">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/watch-bgc-charity-bet-delivers-funding-boost-for-local-charity"><img src="/imager/common/posts/76851/Dawley-Town-Hall-Shaun-Davies-MP_6_85e1e34d394e3883aeddbbdeba9eda8f.jpg" title="Dawley Town Hall Shaun Davies MP 6"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">29 April 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/watch-bgc-charity-bet-delivers-funding-boost-for-local-charity">WATCH: BGC CHARITY BET DELIVERS FUNDING BOOST FOR LOCAL CHARITY</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/watch-bgc-charity-bet-delivers-funding-boost-for-local-charity">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-container pb">
+<div class="grid-x">
+<div class="cell small-6"></div>
+<div class="cell small-6 text-right"><a class="small button" href="https://bettingandgamingcouncil.com/news/p2">Next Page &gt;</a></div>
+</div>
+</div>
+</main>
+<footer id="footer">
+<div class="grid-container">
+<div class="grid-x">
+<div class="cell large-2">
+<nav id="nav-footer">
+<ul>
+<li><a href="https://bettingandgamingcouncil.com/contact-us">Contact Us</a></li>
+<li><a href="https://bettingandgamingcouncil.com/about-us">About Us</a></li>
+<li><a href="https://bettingandgamingcouncil.com/privacy-policy">Privacy Policy</a></li>
+<li><a href="https://bettingandgamingcouncil.com/terms-of-use">Terms of Website Use</a></li>
+<li><a href="https://bettingandgamingcouncil.com/site-map">Site Map</a></li>
+</ul>
+</nav>
+</div>
+<div class="cell large-4"><!-- <button class="footer-signup button" data-open="signup-modal">Subscribe to BGC News</button> --></div>
+<div class="cell large-2 large-offset-4 large-text-right">
+<img alt="BGC Logo" src="/assets/svg/bgc-logo-white.svg" width="130"/>
+<div class="social">
+<a href="https://twitter.com/BetGameCouncil" target="_blank"><i class="fab fa-2x fa-x-twitter"></i> </a>
+<a _blank="" href="https://www.linkedin.com/company/betting-and-gaming-council"><i class="fab fa-2x fa-linkedin"></i></a> 
+    <a href="https://www.youtube.com/channel/UC0VRdWVX4sX40GMfkrvIVeA" target="_blank"><i class="fab fa-2x fa-youtube"></i></a>
+</div> </div>
+</div>
+<hr/>
+<div class="grid-x align-bottom">
+<div class="cell medium-7">
+<small><strong>©Betting and Gaming Council 2026. All rights reserved.</strong><br/>
+                Registered address: 1 Seebeck Place, Knowlhill, Milton Keynes, Buckinghamshire, MK5 8FR<br/>Registered Company No: 12213577</small>
+</div>
+<div class="cell medium-5 text-center medium-text-right"><small>Website by <a href="https://designlinecreative.co.uk" target="_blank">designlinecreative.co.uk</a></small></div>
+</div>
+</div>
+</footer>
+<div class="large reveal" data-reveal="" id="signup-modal">
+<style>input.email-7726 {display:none}</style>
+<div class="grid-x">
+<div class="cell medium-6 medium-order-2">
+<div class="bg-blue text-center">
+<img alt="Betting &amp; Gaming Council logo" src="/assets/svg/bgc-logo-white.svg"/>
+<form accept-charset="utf-8" action="" id="cm-form" method="post">
+<input name="CRAFT_CSRF_TOKEN" type="hidden" value="BwS7__7kV9cPzXpoPmbAyjZNDlxevIXaDklCKXLcXr2KDE91tJAI311z1JmsrBGAQrwCKVAgpaFYF2kZJPOxhToWN10qumv2uUQWF_jfSZA="/>
+<input name="action" type="hidden" value="cm-lists/subscribe">
+<input name="listId" type="hidden" value="d70be9ed8751da76db18b94df5b78681226ac400d411871d17d87bcf1e520623df7bfd0817e104c08038bde75663c91b"/>
+<p class="h4">Hello, sign up to our newsletter to receive the latest betting and gaming news.</p>
+<input name="fullname" placeholder="Your name" required="" type="text"/>
+<input name="email" placeholder="Email Address" required="" type="email"/>
+<input class="email-7726" name="email-7726" placeholder="Please leave this blank" type="text" value=""/>
+<button class="white hollow expanded button" type="submit">Subscribe</button>
+</input></form>
+<small>We will protect your personal information.<br/><a href="/privacy-policy/">Read our privacy policy</a></small>
+</div>
+</div>
+<div class="cell medium-6 medium-order-1 modal-img" style="background-image: url( /imager/common/30423/BCG-SIGN-UP-GRAPHIC-2-small_c5cfa796395c88c300ab052bb6914a31.jpg );"></div>
+</div>
+<button aria-label="Close modal" class="close-button" data-close="" type="button">
+<span aria-hidden="true">×</span>
+</button>
+</div>
+<div class="reveal large" data-reveal="" id="videoModal">
+<div class="responsive-embed widescreen"></div>
+<button aria-label="Close modal" class="close-button" data-close="" type="button">
+<span aria-hidden="true">×</span>
+</button>
+</div>
+<script src="/assets/js/app.js?v=1.20"></script>
+<script type="application/ld+json">{"@context":"http://schema.org","@graph":[{"@type":"WebPage","author":{"@id":"https://bettingandgamingcouncil.com#identity"},"copyrightHolder":{"@id":"https://bettingandgamingcouncil.com#identity"},"copyrightYear":"2020","creator":{"@id":"https://bettingandgamingcouncil.com#creator"},"dateModified":"2022-11-17T10:55:09+00:00","datePublished":"2020-12-30T10:52:00+00:00","description":"What's new in the UK betting and gaming industry? Find out by visiting our news pages.","headline":"News & Opinions","image":{"@type":"ImageObject","url":"https://bettingandgamingcouncil.com/uploads/_1200x630_fit_center-center_82_none/bgc-social-logo.png?mtime=1610629230"},"inLanguage":"en","mainEntityOfPage":"https://bettingandgamingcouncil.com/news","name":"News & Opinions","publisher":{"@id":"https://bettingandgamingcouncil.com#creator"},"url":"https://bettingandgamingcouncil.com/news"},{"@id":"https://bettingandgamingcouncil.com#identity","@type":"NGO","email":"info@BettingandGamingCouncil.com","image":{"@type":"ImageObject","height":"105","url":"https://bettingandgamingcouncil-ydif.temp-dns.com/uploads/bgc-cis-logo@2x.png","width":"600"},"logo":{"@type":"ImageObject","height":"60","url":"https://bettingandgamingcouncil.com/uploads/_600x60_fit_center-center_82_none/bgc-cis-logo@2x.png?mtime=1610100989","width":"343"},"name":"Betting & Gaming Council","telephone":"+442074342111","url":"https://bettingandgamingcouncil.com"},{"@id":"https://designlinecreative.co.uk/#creator","@type":"LocalBusiness","alternateName":"D/C","name":"Designline Creative","priceRange":"$","url":"https://designlinecreative.co.uk"},{"@type":"BreadcrumbList","description":"Breadcrumbs list","itemListElement":[{"@type":"ListItem","item":"https://bettingandgamingcouncil.com","name":"Home","position":1},{"@type":"ListItem","item":"https://bettingandgamingcouncil.com/news","name":"News & Opinions","position":2}],"name":"Breadcrumbs"}]}</script><script src="https://bettingandgamingcouncil.com/cpresources/dde3f89f/js/cookieconsent.min.js?v=1645471746"></script></body>
+</html>

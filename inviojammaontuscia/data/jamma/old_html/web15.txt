@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="el-gr">
+<head>
+<base href="https://www.gamingcommission.gov.gr/index.php/enimerosi/deltia-typou"/>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<meta content="ict" name="author"/>
+<title>Δελτία τύπου/ Ανακοινώσεις</title>
+<link href="/templates/eeep/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon"/>
+<link href="https://www.gamingcommission.gov.gr/index.php/component/search/?Itemid=258&amp;format=opensearch" rel="search" title="Αναζήτηση Επιτροπή Εποπτείας και Ελέγχου Παιγνίων" type="application/opensearchdescription+xml"/>
+<link href="https://www.gamingcommission.gov.gr/media/com_acymailing/css/module_default.css?v=1535531533" rel="stylesheet" type="text/css"/>
+<link href="/media/mod_languages/css/template.css" rel="stylesheet" type="text/css"/>
+<link href="https://www.gamingcommission.gov.gr/plugins/system/fmalertcookies/assets/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+<link href="https://www.gamingcommission.gov.gr/plugins/system/fmalertcookies/assets/css/custom.css" rel="stylesheet" type="text/css"/>
+<script async="async" src="https://www.gamingcommission.gov.gr/media/com_acymailing/js/acymailing_module.js?v=5104" type="text/javascript"></script>
+<script type="text/javascript">
+	if(typeof acymailingModule == 'undefined'){
+				var acymailingModule = [];
+			}
+			
+			acymailingModule['emailRegex'] = /^[a-z0-9!#$%&\'*+\/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&\'*+\/=?^_`{|}~-]+)*\@([a-z0-9-]+\.)+[a-z0-9]{2,10}$/i;
+
+			acymailingModule['NAMECAPTION'] = 'Ονοματεπώνυμο';
+			acymailingModule['NAME_MISSING'] = 'Εισάγετε το ονοματεπώνυμό σας';
+			acymailingModule['EMAILCAPTION'] = 'γράψτε το e-mail σας…';
+			acymailingModule['VALID_EMAIL'] = 'Εισάγετε μια σωστή ηλεκτρονική διεύθυνση';
+			acymailingModule['ACCEPT_TERMS'] = 'Δείτε τους Όρους και τους Περιορισμούς';
+			acymailingModule['CAPTCHA_MISSING'] = 'Εισάγετε τον κωδικό ασφαλείας που φαίνεται στην εικόνα';
+			acymailingModule['NO_LIST_SELECTED'] = 'Επιλέξτε τις λίστες που θέλετε να εγγραφείτε';
+		
+	</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="xWvwn29XJaPuE_IC1MGEHJyqbVw6KR4VBgEAXfnhbyI" name="google-site-verification"/>
+<link href="/templates/eeep/css/foundation.css" rel="stylesheet"/>
+<link href="/templates/eeep/css/template.css" rel="stylesheet"/>
+<link href="/DataTables-1.10.10/media/css/jquery.dataTables.css" rel="stylesheet" type="text/css"/>
+<style class="init" type="text/css">
+</style>
+<link href="/templates/eeep/css/single.css" rel="stylesheet">
+<script src="/templates/eeep/js/vendor/modernizr.js"></script>
+<script src="/templates/eeep/js/vendor/jquery.js"></script>
+<script type="text/javascript">jQuery.noConflict();</script> <!--me ayti ti grammi diorthothikan ta datatables  -->
+<script src="/templates/eeep/js/vendor/jquery.cookie.js"></script>
+<!--[if lt IE 9]>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.6.2/html5shiv.js"></script>
+  <script src="//s3.amazonaws.com/nwapi/nwmatcher/nwmatcher-1.2.5-min.js"></script>
+  <script src="//html5base.googlecode.com/svn-history/r38/trunk/js/selectivizr-1.0.3b.js"></script>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/respond.js/1.1.0/respond.min.js"></script>
+  <![endif]-->
+<script language="javascript" src="//code.jquery.com/jquery-1.11.3.min.js" type="text/javascript">
+</script>
+<script language="javascript" src="/DataTables-1.10.10/media/js/jquery.dataTables.js" type="text/javascript">
+</script>
+<script class="init" language="javascript" type="text/javascript">
+	
+
+
+
+$(document).ready(function() {
+    $('#dioikitikes').DataTable( 
+	{
+        "language": 
+		{
+           "lengthMenu": "Εμφάνιση/σελίδα_MENU_",
+            "zeroRecords": "Δεν βρέθηκαν εγγραφές",
+            "info": "Σελίδα _PAGE_ από _PAGES_",
+            "infoEmpty": "Δεν υπάρχουν εγγραφές",
+            "infoFiltered": "(Επιλογή από _MAX_ συνολικά εγγραφές)"	,
+			"search": "Αναζήτηση",
+			"paginate": {
+				"first":      "Πρώτη",
+				"previous":   "Προηγούμενη",
+				"next":       "Επόμενη",
+				"last":       "Τελευταία"
+				}
+		} ,
+		"order": [[ 0, "desc" ]]
+		
+		
+	
+	
+	
+	});
+	
+} );
+
+
+	</script>
+</link></head>
+<body class="default"><!--googleoff: all--><div class="cadre_alert_cookies" id="cadre_alert_cookies" style="opacity:1;text-align:center; margin:0px;"><div class="cadre_inner_alert_cookies" style="display: inline-block;width: 100%;margin:auto;max-width:100%;background-color: #1a3362;border: 1px solid #eeeeee;"><div class="cadre_inner_texte_alert_cookies" style="display: inline-block;padding:10px;color: #ffffff"><div class="cadre_texte"><p>Ο ιστότοπος χρησιμοποιεί τα αναγκαία cookies για καλύτερη εμπειρία πλοήγησης. Με τη χρήση του αποδέχεστε τη χρήση των cookies.</p></div><div class="cadre_bouton"><div class="col-md-6 col-sm-6 btn_close" style="margin:0;text-align:center"><button class="btn btn-warning popup-modal-dismiss" onclick="CloseCadreAlertCookie();" style="color:#eeeeee">Αποδοχή</button></div><div class="col-md-6 col-sm-6 btn_readmore" style="margin:0;text-align:center"><a class="btn btn-inverse read_more" href="/index.php/cookies" style="color:#eeeeee">Περισσότερα</a></div></div></div></div></div><!--googleon: all--><script type="text/javascript">/*<![CDATA[*/var name = "fmalertcookies" + "=";var ca = document.cookie.split(";");var acceptCookie = false;for(var i=0; i<ca.length; i++) {var c = ca[i];while (c.charAt(0)==" ") c = c.substring(1);if (c.indexOf(name) == 0){ acceptCookie = true; document.getElementById("cadre_alert_cookies").style.display="none";}}var d = new Date();d.setTime(d.getTime() + (3*(24*60*60*1000)));var expires_cookie = "expires="+d.toUTCString();function CloseCadreAlertCookie(){document.getElementById('cadre_alert_cookies').style.display='none'; document.cookie='fmalertcookies=true; '+expires_cookie+'; path=/';}/*]]>*/</script>
+<header>
+<div class="row">
+<div class="large-12 columns">
+<ul class="top-menu-left">
+<li dir="ltr">
+<a class="language active" href="/index.php/enimerosi/deltia-typou">
+							EL						</a>
+</li>
+<li dir="ltr">
+<a class="language" href="/index.php/en/">
+							EN						</a>
+</li>
+<!--<li><a href="#" class="accesibility separator" id="decrease"></a></li>-->
+<li><a class="accesibility" href="#" id="reset"></a></li>
+<li><a class="accesibility" href="#" id="increase"></a></li>
+<!--<li><a href="#" class="separator"><img src="/templates/eeep/img/amea-icon.png" alt="Προβολή για ΑΜΕΑ">Για ΑμεΑ</a></li> 
+          <li><a href="#" id="white-blue" class="accesibility separator body-color"><img src="/templates/eeep/img/amea-blue.png" alt="High Contrast"></a></li>
+          <li><a href="#" id="white-green" class="accesibility body-color"><img src="/templates/eeep/img/amea-green.png" alt="High Contrast"></a></li>
+          <li><a href="#" id="white-red" class="accesibility body-color"><img src="/templates/eeep/img/amea-red.png" alt="High Contrast"></a></li>
+          <li><a href="#" id="black-yellow" class="accesibility body-color"><img src="/templates/eeep/img/amea-yellow.png" alt="High Contrast"></a></li>-->
+</ul>
+<script>
+(function ($) {
+
+var body_color = $.cookie('body_color');
+if (body_color != null) {
+  $( "body" ).addClass(body_color);
+}
+
+$( "#white-blue" ).click(function( event ) {
+  event.preventDefault();
+  remove_amea_class();
+  $.cookie('body_color', null, { path: '/' });
+  $.removeCookie('body_color');
+});
+
+$( "#white-green" ).click(function( event ) {
+  event.preventDefault();
+  var body_color="white-green";
+  remove_amea_class();
+  $( "body" ).addClass(body_color);
+  $.cookie('body_color', body_color, { path: '/', expires: 3 });
+});
+
+$( "#white-red" ).click(function( event ) {
+  event.preventDefault();
+  var body_color="white-red";
+  remove_amea_class();
+  $( "body" ).addClass(body_color);
+  $.cookie('body_color', body_color, { path: '/', expires: 3 });
+});
+
+$( "#black-yellow" ).click(function( event ) {
+  event.preventDefault();
+  var body_color="black-yellow";
+  remove_amea_class();
+  $( "body" ).addClass(body_color);
+  $.cookie('body_color', body_color, { path: '/', expires: 3 });
+});
+
+function remove_amea_class() {
+$( "body" ).removeClass('black-yellow white-green white-red');
+}
+
+
+
+jQuery( "body" ).css("transform-origin", "10% 10%");
+jQuery( "body" ).css("-ms-transform-origin", "10% 10%");
+jQuery( "body" ).css("-webkit-transform-origin", "10% 10%");
+
+var body_scale = $.cookie('body_scale');
+if (body_scale == null) {
+  $.cookie('body_scale', '1.00', { path: '/', expires: 3 });
+  body_scale = 1.00;
+}
+else {
+  jQuery( "body" ).css("transform", "scale("+ body_scale +")");
+  jQuery( "body" ).css("-ms-transform", "scale("+ body_scale +")");
+  jQuery( "body" ).css("-webkit-transform", "scale("+ body_scale +")");
+  body_scale = parseFloat(body_scale);
+}
+
+
+
+
+
+
+
+jQuery( "#increase" ).click(function( event ) {
+  event.preventDefault();
+  body_scale+=0.10;
+  jQuery( "body" ).css("transform", "scale("+ body_scale +")");
+  jQuery( "body" ).css("-ms-transform", "scale("+ body_scale +")");
+  jQuery( "body" ).css("-webkit-transform", "scale("+ body_scale +")");
+  $.cookie('body_scale', body_scale, { path: '/', expires: 3 });
+});
+
+jQuery( "#decrease" ).click(function( event ) {
+  event.preventDefault();
+  body_scale=body_scale-0.10;
+  jQuery( "body" ).css("transform", "scale("+ body_scale +")");
+  jQuery( "body" ).css("-ms-transform", "scale("+ body_scale +")");
+  jQuery( "body" ).css("-webkit-transform", "scale("+ body_scale +")");
+  $.cookie('body_scale', body_scale, { path: '/', expires: 3 });
+});
+
+jQuery( "#reset" ).click(function( event ) {
+  event.preventDefault();
+  body_scale=1.00;
+  jQuery( "body" ).css("transform", "scale("+ body_scale +")");
+  jQuery( "body" ).css("-ms-transform", "scale("+ body_scale +")");
+  jQuery( "body" ).css("-webkit-transform", "scale("+ body_scale +")");
+  $.cookie('body_scale', body_scale, { path: '/', expires: 3 });
+});
+
+$(document.body).on("open.fndtn.clearing", function(event) {
+  //console.info("About to open thumbnail with src ", $('img', event.target).attr('src'));
+  $("body").css('transform', '');
+});
+
+}(jQuery));
+
+
+
+
+
+</script>
+<ul class="top-menu-right">
+<li><a href="/index.php/mailing-list/user/modify">ΣΥΝΔΡΟΜΗΤΕΣ <img alt="ΣΥΝΔΡΟΜΗΤΕΣ" src="/images/header/newsletter-icon.png"/></a></li>
+<li><a href="/index.php/sitemap">ΧΑΡΤΗΣ ΙΣΤΟΤΟΠΟΥ <img alt="SITE MAP" src="/images/header/sitemap-icon.png"/></a></li>
+</ul>
+</div>
+</div>
+<div class="row">
+<div class="large-12 columns">
+<a href="/" id="logo"><img alt="ΕΕΕΠ Logo" src="/templates/eeep/img/eeep-logo.png"/></a>
+<div id="social-and-login">
+<ul class="header-social-media">
+<li><a href="/index.php/deltia-typou-blog?format=feed&amp;type=rss" target="_blank"><img alt="RSS" src="/images/header/rss-icon.png"/></a></li>
+<!-- <li><a href="/index.php/component/ninjarsssyndicator/?feed_id=1&amp;format=raw" target="_blank"><img alt="RSS" src="/images/header/rss-icon.png" /></a></li> -->
+<!-- <li><a href="#"><img src="/images/header/facebook-icon.png" alt="FACEBOOK"></a></li> -->
+<li><a href="https://twitter.com/HGCommission" target="_blank"><img alt="TWITTER" src="/images/header/twitter-icon.png"/></a></li>
+<!-- <li><a href="#"><img src="/images/header/youtube-icon.png" alt="YOUTUBE"></a></li> -->
+</ul>
+<form action="/index.php/enimerosi/deltia-typou" id="search-form" method="post">
+<input class="inputbox" id="mod-search-searchword" maxlength="200" name="searchword" onblur="if (this.value=='') this.value='Αναζήτηση';" onfocus="if (this.value=='Αναζήτηση') this.value='';" size="20" type="text" value="Αναζήτηση"/> <input type="submit" value="Αναζήτηση"/>
+<input name="task" type="hidden" value="search">
+<input name="option" type="hidden" value="com_search"/>
+<input name="Itemid" onclick="this.form.searchword.focus();" type="hidden" value="258"/>
+</input></form>
+</div>
+<nav class="top-bar" data-topbar="" role="navigation">
+<ul class="title-area">
+<li class="name"></li>
+<li class="toggle-topbar menu-icon"><a href="#"><span>ΜΕΝΟΥ</span></a></li>
+</ul>
+<section class="top-bar-section">
+<ul class="right">
+<li class="item-101"><a href="/index.php">Αρχική</a></li><li class="item-102 deeper has-dropdown"><a class="list-8" href="/index.php/eeep">ΕΕΕΠ</a><ul class="dropdown"><li class="item-156"><a href="/index.php/eeep/taytotita">Ταυτότητα</a></li><li class="item-157"><a href="/index.php/eeep/apostoli-kai-orama">Αποστολή &amp; Όραμα</a></li><li class="item-466"><a href="/index.php/eeep/axies">Αξίες</a></li><li class="item-467"><a href="/index.php/eeep/kanones-leitourgias">Αρχές &amp; κανόνες λειτουργίας</a></li><li class="item-158"><a href="/index.php/eeep/ergo">Το έργο</a></li><li class="item-159"><a href="/index.php/eeep/oikonomika-stoixeia">Χρηματο- οικονομικά στοιχεία</a></li><li class="item-469"><a href="/index.php/eeep/sunergasies">Διεθνείς συνεργασίες</a></li><li class="item-1080"><a href="/index.php/eeep/systima-diaxeirisis-tis-poiotitas">Σύστημα Διαχείρισης Ποιότητας</a></li></ul></li><li class="item-104 deeper has-dropdown"><a class="list-7" href="/index.php/epopteia-kai-elegxos">Εποπτεία &amp; έλεγχος</a><ul class="dropdown"><li class="item-223"><a href="/index.php/epopteia-kai-elegxos/ruthmisi-agoras-paignion">Ρύθμιση της αγοράς παιγνίων</a></li><li class="item-224"><a href="/index.php/epopteia-kai-elegxos/pistopoiiseis">Πιστοποίηση στα τυχερά παίγνια</a></li><li class="item-440"><a href="/index.php/epopteia-kai-elegxos/pistopoiiseis-htcp">Αδειοδότηση &amp; Πιστοποίηση στα ΗΤΨΠ</a></li><li class="item-443"><a href="/index.php/epopteia-kai-elegxos/pistopoiiseis-texnikon">Πιστοποίηση τεχνικών</a></li><li class="item-226"><a href="/index.php/epopteia-kai-elegxos/elegxos-symmorfosis-foreon-dieksagogis">Έλεγχος συμμόρφωσης φορέων διεξαγωγής</a></li><li class="item-446"><a href="/index.php/epopteia-kai-elegxos/mitroa">Κατάλογοι και Μητρώα</a></li><li class="item-886"><a href="/index.php/epopteia-kai-elegxos/aml">Anti-Money Laundering</a></li></ul></li><li class="item-113 deeper has-dropdown"><a class="list-3" href="/index.php/ypeythino-paixnidi">Υπεύθυνο παιχνίδι</a><ul class="dropdown"><li class="item-200"><a href="/index.php/ypeythino-paixnidi/prolipsi-kai-katapolemisi-toy-ethismoy">Πρόληψη &amp; καταπολέμηση του εθισμού</a></li><li class="item-199"><a href="/index.php/ypeythino-paixnidi/ekpedeysi-kai-enimerosi">Εκπαίδευση &amp; ενημέρωση</a></li><li class="item-202"><a href="/index.php/ypeythino-paixnidi/ereynes-kai-meletes-gia-to-ypeythino-paixnidi">Έρευνες και μελέτες για το υπεύθυνο παιχνίδι</a></li></ul></li><li class="item-105 deeper has-dropdown"><a class="list-3" href="/index.php/paignia">Παίγνια</a><ul class="dropdown"><li class="item-106"><a href="/index.php/paignia/i-agora-paignion">Η αγορά παιγνίων</a></li><li class="item-107"><a href="/index.php/paignia/oi-foreis-dieksagogis-tyxeron-paignion">Οι φορείς διεξαγωγής τυχερών παιγνίων</a></li><li class="item-108"><a href="/index.php/paignia/ta-paignia">Τα είδη παιγνίων</a></li></ul></li><li class="item-114 active deeper has-dropdown"><a class="list-7" href="/index.php/enimerosi">Ενημέρωση</a><ul class="dropdown"><li class="item-234 current active"><a href="/index.php/enimerosi/deltia-typou">Δελτία τύπου/ Ανακοινώσεις</a></li><li class="item-1020"><a href="/index.php/enimerosi/newsletter">Newsletter</a></li><li class="item-240"><a href="/index.php/enimerosi/periodikes-ektheseis">Περιοδικές εκθέσεις</a></li><li class="item-1017"><a href="/index.php/enimerosi/nsrf-projects">Έργα ΕΣΠΑ</a></li><li class="item-330"><a href="/index.php/enimerosi/arthra-meletes">Άρθρα - Μελέτες</a></li><li class="item-235"><a href="/index.php/enimerosi/dimosies-diavouleuseis">Δημόσιες διαβουλεύσεις</a></li><li class="item-412"><a href="/index.php/enimerosi/dimosioi-diagonismoi-promithies">Δημόσιοι διαγωνισμοί-προμήθειες</a></li></ul></li><li class="item-115"><a href="/index.php/epikoinonia">Επικοινωνία</a></li></ul>
+</section>
+</nav>
+</div>
+</div>
+</header>
+<main>
+<div class="row">
+<div class="large-12 columns">
+<nav id="side-menu">
+<h2>Ενημέρωση</h2>
+<ul class="">
+<li class="item-242"><a href="/index.php/enimerosi/dimosies-diavouleuseis">Δημόσιες διαβουλεύσεις</a></li><li class="item-241 active"><a href="/index.php/enimerosi/deltia-typou">Δελτία τύπου/ Ανακοινώσεις</a></li><li class="item-1021"><a href="/index.php/enimerosi/newsletter">Newsletter</a></li><li class="item-246"><a href="/index.php/enimerosi/periodikes-ektheseis">Περιοδικές εκθέσεις</a></li><li class="item-1018"><a href="/index.php/enimerosi/nsrf-projects">Έργα ΕΣΠΑ</a></li><li class="item-245"><a href="/index.php/enimerosi/arthra-meletes">Άρθρα - Μελέτες</a></li><li class="item-413"><a href="/index.php/enimerosi/dimosioi-diagonismoi-promithies">Δημόσιοι διαγωνισμοί - προμήθειες</a></li></ul>
+</nav>
+<div id="single-main">
+<img alt="" src="/images/enimerosi/deltia-typou.jpg"/>
+<article>
+<h1>Δελτία τύπου/ Ανακοινώσεις</h1>
+<hr/>
+<link href="https://www.gamingcommission.gov.gr//templates/eeep/js/jscrollpane/jquery.jscrollpane.css" rel="stylesheet"/>
+<!-- the mousewheel plugin -->
+<script src="https://www.gamingcommission.gov.gr//templates/eeep/js/jscrollpane/jquery.mousewheel.js" type="text/javascript"></script>
+<!-- the jScrollPane script -->
+<script src="https://www.gamingcommission.gov.gr//templates/eeep/js/jscrollpane/jquery.jscrollpane.min.js" type="text/javascript"></script>
+<script id="sourcecode" type="text/javascript">
+      jQuery(function()
+      {
+        jQuery('.news .scroll-me').jScrollPane(
+          {
+            verticalGutter: 30,
+            verticalDragMinHeight: 20,
+            verticalDragMaxHeight: 20,
+
+          }
+        );
+      });
+    </script>
+<section class="news">
+<div class="scroll-me">
+<div class="scroll-it">
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>20 Μαρ 2026</time>
+<p>Η ΕΕΕΠ ενημερώνει τους παρόχους τυχερών παιγνίων για το νέο πλαίσιο για την καταπολέμηση της...</p>
+<a href="/index.php/deltia-typou-blog/573-deltio-typou">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Φεβρουαρίου 2026 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου.</h1>
+<time>27 Φεβ 2026</time>
+<p>Σε συνέχεια της ολομέλειας Φεβρουαρίου 2026 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/571-dimosies-amakoinoseis-fatf-02-2026">Περισσότερα...</a>
+</article>
+<article>
+<h1>Αγιασμός για τη νέα χρονιά στην ΕΕΕΠ</h1>
+<time>20 Φεβ 2026</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) πραγματοποίησε στις 19/02/2026 αγιασμό στα...</p>
+<a href="/index.php/deltia-typou-blog/569-agiasmos-gia-ti-nea-xronia-stin-eeep">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Οκτωβρίου 2025 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου </h1>
+<time>30 Οκτ 2025</time>
+<p>Σε συνέχεια της Ολομέλειας της FATF Οκτωβρίου 2025 και της σχετικής Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/564-dimosies-amakoinoseis-fatf-10-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Το Silver Award απονεμήθηκε στην Επιτροπή Εποπτείας και Ελέγχου Παιγνίων στα BITE Awards 2025</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/dt-bite_awards.jpg"> <time>03 Οκτ 2025</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων βραβεύθηκε με το Silver Award στην κατηγορία «Best Use...</p>
+<a href="/index.php/deltia-typou-blog/562-dt-bite-awards-2025">Περισσότερα...</a>
+</img></article>
+<article>
+<h1>Μεγάλη επισκεψιμότητα στο περίπτερο της ΕΕΕΠ, στην 89η ΔΕΘ</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/deth_photo.JPG"/> <time>18 Σεπ 2025</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων με την συμμετοχή τηςστην 89η Διεθνή Έκθεση Θεσσαλονίκης, παρουσίασε το...</p>
+<a href="/index.php/deltia-typou-blog/561-89">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>11 Σεπ 2025</time>
+<p>Από τις 18 Αυγούστου ανέλαβε τα καθήκοντά του ο κ. Αντώνης Βαρθολομαίος ως νέος Πρόεδρος της...</p>
+<a href="/index.php/deltia-typou-blog/557-dt-eeep-110925">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων στην 89η ΔΕΘ</h1>
+<time>05 Σεπ 2025</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίωνσυμμετέχει στην 89η Διεθνή Έκθεση Θεσσαλονίκης, η οποία φέτος γιορτάζει...</p>
+<a href="/index.php/deltia-typou-blog/556-dt-simmetoxi-sti-deth-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>04 Σεπ 2025</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ), σε στενή συνεργασία με την Αρχή Καταπολέμησης...</p>
+<a href="/index.php/deltia-typou-blog/555-dt-eeep">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Ιουνίου 2025 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου.</h1>
+<time>03 Ιουλ 2025</time>
+<p>Σε συνέχεια της ολομέλειας Ιουνίου 2025 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/553-dimosies-amakoinoseis-fatf-06-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Στην Κολωνία για τη Gamescomm 2025 η ΕΕΕΠ</h1>
+<time>02 Ιουλ 2025</time>
+<p>Συνδιοργανωτής της εθνικής αποστολής στην έκθεση Gamescomm 2025 με το Creative Greece και το...</p>
+<a href="/index.php/deltia-typou-blog/552-dt-eeep-gamescomm2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Επίσκεψη μελών και στελεχών της ΕΕΕΠ στο εργοτάξιο του Ολοκληρωμένου Τουριστικού και Ψυχαγωγικού Συγκροτήματος στο Ελληνικό</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/dt-eeep-episkepsi-elliniko-1.jpg"/> <time>16 Ιουν 2025</time>
+<p>Το εργοτάξιο του Ολοκληρωμένου Τουριστικού και Ψυχαγωγικού Συγκροτήματος (IRC) στο Ελληνικό...</p>
+<a href="/index.php/deltia-typou-blog/550-dt-eeep-episkepsi-elliniko">Περισσότερα...</a>
+</article>
+<article>
+<h1>Μνημόνιο Συνεργασίας μεταξύ της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) και της  Αρχής Παιγνίων και Εποπτείας Καζίνου Κύπρου (ΑΠΕΚ). </h1>
+<img alt="" src="/images/enimerosi/deltia-typou/p6.jpg"/> <time>04 Ιουν 2025</time>
+<p>Μνημόνιο Συνεργασίας υπέγραψε η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων με την Αρχή Παιγνίων και...</p>
+<a href="/index.php/deltia-typou-blog/549-dt-mnimonio-sunergasias-eeep-apek">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ολοκληρώθηκε με μεγάλη επιτυχία το Πανευρωπαϊκό Φόρουμ των Ρυθμιστικών Αρχών για τα Τυχερά Παίγνια (GREF 2025) στις 26, 27 και 28 Μαΐου στην Αθήνα</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/gref.jpg"/> <time>29 Μάι 2025</time>
+<p>Με μεγάλη επιτυχία διεξήχθη το Πανευρωπαϊκό Φόρουμ των Ρυθμιστικών Αρχών για τα Τυχερά Παίγνια...</p>
+<a href="/index.php/deltia-typou-blog/548-dt-gref-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συνεργασία μεταξύ του Ελληνικού Κέντρου Κινηματογράφου, Οπτικοακουστικών Μέσων και δημιουργίας ΕΚΚΟΜΕΔ  (Creative Greece) και της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) για την υποστήριξη και την ανάπτυξη ψηφιακών παιχνιδιών στην Ελλάδα. </h1>
+<img alt="" src="/images/enimerosi/deltia-typou/dt_mnemonio-eeep.jpg"/> <time>27 Μάι 2025</time>
+<p>Μια σημαντική πρωτοβουλία ανάλαβαν από κοινού η ΕΕΕΠ ως θεσμικός πυλώνας ρύθμισης και εποπτείας...</p>
+<a href="/index.php/deltia-typou-blog/547-dt-mnemonio-eeep-ekkomed">Περισσότερα...</a>
+</article>
+<article>
+<h1>Μνημόνιο Συνεργασίας Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) – Οργανισμός Διασφάλισης της Ποιότητας στην Υγεία ( ΟΔΙΠΥ Α.Ε) </h1>
+<time>23 Μάι 2025</time>
+<p>Με στόχο τη προώθηση κοινών δράσεων για την πρόληψη και αντιμετώπιση του εθισμού στα τυχερά...</p>
+<a href="/index.php/deltia-typou-blog/546-dt-mnimonio-sunergasias-eeep-odipy">Περισσότερα...</a>
+</article>
+<article>
+<h1>Στην Ελλάδα, από τις 26 έως τις 28 Μαΐου, το Πανευρωπαϊκό Φόρουμ των Ρυθμιστικών Αρχών για τα Τυχερά Παίγνια GREF 2025</h1>
+<time>15 Μάι 2025</time>
+<p>Η Ελλάδα θα φιλοξενήσει για πρώτη φορά το Πανευρωπαϊκό Φόρουμ των Ρυθμιστικών Αρχών για τα Τυχερά...</p>
+<a href="/index.php/deltia-typou-blog/544-dt-symmetochi-gref-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συμμετοχή του Αν. Γενικού Διευθυντή της ΕΕΕΠ κ. Αντώνιου Αλεξίου στο «Delphi Economic Forum X»</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/delphi.jpg"/> <time>15 Απρ 2025</time>
+<p>Ο Αν. Γενικός Διευθυντής της ΕΕΕΠ κ. Αντώνιος Αλεξίου συμμετείχε στο 10ο Οικονομικό Φόρουμ των...</p>
+<a href="/index.php/deltia-typou-blog/543-dt-delphi-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Την ίδρυση Παρατηρητηρίου για την αγορά των τυχερών παιγνίων προτείνει η μελέτη που εκπόνησε η ΕΕΕΠ σε συνεργασία με εξειδικευμένους επιστήμονες</h1>
+<time>08 Απρ 2025</time>
+<p>Η παγκόσμια αλλά και η ελληνική αγορά παιγνίων έχουν γνωρίσει τα τελευταία χρόνια σημαντική...</p>
+<a href="/index.php/deltia-typou-blog/540-dt-paratiritirio">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ψηφιακός μετασχηματισμός και ψηφιακός έλεγχος,  οι προτεραιότητες της ΕΕΕΠ στο άμεσο μέλλον</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/photo_3_beyond_2025.JPG"/> <time>08 Απρ 2025</time>
+<p>Ανοιχτή συζήτηση – συνάντηση με εταιρίες καιstartups τεχνολογίας, Πανεπιστημιακή Κοινότητα, δημοσιογράφους και...</p>
+<a href="/index.php/deltia-typou-blog/541-dt-beyond-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η Τεχνητή Νοημοσύνη στην Υπηρεσία της Προστασίας των Παικτών</h1>
+<time>03 Απρ 2025</time>
+<p>Η Τεχνητή Νοημοσύνη στην Υπηρεσία της Προστασίας των Παικτών 
+ Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) στο...</p>
+<a href="/index.php/deltia-typou-blog/539-dt-gamalyze">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συμμετοχή της ΕΕΕΠ στη διεθνή ετήσια Έκθεση Ψηφιακής Τεχνολογίας και Καινοτομίας Beyond 2025</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/Beyond-image.png"/> <time>03 Απρ 2025</time>
+<p>Συμμετοχή της ΕΕΕΠ στη διεθνή ετήσια Έκθεση Ψηφιακής Τεχνολογίας και Καινοτομίας Beyond 2025 
+ Στην...</p>
+<a href="/index.php/deltia-typou-blog/538-hgc-beyond-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρωτοβουλία της ΕΕΕΠ για τη Θέσπιση Εθνικής Στρατηγικής για την Καταπολέμηση του Παράνομου Τζόγου</h1>
+<time>02 Απρ 2025</time>
+<p>Πρωτοβουλία της ΕΕΕΠ για τη Θέσπιση Εθνικής Στρατηγικής για την Καταπολέμηση του Παράνομου Τζόγου...</p>
+<a href="/index.php/deltia-typou-blog/537-dt-domi-katapolemisis-paranomou-tzogou">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η Έκθεση Πεπραγμένων της ΕΕΕΠ για το έτος 2024</h1>
+<time>31 Μαρ 2025</time>
+<p>Υποβλήθηκε εμπρόθεσμα στη Βουλή, από την ΕΕΕΠ, η Έκθεση Πεπραγμένων του έτους 2024. 
+ Η ΕΕΕΠ, όπως κάνει...</p>
+<a href="/index.php/deltia-typou-blog/536-dt-annual-report-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Φεβρουαρίου 2025 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου</h1>
+<time>05 Μαρ 2025</time>
+<p>Σε συνέχεια της Ολομέλειας της FATF Φεβρουαρίου 2025 και της σχετικής Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/534-dimosies-amakoinoseis-fatf-02-2025">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συμμετοχή της ΕΕΕΠ στο 1st Cyber Intelligence Summit</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/hgc_at_cyber_intelligence_summit_3.jpeg"/> <time>06 Φεβ 2025</time>
+<p>Στο “1st Cyber Intelligence Summit - Προστατεύοντας το Σήμερα, Οργανώνοντας το Αύριο", που...</p>
+<a href="/index.php/deltia-typou-blog/532-hgc-at-1st-cyber-intelligence-summit">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συνεργασία της Ε.Ε.Ε.Π. με την ομόλογη ρυθμιστική Αρχή της Καμπότζης.</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/cgmc-18_12_2.JPG"/> <time>19 Δεκ 2024</time>
+<p>Τις ρυθμίσεις της αγοράς των διαδικτυακών τυχερών παιγνίων και ειδικότερα τα θέματα που αφορούν...</p>
+<a href="/index.php/deltia-typou-blog/530-hgc-cgmc-18-12">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Οκτωβρίου 2024 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου.</h1>
+<time>07 Νοε 2024</time>
+<p>Σε συνέχεια της ολομέλειας Οκτωβρίου 2024 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/526-dimosies-amakoinoseis-fatf-10-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η ΕΕΕΠ εκκινεί διαδικασία καταβολής οφειλών στους παίκτες της BetShop</h1>
+<time>23 Σεπ 2024</time>
+<p>Η διασφάλιση των νόμιμων συμφερόντων και ιδίως των χρηματικών απαιτήσεων των παικτών του νόμιμου...</p>
+<a href="/index.php/deltia-typou-blog/524-hgc-betshop-announcement">Περισσότερα...</a>
+</article>
+<article>
+<h1>Μνημόνιο Συναντίληψης μεταξύ ΕΕΕΠ και ΟkThess στο πλαίσιο της 88ης ΔΕΘ</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/tif-2024-photo-3.JPG"/> <time>12 Σεπ 2024</time>
+<p>Μνημόνιο Συναντίληψης υπέγραψε η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) με το OkThess, μια θεσμική...</p>
+<a href="/index.php/deltia-typou-blog/523-hgc-okthess-moa-tif-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Εκδήλωση της ΕΕΕΠ στην 88η ΔΕΘ: Δημιουργική βιομηχανία Gaming &amp; επιχειρηματικότητα - Εξελίξεις και Προοπτικές</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/deth88_logo_gr.jpg"/> <time>05 Σεπ 2024</time>
+<p>Μια πρωτοβουλία της ΕΕΕΠ για διάλογο και προβληματισμό σχετικά με το νέο περιβάλλον στα ψηφιακά...</p>
+<a href="/index.php/deltia-typou-blog/522-hgc-thessalonikifair-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Υπόθεση BetShop σχετικά με την κατάσχεση από την ΑΑΔΕ του τραπεζικού λογαριασμού παικτών</h1>
+<time>09 Αυγ 2024</time>
+<p>Για την Επιτροπή Εποπτείας και Ελέγχου Παιγνίων είναι ζωτικής σημασίας η προστασία των οικονομικών συμφερόντων των...</p>
+<a href="/index.php/deltia-typou-blog/520-hgc-betshop-issues-2">Περισσότερα...</a>
+</article>
+<article>
+<h1>Προστασία κοινού και προβλήματα λειτουργίας της Betshop</h1>
+<time>15 Ιουλ 2024</time>
+<p>Η Ε.Ε.Ε.Π. είναι ενήμερη για το σοβαρό πρόβλημα λειτουργίας που ανέκυψε σε σχέση με τον Πάροχο...</p>
+<a href="/index.php/deltia-typou-blog/519-hgc-betshop-issues">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Ιουνίου 2024 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου.</h1>
+<time>12 Ιουλ 2024</time>
+<p>Σε συνέχεια της ολομέλειας Ιουνίου 2024 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/517-dimosies-amakoinoseis-fatf-07-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δυναμική η παρουσία της ΕΕΕΠ στην Έκθεση Beyond 2024</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/beyond1.jpg"/> <time>30 Απρ 2024</time>
+<p>Με εξαιρετική επιτυχία ολοκληρώθηκε η συμμετοχή της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων...</p>
+<a href="/index.php/deltia-typou-blog/514-hgc-beyond-ai-gaming-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συμμετοχή της ΕΕΕΠ στη διεθνή ετήσια Έκθεση Ψηφιακής Τεχνολογίας και Καινοτομίας Beyond 2024</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/banner-beyond-no-logo.jpg"/> <time>22 Απρ 2024</time>
+<p>Στην Beyond 2024, τη Διεθνή ετήσια Έκθεση Ψηφιακής Τεχνολογίας και Καινοτομίας, συμμετέχει για πρώτη φορά φέτος ως Εκθέτης, η Επιτροπή Εποπτείας και Ελέγχου...</p>
+<a href="/index.php/deltia-typou-blog/513-hgc-beyond-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δημόσια Ανακοίνωση με αριθμό 3/2024 για την πλήρωση πέντε (5) θέσεων δικηγόρων, έναν (1) παρ’ Αρείω Πάγω, δυο (2) παρ’ Εφέταις και δυο (2) παρά Πρωτοδίκαις με έμμισθη εντολή στην ΕΕΕΠ</h1>
+<time>03 Απρ 2024</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) ανακοινώνει την έναρξη υποβολής αιτήσεων...</p>
+<a href="/index.php/deltia-typou-blog/511-prosklisi-3-2024-dikigoron">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συμμετοχή της ΕΕΕΠ στην ημερίδα Anti-Illegal Betting</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/BECK9165.JPG"/> <time>07 Μαρ 2024</time>
+<p>Σημαντικά στοιχεία αναφορικά με την συμπεριφορά των συμμετεχόντων στα παράνομα τυχερά παίγνια, το...</p>
+<a href="/index.php/deltia-typou-blog/509-hgc-anti-illegal-betting-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Φεβρουαρίου 2024 για τις δικαιοδοσίες  που τελούν υπό καθεστώς ελέγχου</h1>
+<time>04 Μαρ 2024</time>
+<p>Σε συνέχεια της ολομέλειας Φεβρουαρίου 2024 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/508-dimosies-amakoinoseis-fatf-02-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρόσκληση για στελέχωση του Σώματος Ελεγκτών Παιγνίων μέσω αποσπάσεων</h1>
+<time>20 Φεβ 2024</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει την έναρξη υποβολής αιτήσεων απόσπασης προς...</p>
+<a href="/index.php/deltia-typou-blog/505-hgc-sep-2-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Τομή για την ΕΕΕΠ η Ανάπτυξη Συστήματος Διασφάλισης Ποιότητας</h1>
+<time>19 Φεβ 2024</time>
+<p>H Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, με γνώμονα πάντα την προστασία του κοινού και των...</p>
+<a href="/index.php/deltia-typou-blog/504-hgc-iso">Περισσότερα...</a>
+</article>
+<article>
+<h1>Silver Award για την ΕΕΕΠ στα Βραβεία Κυβερνοασφάλειας 2024</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/csa2024-1.png"/> <time>09 Φεβ 2024</time>
+<p>Μία σπουδαία διάκριση απέσπασε η ΕΕΕΠ στα Βραβεία Κυβερνοασφάλειας 2024 (Cyber Security Awards...</p>
+<a href="/index.php/deltia-typou-blog/503-hgc-cybersecurityawards-2024">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρόσκληση Εκδήλωσης Ενδιαφέροντος με Αριθμό 1/2024 για την πλήρωση της θέσης του Νομικού Συμβούλου – Προϊσταμένου Γραφείου Νομικού Συμβούλου και Δικαστικής Υπηρεσίας της ΕΕΕΠ</h1>
+<time>12 Ιαν 2024</time>
+<p>Πρόσκληση Εκδήλωσης Ενδιαφέροντος με Αριθμό 1/2024 για την πλήρωση της θέσης του Νομικού Συμβούλου – Προϊσταμένου...</p>
+<a href="/index.php/deltia-typou-blog/501-prosklisi-1-2024-gia-nomiko-sumvoulo">Περισσότερα...</a>
+</article>
+<article>
+<h1>Νέα εφαρμογή της ΕΕΕΠ για την υποβολή καταγγελιών σχετικά με τη διεξαγωγή τυχερών παιγνίων</h1>
+<time>19 Δεκ 2023</time>
+<p>H Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, πιστή στην αντίληψη της διαρκούς προσπάθειας τήρησης...</p>
+<a href="/index.php/deltia-typou-blog/498-complaints-hgc">Περισσότερα...</a>
+</article>
+<article>
+<h1>Διορισμός 4 νέων μελών στην Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ)</h1>
+<time>07 Δεκ 2023</time>
+<p>Με απόφαση του Υπουργού Εθνικής Οικονομίας και Οικονομικών κ Κωστή Χατδηδάκη διορίζονται τέσσερα...</p>
+<a href="/index.php/deltia-typou-blog/497-eeep-diorismos-neon-melon">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Οκτωβρίου 2023 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου</h1>
+<time>20 Νοε 2023</time>
+<p>Σε συνέχεια της ολομέλειας Οκτωβρίου 2023 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/495-dimosies-amakoinoseis-fatf-10-2023">Περισσότερα...</a>
+</article>
+<article>
+<h1>Το ζήτημα της αξιοπιστίας του TGR και μέθοδοι υπολογισμού του Αναμορφωμένου TGR</h1>
+<time>31 Οκτ 2023</time>
+<p>Το TGR (Total Gaming Revenue) είναι ένα σημαντικό μέγεθος που αφορά τις προσόδους από τα τυχερά...</p>
+<a href="/index.php/deltia-typou-blog/494-hgc-tgr">Περισσότερα...</a>
+</article>
+<article>
+<h1>27ο Συνέδριο του Economist: «Online Gaming: Prospects, Challenges and  Responsibility»</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/economist-1.jpg"/> <time>26 Οκτ 2023</time>
+<p>Δημ. Ντζανάτος Πρόεδρος ΕΕΕΠ: «Δυναμικά αναπτυσσόμενη η αγορά διαδικτυακών τυχερών παιγνίων στην...</p>
+<a href="/index.php/deltia-typou-blog/493-hgc-economist-2023">Περισσότερα...</a>
+</article>
+<article>
+<h1>Με σημαντικές παρουσίες το περίπτερο της ΕΕΕΠ στην 87η Διεθνή Έκθεση Θεσσαλονίκης </h1>
+<img alt="" src="/images/enimerosi/thessfair1.jpg"/> <time>26 Σεπ 2023</time>
+<p>Για πρώτη φορά η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων συμμετείχε στη Διεθνή Έκθεση...</p>
+<a href="/index.php/deltia-typou-blog/490-hgc-thessalonikifair-close">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων στην 87η ΔΕΘ</h1>
+<img alt="" src="/images/enimerosi/thesfairexpo.png"/> <time>06 Σεπ 2023</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων για πρώτη φορά συμμετέχει στην 87η Διεθνή Έκθεση...</p>
+<a href="/index.php/deltia-typou-blog/486-hgc-thessalonikifair">Περισσότερα...</a>
+</article>
+<article>
+<h1>Διαβούλευση σχεδίου Κανονισμού Παιγνίων περί ρύθμισης θεμάτων διοικητικού ελέγχου και λειτουργίας των επιχειρήσεων καζίνο</h1>
+<time>04 Αυγ 2023</time>
+<p>Η Ε.Ε.Ε.Π. με γνώμονα την υιοθέτηση των πλέον σύγχρονων πρακτικών και τεχνικών στο πεδίο άσκησης...</p>
+<a href="/index.php/deltia-typou-blog/485-consultation-casino-reg">Περισσότερα...</a>
+</article>
+<article>
+<h1>Μνημόνιο Συνεργασίας Επιτροπής Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) - Εθνικής Αρχής Στοιχημάτων (ΕΑΣ) Κύπρου</h1>
+<img alt="" src="/images/eeep/diethneis_synergasies/MOU-hgc-nba-1.jpeg"/> <time>31 Ιουλ 2023</time>
+<p>Μνημόνιο Συνεργασίας υπέγραψε η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ) με την Εθνική Αρχή...</p>
+<a href="/index.php/deltia-typou-blog/484-mou-hgc-nba">Περισσότερα...</a>
+</article>
+<article>
+<h1>Αλλαγή διευθύνσεων ηλεκτρονικού ταχυδρομείου της ΕΕΕΠ</h1>
+<time>07 Ιουλ 2023</time>
+<p>Σας ενημερώνουμε ότι oι διευθύνσεις ηλεκτρονικού ταχυδρομείου της ΕΕΕΠ άλλαξαν. Οι νέες...</p>
+<a href="/index.php/deltia-typou-blog/481-change-email-suffix">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Ιουνίου 2023 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου</h1>
+<time>06 Ιουλ 2023</time>
+<p>Σε συνέχεια της ολομέλειας Ιουνίου 2023 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/483-dimosies-amakoinoseis-fatf-07-2023">Περισσότερα...</a>
+</article>
+<article>
+<h1>Προσωρινοί πίνακες αποτελεσμάτων για την πρόσληψη προσωπικού με σύναψη σύμβασης εργασίας ορισμένου χρόνου στην Επιτροπή Εποπτείας &amp; Ελέγχου Παιγνίων (ΣΟΧ 1/2023)</h1>
+<time>20 Μαρ 2023</time>
+<p>Σήμερα, Δευτέρα 20 Μαρτίου 2023, αναρτήθηκαν στον ιστότοπο της Επιτροπής Εποπτείας και Ελέγχου...</p>
+<a href="/index.php/deltia-typou-blog/477-prosklisi-gia-ektakto-prosopiko-sox-2">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Φεβρουαρίου 2023 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου.</h1>
+<time>10 Μαρ 2023</time>
+<p>Σε συνέχεια της ολομέλειας Φεβρουαρίου 2023 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/475-dimosies-amakoinoseis-fatf-10-2021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συνεργασία της ΕΕΕΠ με την εταιρεία Mindway AI για το Υπεύθυνο Παιχνίδι</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/eeep-mindway.jpg"/> <time>02 Μαρ 2023</time>
+<p>Η ΕΕΕΠ υπέγραψε μνημόνιο συνεργασίας με τη δανική εταιρεία Mindway AI για θέματα που αφορούν στο Υπεύθυνο...</p>
+<a href="/index.php/deltia-typou-blog/474-eeep-mindway">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συμμετοχή της ΕΕΕΠ στην ημερίδα 2nd Greek Gaming Day</h1>
+<img alt="" src="/images/enimerosi/Conferences/Proedros2-2onlinegamingday.jpg"/> <time>28 Φεβ 2023</time>
+<p>Η ΕΕΕΠ και τα στελέχη της συμμετείχαν με ιδιαίτερη επιτυχία στην ημερίδα 2nd Greek Gaming Day, που...</p>
+<a href="/index.php/deltia-typou-blog/473-eeep-2nd-greek-gaming-day">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση για πρόσληψη έκτακτου προσωπικού (8μήνες)</h1>
+<time>07 Φεβ 2023</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει την πρόσληψη προσωπικού με σύμβαση εργασίας...</p>
+<a href="/index.php/deltia-typou-blog/467-prosklisi-gia-ektakto-prosopiko-sox">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συνέντευξη τύπου: Παρουσίαση νέου λογοτύπου της ΕΕΕΠ</h1>
+<img alt="" src="/images/newlogo/5W1A0087.JPG"/> <time>21 Δεκ 2022</time>
+<p>Συνέντευξη Τύπου για την παρουσίαση του νέου λογοτύπου της ΕΕΕΠ με την δυναμική παρουσία...</p>
+<a href="/index.php/deltia-typou-blog/468-eeep-new-logo">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρόσκληση για την πλήρωση (5) θέσεων Ειδικών Επιστημόνων για τη νομική υποστήριξη του Γραφείου Νομικού Συμβούλου της Ε.Ε.Ε.Π.</h1>
+<time>25 Νοε 2022</time>
+<p>Ο κλάδος των τυχερών παιγνίων στην Ελλάδα αλλά και διεθνώς, είναι χώρος επαγγελματικών,...</p>
+<a href="/index.php/deltia-typou-blog/471-prosklisi-gia-eidikous-epistimones-nomikous">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Οκτωβρίου 2022 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου.</h1>
+<time>22 Νοε 2022</time>
+<p>Σε συνέχεια της ολομέλειας Οκτωβρίου 2022 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/466-fatf-7-2023">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συμμετοχή του Προέδρου της ΕΕΕΠ σε ημερίδα με θέμα το Υπεύθυνο Παιχνίδι και τη Χειραγώγηση Παιχνιδιών</h1>
+<img alt="" src="/images/enimerosi/deltia-typou/betssonhub/DSC_5413.jpg"/> <time>03 Νοε 2022</time>
+<p>To Betsson Hub φιλοξένησε την Πρώτη Ημερίδα για το 2022 με θέμα: «Υπεύθυνο Παιχνίδι και...</p>
+<a href="/index.php/deltia-typou-blog/464-conference-responsible-gaming-match-fixing">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση της προθεσμίας υποβολής αιτήσεων από τον ιδιωτικό τομέα, για θέσεις εργασίας ΙΤ και Οικονομολόγων-Ελεγκτών</h1>
+<time>26 Οκτ 2022</time>
+<p>Η Ε.Ε.Ε.Π με την με αριθμό 21629/25.10.2022 Απόφαση του Προέδρου της, παρατείνει το χρονικό...</p>
+<a href="/index.php/deltia-typou-blog/463-paratasi-tis-ypovolis-aitiseon-apo-ton-idiotiko-tomea-gia-theseis-ergasias-i-t-kai-oikonomologon-elegkton">Περισσότερα...</a>
+</article>
+<article>
+<h1>Νέα Πρόσκληση για Υποβολή Αιτήσεων από τον ιδιωτικό τομέα, για θέσεις εργασίας στην Ε.Ε.Ε.Π.</h1>
+<time>14 Οκτ 2022</time>
+<p>Ο κλάδος των τυχερών παιγνίων διεθνώς και στην Ελλάδα είναι σήμερα ένας χώρος μεγάλος...</p>
+<a href="/index.php/deltia-typou-blog/462-nea-prosklisi-gia-ypovoli-aitiseon-apo-ton-idiotiko-tomea-gia-theseis-ergasias-stin-e-e-e-p">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η ΕΕΕΠ διερευνά προτάσεις και δράσεις για τη βιωσιμότητα του επίγειου δικτύου τυχερών παιγνίων (Καζίνο, Πρακτορεία ΟΠΑΠ)</h1>
+<time>27 Σεπ 2022</time>
+<p>Η ανάπτυξη και η βιωσιμότητα της αγοράς των παιγνίων και των επιμέρους κλάδων του είναι, μεταξύ...</p>
+<a href="/index.php/deltia-typou-blog/460-eeep-casino-opap-venues">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανάρτηση αποτελεσμάτων Πρόσκλησης Εκδήλωσης Ενδιαφέροντος 1/2022 για τη στελέχωση του Σώματος Ελεγκτών Παιγνίων της ΕΕΕΠ</h1>
+<time>21 Σεπ 2022</time>
+<p>Σας ενημερώνουμε οτι εκδόθηκε η με αριθμό πρωτοκόλλου 18455/21.09.2022 απόφαση του Προέδρου της ΕΕΕΠ, που αφορά στην...</p>
+<a href="/index.php/deltia-typou-blog/459-call-1-2022-results">Περισσότερα...</a>
+</article>
+<article>
+<h1>Τροποποίηση Πρόσκλησης Εκδήλωσης Ενδιαφέροντος για τη στελέχωση του Σώματος Ελεγκτών Παιγνίων της ΕΕΕΠ</h1>
+<time>01 Σεπ 2022</time>
+<p>«Η ΕΕΕΠ ζητάει από το Δημόσιο τομέα για απόσπαση στο Σώμα Ελεγκτών Παιγνίων, στελέχη με...</p>
+<a href="/index.php/deltia-typou-blog/452-amendment-call-1-2022">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Ιουνίου 2022 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου.</h1>
+<time>04 Ιουλ 2022</time>
+<p>Σε συνέχεια της ολομέλειας Ιουνίου 2022 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/451-fatf-7-2022">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρόσκληση Εκδήλωσης Ενδιαφέροντος για τη στελέχωση του Σώματος Ελεγκτών Παιγνίων της ΕΕΕΠ</h1>
+<time>08 Ιουν 2022</time>
+<p>«Η ΕΕΕΠ ζητάει από το Δημόσιο τομέα για απόσπαση στο Σώμα Ελεγκτών Παιγνίων, στελέχη με...</p>
+<a href="/index.php/deltia-typou-blog/447-call-1-2022">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η ΕΕΕΠ διαβίβασε στο Υπουργείο Οικονομικών το Σχέδιο Σύμβασης  για το Καζίνο στο Ελληνικό</h1>
+<time>29 Απρ 2022</time>
+<p>Σήμερα Παρασκευή 29 Απριλίου 2022, υποβλήθηκαν από την Επιτροπή Εποπτείας και Ελέγχου Παιγνίων...</p>
+<a href="/index.php/deltia-typou-blog/446-contract-hellinikon-casino">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Μαρτίου 2022 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου.</h1>
+<time>23 Μαρ 2022</time>
+<p>Σε συνέχεια της ολομέλειας Μαρτίου 2022 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/445-fatf-2022">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έρευνα για τα Χαρακτηριστικά και τη Συμπεριφορά των Παικτών Τυχερών Παιγνίων</h1>
+<time>17 Φεβ 2022</time>
+<p>Η ΕΕΕΠ ανακοινώνει την διεξαγωγή Πανελλαδικής Ποσοτικής Έρευνας για τα Χαρακτηριστικά και τη...</p>
+<a href="/index.php/deltia-typou-blog/444-research-gambling-2022">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ακρόαση του Προέδρου της Ε.Ε.Ε.Π. κ. Δημητρίου Ντζανάτου και συζήτηση επί των Εκθέσεων Πεπραγμένων ετών 2019 και 2020 στην Ειδική Μόνιμη Επιτροπή Θεσμών και Διαφάνειας της Βουλής</h1>
+<time>10 Φεβ 2022</time>
+<p>Σήμερα την 10.02.2021, ο Πρόεδρος της ΕΕΕΠ, κ. Δημήτριος Ντζανάτος, παρουσίασε στην Ειδική Μόνιμη...</p>
+<a href="/index.php/deltia-typou-blog/443-akroasi-proedrou-2019-2020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Από σήμερα σε λειτουργία η ιστοσελίδα whistlers με στόχο τον περιορισμό δικτύων παράνομης διεξαγωγής τυχερών παιγνίων</h1>
+<time>04 Φεβ 2022</time>
+<p>Μια νέα ψηφιακή υπηρεσία για την καταπολέμηση της παράνομης διεξαγωγής τυχερών παιχνιδιών και την...</p>
+<a href="/index.php/deltia-typou-blog/441-whistlers">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρόσκληση εκδήλωσης ενδιαφέροντος με αριθμό 1/2022 για τη στελέχωση του γραφείου Προέδρου της Ε.Ε.Ε.Π.</h1>
+<time>02 Φεβ 2022</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.), προτίθεται να προβεί στην απόσπαση δύο (2)...</p>
+<a href="/index.php/deltia-typou-blog/442-prosklisi-grafeiou-proedrou">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανάρτηση των τελικών προδιαγραφών α) των μοντέλων δεδομένων προς αποθήκευση στα συστήματα SAFE των Κατόχων Άδειας και β) του περιεχομένου των αναφορών στο περιβάλλον απομακρυσμένης πρόσβασης της ΕΕΕΠ στα ΚΠΣ των Κατόχων Άδειας</h1>
+<time>04 Ιαν 2022</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει την ανάρτηση των τελικών προδιαγραφών:α) των μοντέλων δεδομένων...</p>
+<a href="/index.php/deltia-typou-blog/440-final-data-models-online">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων</h1>
+<time>22 Δεκ 2021</time>
+<p>Από το Ελεγκτικό Συνέδριο διαβιβάστηκε στην Επιτροπή Εποπτείας και Ελέγχου Παιγνίων στις...</p>
+<a href="/index.php/deltia-typou-blog/439-announcement-22122021">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 8/2021 Διοργάνωση και διεξαγωγή νέων επιτραπέζιων παιγνίων από τις επιχειρήσεις καζίνο και  συμμετοχή των παικτών στα επιτραπέζια παίγνια με τη χρήση ειδικών διαφημιστικών μαρκών (Promo Chips)</h1>
+<time>23 Νοε 2021</time>
+<p>Θέμα: Διοργάνωση και διεξαγωγή νέων επιτραπέζιων παιγνίων από τις επιχειρήσεις καζίνο και συμμετοχή...</p>
+<a href="/index.php/deltia-typou-blog/438-directive082021-promochips">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Οκτωβρίου 2021 για τις δικαιοδοσίες (χώρες και περιοχές) που τελούν υπό καθεστώς ελέγχου</h1>
+<time>15 Νοε 2021</time>
+<p>Σε συνέχεια της ολομέλειας Οκτωβρίου 2021 της FATF και της έκδοσης Δημόσιας Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/437-fatf-2021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση του Προέδρου της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων</h1>
+<time>04 Νοε 2021</time>
+<p>Στις 4.11.2021 η Βουλή ψήφισε ορισμένες νομοθετικές ρυθμίσεις που τροποποιούν το νομοθετικό...</p>
+<a href="/index.php/deltia-typou-blog/435-announcement-04112021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου: Εισήγηση της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων για τη μετεγκατάσταση του Καζίνο Πάρνηθας στο Μαρούσι</h1>
+<time>01 Νοε 2021</time>
+<p>Εισήγηση της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων για τη μετεγκατάσταση του Καζίνο Πάρνηθας...</p>
+<a href="/index.php/deltia-typou-blog/434-deltio-typou-01112021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου: Ολοκλήρωση της διαδικασίας κατακύρωσης για το Καζίνο Ελληνικού</h1>
+<time>22 Οκτ 2021</time>
+<p>Ολοκλήρωση της διαδικασίας κατακύρωσης για το Καζίνο Ελληνικού 
+ Σήμερα 22.10.2021, η Επιτροπή...</p>
+<a href="/index.php/deltia-typou-blog/433-deltio-typou-22102021">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 7/2021 Υπολογισμός Μικτού Κέρδους (Gross Gaming Revenue – GGR) από τη διεξαγωγή Τυχερών Παιγνίων</h1>
+<time>20 Οκτ 2021</time>
+<p>Θέμα: Υπολογισμός Μικτού Κέρδους (Gross Gaming Revenue – GGR) από τη διεξαγωγή Τυχερών Παιγνίων. [...]....</p>
+<a href="/index.php/deltia-typou-blog/432-directive072021-ggr">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου: Επιβολή ορίων στοιχηματισμού για την κατηγορία Super League 2 του Εθνικού Πρωταθλήματος Ποδοσφαίρου</h1>
+<time>12 Οκτ 2021</time>
+<p>Η Ε.Ε.Ε.Π. στο πλαίσιο άσκησης των αρμοδιοτήτων της με την με αριθμό 600/07.10.2021 απόφασή της,...</p>
+<a href="/index.php/deltia-typou-blog/431-limits-to-sports-betting">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 6/2021 Τυχερά παίγνια των οποίων η διοργάνωση και διεξαγωγή εμπίπτει στο πεδίο εφαρμογής άσκησης αποκλειστικών δικαιωμάτων που έχουν παραχωρηθεί από το Ελληνικό Δημόσιο και δεν επιτρέπεται η διοργάνωση/διεξαγωγή τους μέσω Διαδικτύου</h1>
+<time>04 Οκτ 2021</time>
+<p>Θέμα: Τυχερά παίγνια των οποίων η διοργάνωση και διεξαγωγή εμπίπτει στο πεδίο εφαρμογής άσκησης αποκλειστικών...</p>
+<a href="/index.php/deltia-typou-blog/430-directive062021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Ιουνίου 2021 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου</h1>
+<time>10 Σεπ 2021</time>
+<p>Σε συνέχεια της ολομέλειας Ιουνίου 2021 της FATF και της έκδοσης Δημόσιας  Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/415-dimosies-amakoinoseis-fatf-06-2021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Go Live πλέον οι εταιρείες διαδικτυακού στοιχήματος</h1>
+<time>06 Αυγ 2021</time>
+<p>Με τη σημερινή συνεδρίαση της Ε.Ε.Ε.Π., ολοκληρώθηκε και ο δεύτερος κύκλος της διαδικασίας...</p>
+<a href="/index.php/deltia-typou-blog/427-deltio-typou-06082021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Προκήρυξη Δημόσιου Ανοικτού Διαγωνισμού για την υλοποίηση της Πράξης "Σχεδιασμός και Ανάπτυξη Κεντρικής Αποθήκης Δεδομένων και Πληροφοριακού Συστήματος Αναφορών και Επιχειρηματικής Ευφυΐας της Ε.Ε.Ε.Π."</h1>
+<time>23 Ιουλ 2021</time>
+<p>Προκήρυξη Διεθνούς Δημόσιου Ανοικτού Ηλεκτρονικού Διαγωνισμού, μέσω ΕΣΗΔΗΣ, για την επιλογή...</p>
+<a href="/index.php/deltia-typou-blog/425-diakirixi-1-2021-espa-online">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δημόσια Διαβούλευση επί των προδιαγραφών α) των μοντέλων δεδομένων προς αποθήκευση στα συστήματα SAFE των Κατόχων Άδειας και β) του περιεχομένου των αναφορών στο περιβάλλον απομακρυσμένης πρόσβασης της Ε.Ε.Ε.Π. στα ΚΠΣ των Κατόχων Άδειας</h1>
+<time>07 Ιουλ 2021</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει τη διενέργεια Δημόσιας Διαβούλευσης επί των...</p>
+<a href="/index.php/deltia-typou-blog/424-new-consultation-data-models-reports">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ολοκληρώθηκε ο πρώτος κύκλος της διαδικασίας αδειοδότησης των εταιρειών που θα λειτουργούν στα πλαίσια της ρυθμισμένης αγοράς των διαδικτυακών παιγνίων</h1>
+<time>05 Ιουλ 2021</time>
+<p>Ολοκληρώθηκε σήμερα 5.7.2021 ο πρώτος κύκλος της διαδικασίας αδειοδότησης των εταιρειών, που θα...</p>
+<a href="/index.php/deltia-typou-blog/423-deltio-typou-05072021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων</h1>
+<time>22 Ιουν 2021</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, για την προστασία του δημόσιου συμφέροντος, του...</p>
+<a href="/index.php/deltia-typou-blog/422-deltio-typou-22062021">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 4/2021 Κατευθύνσεις σύνταξης, υποβολής και διαχείρισης των Σχεδίων Εμπορικής Επικοινωνίας (ΣΕΕ) των Κατόχων Άδειας Διεξαγωγής Τυχερών Παιγνίων μέσω Διαδικτύου και διευκρίνιση ειδικών θεμάτων</h1>
+<time>22 Ιουν 2021</time>
+<p>Θέμα: Κατευθύνσεις σύνταξης, υποβολής και διαχείρισης των Σχεδίων Εμπορικής Επικοινωνίας (ΣΕΕ) των Κατόχων Άδειας...</p>
+<a href="/index.php/deltia-typou-blog/421-odhgia-22062021">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 3/2021 Υποδοχή, ταξινόμηση και διαχείριση των καταγγελιών των παικτών των Κατόχων Άδειας Διεξαγωγής Τυχερών Παιγνίων μέσω Διαδικτύου και υποβολή σχετικών αναφορών</h1>
+<time>25 Μάι 2021</time>
+<p>Θέμα: Υποδοχή, ταξινόμηση και διαχείριση των καταγγελιών των παικτών των Κατόχων Άδειας...</p>
+<a href="/index.php/deltia-typou-blog/420-odhgia-25052021">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 02/2021 Διαδικασία διενέργειας αυτοαξιολόγησης της προβληματικής παικτικής συμπεριφοράς</h1>
+<time>20 Μάι 2021</time>
+<p>Θέμα: Διαδικασία διενέργειας αυτοαξιολόγησης της προβληματικής παικτικής συμπεριφοράς. [...]. 
+ Για να...</p>
+<a href="/index.php/deltia-typou-blog/419-odhgia-20052021">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 01/2021 Περιεχόμενο της Σύμβασης Προσχώρησης του άρθρου 18 της με αριθμό 79835 ΕΞ 2020/24.07.2020 απόφασης του Υπουργού Οικονομικών «Θέσπιση Κανονισμού Παιγνίων για την Διοργάνωση και Διεξαγωγή Τυχερών Παιγνίων μέσω Διαδικτύου»</h1>
+<time>18 Μάι 2021</time>
+<p>Θέμα: Περιεχόμενο της Σύμβασης Προσχώρησης του άρθρου 18 της με αριθμό 79835 ΕΞ 2020/24.07.2020...</p>
+<a href="/index.php/deltia-typou-blog/418-odhgia-18052021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση Δημόσιας Διαβούλευσης του τεύχους διακήρυξης για την υλοποίηση του υποέργου Νο 1 της Πράξης "Σχεδιασμός και Ανάπτυξη Κεντρικής Αποθήκης Δεδομένων και Πληροφοριακού Συστήματος Αναφορών και Επιχειρηματικής Ευφυΐας της Ε.Ε.Ε.Π."</h1>
+<time>23 Απρ 2021</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει τη διενέργεια Δημόσιας Διαβούλευσης επί του...</p>
+<a href="/index.php/deltia-typou-blog/416-deltio-typou-23042021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της Ολομέλειας της FATF Φεβρουαρίου 2021 για τις δικαιοδοσίες που τελούν υπό καθεστώς ελέγχου</h1>
+<time>15 Απρ 2021</time>
+<p>Σε συνέχεια της ολομέλειας Φεβρουαρίου 2021 της FATF και της έκδοσης Δημόσιας  Ανακοίνωσης για τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/428-dimosies-amakoinoseis-fatf-02-2021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Αντιμετώπιση ψευδών ειδήσεων σε βάρος της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων</h1>
+<time>13 Απρ 2021</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, για λόγους αυτοπροστασίας, ορθής ενημέρωσης του κοινού...</p>
+<a href="/index.php/deltia-typou-blog/412-fake-news-13042021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση της περιόδου Δημόσιας Διαβούλευσης επί του σχεδίου Κανονισμού εφαρμογής μέτρων για την καταπολέμηση της νομιμοποίησης εσόδων από παράνομες δραστηριότητες και της χρηματοδότησης της τρομοκρατίας από τα Υπόχρεα Πρόσωπα στην αγορά τυχερών παιγνίων</h1>
+<time>12 Μαρ 2021</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, με συνέπεια στην τήρηση των αρχών της χρηστής διοίκησης και της καλής...</p>
+<a href="/index.php/deltia-typou-blog/411-public-consultation-aml-extension">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δημόσια διαβούλευση επί του σχεδίου Κανονισμού για την εφαρμογή μέτρων για την καταπολέμηση της νομιμοποίησης εσόδων από εγκληματικές δραστηριότητες και της χρηματοδότησης της τρομοκρατίας από τα Υπόχρεα Πρόσωπα στην αγορά υπηρεσιών τυχερών παιγνίων</h1>
+<time>05 Μαρ 2021</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, με συνέπεια στην τήρηση των αρχών της χρηστής διοίκησης και της καλής...</p>
+<a href="/index.php/deltia-typou-blog/410-public-consultation-aml">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση προθεσμίας για την υποβολή αίτησης χορήγησης Άδειας Καταλληλότητας Κατασκευαστή</h1>
+<time>05 Φεβ 2021</time>
+<p>Με τη με αριθμό 13279 ΕΞ 2021/03.02.2021 (Β’ 423) απόφαση του Υπουργού Οικονομικών παρατείνεται η προθεσμία της 5ης...</p>
+<a href="/index.php/deltia-typou-blog/409-announcement-el-05022021-manufacturers-licensing">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έναρξη υποβολής αιτήσεων χορήγησης Αδειών Καταλληλότητας Προμηθευτών – Εισαγωγέων και Συνεργατών (Affiliates) μέσω του Πληροφοριακού Συστήματος της ΕΕΕΠ</h1>
+<time>22 Ιαν 2021</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, ανακοινώνει ότι τα πρόσωπα που επιθυμούν τη χορήγηση...</p>
+<a href="/index.php/deltia-typou-blog/407-announcement-el-22012021-online-licensing-is">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου: Η νέα σύνθεση της Ε.Ε.Ε.Π.</h1>
+<time>05 Ιαν 2021</time>
+<p>Η νέα σύνθεση της Ε.Ε.Ε.Π. 
+ Με τη με αριθμό 145940 ΕΞ/21.12.2020 (Υ.Ο.Δ.Δ. 1089/31.12.2020) απόφαση του...</p>
+<a href="/index.php/deltia-typou-blog/406-deltio-typou-05012021">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δημόσιες ανακοινώσεις FATF Οκτωβρίου 2020</h1>
+<time>04 Ιαν 2021</time>
+<p>Δημόσιες ανακοινώσεις ολομέλειας Οκτωβρίου 2020 για τις δικαιοδοσίες της "μαύρης λίστας" και τις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/405-dimosies-amakoinoseis-fatf-10-2020">Περισσότερα...</a>
+</article>
+<article>
+<h1> Ακρόαση του Προέδρου της Ε.Ε.Ε.Π. κ. Ευάγγελου Καραγρηγορίου και συζήτηση επί των Εκθέσεων Πεπραγμένων ετών 2017 και 2018 και λοιπών θεμάτων στην Ειδική Μόνιμη Επιτροπή Θεσμών και Διαφάνειας της Βουλής</h1>
+<img alt="" src="/images/videos/Evangelos_Karagrhgoriou_2.jpg"/> <time>20 Οκτ 2020</time>
+<p>Στην Ειδική Μόνιμη Επιτροπή Θεσμών και Διαφάνειας της Βουλής παρουσιάστηκε στις 15 Οκτωβρίου 2020...</p>
+<a href="/index.php/deltia-typou-blog/403-akroash-proedrou-sthn-epitroph-thesmon-kai-diafaneias-4">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>13 Οκτ 2020</time>
+<p>Ανακοινώνεται ότι με την με αριθμό 517/2/13.10.2020 ομόφωνη απόφαση της Ε.Ε.Ε.Π.: 
+
+Επικυρώθηκαν τα...</p>
+<a href="/index.php/deltia-typou-blog/401-deltio-typou-13102020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έναρξη υποβολής αιτήσεων χορήγησης Αδειών Διεξαγωγής Τυχερών Παιγνίων μέσω Διαδικτύου και Αδειών Καταλληλότητας μέσω του Πληροφοριακού Συστήματος της ΕΕΕΠ</h1>
+<time>01 Οκτ 2020</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, ανακοινώνει ότι τα νομικά πρόσωπα που επιθυμούν τη...</p>
+<a href="/index.php/deltia-typou-blog/399-announcement-el-01102020-online-licensing-is">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 02/2020 Διαδικασία διαχείρισης και αξιολόγησης Σχεδίων Εμπορικής Επικοινωνίας (ΣΕΕ) Τυχερών Παιγνίων, κατόπιν της θέσης σε ισχύ της με αριθμό 79292 ΕΞ 2020/23.7.2020 (Β 3260) απόφασης του Υπουργού Οικονομικών</h1>
+<time>15 Σεπ 2020</time>
+<p>Θέμα: Διαδικασία διαχείρισης και αξιολόγησης Σχεδίων Εμπορικής Επικοινωνίας (ΣΕΕ) Τυχερών...</p>
+<a href="/index.php/deltia-typou-blog/397-odhgia-15092020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Χορήγηση Άδειας Διεξαγωγής Τυχερών Παιγνίων μέσω Διαδικτύου</h1>
+<time>11 Σεπ 2020</time>
+<p>Σύμφωνα με τις διατάξεις του ν.4002/2011 (Α 180), ιδία δε τις διατάξεις του άρθρου 45 αυτού, και...</p>
+<a href="/index.php/deltia-typou-blog/395-announcement-el-11092020-online-licensing">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δημόσια Διαβούλευση επί των προδιαγραφών α) των μοντέλων δεδομένων προς αποθήκευση στα συστήματα SAFE των Κατόχων Άδειας και β) του περιεχομένου των αναφορών στο περιβάλλον απομακρυσμένης πρόσβασης της Ε.Ε.Ε.Π. στα ΚΠΣ των Κατόχων Άδειας</h1>
+<time>03 Σεπ 2020</time>
+<p>Με την παρούσα, η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει τη διενέργεια Δημόσιας...</p>
+<a href="/index.php/deltia-typou-blog/393-consultation-data-models-reports">Περισσότερα...</a>
+</article>
+<article>
+<h1>ΟΔΗΓΙΑ 01/2020 δυνάμει της με αριθμό 505/2/27.08.2020 Απόφασης της Ε.Ε.Ε.Π.</h1>
+<time>28 Αυγ 2020</time>
+<p>Θέμα: Καθορισμός του περιεχομένου και της διαδικασίας κατάθεσης της εγγυητικής επιστολής της παραγράφου 7...</p>
+<a href="/index.php/deltia-typou-blog/392-odhgia-28082020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση διενέργειας Δημόσιου Ανοικτού Διαγωνισμού για την υλοποίηση του υποέργου Νο 1 της Πράξης “Διαχείριση Αδειοδοτήσεων και Πιστοποιήσεων Παιγνίων και Παρόχων Υπηρεσιών Παιγνίων, Εποπτεία και Έλεγχος Παιγνίων, Ολοκληρωμένες Υπηρεσίες G2x”</h1>
+<time>29 Ιουλ 2020</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει τη διενέργεια Δημόσιου Διαγωνισμού με την...</p>
+<a href="/index.php/deltia-typou-blog/391-deltio-typou-29072020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Δήλωσης της FATF της 21ης Φεβρουαρίου 2020</h1>
+<time>07 Μάι 2020</time>
+<p>Δημόσια Δήλωση της 21ης Φεβρουαρίου 2020 
+ Οι δικαιοδοσίες υψηλού κινδύνου έχουν σημαντικές...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/390-ekdosi-dimosias-dilosis-fatf-21-02-2020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση Δημόσιας Διαβούλευσης του τεύχους διακήρυξης για την υλοποίηση του υποέργου Νο 1 της Πράξης “Διαχείριση Αδειοδοτήσεων και Πιστοποιήσεων Παιγνίων και Παρόχων Υπηρεσιών Παιγνίων, Εποπτεία και Έλεγχος Παιγνίων, Ολοκληρωμένες Υπηρεσίες G2x”.</h1>
+<time>08 Απρ 2020</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει τη διενέργεια Δημόσιας Διαβούλευσης επί του...</p>
+<a href="/index.php/deltia-typou-blog/389-deltio-typou-08042020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Μέτρα προφύλαξης από τη διάδοση του κορωνοϊού COVID-19, λειτουργία της Ε.Ε.Ε.Π. και αναπροσαρμογή ωρών εισόδου κοινού</h1>
+<time>17 Μαρ 2020</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, σε συνέχεια των έκτακτων μέτρων των αρμόδιων φορέων...</p>
+<a href="/index.php/deltia-typou-blog/386-deltio-typou-17032020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Απόφασης Αρχής Εξέτασης Προδικαστικών Προσφυγών</h1>
+<time>13 Μαρ 2020</time>
+<p>H Επιτροπή Εποπτείας και Ελέγχου Παιγνίων ανακοινώνει ότι στις 13 Μαρτίου 2020 εκδόθηκε η με...</p>
+<a href="/index.php/deltia-typou-blog/385-deltio-typou-13032020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>20 Ιαν 2020</time>
+<p>Ανακοινώνεται ότι με την με αριθμό 457/1/14.01.2020 ομόφωνη απόφαση της Ε.Ε.Ε.Π.: 
+
+ορίσθηκε ότι δεν...</p>
+<a href="/index.php/deltia-typou-blog/384-deltio-typou-20012020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>31 Δεκ 2019</time>
+<p>Ανακοινώνεται ότι η Επιτροπή Διενέργειας του Διεθνούς Πλειοδοτικού Διαγωνισμού για την Παραχώρηση...</p>
+<a href="/index.php/deltia-typou-blog/383-deltio-typou-31122019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της FATF</h1>
+<time>10 Δεκ 2019</time>
+<p>Δημόσια ανακοίνωση - Οκτώβριος 2019 
+Στο πλαίσιο εργασιών της Ολομέλειας της FATF που...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/382-ekdosi-dimosias-anakoinosis-fatf-10-2019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>04 Νοε 2019</time>
+<p>H Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.) έδωσε το πράσινο φως για τη λειτουργία του...</p>
+<a href="/index.php/deltia-typou-blog/381-deltio-typou-04112019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>04 Οκτ 2019</time>
+<p>Σήμερα, ημέρα Παρασκευή, 4 Οκτωβρίου 2019, και ώρα 11:00 (Ώρα Ελλάδος, GMT+2), ολοκληρώθηκε η...</p>
+<a href="/index.php/deltia-typou-blog/379-deltio-typou-04102019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Απαντήσεις επί των ερωτημάτων Ενδιαφερομένων στη Διακήρυξη με αριθμό 1/2019 (Τεύχος Τροποποιήσεων) της Ε.Ε.Ε.Π.</h1>
+<time>24 Σεπ 2019</time>
+<p>Δυνάμει της με αριθμό 437/1/24.09.2019 Απόφασης της Ε.Ε.Ε.Π., στον σχετικό Πίνακα του συνδέσμου [...</p>
+<a href="/index.php/deltia-typou-blog/377-deltio-typou-24092019-qa">Περισσότερα...</a>
+</article>
+<article>
+<h1>Απαντήσεις επί των ερωτημάτων Ενδιαφερομένων στη Διακήρυξη με αριθμό 1/2019 (Τεύχος Τροποποιήσεων) της Ε.Ε.Ε.Π.</h1>
+<time>20 Σεπ 2019</time>
+<p>Δυνάμει της με αριθμό 435/13/19.09.2019 Απόφασης της Ε.Ε.Ε.Π., στον σχετικό Πίνακα του συνδέσμου [...</p>
+<a href="/index.php/deltia-typou-blog/375-deltio-typou-20092019-qa">Περισσότερα...</a>
+</article>
+<article>
+<h1>Απαντήσεις επί των ερωτημάτων Ενδιαφερομένων στη Διακήρυξη με αριθμό 1/2019 (Τεύχος Τροποποιήσεων) της Ε.Ε.Ε.Π.</h1>
+<time>17 Σεπ 2019</time>
+<p>Δυνάμει της με αριθμό 433/2/17.09.2019 Απόφασης της Ε.Ε.Ε.Π., στον σχετικό Πίνακα του συνδέσμου [...</p>
+<a href="/index.php/deltia-typou-blog/373-deltio-typou-17092019-qa">Περισσότερα...</a>
+</article>
+<article>
+<h1>Απαντήσεις επί των ερωτημάτων Ενδιαφερομένων στη Διακήρυξη με αριθμό 1/2019 (Τεύχος Τροποποιήσεων) της Ε.Ε.Ε.Π.</h1>
+<time>13 Σεπ 2019</time>
+<p>Δυνάμει της με αριθμό 431/2/12.09.2019 Απόφασης της Ε.Ε.Ε.Π., στον σχετικό Πίνακα του συνδέσμου [...</p>
+<a href="/index.php/deltia-typou-blog/371-deltio-typou-13092019-qa">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Τεύχους Τροποποιήσεων της Διακήρυξης 1/2019 για την Παραχώρηση Άδειας Λειτουργίας Επιχείρησης Καζίνο (ΕΚΑΖ) ευρέος φάσματος δραστηριοτήτων στον Μητροπολιτικό Πόλο Ελληνικού - Αγίου Κοσμά</h1>
+<time>30 Αυγ 2019</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, δυνάμει της με αριθμό 420/1/28.08.2019 απόφασή της,...</p>
+<a href="/index.php/deltia-typou-blog/369-deltio-typou-30082019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση-Πρόσκληση εκδήλωσης ενδιαφέροντος με αριθμό 1/2019 για τη στελέχωση της Ε.Ε.Ε.Π. με απόσπαση</h1>
+<time>22 Αυγ 2019</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.), προκειμένου να καλύψει τις αυξημένες...</p>
+<a href="/index.php/deltia-typou-blog/368-deltio-typou-22082019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της FATF</h1>
+<time>31 Ιουλ 2019</time>
+<p>Στο πλαίσιο εργασιών της Ολομέλειας της FATF που πραγματοποιήθηκε 16-21 Ιουνίου 2019, στην...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/367-ekdosi-dimosias-anakoinosis-fatf-02-2020">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση προθεσμίας υποβολής προσφορών της Διακήρυξης με αριθμό 1/2019 της Ε.Ε.Ε.Π. του Διαγωνισμού για την Παραχώρηση Άδειας Λειτουργίας Επιχείρησης Καζίνο (ΕΚΑΖ) ευρέος φάσματος δραστηριοτήτων στον Μητροπολιτικό Πόλο Ελληνικού - Αγίου Κοσμά</h1>
+<time>26 Ιουλ 2019</time>
+<p>Δυνάμει της με αριθμό 414/1/25.07.2019 Απόφασης της Ε.Ε.Ε.Π. εγκρίνεται η χορήγηση παράτασης της...</p>
+<a href="/index.php/deltia-typou-blog/362-deltio-typou-26072019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Σημαντική επιτυχία της χώρας μας στην καταπολέμηση του Ξεπλύματος Χρήματος και της Χρηματοδότησης της Τρομοκρατίας κατά την αξιολόγηση από τη F.A.T.F.</h1>
+<time>27 Ιουν 2019</time>
+<p>Ολοκληρώθηκε με ιδιαίτερη επιτυχία, στο Ορλάντο των Ηνωμένων Πολιτειών Αμερικής, η αξιολόγηση του...</p>
+<a href="/index.php/deltia-typou-blog/361-deltio-typou-27062019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση προθεσμίας υποβολής προσφορών της Διακήρυξης με αριθμό 1/2019 της Ε.Ε.Ε.Π. του Διαγωνισμού για την Παραχώρηση Άδειας Λειτουργίας Επιχείρησης Καζίνο (ΕΚΑΖ) ευρέος φάσματος δραστηριοτήτων στον Μητροπολιτικό Πόλο Ελληνικού - Αγίου Κοσμά</h1>
+<time>21 Ιουν 2019</time>
+<p>Δυνάμει της με αριθμό 407/2/20.06.2019 Απόφασης της Ε.Ε.Ε.Π. εγκρίνεται η χορήγηση παράτασης της...</p>
+<a href="/index.php/deltia-typou-blog/359-deltio-typou-21062019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση προθεσμίας υποβολής προσφορών της Διακήρυξης με αριθμό 1/2019 της Ε.Ε.Ε.Π. του Διαγωνισμού για την Παραχώρηση Άδειας Λειτουργίας Επιχείρησης Καζίνο (ΕΚΑΖ) ευρέος φάσματος δραστηριοτήτων στον Μητροπολιτικό Πόλο Ελληνικού - Αγίου Κοσμά</h1>
+<time>27 Μάι 2019</time>
+<p>Δυνάμει της με αριθμό 398/7/23.05.2019 Απόφασης της Ε.Ε.Ε.Π. εγκρίνεται η χορήγηση παράτασης της...</p>
+<a href="/index.php/deltia-typou-blog/357-deltio-typou-27052019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Απαντήσεις επί των ερωτημάτων Ενδιαφερομένων στη Διακήρυξη με αριθμό 1/2019 της Ε.Ε.Ε.Π.</h1>
+<time>24 Μάι 2019</time>
+<p>Δυνάμει της με αριθμό 398/5/23.05.2019 Απόφασης της Ε.Ε.Ε.Π., στον σχετικό Πίνακα του συνδέσμου [...</p>
+<a href="/index.php/deltia-typou-blog/355-deltio-typou-24052019-qa">Περισσότερα...</a>
+</article>
+<article>
+<h1>Απαντήσεις επί των ερωτημάτων Ενδιαφερομένων στη Διακήρυξη με αριθμό 1/2019 της Ε.Ε.Ε.Π.</h1>
+<time>25 Απρ 2019</time>
+<p>Δυνάμει της με αριθμό 392/1/24.04.2019 Απόφασης της Ε.Ε.Ε.Π., στον σχετικό Πίνακα του συνδέσμου [...</p>
+<a href="/index.php/deltia-typou-blog/351-deltio-typou-25042019-qa">Περισσότερα...</a>
+</article>
+<article>
+<h1>Απαντήσεις επί των ερωτημάτων Ενδιαφερομένων στη Διακήρυξη με αριθμό 1/2019 της Ε.Ε.Ε.Π.</h1>
+<time>12 Απρ 2019</time>
+<p>Δυνάμει της με αριθμό 386/2/11.04.2019 Απόφασης της Ε.Ε.Ε.Π., στον σχετικό Πίνακα του συνδέσμου [...</p>
+<a href="/index.php/deltia-typou-blog/349-deltio-typou-12042019-qa">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση προθεσμίας υποβολής προσφορών και υποβολής σχολίων επί του σχεδίου Σύμβασης Παραχώρησης για την Παραχώρηση Άδειας Λειτουργίας Επιχείρησης Καζίνο (ΕΚΑΖ) ευρέος φάσματος δραστηριοτήτων στον Μητροπολιτικό Πόλο Ελληνικού - Αγίου Κοσμά</h1>
+<time>01 Απρ 2019</time>
+<p>Δυνάμει της με αριθμό 382/1/01.04.2019 Απόφασης της Ε.Ε.Ε.Π. εγκρίνεται η χορήγηση παράτασης της...</p>
+<a href="/index.php/deltia-typou-blog/347-deltio-typou-01042019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση υποβολής σχολίων επί του σχεδίου Σύμβασης Παραχώρησης για την Παραχώρηση Άδειας Λειτουργίας Επιχείρησης Καζίνο (ΕΚΑΖ) ευρέος φάσματος δραστηριοτήτων στον Μητροπολιτικό Πόλο Ελληνικού - Αγίου Κοσμά και επί του σχεδίου της Σύμβασης Ακινήτου</h1>
+<time>20 Μαρ 2019</time>
+<p>Δυνάμει της με αριθμό 378/3/19.03.2019 Απόφασης της Ε.Ε.Ε.Π. εγκρίνεται η παράταση υποβολής...</p>
+<a href="/index.php/deltia-typou-blog/344-deltio-typou-20032019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Απαντήσεις επί των ερωτημάτων Ενδιαφερομένων στη Διακήρυξη με αριθμό 1/2019 της Ε.Ε.Ε.Π.</h1>
+<time>20 Μαρ 2019</time>
+<p>Δυνάμει της με αριθμό 378/2/19.03.2019 Απόφασης της Ε.Ε.Ε.Π., στον σχετικό Πίνακα του συνδέσμου [...</p>
+<a href="/index.php/deltia-typou-blog/343-deltio-typou-20032019-qa">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συμμετοχή του Προέδρου της Ε.Ε.Ε.Π. κ. Ευάγγελου Καραγρηγορίου στο «Delphi Economic Forum IV» με θέμα Inclusive growth» («Ανάπτυξη χωρίς αποκλεισμούς»)</h1>
+<img alt="Ο Πρόεδρος της Ε.Ε.Ε.Π." src="/images/enimerosi/deltia-typou/Delphi Forum 1.jpg"/> <time>08 Μαρ 2019</time>
+<p>Στο 4ο Οικονομικό Φόρουμ των Δελφών συμμετείχε ο Πρόεδρος της Ε.Ε.Ε.Π. κ. Ευάγγελος Καραγρηγορίου...</p>
+<a href="/index.php/deltia-typou-blog/340-deltio-typou-08032019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ακρόαση του Προέδρου της Ε.Ε.Ε.Π. κ. Ευάγγελου Καραγρηγορίου και συζήτηση επί των Εκθέσεων Πεπραγμένων ετών 2015 και 2016 και λοιπών θεμάτων στην Ειδική Μόνιμη Επιτροπή Θεσμών και Διαφάνειας της Βουλής</h1>
+<img alt="" src="/images/videos/Evangelos_Karagrhgoriou_2.jpg"/> <time>07 Μαρ 2019</time>
+<p>Στην Ειδική Μόνιμη Επιτροπή Θεσμών και Διαφάνειας της Βουλής παρουσιάστηκε στις 28 Φεβρουαρίου...</p>
+<a href="/index.php/deltia-typou-blog/338-akroash-proedrou-sthn-epitroph-thesmon-kai-diafaneias">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης από τη FATF</h1>
+<time>26 Φεβ 2019</time>
+<p>Public Statement - February 2019 
+ The Financial Action Task Force (FATF) is the global...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/353-ekdosi-dimosias-anakoinosis-fatf-02-2019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση από τη FATF</h1>
+<time>26 Φεβ 2019</time>
+<p>Improving Global AML/CFT Compliance: On-going Process - 22 February 2019 
+ As part of its ongoing...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/354-anakoinosi-fatf-02-2019">Περισσότερα...</a>
+</article>
+<article>
+<h1>Διενέργεια Διεθνούς Πλειοδοτικού Διαγωνισμού για την Παραχώρηση Άδειας Λειτουργίας Επιχείρησης Καζίνο (ΕΚΑΖ) ευρέος φάσματος δραστηριοτήτων στον Μητροπολιτικό Πόλο Ελληνικού - Αγίου Κοσμά</h1>
+<time>22 Φεβ 2019</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων αποφάσισε τη διενέργεια Διεθνούς Πλειοδοτικού...</p>
+<a href="/index.php/deltia-typou-blog/336-call-for-tenders-hellinikon-irc">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση διάρκειας δημόσιας διαβούλευσης</h1>
+<time>25 Ιαν 2019</time>
+<p>Μετά από σχετικό αίτημα φορέων της αγοράς, η Ε.Ε.Ε.Π. ανακοινώνει την παράταση της ηλεκτρονικής...</p>
+<a href="/index.php/deltia-typou-blog/327-paratasi-dimosia-diavouleusi-online">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ανακοίνωση δημόσιας διαβούλευσης</h1>
+<time>15 Ιαν 2019</time>
+<p>Η Ε.Ε.Ε.Π. με γνώμονα τις πλέον σύγχρονες πρακτικές και διαδικασίες, το ρυθμιστικό πλαίσιο...</p>
+<a href="/index.php/deltia-typou-blog/326-dimosia-diavouleusi-online">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης από τη FATF</h1>
+<time>26 Νοε 2018</time>
+<p>«Public Statement»
+
+Λαϊκή Δημοκρατία της Κορέας (ΛΔΚ) Στο έγγραφο αυτό περιλαμβάνονται δύο (2) χώρες, των οποίων οι στρατηγικές...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/325-ekdosi-dimosias-anakoinosis-fatf-11-2018">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης από τη FATF</h1>
+<time>03 Σεπ 2018</time>
+<p>«Public Statement»
+
+Λαϊκή Δημοκρατία της Κορέας (ΛΔΚ) Η FATF εκφράζει ανησυχία τόσο για τις σημαντικές ελλείψεις του...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/322-ekdosi-dimosias-anakoinosis-fatf-08-2018">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δημοσίευση Συνοπτικού Πληροφοριακού Δελτίου (Teaser) για τη χορήγηση άδειας λειτουργίας καζίνο στην περιοχή του Μητροπολιτικού Πόλου Ελληνικού – Αγίου Κοσμά</h1>
+<time>09 Αυγ 2018</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.), ως η αρμόδια Αρχή για την προετοιμασία και...</p>
+<a href="/index.php/deltia-typou-blog/320-anakoinosi-09082018">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ακόμα ένα μεγάλο χτύπημα της Ε.Ε.Ε.Π. στον παράνομο στοιχηματισμό με την ένταξη 1.083 επιπλέον ιστοτόπων στην Blacklist</h1>
+<time>06 Ιουλ 2018</time>
+<p>Mε αμείωτη ένταση συνεχίζονται οι έλεγχοι της Ε.Ε.Ε.Π. καθώς το Παγκόσμιο Κύπελλο Ποδοσφαίρου 2018...</p>
+<a href="/index.php/deltia-typou-blog/291-deltio-typou-06072018">Περισσότερα...</a>
+</article>
+<article>
+<h1>578 επιπλέον ιστότοποι στη “Blacklist” της Ε.Ε.Ε.Π.</h1>
+<time>20 Ιουν 2018</time>
+<p>Σε 1.625 ανέρχονται πλέον οι ιστότοποι της 22ης έκδοσης Blacklist της Επιτροπής Εποπτείας και...</p>
+<a href="/index.php/deltia-typou-blog/289-deltio-typou-20062018">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης από τη FATF</h1>
+<time>03 Απρ 2018</time>
+<p>«Public Statement»
+
+Λαϊκή Δημοκρατία της Κορέας (ΛΔΚ)Η FATF εκφράζει ανησυχία και επιβεβαιώνει την έκκληση προς τα μέλη της να...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/287-ekdosi-dimosias-anakoinosis-fatf-02-2018">Περισσότερα...</a>
+</article>
+<article>
+<h1>Επιπλέον 40 ιστότοποι στη “Blacklist” της Ε.Ε.Ε.Π.</h1>
+<time>30 Μαρ 2018</time>
+<p>Σε 1038 ανέρχονται πλέον οι ιστότοποι της 20ης έκδοσης Blacklist της Επιτροπής Εποπτείας και...</p>
+<a href="/index.php/deltia-typou-blog/286-deltio-typou-30032018">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση προθεσμίας της πρόσκλησης εκδήλωσης ενδιαφέροντος για τη στελέχωση του Σώματος Ελεγκτών Παιγνίων της Ε.Ε.Ε.Π.</h1>
+<time>27 Μαρ 2018</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.), προκειμένου να ενισχύσει τη στελέχωση του...</p>
+<a href="/index.php/deltia-typou-blog/285-deltio-typou-27032018">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρόσκληση εκδήλωσης ενδιαφέροντος για τη στελέχωση του Σώματος Ελεγκτών Παιγνίων της Ε.Ε.Ε.Π.</h1>
+<time>02 Μαρ 2018</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.), προκειμένου να ενισχύσει τη στελέχωση του...</p>
+<a href="/index.php/deltia-typou-blog/284-deltio-typou-02032018">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης από τη FATF</h1>
+<time>28 Δεκ 2017</time>
+<p>«Public Statement»Δεδομένης της αδυναμίας της Λαϊκής Δημοκρατίας της Κορέας (ΛΔΚ), να...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/283-ekdosi-dimosias-anakoinosis-fatf-12-2017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Extension of deadline for Public Consultation regarding online gambling</h1>
+<time>13 Δεκ 2017</time>
+<p>The Hellenic Gaming Commission announces the extension of deadline for public consultation...</p>
+<a href="/index.php/deltia-typou-blog/282-announcement-public-consultation-13122017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράταση της διάρκειας της δημόσιας διαβούλευσης για την αγορά τυχερών παιγνίων μέσω διαδικτύου</h1>
+<time>12 Δεκ 2017</time>
+<p>Η Ε.Ε.Ε.Π. ανακοινώνει την παράταση της διάρκειας της δημόσιας διαβούλευσης για την αγορά τυχερών...</p>
+<a href="/index.php/deltia-typou-blog/281-deltio-typou-12122017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Invitation to Public Consultation</h1>
+<time>29 Νοε 2017</time>
+<p>Following the announcements by the Minister of Finance about the overall regulation of the gaming...</p>
+<a href="/index.php/deltia-typou-blog/280-deltio-typou-29112017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρόσκληση σε δημόσια διαβούλευση</h1>
+<time>28 Νοε 2017</time>
+<p>Σε συνέχεια των εξαγγελιών του Υπουργού Οικονομικών για συνολική ρύθμιση της αγοράς των τυχερών...</p>
+<a href="/index.php/deltia-typou-blog/279-deltio-typou-28112017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>02 Οκτ 2017</time>
+<p>Ένα ακόμη μέτρο εις βάρος των μη νόμιμων παρόχων υπηρεσιών τυχερών παιγνίων έλαβε η Επιτροπή...</p>
+<a href="/index.php/deltia-typou-blog/278-deltio-typou-02102017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δελτίο Τύπου</h1>
+<time>30 Αυγ 2017</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (Ε.Ε.Ε.Π.), ως αρμόδια Αρχή, έλαβε θέση αναφορικά με τη...</p>
+<a href="/index.php/deltia-typou-blog/277-deltio-typou-30082017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης από τη FATF</h1>
+<time>17 Ιουλ 2017</time>
+<p>Στο πλαίσιο εργασιών της πρόσφατης Ολομέλειας της FATF, υπό την αιγίδα της Ισπανικής Προεδρίας,...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/276-ekdosi-dimosias-anakoinosis-fatf-07-2017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ιστότοπος της “Eldorado Sportwetten GmbH” στη Blacklist της Ε.Ε.Ε.Π.</h1>
+<time>11 Μάι 2017</time>
+<p>Ένας (1) ακόμη ιστότοπος, ο betcapo.gr, συμπεριελήφθη στη 18η έκδοση της Blacklist της Επιτροπής...</p>
+<a href="/index.php/deltia-typou-blog/275-deltio-typou-11052017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης από τη FATF</h1>
+<time>20 Απρ 2017</time>
+<p>Στο πλαίσιο εργασιών της πρόσφατης Ολομέλειας της FATF, υπό την αιγίδα της Ισπανικής Προεδρίας,...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/274-ekdosi-dimosias-anakoinosis-fatf-04-2017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Επιπλέον 48 ιστότοποι στη “Blacklist” της Ε.Ε.Ε.Π.</h1>
+<time>13 Απρ 2017</time>
+<p>Σε 992 ανέρχονται πλέον οι ιστότοποι της 17ης έκδοσης της Blacklist της Επιτροπής Εποπτείας και...</p>
+<a href="/index.php/deltia-typou-blog/273-deltio-typou-13042017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έλεγχοι της Ε.Ε.Ε.Π. για το στοιχηματισμό στο τηλεπαιχνίδι «SURVIVOR»</h1>
+<time>07 Απρ 2017</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων διεξάγει ήδη σχετική έρευνα για το στοιχηματισμό στο...</p>
+<a href="/index.php/deltia-typou-blog/272-deltio-typou-07042017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Παράνομοι ιστότοποι με bitcoins στη “Blacklist” της Ε.Ε.Ε.Π.</h1>
+<time>20 Ιαν 2017</time>
+<p>Παράνομους ιστοτόπους που λειτουργούσαν με την τεχνολογία των ψηφιακών νομισμάτων bitcoins και...</p>
+<a href="/index.php/deltia-typou-blog/270-deltio-typou-20012017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης από τη FATF</h1>
+<time>13 Ιαν 2017</time>
+<p>Στο πλαίσιο των εργασιών της πρόσφατης Ολομέλειας της FATF, που πραγματοποιήθηκε στο Παρίσι, στις...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/269-ekdosi-dimosias-anakoinosis-fatf-01-2017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ιστότοποι της “YEZ GAMING Ltd” στη Blacklist της Ε.Ε.Ε.Π..</h1>
+<time>28 Δεκ 2016</time>
+<p>Τρεις (3) επιπλέον ιστότοποι, οι www.yezgaming.gr, livebet4u.com και www.directslot.com,...</p>
+<a href="/index.php/deltia-typou-blog/268-deltio-typou-28122016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Σχετικά με την επιστολή της Διεύθυνσης Εκσυγχρονισμού Εσωτερικής Αγοράς της Ευρωπαϊκής Επιτροπής (GROW E2/RW/ik(2016) 7811485) με θέμα «Ελληνική Νομοθεσία Παιγνίων»</h1>
+<time>27 Δεκ 2016</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων έλαβε, κατόπιν κοινοποίησης, την επιστολή της Διεύθυνσης Εκσυγχρονισμού...</p>
+<a href="/index.php/deltia-typou-blog/267-deltio-typou-27122016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Πρωτοβουλίες κατά της χειραγώγησης των αθλητικών γεγονότων μετά την ημερίδα της Ε.Ε.Ε.Π.</h1>
+<time>16 Δεκ 2016</time>
+<p>Με επιτυχία ολοκληρώθηκαν οι εργασίες της ημερίδας με θέμα «Πρόληψη Κινδύνων τέλεσης εγκλημάτων...</p>
+<a href="/index.php/deltia-typou-blog/266-deltio-typou-16122016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Διαβίβαση Πρακτικών της Βουλής στην Εισαγγελία Αθηνών</h1>
+<time>13 Δεκ 2016</time>
+<p>Η Επιτροπή Εποπτείας και Ελέγχου Παιγνίων, στη με αριθμό 234 Συνεδρίαση της, η οποία έλαβε χώρα...</p>
+<a href="/index.php/deltia-typou-blog/265-deltio-typou-13122016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Επιπλέον 74 ιστότοποι στη “Blacklist” της Ε.Ε.Ε.Π.</h1>
+<time>07 Δεκ 2016</time>
+<p>Σε 924 ανέρχονται πλέον οι ιστότοποι της 14ης έκδοσης της Blacklist της Επιτροπής Εποπτείας και...</p>
+<a href="/index.php/deltia-typou-blog/264-deltio-typou-07122016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ιστότοποι της “Eldorado Sportwetten GmbH” στη «Blacklist» της Ε.Ε.Ε.Π.</h1>
+<time>22 Νοε 2016</time>
+<p>Τρεις (3) επιπλέον ιστότοποι, οι 1x2-bet.gr, 1x2-bet.eu και betcapri.com, συμπεριλήφθηκαν στη 13η...</p>
+<a href="/index.php/deltia-typou-blog/263-deltio-typou-22112016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ρύθμιση θεμάτων Διεξαγωγής και Ελέγχου Τυχερών Παιγνίων που διεξάγονται μέσω Παιγνιομηχανημάτων τύπου VLT</h1>
+<time>02 Νοε 2016</time>
+<p>Με τις με αριθμό 115/2/11.07.2014 (Β 2041), 143/2/06.02.2015 (Β 328), 148/2/20.03.2015 (Β 613),...</p>
+<a href="/index.php/deltia-typou-blog/262-deltio-typou-02112016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Επιπλέον 200 ιστότοποι στη «Blacklist» της Ε.Ε.Ε.Π.</h1>
+<time>14 Σεπ 2016</time>
+<p>Σε 847 ανέρχονται, πλέον, οι ιστότοποι της 12ης έκδοσης της Blacklist της Επιτροπής Εποπτείας και...</p>
+<a href="/index.php/deltia-typou-blog/261-deltio-typou-14092016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Συνάντηση του Προέδρου της Ε.Ε.Ε.Π., κ. Ευάγγελου Καραγρηγορίου με τους επικεφαλής της Διεύθυνσης Δίωξης Ηλεκτρονικού Εγκλήματος της Ελληνικής Αστυνομίας</h1>
+<time>30 Αυγ 2016</time>
+<p>Ο νέος πρόεδρος της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ), κ. Ευάγγελος Καραγρηγορίου,...</p>
+<a href="/index.php/deltia-typou-blog/260-deltio-typou-30082016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της FATF Ιουνίου 2016</h1>
+<time>29 Αυγ 2016</time>
+<p>Στο πλαίσιο των εργασιών της πρόσφατης Ολομέλειας της FATF, που πραγματοποιήθηκε στην πόλη BUSAN...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/259-ekdosi-dimosias-anakoinosis-fatf-3-2016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Επιπλέον 62 ιστότοποι στη «Blacklist» της Ε.Ε.Ε.Π.</h1>
+<time>29 Ιουλ 2016</time>
+<p>Σε 672 ανέρχονται πλέον οι ιστότοποι της 11ης έκδοσης της «μαύρης λίστας» της Επιτροπής Εποπτείας...</p>
+<a href="/index.php/deltia-typou-blog/258-deltio-typou-29072016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η νέα σύνθεση της Ε.Ε.Ε.Π.</h1>
+<img alt="Ο Πρόεδρος της Ε.Ε.Ε.Π." src="/images/enimerosi/deltia-typou/evangelos-karagrhgoriou.jpg"/> <time>25 Ιουλ 2016</time>
+<p>Με τη με αριθμό 2/63389/0004/21.07.2016 (Υ.Ο.Δ.Δ. 397/22.07.2016) απόφαση του Υπουργού Οικονομικών ορίστηκε...</p>
+<a href="/index.php/deltia-typou-blog/257-deltio-typou-25072016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Επιπλέον 122 ιστότοποι στη «μαύρη λίστα» της Ε.Ε.Ε.Π.</h1>
+<time>20 Μάι 2016</time>
+<p>Εκατόν είκοσι δυο νέοι ιστότοποι – ονόματα χώρου, μπαίνουν στη «μαύρη λίστα» της Επιτροπής...</p>
+<a href="/index.php/deltia-typou-blog/253-deltio-typou-20052016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Νέος Πρότυπος Οδηγός υποβολής σχεδίων Εμπορικής Επικοινωνίας</h1>
+<time>10 Μάι 2016</time>
+<p>Με την με αριθμό 202/3/21.4.2016 απόφαση της Ε.Ε.Ε.Π. επανακαθορίστηκε το περιεχόμενο του πρότυπου...</p>
+<a href="/index.php/deltia-typou-blog/251-deltio-typou-10052016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Τροποποιηση στις ρυθμίσεις σε περίπτωση παροχής υπηρεσιών τυχερών παιγνίων που διεξάγονται μέσω του διαδικτύου, χωρίς την προβλεπόμενη άδεια</h1>
+<time>03 Μάι 2016</time>
+<p>Σημαντικές αλλαγές επέρχονται στο καθεστώς του καταλόγου των μη αδειοδοτημένων παρόχων...</p>
+<a href="/index.php/deltia-typou-blog/250-deltio-typou-04052016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δημοσιεύθηκε η 9η έκδοση της Blacklist</h1>
+<time>22 Απρ 2016</time>
+<p>Η Ε.Ε.Ε.Π. ανακοινώνει τη δημοσίευση της 9ης έκδοσης του καταλόγου μη αδειοδοτημένων παρόχων...</p>
+<a href="/index.php/deltia-typou-blog/249-black-list-ekdosi-9">Περισσότερα...</a>
+</article>
+<article>
+<h1>Σημεία της ομιλίας του προέδρου της Ε.Ε.Ε.Π., κ.Αντώνη Στεργιώτη, και απαντήσεις σε ερωτήσεις που δέχτηκε στην ημερίδα  Gambling Compliance Regulatory Briefing</h1>
+<time>20 Απρ 2016</time>
+<p>Στην ημερίδα Gambling Compliance Regulatory Briefing, που διεξήχθη στις 19 Απριλίου 2016, στο...</p>
+<a href="/index.php/deltia-typou-blog/248-deltio-typou-23032017">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δημοσιεύθηκε αναθεωρημένη 8η έκδοση της Blacklist</h1>
+<time>14 Απρ 2016</time>
+<p>Η Ε.Ε.Ε.Π. ανακοινώνει τη δημοσίευση της αναθεωρημένης 8ης έκδοσης του καταλόγου μη αδειοδοτημένων παρόχων υπηρεσιών τυχερών...</p>
+<a href="/index.php/deltia-typou-blog/247-black-list-ekdosi-8a">Περισσότερα...</a>
+</article>
+<article>
+<h1>Όταν η «δικτατορία της παραπληροφόρησης» γίνεται «φόβος και τρόμος». Απάντηση στη νέα επιχείρηση λάσπης σε βάρος της Ε.Ε.Ε.Π. και του Προέδρου της</h1>
+<time>23 Μαρ 2016</time>
+<p>«Δικτατορία», λοιπόν, έχει επιβάλλει ο πρόεδρος της Επιτροπής Εποπτείας και Ελέγχου Παιγνίων...</p>
+<a href="/index.php/deltia-typou-blog/246-deltio-typou-23032016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Έκδοση Δημόσιας Ανακοίνωσης της FATF Φεβρουαρίου 2016</h1>
+<time>11 Μαρ 2016</time>
+<p>Στο πλαίσιο των εργασιών της πρόσφατης Ολομέλειας της FATF υπό την προεδρία της Κορέας, που...</p>
+<a href="/index.php/anakoinoseis-fatf-blog/245-ekdosi-dimosias-anakoinosis-fatf-2-2016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Δηλώσεις του προέδρου της Ε.Ε.Ε.Π., κ. Αντώνη Στεργιώτη, στον ραδιοσταθμό «Αθήνα 9,84»</h1>
+<time>12 Φεβ 2016</time>
+<p>Ο πρόεδρος της Ε.Ε.Ε.Π., κατά τη διάρκεια της εκπομπής «Η τρόϊκα του Αθήνα 9,84», στις 11.02.2016, απαντώντας...</p>
+<a href="/index.php/deltia-typou-blog/244-deltio-typou-120220162">Περισσότερα...</a>
+</article>
+<article>
+<h1>Η Ε.Ε.Ε.Π. και οι όψιμοι υπερασπιστές του δημοσίου συμφέροντος</h1>
+<time>12 Φεβ 2016</time>
+<p>Ο κατήφορος των παράκεντρων που εδώ και οκτώ μήνες επιδίδονται με υπερβάλλοντα ζήλο σε επιθέσεις...</p>
+<a href="/index.php/deltia-typou-blog/243-deltio-typou-12022016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Αποκυήματα φαντασίας τα δημοσιεύματα περί παράνομων προσλήψεων στην Ε.Ε.Ε.Π.</h1>
+<time>25 Ιαν 2016</time>
+<p>Στη σφαίρα της φαντασίας κινείται νέο μπαράζ δημοσιευμάτων κατά της Επιτροπής Εποπτείας και...</p>
+<a href="/index.php/deltia-typou-blog/242-deltio-typou-25012016">Περισσότερα...</a>
+</article>
+<article>
+<h1>Ομιλία του Προέδρου της Ε.Ε.Ε.Π. κ. Αντώνη Στεργιώτη σε ημερίδα για τα τυχερά παιχνίδια που διοργάνωσε το Πανεπιστήμιο Πελοποννήσου</h1>
+<time>19 Ιαν 2016</time>
+<p>Σε ημερίδα με θέμα «Τυχερά Παίγνια στην Ελλάδα της κρίσης. Οι κοινωνικές και οικονομικές...</p>
+<a href="/index.php/deltia-typou-blog/241-omilia-proedrou-hmerida-tuxera-paignia">Περισσότερα...</a>
+</article>
+</div>
+</div>
+</section>
+</article>
+<section id="small-sidebar">
+<article><a href="https://complaints.hgc.gov.gr" rel="noopener noreferrer" target="_blank"><img alt="" src="/images/sidebar/complaints.png"/></a></article>
+<article><a href="https://mindway-games.com/gamalyze?secret=9d3afc0a-fdfe-41b8-90a8-1f51874dc185&amp;operator=hellenicgamingcommission" rel="noopener noreferrer" target="_blank"><img alt="gamalyze" src="/images/sidebar/gamalyze.png"/></a></article>
+<!--<article><a href="/index.php/online-licensing"><img src="/images/sidebar/Online_Licensing_gr.png" alt="" /></a></article>
+<article><a href="/index.php/hellenikon-casino"><img src="/images/HellenikonCasino/Casino_Hellinikon_gr.png" alt="" /></a></article>
+<article><a href="/images/banners/2019_Gambling_Market_Statistics_Report_March_2020_GR_FINAL.pdf" target="_blank" rel="noopener noreferrer"><img src="/images/HellenikonCasino/market_statistics_el_white.png" alt="" /></a></article>
+<article><a href="http://www.opengov.gr/consultations/?p=2408" target="_blank"><img src="/images/sidebar/banner-diavouleusi.jpg" alt="" /></a></article>--><!--<article><a href="https://surveys.gamingcommission.gov.gr/index.php?r=survey/index&amp;sid=436577&amp;lang=el" target="_blank"><img alt="" src="/images/sidebar/assos_tool.png" /></a></article>-->
+<article><a href="/index.php/ergo/apologismos-ergou" target="_self"><img alt="" src="/images/sidebar/ekthesi_pepragmenwn_2015_yellow.jpg"/></a></article>
+<article><a href="https://certifications.gamingcommission.gov.gr/" rel="noopener noreferrer" target="_blank"><img alt="Εισαγωγή στο Πληροφοριακό Σύστημα" src="/images/sidebar/eisagogi-sto-pliroforiako-sustima.jpg"/></a></article>
+<!--<article><a href="/images/enimerosi/ektheseis-pepragmenon/AnnualReport2016GR.pdf" target="_blank" rel="noopener noreferrer"><img src="/images/sidebar/AnnualReport2016GR.jpg" alt="" /></a></article>-->
+<article><a href="/images/epopteia-kai-elegxos/blacklist/blacklist.xlsx" rel="noopener noreferrer" target="_blank"><img alt="Black List" src="/images/sidebar/black-list.jpg"/></a></article>
+<article><a href="/index.php/a-m-l"><img alt="AML" src="/images/sidebar/AML.jpg"/></a></article>
+<article><a href="/images/eeep/taytothta/Kodikas-ithikis-sumperiforas.pdf" rel="noopener noreferrer" target="_blank"><img alt="Δεοντολογία" src="/images/sidebar/kodikas_deontologias_el.png"/></a></article>
+<article></article>
+<!--<article><a href="/index.php/enimerosi/dimosioi-diagonismoi-promithies"><img src="/images/sidebar/diogonismoi4gif.gif" alt="" /></a></article>--><!--<article><a href="/index.php/component/content/?id=85&amp;Itemid=222"><img alt="TV Games" src="/images/sidebar/tv-games.jpg" /></a>
+</article>-->
+<div class="acymailing_module" id="acymailing_module_formAcymailing35891">
+<div id="newsletter">
+<form action="/index.php/enimerosi/deltia-typou" id="formAcymailing35891" method="post" name="formAcymailing35891" onsubmit="return submitacymailingform('optin','formAcymailing35891')">
+<div class="acymailing_module_form">
+<h1>ΣΥΝΔΡΟΜΗΤΕΣ</h1><!-- <h1>MAILING <span>LIST</span></h1> -->
+<div class="acymailing_introtext"><p>Εγγραφείτε για να παραλάβετε τα τελευταία νέα &amp; ενημερώσεις</p></div>
+<input class="inputbox" id="user_email_formAcymailing35891" name="user[email]" onblur="if(this.value=='') this.value='γράψτε το e-mail σας…';" onfocus="if(this.value == 'γράψτε το e-mail σας…') this.value = '';" placeholder="γράψτε το e-mail σας…" style="width:100%" title="γράψτε το e-mail σας…" type="text" value="γράψτε το e-mail σας…"/>
+<tr>
+<td class="acysubbuttons">
+<input class="button subbutton btn btn-primary" name="Submit" onclick="try{ return submitacymailingform('optin','formAcymailing35891'); }catch(err){alert('The form could not be submitted '+err);return false;}" type="submit" value="ΕΓΓΡΑΦΗ"/>
+</td>
+</tr>
+
+<input name="ajax" type="hidden" value="0"/>
+<input name="ctrl" type="hidden" value="sub"/>
+<input name="task" type="hidden" value="notask"/>
+<input name="redirect" type="hidden" value="https%3A%2F%2Fwww.gamingcommission.gov.gr%2Findex.php%2Fenimerosi%2Fdeltia-typou"/>
+<input name="redirectunsub" type="hidden" value="https%3A%2F%2Fwww.gamingcommission.gov.gr%2Findex.php%2Fenimerosi%2Fdeltia-typou"/>
+<input name="option" type="hidden" value="com_acymailing"/>
+<input name="hiddenlists" type="hidden" value="1"/>
+<input name="acyformname" type="hidden" value="formAcymailing35891"/>
+</div></form>
+</div>
+</div>
+</section></div>
+
+</div>
+</div>
+
+<section id="bottom-topics">
+<div>
+<article><!--index.php?option=com_users&view=registration--><a href="/index.php/selida-ypo-kataskeui"><img alt="Δημιουργία Λογαριασμού" src="/images/bottomtopics/dimiourgia-logariasmou.jpg"/></a></article>
+<article><a href="/index.php/erotiseis-apantiseis"><img alt="Questions and Answers" src="/images/bottomtopics/questions-and-anwers.jpg"/></a></article>
+<article><a href="/index.php/nomiki-vivliothiki"><img alt="Νομική Βιβλιοθήκη" src="/images/bottomtopics/nomiki-bibliothiki.jpg"/></a></article>
+<article><a href="/index.php/video"><img alt="Video" src="/images/bottomtopics/video.jpg"/></a></article>
+</div>
+</section>
+</main>
+<footer>
+<section id="footer-top">
+<div>
+<h1>ΕΠΙΣΗΜΗ ΙΣΤΟΣΕΛΙΔΑ ΤΗΣ ΕΠΙΤΡΟΠΗΣ ΕΠΟΠΤΕΙΑΣ ΚΑΙ ΕΛΕΓΧΟΥ ΠΑΙΓΝΙΩΝ (Ε.Ε.Ε.Π.)</h1>
+<div id="footer-social">
+<h3>ΑΚΟΛΟΥΘΗΣΤΕ ΜΑΣ ΣΤΑ ΚΟΙΝΩΝΙΚΑ ΜΕΣΑ</h3>
+<ul><!--<li><a href="/index.php/component/ninjarsssyndicator/?feed_id=1&amp;format=raw" target="_blank"><img alt="RSS" src="/images/footer/rss-icon-footer.png" /></a>
+		</li>--> <!-- <li><a href="#"><img src="/images/footer/facebook-icon-footer.png" alt="FACEBOOK"></a></li> -->
+<li><a href="https://twitter.com/HGCommission" target="_blank"><img alt="TWITTER" src="/images/footer/twitter-icon-footer.png"/></a></li>
+<!-- <li><a href="#"><img src="/images/footer/youtube-icon-footer.png" alt="YOUTUBE"></a></li>  --></ul>
+</div>
+<p><span style="color: #ffffff; font-size: 10pt;">Αχαρνών 17 &amp; Πλατεία Μαυροκορδάτου, 104 38 Αθήνα<br/>Τηλεφωνικό κέντρο: +30 211 107 5000<br/>Φαξ: +30 211 107 5005<br/>Email: info@hgc.gov.gr</span></p>
+</div>
+</section>
+<section id="links">
+<div class="row" style="text-align: center;">
+<div class="large-2 medium-2 columns"> </div>
+</div>
+<table style="width: 1227px; height: 107px; margin-left: auto; margin-right: auto; border-collapse: collapse; border-spacing: 0px;">
+<tbody>
+<tr style="padding: 0px; margin: 0px; height: 35px;">
+<td><a href="http://iagr.org/%20" rel="noopener noreferrer" style="text-align: center;" target="_blank"><img alt="International Association of Gaming Regulators" height="32" src="/images/footer/iagr-logo.png" style="margin-right: auto; margin-left: auto; display: block;" width="124"/></a></td>
+<td> <a href="https://mitos.gov.gr/index.php/%CE%91%CF%81%CF%87%CE%B9%CE%BA%CE%AE_%CF%83%CE%B5%CE%BB%CE%AF%CE%B4%CE%B1" rel="noopener noreferrer" target="_blank"><img alt="mitos rjnvx8uigbxm9ke3imzkn5gl5ibuet01l7mk6zitc0" height="38" src="/images/footer/mitos-rjnvx8uigbxm9ke3imzkn5gl5ibuet01l7mk6zitc0.jpg" width="34"/></a></td>
+<td> <a href="https://europa.eu/youreurope/citizens/index_el.htm" rel="noopener noreferrer" style="text-align: center;" target="_blank"><img alt="dark_blue_el.png" height="38" src="/images\dark_blue_el.png" width="38"/></a></td>
+<td style="text-align: center;"> <a href="https://portal.eprocurement.gov.gr/webcenter/portal/TestPortal" rel="noopener noreferrer" target="_blank"><img alt="eprocurement.png" src="/images\eprocurement.png"/></a></td>
+<td> <a href="https://data.gov.gr/" rel="noopener noreferrer" target="_blank"><img alt="datagovgr_logo.png" height="37" src="/images\datagovgr_logo.png" width="48"/></a></td>
+<td> <a href="https://diavgeia.gov.gr/f/eeep" rel="noopener noreferrer" target="_blank"><img alt="diafaneia-sto-kratos.png" height="26" src="/images\diafaneia-sto-kratos.png" width="69"/></a></td>
+<td> <a href="https://www.opengov.gr/home/" rel="noopener noreferrer" target="_blank"><img alt="anoikti-diakubernisi.png" height="31" src="/images\anoikti-diakubernisi.png" width="120"/></a></td>
+</tr>
+<tr style="padding: 0px; margin: 0px; height: 65px;">
+<td colspan="4" style="height: 58px;"><a href="/index.php/enimerosi/deltia-typou/60-enimerosi/nsrf-projects/572-nsrf-projects-2" style="text-align: center;"><img alt="digital transaction espa new" height="65" src="/images/banners/digital_transaction_espa_new.png" style="border: 1px solid #c7c7c7;" width="894"/></a></td>
+<td colspan="3" style="height: 58px;"><a href="/index.php/enimerosi/nsrf-projects"><img alt="ekt epanek banner" height="65" src="/images/banners/ekt-epanek-banner-new.jpg" style="border: 1px solid #c7c7c7; display: block; margin-left: auto; margin-right: auto;" width="587"/></a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="row">
+<div class="large-12 medium-12 columns">
+<nav id="footer-nav">
+<ul class="">
+<li class="item-135"><a href="/index.php">ΑΡΧΙΚΗ</a></li><li class="item-136"><a href="/index.php/eeep">Ε.Ε.Ε.Π.</a></li><li class="item-137"><a href="/index.php/epopteia-kai-elegxos">ΕΠΟΠΤΕΙΑ &amp; ΕΛΕΓΧΟΣ</a></li><li class="item-139"><a href="/index.php/ypeythino-paixnidi">ΥΠΕΥΘΥΝΟ ΠΑΙΧΝΙΔΙ</a></li><li class="item-138"><a href="/index.php/paignia">ΠΑΙΓΝΙΑ</a></li><li class="item-140 alias-parent-active"><a href="/index.php/enimerosi">ΕΝΗΜΕΡΩΣΗ</a></li><li class="item-141"><a href="/index.php/epikoinonia">ΕΠΙΚΟΙΝΩΝΙΑ</a></li><li class="item-150"><a href="/index.php/erotiseis-apantiseis">Q&amp;A</a></li></ul>
+</nav>
+</div>
+</div>
+</footer>
+<script src="/templates/eeep/js/foundation.min.js"></script>
+<script type="text/javascript">
+  jQuery(document).foundation({
+    topbar: {
+      custom_back_text: true,
+      back_text: 'Επιστροφή' 
+    }
+  });
+</script>
+<!--[if lt IE 9]>
+    <script src="/templates/eeep/js/rem.min.js" type="text/javascript"></script>
+        <script>
+     jQuery(document).ready(function(){
+      // REVEAL MODALS
+      jQuery('a[href="#"]').click(function(){
+        var id = jQuery(this).attr('data-reveal-id');
+        jQuery('#' + id).css({'display':'block', 'width':'600px', 'opacity':'1', 'visibility':'visible'});
+      });
+      jQuery('.close-reveal-modal').click(function(){
+        jQuery(this).parent().css({'display':'none'});
+      });
+      // ACCORDION
+      jQuery('.accordion a').click(function(){
+        var accid = jQuery(this).attr('href');
+        jQuery('.accordion .content').removeClass('active');
+        jQuery(accid).addClass('active');
+      });
+      // TABS
+      jQuery('.tabs dd a').click(function(){
+        var tabid = jQuery(this).attr('href');
+        jQuery('.tabs dd').removeClass('active');
+        jQuery('.tabs-content .content').removeClass('active');
+        jQuery(this).parent().addClass('active');
+        jQuery(tabid).addClass('active');
+      });
+    });
+    </script>
+    <![endif]-->
+</body>
+</html>

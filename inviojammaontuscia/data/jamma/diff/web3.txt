@@ -1,0 +1,6 @@
+<!--<li><a href="../SportWageringFRDMGC/SportWageringFRDOnlineSubmission.aspx">Report Suspicious Activity</a></li>-->
+<li><a href="mailto:SportsWageringSuspiciousActivity@mgc.dps.mo.gov">Report Suspicious Activity</a></li>
+</script>
+<script>
+</script>
+<script>

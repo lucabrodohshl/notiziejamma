@@ -1,0 +1,247 @@
+<meta content="max-snippet:-1,max-image-preview:large,max-video-preview:-1" name="robots"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://gamingcommission.ca/#/schema/WebSite","url":"https://gamingcommission.ca/","name":"Kahnawà:ke Gaming Commission","inLanguage":"en-US","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://gamingcommission.ca/search/{search_term_string}/"},"query-input":"required name=search_term_string"},"publisher":{"@type":"Organization","@id":"https://gamingcommission.ca/#/schema/Organization","name":"Kahnawà:ke Gaming Commission","url":"https://gamingcommission.ca/","logo":{"@type":"ImageObject","url":"https://gamingcommission.ca/wp-content/uploads/2023/08/cropped-kgc-favicon.png","contentUrl":"https://gamingcommission.ca/wp-content/uploads/2023/08/cropped-kgc-favicon.png","width":512,"height":512,"contentSize":"82029"}}},{"@type":"CollectionPage","@id":"https://gamingcommission.ca/news/","url":"https://gamingcommission.ca/news/","name":"Recent News - Kahnawà:ke Gaming Commission","inLanguage":"en-US","isPartOf":{"@id":"https://gamingcommission.ca/#/schema/WebSite"},"breadcrumb":{"@type":"BreadcrumbList","@id":"https://gamingcommission.ca/#/schema/BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":"https://gamingcommission.ca/","name":"Kahnawà:ke Gaming Commission"},{"@type":"ListItem","position":2,"name":"Recent News"}]},"potentialAction":{"@type":"ReadAction","target":"https://gamingcommission.ca/news/"}}]}</script>
+<!-- / The SEO Framework by Sybre Waaijer | 37.19ms meta | 30.81ms boot -->
+<link href="//www.googletagmanager.com" rel="dns-prefetch">
+<link href="//fonts.googleapis.com" rel="dns-prefetch">
+<link href="/wp-content/themes/kgc/public/css/app.6bdfc3.css" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,700;1,400;1,700&amp;display=swaps" rel="stylesheet"/><link href="/wp-includes/css/dist/block-library/style.min.css" rel="stylesheet"/><link href="https://use.typekit.net/gpc7czy.css" rel="stylesheet"/>
+</script><script src="/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script><script src="/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script><meta content="Site Kit by Google 1.194.0" name="generator"><link href="/wp-content/uploads/2023/08/cropped-kgc-favicon-32x32.png" rel="icon" sizes="32x32"/>
+</meta></link></link></head>
+<li class="menu-item menu-identified-unlicensed-urls"><a href="https://gamingcommission.ca/interactive-gaming/unlicensed-urls/">Identified Unlicensed URLs</a></li>
+<li class="menu-item menu-identified-unlicensed-urls"><a href="https://gamingcommission.ca/interactive-gaming/unlicensed-urls/">Identified Unlicensed URLs</a></li>
+<img alt="Read KANOVERA LIMITED – VOLUNTARY SUSPENSION OF CLIENT PROVIDER AUTHORIZATION" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/08/kgc-ig-news-thumb.png"/>
+</div>
+<div class="flex-1 bg-[#232323] text-white transition p-6 my-0 flex flex-col justify-between">
+<div class="flex-1">
+<p class="reset text-14px mb-0 uppercase font-bold font-niveau">
+<a class="text-kgc-light-orange hover:opacity-80" href="/category/interactive-gaming/">
+          Interactive Gaming
+        </a>
+</p>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/kanovera-limited-voluntary-suspension-of-client-provider-authorization/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          KANOVERA LIMITED – VOLUNTARY SUSPENSION OF CLIENT PROVIDER AUTHORIZATION
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        ADVISORY NOTICE For immediate release (MOHAWK TERRITORY OF KAHNAWAKE – December 10, 2026) – Pursuant to a formal request submitted to the Commission by Kanovera Limited (“Kanovera”), the Client Provider Authorization held by Kanovera was voluntarily suspended effective December 2, 2026 (the “effective date”). The suspension of its Client Provider Authorization does not eliminate Kanovera’s …
+      </p>
+</div>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+<time datetime="2020-03-10">
+            Dec 10, 2026
+          </time>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="card group flex flex-col rounded-lg shadow-lg overflow-hidden">
+<div class="shrink-0">
+<img alt="Read UNLICENSED ONLINE GAMING SITE OPERATED BY NUSABET" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/08/kgc-ig-news-thumb.png"/>
+</div>
+<div class="flex-1 bg-[#232323] text-white transition p-6 my-0 flex flex-col justify-between">
+<div class="flex-1">
+<p class="reset text-14px mb-0 uppercase font-bold font-niveau">
+<a class="text-kgc-light-orange hover:opacity-80" href="/category/interactive-gaming/">
+          Interactive Gaming
+        </a>
+</p>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/unlicensed-online-gaming-site-operated-by-nusabet/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          UNLICENSED ONLINE GAMING SITE OPERATED BY NUSABET
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        ADVISORY NOTICE (MOHAWK TERRITORY OF KAHNAWAKE – December 9, 2026) Take notice that the following online gaming site operated as NUSABET is without proper authority to do so, claiming to be licenced in Kahnawà:ke, Canada on its website.  https://www.nusabet.com  This online gaming site is not authorized, licensed, or regulated by the Kahnawake Gaming Commission and …
+      </p>
+</div>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+<time datetime="2020-03-10">
+            Dec 09, 2026
+          </time>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="card group flex flex-col rounded-lg shadow-lg overflow-hidden">
+<div class="shrink-0">
+<img alt="Read POLAR VENTURES SDRL – VOLUNTARY TERMINATION OF CLIENT PROVIDER AUTHORIZATION" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/08/kgc-ig-news-thumb.png"/>
+</div>
+<div class="flex-1 bg-[#232323] text-white transition p-6 my-0 flex flex-col justify-between">
+<div class="flex-1">
+<p class="reset text-14px mb-0 uppercase font-bold font-niveau">
+<a class="text-kgc-light-orange hover:opacity-80" href="/category/interactive-gaming/">
+          Interactive Gaming
+        </a>
+</p>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/polar-ventures-sdrl-voluntary-termination-of-client-provider-authorization/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          POLAR VENTURES SDRL – VOLUNTARY TERMINATION OF CLIENT PROVIDER AUTHORIZATION
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        ADVISORY NOTICE For immediate release (MOHAWK TERRITORY OF KAHNAWAKE – November 25, 2026) – The Kahnawà:ke Gaming Commission (the “Commission”) hereby advises that, pursuant to a voluntary termination request submitted by Polar Ventures SDRL (“Polar”) and accepted by the Commission, the Client Provider Authorization previously held by Polar was terminated effective November 25, 2026 (the …
+      </p>
+</div>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+<time datetime="2020-03-10">
+            Nov 25, 2026
+          </time>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="card group flex flex-col rounded-lg shadow-lg overflow-hidden">
+<div class="shrink-0">
+<img alt="Read COMMISSION APPOINTS NEW CHAIRPERSON" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/09/KGC-Website-Thumbnails-03.png"/>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/commission-appoints-new-chairperson/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          COMMISSION APPOINTS NEW CHAIRPERSON
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        ADVISORY NOTICE For immediate release (MOHAWK TERRITORY OF KAHNAWÀ:KE – 18 Kentenhkó:wa/November 2026) —The Commission is pleased to announce the appointment of Peggy Mayo as Chairperson, following a vote by its members. The Commission also voted to appoint Janice Beauvais as Vice-Chairperson. About Kahnawà:ke The Mohawk Territory of Kahnawà:ke is a sovereign jurisdiction located just …
+      </p>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+<time datetime="2020-03-10">
+            Nov 18, 2026
+          </time>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="card group flex flex-col rounded-lg shadow-lg overflow-hidden">
+<div class="shrink-0">
+<img alt="Read APPOINTMENT OF NEW COMMISSIONERS" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/09/KGC-Website-Thumbnails-03.png"/>
+</div>
+<div class="flex-1 bg-[#232323] text-white transition p-6 my-0 flex flex-col justify-between">
+<div class="flex-1">
+<p class="reset text-14px mb-0 uppercase font-bold font-niveau">
+<a class="text-primary hover:opacity-80" href="/category/uncategorized/">
+          Uncategorized
+        </a>
+</p>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/appointment-of-new-commissioners/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          APPOINTMENT OF NEW COMMISSIONERS
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        For immediate release APPOINTMENT OF NEW COMMISSIONERS (MOHAWK TERRITORY OF KAHNAWÀ:KE – 21 October 2026) – The Kahnawà:ke Gaming Commission (the “Commission”) announces the appointments of Peggy Mayo Standup, Marcy Delisle, Michelle Phillips, Daryl Leclaire, and Frank McComber as Commissioners. The appointments were made by the Mohawk Council of Kahnawà:ke on October 13, 2026. The …
+      </p>
+</div>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+<time datetime="2020-03-10">
+            Oct 21, 2026
+          </time>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="card group flex flex-col rounded-lg shadow-lg overflow-hidden">
+<div class="shrink-0">
+<img alt="Read POLAR VENTURES SDRL – SUSPENSION OF CLIENT PROVIDER AUTHORIZATION" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/08/kgc-ig-news-thumb.png"/>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/polar-ventures-sdrl-suspension-of-client-provider-authorization/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          POLAR VENTURES SDRL – SUSPENSION OF CLIENT PROVIDER AUTHORIZATION
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        ADVISORY NOTICE For immediate release (MOHAWK TERRITORY OF KAHNAWAKE – October 6, 2026) – Pursuant to a Show Cause Notice issued by the Commission to Polar Ventures SDRL (“Polar”), the Client Provider Authorization held by Polar was suspended effective September 29, 2026 (the “effective date”). The suspension of its Client Provider Authorization does not eliminate …
+      </p>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+<time datetime="2020-03-10">
+            Oct 06, 2026
+          </time>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="card group flex flex-col rounded-lg shadow-lg overflow-hidden">
+<div class="shrink-0">
+<img alt="Read KGC TO ATTEND GLOBAL GAMING EXPO 2026 IN LAS VEGAS" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/09/KGC-Website-Thumbnails-03.png"/>
+</div>
+<div class="flex-1 bg-[#232323] text-white transition p-6 my-0 flex flex-col justify-between">
+<div class="flex-1">
+<p class="reset text-14px mb-0 uppercase font-bold font-niveau">
+<a class="text-primary hover:opacity-80" href="/category/announcements/">
+          Announcements
+        </a>
+</p>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/kgc-to-attend-global-gaming-expo-2026-in-las-vegas/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          KGC TO ATTEND GLOBAL GAMING EXPO 2026 IN LAS VEGAS
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        (Kahnawà:ke – 9, September 2026)The Kahnawà:ke Gaming Commission will be attending the Global Gaming Expo (G2E) in Las Vegas, NV from September 28-30, 2026. To book a meeting send a request to info@gamingcommission.ca About Kahnawà:ke The Mohawk Territory of Kahnawà:ke is a sovereign jurisdiction located just outside Montréal, Québec, Canada. The Kahnawà:ke Gaming Commission was established …
+      </p>
+</div>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+<time datetime="2020-03-10">
+            Sep 09, 2026
+          </time>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="card group flex flex-col rounded-lg shadow-lg overflow-hidden">
+<div class="shrink-0">
+<img alt="Read INCREASE OF FEES" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/08/kgc-ig-news-thumb.png"/>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/increase-of-fees/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          INCREASE OF FEES
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        (MOHAWK TERRITORY OF KAHNAWAKE – August 13, 2026) – The Kahnawà:ke Gaming Commission (the “Commission”) hereby provides notice that the application and renewal fees applicable to Client Provider Authorizations (“CPAs”) and Key Person Permits will increase effective January 1, 2027. Why is this Change Happening? The fees applicable to CPAs have only been changed twice …
+      </p>
+</div>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+            Aug 13, 2026
+<img alt="Read CARTWHEEL B.V. – VOLUNTARY TERMINATION OF CLIENT PROVIDER AUTHORIZATION" class="reset aspect-video w-full object-cover bg-kgc-gray my-0" src="/wp-content/uploads/2023/08/kgc-ig-news-thumb.png"/>
+<a class="card-link reset block mt-0 hover:opacity-80" href="https://gamingcommission.ca/cartwheel-b-v-voluntary-termination-of-client-provider-authorization/">
+<h2 class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+          CARTWHEEL B.V. – VOLUNTARY TERMINATION OF CLIENT PROVIDER AUTHORIZATION
+        </h2>
+</a>
+<p class="text-16px leading-tight my-0 text-white">
+        ADVISORY NOTICE For immediate release (MOHAWK TERRITORY OF KAHNAWAKE – July 2, 2026) – The Kahnawà:ke Gaming Commission (the “Commission”) hereby advises that, pursuant to a voluntary termination request submitted by Cartwheel B.V. (“Cartwheel”) and accepted by the Commission, the Client Provider Authorization previously held by Cartwheel was terminated effective July 1, 2026 (the “effective …
+      </p>
+</div>
+<div class="mt-6 flex items-start">
+<div class="">
+<div class="text-20px leading-tight font-semibold text-primary my-3 uppercase">
+            Jul 02, 2026
+<ul class="wp-block-latest-posts__list wp-block-latest-posts is-layout-flow wp-block-latest-posts-is-layout-flow"><li><a class="wp-block-latest-posts__post-title" href="https://gamingcommission.ca/kanovera-limited-voluntary-suspension-of-client-provider-authorization/">KANOVERA LIMITED – VOLUNTARY SUSPENSION OF CLIENT PROVIDER AUTHORIZATION</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://gamingcommission.ca/unlicensed-online-gaming-site-operated-by-nusabet/">UNLICENSED ONLINE GAMING SITE OPERATED BY NUSABET</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://gamingcommission.ca/polar-ventures-sdrl-voluntary-termination-of-client-provider-authorization/">POLAR VENTURES SDRL – VOLUNTARY TERMINATION OF CLIENT PROVIDER AUTHORIZATION</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://gamingcommission.ca/commission-appoints-new-chairperson/">COMMISSION APPOINTS NEW CHAIRPERSON</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://gamingcommission.ca/appointment-of-new-commissioners/">APPOINTMENT OF NEW COMMISSIONERS</a></li>
+<option value="">Select Month</option> <option value="/2026/12/"> December 2026 </option>
+<option value="/2026/11/"> November 2026 </option>
+<option value="/2026/10/"> October 2026 </option>
+<option value="/2026/09/"> September 2026 </option>
+<li class="menu-item menu-identified-unlicensed-urls"><a href="https://gamingcommission.ca/interactive-gaming/unlicensed-urls/">Identified Unlicensed URLs</a></li>

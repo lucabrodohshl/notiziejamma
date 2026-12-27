@@ -1,0 +1,69 @@
+<link href="https://massgaming.com/ui/css/style.css?v=063357" media="all" rel="stylesheet" type="text/css"/>
+<!-- Meta Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '27129852126634675');
+    fbq('track', 'PageView');
+    </script>
+<noscript><img height="1" src="https://www.facebook.com/tr?id=27129852126634675&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/></noscript>
+<!-- End Meta Pixel Code -->
+<body class="wp-singular page-template page-template-template-news page-template-template-news-php page page-id-46 page-parent wp-theme-massgaming chrome">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-40168" id="menu-item-40168"><a href="https://massgaming.com/about/daily-fantasy-sports-or-fantasy-contests-in-massachusetts/">Daily Fantasy Sports or Fantasy Contests in Massachusetts</a></li>
+<h3><a href="https://massgaming.com/news-events/article/mgc-agenda-setting-meeting-may-27-2026/">MGC Agenda Setting Meeting – May 27, 2026</a></h3>
+<ul>
+<li>May 22, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/wp-content/uploads/26-021GGR.pdf" target="_blank">MGC Press Release: The Massachusetts Gaming Commission Releases April 2026 Casino and Sports Wagering Revenue</a></h3>
+<ul>
+<li class="pdf"><a href="https://massgaming.com/wp-content/uploads/26-021GGR.pdf" target="_blank">pdf</a></li> <li>May 20, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/press-releases/" rel="tag">Press Releases</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-open-meeting-may-21-2026/">MGC Open Meeting – May 21, 2026</a></h3>
+<ul>
+<li>May 19, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-agenda-setting-meeting-may-13-2026/">MGC Agenda Setting Meeting – May 13, 2026</a></h3>
+<ul>
+<li>May 11, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3 id="heading-81">Massachusetts Gaming Commission</h3>
+FAX: 617.725.0258                      <a aria-labelledby="heading-81 link-81" class="more" href="https://massgaming.com" id="link-81" target="_blank">www.massgaming.com</a> </div>
+<h3 id="heading-996">Media Inquiries</h3>
+617.979.8408                      <a aria-labelledby="heading-996 link-996" class="more" href="mailto:thomas.mills@massgaming.gov" id="link-996" target="_blank">EMAIL</a> </div>
+<h3 id="heading-795">Request a Speaker</h3>
+                      A designated speaker from the Commission welcomes the opportunity to share with interested organizations information and updates related to matters of expanded gaming including the licensing process, the increased economic and job opportunities, community mitigation issues and the overall mission of MGC.                      <a aria-labelledby="heading-795 link-795" class="more" href="http://massgaming.com/the-commission/request-a-speaker/" id="link-795" target="_blank">Request a Speaker</a> </div>
+<div class="gf_browser_chrome gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework" data-form-index="0" data-form-theme="legacy" id="gform_wrapper_7"><div class="gform_anchor" id="gf_7" tabindex="-1"></div><form action="/news-events/#gf_7" data-formid="7" enctype="multipart/form-data" id="gform_7" method="post" name="stay updated" novalidate="" target="gform_ajax_frame_7">
+</div></li><li class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible" data-js-reload="field_7_4" id="field_7_4"><label class="gfield_label gform-field-label" for="input_7_4">Email</label><div class="ginput_container"><input autocomplete="new-password" id="input_7_4" name="input_4" type="text" value=""/></div><div class="gfield_description" id="gfield_description_7_4">This field is for validation purposes and should be left unchanged.</div></li></ul></div>
+<p class="akismet-fields-container" data-prefix="ak_" style="display: none !important;"><label>Δ<textarea cols="45" maxlength="100" name="ak_hp_textarea" rows="8"></textarea></label><input id="ak_js_1" name="ak_js" type="hidden" value="25"/><script>document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p></form>
+<div class="slogan"> Our mission is to regulate the legal casino, horse racing, and sports wagering industries in the Commonwealth with integrity &amp; transparency.<br/>
+<br/>
+Please note that the Commission is currently working to ensure that our website is ADA-compliant. Should you require any additional information or assistance, please email mgccomments@massgaming.gov.<br/>
+<br/>
+</div>
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"5893ecf120bbf4efaebccb192a3c7ecf"},"ajax":{"ajaxurl":"https://massgaming.com/wp-admin/admin-ajax.php","ajax_submission_nonce":"3a12d1b987","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again."}}}},"hmr_dev":"","public_path":"https://massgaming.com/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"aa718a38e1"};

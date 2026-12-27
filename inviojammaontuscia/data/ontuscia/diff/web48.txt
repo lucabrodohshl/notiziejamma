@@ -1,0 +1,5 @@
+<link href="https://www.comune.lubriano.vt.it/assets/css/widget.css" rel="stylesheet"/>
+<span class="data fw-normal text-secondary">25-06-2026</span>
+<a class="text-decoration-none" href="https://www.comune.lubriano.vt.it/novita/avvisi/novita_89.html">
+                                                Raccolta rifiuti ingombranti di sabato 27 giugno 2026
+                                            Raccolta rifiuti ingombranti

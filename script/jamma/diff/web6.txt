@@ -1,0 +1,12 @@
+<div class="image"><a href="https://bettingandgamingcouncil.com/news/bgc-statement-on-rank-group-ceo-john-oreilly-stepping-down"><img src="/imager/common/posts/16995/John-OReilly-1024x683_85e1e34d394e3883aeddbbdeba9eda8f.jpg" title="John O Reilly 1024x683"/></a></div>
+<div class="card-section flex-container flex-dir-column">
+<small class="date">6 January 2026</small> <h4><a href="https://bettingandgamingcouncil.com/news/bgc-statement-on-rank-group-ceo-john-oreilly-stepping-down">BGC Statement on Rank Group CEO John O’Reilly stepping down</a></h4>
+<div class="summary"></div>
+<div class="more-line"><a class="more" href="https://bettingandgamingcouncil.com/news/bgc-statement-on-rank-group-ceo-john-oreilly-stepping-down">Read more &gt;</a></div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="card-tile" data-equalizer-watch="">
+<small><strong>©Betting and Gaming Council 2026. All rights reserved.</strong><br/>
+<input name="CRAFT_CSRF_TOKEN" type="hidden" value="5NaujL2wEcelqXbLFFzJqbMKbQqHQkWBTaxUyijaEpGadFcChT1-daDv9vqI6HWGwMFBp1plrN2EciBV0jAo9C7AIatynSOj20Buc9x4LD4="/>

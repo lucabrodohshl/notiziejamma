@@ -1,0 +1,277 @@
+<meta content="2026-06-19T11:16:20.657+02:00" property="article:published_time"/>
+<meta content="2026-06-19T11:16:50.802+02:00" property="article:modified_time"/>
+<p class="mb-4"><strong id="novita-size">53 </strong>notizie trovate in ordine alfabetico</p>
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Assenza dell'Assistente Sociale " class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--3-.png/jcr:content/AVVISO%20(3)~2026-06-26-10-46-32-890~cache.png" title="Assenza dell'Assistente Sociale "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">26 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">26 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Assenza-dell-Assistente-sociale-.html">
+                          Assenza dell'Assistente Sociale 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Il servizio di Assistenza Sociale riprenderà regolarmente mercoledì 8 luglio. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Assenza dell'Assistente Sociale '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Assenza-dell-Assistente-sociale-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Assenza dell'Assistente Sociale }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--1-.jpg/jcr:content/AVVISO%20(1)~2026-06-03-10-43-36-066~cache.jpg" title="Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">19 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">19 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Avviso-contributo-parrucche-.html">
+                          Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Domande entro il 30 giugno 2026 per ottenere un contributo fino a 350 euro destinato all'acquisto di una parrucca da parte dei cittadini residenti nel Lazio in possesso dei requisiti previsti.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Avviso-contributo-parrucche-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Contributo per l'acquisto di parrucche destinate a persone affette da alopecia conseguente a patologie o terapie oncologiche}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Convocazione Consiglio Comunale in data 22/06/2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/CONVOCAZIONE-CONSIGLIO-COMUNALE--1-.jpg/jcr:content/CONVOCAZIONE%20CONSIGLIO%20COMUNALE%20(1)~2026-05-18-09-35-28-223~cache.jpg" title="Convocazione Consiglio Comunale in data 22/06/2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">19 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">19 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Convocazione-Consiglio-Comunale-in-data-22-06-2026.html">
+                          Convocazione Consiglio Comunale in data 22/06/2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Il Consiglio comunale è convocato per il giorno 22 giugno 2026 alle ore 18:00 in seduta straordinaria.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Convocazione Consiglio Comunale in data 22/06/2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Convocazione-Consiglio-Comunale-in-data-22-06-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Convocazione Consiglio Comunale in data 22/06/2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="PREVENZIONE INCENDI BOSCHIVI" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--2-.png/jcr:content/AVVISO%20(2)~2026-06-19-10-31-14-948~cache.png" title="PREVENZIONE INCENDI BOSCHIVI"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">15 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">15 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/MISURE-DI-PREVENZIONE-DEL-RISCHIO-DI-INCENDI-BOSCHIVI-.html">
+                          PREVENZIONE INCENDI BOSCHIVI
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          In vigore le misure di sicurezza dal 15 giugno al 15 ottobre 2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'PREVENZIONE INCENDI BOSCHIVI'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/MISURE-DI-PREVENZIONE-DEL-RISCHIO-DI-INCENDI-BOSCHIVI-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">PREVENZIONE INCENDI BOSCHIVI}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Centri Estivi 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/IMG-20260611-WA0008.jpg/jcr:content/IMG-20260611-WA0008~2026-06-12-08-15-12-214~cache.jpg" title="Centri Estivi 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">12 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">12 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Centri-Estivi-2026.html">
+                          Centri Estivi 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Sono aperte le iscrizioni ai Centri Estivi 2026 del Comune di Bassano in Teverina. Due settimane di attività educative, sportive e laboratoriali per bambini e ragazzi dai 3 ai 14 anni, dal 6 al 17 luglio. Iscrizioni entro il 3 luglio. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Centri Estivi 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Centri-Estivi-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Centri Estivi 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="BONUS SOCIALE RIFIUTI " class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO--1-.png/jcr:content/AVVISO%20(1)~2026-06-10-11-49-22-598~cache.png" title="BONUS SOCIALE RIFIUTI "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">10 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">10 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/BONUS-TARI-.html">
+                          BONUS SOCIALE RIFIUTI 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          È prevista una riduzione del 25% della tassa sui rifiuti per le famiglie in possesso dei requisiti previsti dalla normativa. L'agevolazione è riconosciuta automaticamente senza necessità di presentare domanda. Maggiori informazioni nell'avviso. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'BONUS SOCIALE RIFIUTI '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/BONUS-TARI-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">BONUS SOCIALE RIFIUTI }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<img alt="Servizi vacanza in favore dei minori con disabilità - anno 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/AVVISO.jpg0/jcr:content/AVVISO~2026-05-18-16-14-23-076~cache.jpg" title="Servizi vacanza in favore dei minori con disabilità - anno 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">18 maggio 2026</span>
+<span class="data d-md-none d-sm-inline-block">18 mag 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Servizi-vacanza-in-favore-dei-minori-con-disabilit----anno-2026.html">
+                          Servizi vacanza in favore dei minori con disabilità - anno 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          È stato pubblicato l'avviso pubblico per l’individuazione degli utenti interessati a partecipare ai servizi vacanza in favore dei minori con disabilità per l’anno 2026. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Servizi vacanza in favore dei minori con disabilità - anno 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Servizi-vacanza-in-favore-dei-minori-con-disabilit----anno-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Servizi vacanza in favore dei minori con disabilità - anno 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+  const total = 53;

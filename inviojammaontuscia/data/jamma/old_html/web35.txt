@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<!-- Basic -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<!--
+    <meta name="keywords" content="" />
+    <meta name="description" content="">
+    <meta name="author" content="">
+    -->
+<!-- Mobile Metas -->
+<meta content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no" name="viewport"/>
+<script data-blockingmode="auto" data-cbid="7d40a89b-38e7-430a-9698-1732f2eef5d6" id="Cookiebot" src="https://consent.cookiebot.com/uc.js" type="text/javascript"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700,800" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Roboto:300,400" rel="stylesheet"/>
+<link href="https://unpkg.com/flickity@2/dist/flickity.min.css" rel="stylesheet"/>
+<meta content="#525149" name="theme-color"/>
+<meta content="#FF8200" name="msapplication-TileColor"/>
+<link href="https://www.worldmatch.eu/xmlrpc.php" rel="pingback">
+<link href="/wp-content/themes/world-match/assets/img/favicon/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/wp-content/themes/world-match/assets/img/favicon/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/wp-content/themes/world-match/assets/img/favicon/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/wp-content/themes/world-match/assets/img/favicon/site.webmanifest" rel="manifest"/>
+<link color="#e52616" href="/wp-content/themes/world-match/assets/img/favicon/safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="/wp-content/themes/world-match/assets/img/favicon/favicon.ico" rel="shortcut icon"/>
+<meta content="WorldMatch" name="apple-mobile-web-app-title"/>
+<meta content="WorldMatch" name="application-name"/>
+<meta content="#f0f0f0" name="msapplication-TileColor"/>
+<meta content="/wp-content/themes/world-match/assets/img/favicon/browserconfig.xml" name="msapplication-config"/>
+<link href="https://www.worldmatch.eu/wp-content/themes/world-match/assets/css/application.min.css?v=2.49" media="screen" rel="stylesheet" type="text/css"/>
+<link href="https://www.worldmatch.eu/wp-content/themes/world-match/assets/css/custom.css" media="screen" rel="stylesheet" type="text/css"/>
+<link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-22877247-14"></script>
+<script>
+				  window.dataLayer = window.dataLayer || [];
+				  function gtag(){dataLayer.push(arguments);}
+				  gtag('js', new Date());
+
+				  gtag('config', 'UA-22877247-14', {'anonymize_ip': true });
+				</script>
+<meta content="max-image-preview:large" name="robots">
+<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+<!-- This site is optimized with the Yoast SEO plugin v11.7 - https://yoast.com/wordpress/plugins/seo/ -->
+<title>News Archive - WorldMatch</title>
+<link href="https://www.worldmatch.eu/news-archive/" rel="canonical">
+<meta content="en_US" property="og:locale">
+<meta content="article" property="og:type">
+<meta content="News Archive - WorldMatch" property="og:title">
+<meta content="https://www.worldmatch.eu/news-archive/" property="og:url">
+<meta content="WorldMatch" property="og:site_name">
+<meta content="summary_large_image" name="twitter:card">
+<meta content="News Archive - WorldMatch" name="twitter:title">
+<script class="yoast-schema-graph yoast-schema-graph--main" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.worldmatch.eu/#website","url":"https://www.worldmatch.eu/","name":"WorldMatch","potentialAction":{"@type":"SearchAction","target":"https://www.worldmatch.eu/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://www.worldmatch.eu/news-archive/#webpage","url":"https://www.worldmatch.eu/news-archive/","inLanguage":"en-US","name":"News Archive - WorldMatch","isPartOf":{"@id":"https://www.worldmatch.eu/#website"},"datePublished":"2019-09-19T08:25:19+00:00","dateModified":"2019-10-17T12:17:19+00:00"}]}</script>
+<!-- / Yoast SEO plugin. -->
+<link href="//s7.addthis.com" rel="dns-prefetch">
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.worldmatch.eu\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.7.5"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link href="https://www.worldmatch.eu/wp-includes/css/dist/block-library/style.min.css?ver=6.7.5" id="wp-block-library-css" media="all" rel="stylesheet" type="text/css">
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link href="https://www.worldmatch.eu/wp-includes/css/dashicons.min.css?ver=6.7.5" id="dashicons-css" media="all" rel="stylesheet" type="text/css">
+<link href="https://www.worldmatch.eu/wp-content/plugins/addthis/frontend/build/addthis_wordpress_public.min.css?ver=6.7.5" id="addthis_all_pages-css" media="all" rel="stylesheet" type="text/css">
+<script id="addthis_widget-js" src="https://s7.addthis.com/js/300/addthis_widget.js?ver=6.7.5#pubid=wp-2f222c11540ff7afaaf9b3765415cd1b" type="text/javascript"></script>
+<link href="https://www.worldmatch.eu/wp-json/" rel="https://api.w.org/"><link href="https://www.worldmatch.eu/wp-json/wp/v2/pages/2934" rel="alternate" title="JSON" type="application/json"><link href="https://www.worldmatch.eu/xmlrpc.php?rsd" rel="EditURI" title="RSD" type="application/rsd+xml">
+<meta content="WordPress 6.7.5" name="generator"/>
+<link href="https://www.worldmatch.eu/?p=2934" rel="shortlink">
+<link href="https://www.worldmatch.eu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.worldmatch.eu%2Fnews-archive%2F" rel="alternate" title="oEmbed (JSON)" type="application/json+oembed"/>
+<link href="https://www.worldmatch.eu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.worldmatch.eu%2Fnews-archive%2F&amp;format=xml" rel="alternate" title="oEmbed (XML)" type="text/xml+oembed"/>
+<script data-cfasync="false" type="text/javascript">if (window.addthis_product === undefined) { window.addthis_product = "wpp"; } if (window.wp_product_version === undefined) { window.wp_product_version = "wpp-6.2.7"; } if (window.addthis_share === undefined) { window.addthis_share = {}; } if (window.addthis_config === undefined) { window.addthis_config = {"data_track_clickback":true,"ignore_server_config":true,"ui_atversion":300}; } if (window.addthis_layers === undefined) { window.addthis_layers = {}; } if (window.addthis_layers_tools === undefined) { window.addthis_layers_tools = [{"responsiveshare":{"numPreferredServices":3,"counts":"none","size":"20px","style":"responsive","shareCountThreshold":0,"services":"facebook,twitter,email","elements":".addthis_inline_share_toolbox_9ek3,.at-above-post-homepage,.at-below-post-homepage,.at-above-post,.at-below-post,.at-above-post-page,.at-below-post-page,.at-above-post-cat-page,.at-below-post-cat-page,.at-above-post-arch-page,.at-below-post-arch-page","id":"responsiveshare"}}]; } else { window.addthis_layers_tools.push({"responsiveshare":{"numPreferredServices":3,"counts":"none","size":"20px","style":"responsive","shareCountThreshold":0,"services":"facebook,twitter,email","elements":".addthis_inline_share_toolbox_9ek3,.at-above-post-homepage,.at-below-post-homepage,.at-above-post,.at-below-post,.at-above-post-page,.at-below-post-page,.at-above-post-cat-page,.at-below-post-cat-page,.at-above-post-arch-page,.at-below-post-arch-page","id":"responsiveshare"}});  } if (window.addthis_plugin_info === undefined) { window.addthis_plugin_info = {"info_status":"enabled","cms_name":"WordPress","plugin_name":"Share Buttons by AddThis","plugin_version":"6.2.7","plugin_mode":"WordPress","anonymous_profile_id":"wp-2f222c11540ff7afaaf9b3765415cd1b","page_info":{"template":"pages","post_type":""},"sharing_enabled_on_post_via_metabox":false}; } 
+                    (function() {
+                      var first_load_interval_id = setInterval(function () {
+                        if (typeof window.addthis !== 'undefined') {
+                          window.clearInterval(first_load_interval_id);
+                          if (typeof window.addthis_layers !== 'undefined' && Object.getOwnPropertyNames(window.addthis_layers).length > 0) {
+                            window.addthis.layers(window.addthis_layers);
+                          }
+                          if (Array.isArray(window.addthis_layers_tools)) {
+                            for (i = 0; i < window.addthis_layers_tools.length; i++) {
+                              window.addthis.layers(window.addthis_layers_tools[i]);
+                            }
+                          }
+                        }
+                     },1000)
+                    }());
+                </script>
+<script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="FQZYY-KPFQW-BUMHY-GYKSL-UQCT5",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"FQZYY-KPFQW-BUMHY-GYKSL-UQCT5";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="lvcrpgqx24c7i2rbdzja-f-9ec769184-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1157748","ak.ai":parseInt("683677",10),"ak.ol":"0","ak.cr":47,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"587c0ef","ak.r":53040,"ak.a2":n,"ak.m":"","ak.n":"essl","ak.cport":62881,"ak.gh":"23.36.182.244","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1780555346","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==Fh7FU45H4d5y8m0BWKZBeWRcm+4dAKIwRq6KPrKWqnbVOIuSkWUv2bPaN7XbnLXlqj9UNXOxi4zpSIQdPexuN5RrEvPieFvK80/2f14KXUQbA+CPeY5RCytSjapb7XOHza5jCJph87+Z1AmLJ2w5f+TMfnYhQ3HEucFRVHaIUKnhty5OU4Drm4UApFBcUzcSuEfYXtky4x398ogFMAbVsH+n3KYumMqkXGu+AuY6sSI4tCYBLhloXf4PbKGBC8kStwc4yZ6D82LrWNtqSjx6h3mhIIbzRhYJ9q6OnBXuc9Xi8dJrikMZ4CSqxBGzNZXc8mBhdQGp5eoxwt4Kod/PZHdzfOTF8p1rPtPiBUf0/zcW3UaIJrr5lu3zh4qzxuNUKTlw0WYpTqXBXiqmXoP9Vb7g3HRQExAEpHF0bXmngzw=","ak.pv":"19","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></link></link></link></link></link></link></link></link></meta></meta></meta></meta></meta></meta></meta></link></meta></link></link></head>
+<body class="page-template-default page page-id-2934">
+<header class="" id="header">
+<div class="header-body">
+<div class="navbar">
+<div class="container">
+<div class="row justify-content-between">
+<div class="col-2 col-md-1 navbar__hamburger text-center">
+<svg fill="none" height="40" viewbox="0 0 40 40" width="40" xmlns="http://www.w3.org/2000/svg">
+<mask height="40" id="a" maskunits="userSpaceOnUse" width="40" x="0" y="0">
+<path d="M0 0h40v40H0z" fill="#C4C4C4"></path>
+</mask>
+<g fill="#525149" mask="url(#a)">
+<rect height="2.998" rx="1.499" width="36" x="2" y="8"></rect>
+<rect height="2.998" rx="1.499" width="36" x="2" y="18.501"></rect>
+<rect height="2.998" rx="1.499" width="36" x="2" y="29.002"></rect>
+</g>
+</svg>
+</div>
+<div class="col-4 col-md-2 navbar__brand navbar__brand--black text-center">
+<a class="navbar-brand" href="/">
+<img alt="WM Logo" src="https://www.worldmatch.eu/wp-content/themes/world-match/assets/img/A-WM_CasinoGameSuite.png"/>
+</a>
+
+</div>
+<div class="col-4 col-md-2 navbar__brand navbar__brand--white text-center">
+<a class="navbar-brand" href="/">
+<img alt="WM Logo" src="https://www.worldmatch.eu/wp-content/themes/world-match/assets/svg/logo-wm.svg"/>
+</a>
+
+</div>
+<div class="col-2 col-md-1 navbar__user-icon text-center">
+<svg fill="none" height="40" viewbox="0 0 40 40" width="40" xmlns="http://www.w3.org/2000/svg">
+<mask height="40" id="a" maskunits="userSpaceOnUse" width="40" x="0" y="0">
+<path d="M0 0h40v40H0z" fill="#C4C4C4"></path>
+</mask>
+<g mask="url(#a)" stroke="#525149" stroke-miterlimit="10" stroke-width="2">
+<path d="M25.485 20.064a.185.185 0 0 0-.212.02 6.41 6.41 0 0 1-.297.242l-.123.095a7.005 7.005 0 0 1-.191.137l-.117.082c-.076.05-.152.1-.23.147l-.088.057a8.701 8.701 0 0 1-.666.365l-.125.059c-.073.034-.147.068-.221.1l-.143.06-.213.084c-.05.02-.102.037-.153.055a7.448 7.448 0 0 1-.37.121 11.09 11.09 0 0 1-.375.103 9.858 9.858 0 0 1-.607.127c-.053.009-.107.019-.162.026-.078.012-.158.021-.238.03-.052.006-.103.014-.155.019-.087.008-.177.014-.266.02-.045.002-.088.006-.132.01a8.046 8.046 0 0 1-.807 0c-.045-.003-.088-.008-.133-.01a8.227 8.227 0 0 1-.266-.02c-.052-.005-.103-.013-.155-.018a10.19 10.19 0 0 1-.238-.03c-.055-.008-.108-.018-.163-.027a5.745 5.745 0 0 1-.224-.041c-.055-.01-.11-.023-.164-.035a7.71 7.71 0 0 1-.592-.153c-.053-.016-.107-.032-.16-.05a8.41 8.41 0 0 1-.575-.21c-.048-.02-.096-.039-.143-.06a6.005 6.005 0 0 1-.223-.101c-.04-.02-.082-.038-.124-.058a8.409 8.409 0 0 1-.273-.14c-.022-.012-.044-.022-.064-.034-.11-.06-.22-.123-.328-.19a8.884 8.884 0 0 1-.318-.205c-.04-.025-.078-.054-.118-.081a7.245 7.245 0 0 1-.313-.232 11.34 11.34 0 0 1-.298-.242.183.183 0 0 0-.21-.019c-3.105 1.788-5.422 5.046-6.215 8.952C7.967 30.643 9.343 32 11 32h17.99c1.658 0 3.042-1.357 2.713-2.98-.793-3.908-3.111-7.168-6.218-8.956z"></path>
+<path d="M20 22a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"></path>
+</g>
+</svg>
+</div>
+</div>
+</div>
+</div>
+<div class="main-menu d-none">
+<div class="main-menu__close-icon">
+<span class="dashicons dashicons-no-alt"></span>
+</div>
+<div class="main-menu__social-icons-wrapper">
+<div class="main-menu__social-icons">
+<a href="https://www.instagram.com/worldmatch.official/?hl=it" target="_blank">
+<div class="main-menu__icon-wrapper main-menu__instagram-icon-wrapper">
+<span class="dashicons dashicons-instagram"></span>
+</div>
+</a>
+<a href="https://www.facebook.com/WorldMatch" target="_blank">
+<div class="main-menu__icon-wrapper main-menu__facebook-icon-wrapper">
+<span class="dashicons dashicons-facebook-alt"></span>
+</div>
+</a>
+<a href="https://www.linkedin.com/company/world-match" target="_blank">
+<div class="main-menu__icon-wrapper main-menu__linkedin-icon-wrapper">
+<span class="linkedin-icon"><img alt="" src="https://www.worldmatch.eu/wp-content/themes/world-match/assets/svg/linkedin-logo.svg"/></span>
+</div>
+</a>
+<a href="https://twitter.com/World_Match" target="_blank">
+<div class="main-menu__icon-wrapper main-menu__twitter-icon-wrapper">
+<span class="dashicons dashicons-twitter"></span>
+</div>
+</a>
+</div>
+<img alt="WM-Swoosh" class="icon001 wm-swoosh main-menu__icon001" src="https://www.worldmatch.eu/wp-content/themes/world-match/assets/svg/WM-Swoosh.svg"/>
+</div>
+<ul class="menu-list">
+<li class="menu-list__home"><a href="/"><h2>Home</h2></a></li>
+<li><a href="/games-archive"><h2>Games</h2></a></li>
+<li><a href="/news-archive"><h2>News</h2></a></li>
+<li><a href="/about"><h2>About</h2></a></li>
+<li><a href="/contact"><h2>Contact</h2></a></li>
+</ul>
+</div>
+<div class="login-modal d-none">
+<div class="login-modal__close-icon">
+<span class="dashicons dashicons-no-alt"></span>
+</div>
+<h1>Login</h1>
+<form action="/reserved" method="post">
+<div class="form-group">
+<input aria-describedby="passwordlHelp" class="form-control" id="inputPassword" name="password" placeholder="Password" type="password"/>
+<button class="cta001--button">Login</button>
+</div>
+</form>
+</div>
+</div>
+</header> <div class="main" role="main">
+<main>
+<section class="section001 section001 section001--hero banner013 section001__banner013 section001__banner013--hero" style="">
+<div class="container banner013__container banner013__container--hero" id="">
+<div class="row banner013__row banner013__row--hero">
+<div class="column banner013__column banner013__column--hero col-12" data-aos="fade-in" data-aos-anchor-placement="center-bottom" data-aos-easing="ease-in-cubic" data-aos-once="true">
+<div class="text-block001 banner013__text-block001">
+<div class="title text-block001__title">
+<h1>
+                
+                                    News
+                                
+                </h1>
+</div>
+<div class="subtitle text-block001__subtitle">
+<h2>
+                                    Never miss a new game, discover our events. 
+                                
+                
+            </h2></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section001 section001 banner022 section001__banner022" style="">
+<div class="categories banner022__categories">
+<div class="selector-custom001 banner022__selector-custom001">
+<div class="container selector-custom001__container">
+<div class="row selector-custom001__row">
+<div class="d-none d-md-block column selector-custom001__column col">
+<div class="item-wrapper selector-custom001__item-wrapper cursor-pointer" data-cat-slug="fair-attendance">
+<p>Fair<br/>Attendance</p>
+</div>
+</div>
+<div class="d-none d-md-block column selector-custom001__column col">
+<div class="item-wrapper selector-custom001__item-wrapper cursor-pointer" data-cat-slug="important-wins">
+<p>Important<br/>Wins</p>
+</div>
+</div>
+<div class="d-none d-md-block column selector-custom001__column col">
+<div class="item-wrapper selector-custom001__item-wrapper cursor-pointer" data-cat-slug="jackpot-wins">
+<p>Jackpot<br/>Wins</p>
+</div>
+</div>
+<div class="d-none d-md-block column selector-custom001__column col">
+<div class="item-wrapper selector-custom001__item-wrapper cursor-pointer" data-cat-slug="our-partnership">
+<p>Our<br/>Partnership</p>
+</div>
+</div>
+<div class="col-12 d-md-none accordion-column selector-custom001__accordion-column">
+<div class="accordion-wrapper selector-custom001__accordion-wrapper">
+<svg class="accordion-arrow selector-custom001__accordion-arrow" fill="none" height="24" viewbox="0 0 64 64" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.304 24.83l11.11 11.111 11.11-11.11a2.852 2.852 0 0 1 4.038 0 2.852 2.852 0 0 1 0 4.037L32.42 42.012a2.852 2.852 0 0 1-4.038 0L15.238 28.868a2.852 2.852 0 0 1 0-4.037c1.116-1.088 2.949-1.117 4.066 0z" fill="#e52616"></path>
+</svg>
+<button aria-controls="collapseOne" aria-expanded="true" class="accordion-button selector-custom001__accordion-button" data-cat-slug="fair-attendance" data-target="#collapseOne" data-toggle="collapse">
+</button>
+<div class="collapse collapse selector-custom001__collapse" id="collapseOne">
+<div class="accordion-item selector-custom001__accordion-item" data-cat-slug="fair-attendance">
+                  Fair Attendance
+                </div>
+<div class="accordion-item selector-custom001__accordion-item" data-cat-slug="important-wins">
+                  Important Wins
+                </div>
+<div class="accordion-item selector-custom001__accordion-item" data-cat-slug="jackpot-wins">
+                  Jackpot Wins
+                </div>
+<div class="accordion-item selector-custom001__accordion-item" data-cat-slug="our-partnership">
+                  Our Partnership
+                </div>
+<div class="accordion-item selector-custom001__accordion-item">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="counter001 banner022__counter001">
+<div class="container counter001__container">
+<div class="row counter001__row">
+<div class="counter001 banner022__counter001 col">
+<span id="category-game-counter"></span> | <span id="games-counter"></span> events
+      </div>
+</div>
+</div>
+</div> </div>
+<div class="container banner022__container">
+<div class="row banner022__row">
+<div class="column banner022__column col-12">
+<div class="items-found banner022__items-found">
+</div>
+</div>
+</div>
+</div>
+<div data-pt-name="news" id="archive-wrapper"></div>
+<div class="pagination002">
+<div class="pagination002__left-arrow btn cursor-pointer"> <img alt="arrow_left" class="icon001 arrow_left banner022__icon001" src="https://www.worldmatch.eu/wp-content/themes/world-match/assets/svg/arrow_left.svg"/>
+</div>
+<div class="pagination002__indicators">
+<span class="pagination002__current-page" data-current-page-index="1">1</span> <span class="pagination002__slash">/  </span><span class="pagination002__total" data-total-page-index="1">1</span>
+</div>
+<div class="pagination002__right-arrow btn cursor-pointer"> <img alt="arrow_right" class="icon001 arrow_right banner022__icon001" src="https://www.worldmatch.eu/wp-content/themes/world-match/assets/svg/arrow_right.svg"/>
+</div>
+</div> </section>
+<section class="section001 section001 banner008 section001__banner008" style="background-color: #f0f0f0;">
+<div class="container banner008__container" data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-easing="ease-in-cubic" data-aos-once="true" id="">
+<div class="row banner008__row">
+<div class="column banner008__column col-12">
+<div class="text-block001 banner008__text-block001">
+<div class="title text-block001__title">
+<h2>
+                
+                                    Ready to play with us?
+                                
+                </h2>
+</div>
+<div class="subtitle text-block001__subtitle">
+<h3>
+                                    Good, so are we.
+                                
+                
+            </h3></div>
+</div>
+<a class="cta001--button banner008__cta001 cta001" href="https://www.worldmatch.eu/become-a-supplier/" target="">
+    Discover
+  </a>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<div aria-hidden="true" aria-labelledby="exampleModalCenterTitle" class="modal fade modal001" id="gameModalCenter" role="dialog" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content">
+<div class="modal-body modal001__iframe">
+<div class="iframe002__content-wrapper">
+<div class="iframe002__iframe-wrapper">
+<iframe class="iframe002 __iframe002 d-none" data-cookieconsent="ignore" frameborder="0" src=""></iframe>
+</div>
+<div class="iframe002__vm18 container invisible">
+<h2>Responsible Gaming</h2>
+<p>As key partner of the most prestigious regulated  casinos, WorldMatch is fully committed to responsible game.
+        You can read more about our policies and how we ensure Responsible Gaming <a class="iframe002__vm18-conditions" href="https://www.worldmatch.eu/responsible-gaming/" style="color:#e52616">here</a>.</p>
+<div class="iframe002__button-wrapper">
+<div class="iframe002__vm18-button-y btn">
+<a href="">I am over 18</a>
+</div>
+<div class="iframe002__vm18-button-n btn">
+<a href="/">Take me back</a>
+</div>
+</div>
+</div>
+<div class="iframe002__vm18-layer">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div> <footer class="footer002">
+<div class="footer002__main">
+<div class="container">
+<div class="row">
+<div class="col-3 col-md-1 footer002__main-menu">
+<ul>
+<li><a href="https://www.worldmatch.eu/games-archive/">Games</a></li>
+<li><a href="https://www.worldmatch.eu/news-archive/">News</a></li>
+<li><a href="https://www.worldmatch.eu/about-us/">About</a></li>
+<li><a href="https://www.worldmatch.eu/contact/">Contact</a></li>
+</ul>
+</div>
+<div class="col-6 offset-1 col-md-2 offset-md-1 footer002__secondary-menu">
+<ul>
+<li>Work with us</li>
+<li><a href="https://www.worldmatch.eu/become-a-supplier/">Become A Supplier</a></li>
+<li><a href="https://www.worldmatch.eu/careers/">Careers</a></li>
+<li><a href="https://www.worldmatch.eu/affiliates/">Affiliates</a></li>
+</ul>
+</div>
+<div class="col-12 col-md-4 footer002__certifications">
+<div class="footer002__list-wrapper">
+<ul>
+<li>Certifications</li>
+<li>
+<div class="footer002__logos">
+<ul class="d-flex flex-wrap">
+<li>
+<a href="https://global-lab.eu/" target="_blank">
+<img alt="" src="https://www.worldmatch.eu/wp-content/uploads/2021/10/logo_globlab-0x90-c-default.png"/>
+</a>
+</li>
+<li>
+<a href="https://www.quinel.com.mt/" target="_blank">
+<img alt="" src="https://www.worldmatch.eu/wp-content/uploads/2021/10/quinel-0x90-c-default.png"/>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="col-12 col-md-4 footer002__social-icons">
+<ul class="footer002__horizzontal-list">
+<li>
+<a href="https://www.instagram.com/worldmatch.official/?hl=it" target="_blank">
+<div class="footer002__icon-wrapper footer002__instagram-icon-wrapper">
+<span class="dashicons dashicons-instagram"></span>
+</div>
+</a>
+</li>
+<li>
+<a href="https://www.facebook.com/WorldMatch" target="_blank">
+<div class="footer002__icon-wrapper footer002__instagram-icon-wrapper">
+<span class="dashicons dashicons-facebook-alt"></span>
+</div>
+</a>
+</li>
+<li>
+<a href="https://www.linkedin.com/company/world-match" target="_blank">
+<span class="linkedin-icon"><img alt="" src="https://www.worldmatch.eu/wp-content/themes/world-match/assets/svg/linkedin-logo2.svg"/></span>
+</a>
+</li>
+<li>
+<a href="https://twitter.com/World_Match" target="_blank">
+<div class="footer002__icon-wrapper footer002__instagram-icon-wrapper">
+<span class="dashicons dashicons-twitter"></span>
+</div>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="footer002__copyright">
+<div class="container">
+<div class="row">
+<div class="col-12 col-md-5 mb-5 mb-md-0 text-center text-md-left">
+          © WORLDMATCH SRL - P.Iva 05063130289 
+        </div>
+<div class="col-10 offset-1 col-md-4 offset-md-3 text-right">
+<a href="/privacy-policy">Privacy Policy</a>
+<a href="/cookie-policy">Cookie Policy</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<script data-cookieconsent="ignore" src="https://www.worldmatch.eu/wp-content/themes/world-match/assets/js/application.min.js?v=2.49"></script>
+<script data-cookieconsent="ignore" src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script> $(function () { AOS.init(); });  </script>
+</body>
+</html>

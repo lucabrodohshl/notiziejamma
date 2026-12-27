@@ -1,0 +1,79 @@
+<link href="https://gra.govmu.org/gra/wp-content/uploads/elementor/css/post-840.css?ver=1779793418" id="elementor-post-840-css" media="all" rel="stylesheet"/>
+<link href="https://gra.govmu.org/gra/wp-content/uploads/elementor/css/post-1472.css?ver=1779794224" id="elementor-post-1472-css" media="all" rel="stylesheet"/>
+<link href="https://gra.govmu.org/gra/wp-content/uploads/elementor/css/post-285.css?ver=1779880586" id="elementor-post-285-css" media="all" rel="stylesheet"/>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4320" id="menu-item-4320"><a class="menu-link" href="https://gralicensing.gra.mu/">Online Application</a></li>
+<article class="elementor-post elementor-grid-item post-4322 post type-post status-publish format-standard hentry category-communiques category-newsticker category-press-releases" role="listitem">
+<a href="https://gra.govmu.org/gra/?p=4322" target='"_blank"'>
+				GRA PRESS COMMUNIQUE – SCRATCHING OF HORSE GOOD COUNCIL			</a>
+<a aria-label="Read more about GRA PRESS COMMUNIQUE – SCRATCHING OF HORSE GOOD COUNCIL" class="elementor-post__read-more" href="https://gra.govmu.org/gra/?p=4322" tabindex="-1" target="_blank">
+			29 May, 2026		</span>
+<article class="elementor-post elementor-grid-item post-4288 post type-post status-publish format-standard hentry category-communiques category-newsticker category-press-releases" role="listitem">
+<a href="https://gra.govmu.org/gra/?p=4288" target='"_blank"'>
+				GRA PRESS COMMUNIQUE – BET 593 LTD PAYMENT OF VALID WINNING TICKETS AND WITHDRAWAL OF FUNDS			</a>
+</h3>
+<div class="elementor-post__excerpt">
+</div>
+<a aria-label="Read more about GRA PRESS COMMUNIQUE – BET 593 LTD PAYMENT OF VALID WINNING TICKETS AND WITHDRAWAL OF FUNDS" class="elementor-post__read-more" href="https://gra.govmu.org/gra/?p=4288" tabindex="-1" target="_blank">
+			Read More »		</a>
+</div>
+<div class="elementor-post__meta-data">
+<span class="elementor-post-date">
+			26 May, 2026		</span>
+</div>
+</div>
+</article>
+<article class="elementor-post elementor-grid-item post-4237 post type-post status-publish format-standard hentry category-communiques category-newsticker category-press-releases" role="listitem">
+<div class="elementor-post__card">
+<div class="elementor-post__text">
+<h3 class="elementor-post__title">
+<a href="https://gra.govmu.org/gra/?p=4237" target='"_blank"'>
+				CHANGING OF RACING PLATES FOR HORSE FORMAGEAR (RACE 7, L’EAU C’EST LA VIE PINNACLE STAKES)			</a>
+</h3>
+<div class="elementor-post__excerpt">
+</div>
+<a aria-label="Read more about CHANGING OF RACING PLATES FOR HORSE FORMAGEAR (RACE 7, L’EAU C’EST LA VIE PINNACLE STAKES)" class="elementor-post__read-more" href="https://gra.govmu.org/gra/?p=4237" tabindex="-1" target="_blank">
+			Read More »		</a>
+</div>
+<div class="elementor-post__meta-data">
+<span class="elementor-post-date">
+			14 May, 2026		</span>
+</div>
+</div>
+</article>
+<article class="elementor-post elementor-grid-item post-4232 post type-post status-publish format-standard hentry category-communiques category-newsticker category-press-releases category-vacancies" role="listitem">
+<div class="elementor-post__card">
+<div class="elementor-post__text">
+<h3 class="elementor-post__title">
+<a href="https://gra.govmu.org/gra/?p=4232" target='"_blank"'>
+				Notice of Vacancies			</a>
+</h3>
+<div class="elementor-post__excerpt">
+</div>
+<a aria-label="Read more about Notice of Vacancies" class="elementor-post__read-more" href="https://gra.govmu.org/gra/?p=4232" tabindex="-1" target="_blank">
+			Read More »		</a>
+</div>
+<div class="elementor-post__meta-data">
+<span class="elementor-post-date">
+			14 May, 2026		</span>
+</div>
+</div>
+</article>
+<article class="elementor-post elementor-grid-item post-4223 post type-post status-publish format-standard hentry category-communiques category-newsticker category-press-releases category-vacancies" role="listitem">
+<div class="elementor-post__card">
+<div class="elementor-post__text">
+<h3 class="elementor-post__title">
+<a href="https://gra.govmu.org/gra/?p=4223" target='"_blank"'>
+<a aria-label="Read more about Notice for Invitation for Expression of Interest" class="elementor-post__read-more" href="https://gra.govmu.org/gra/?p=4223" tabindex="-1" target="_blank">
+			9 May, 2026		</span>
+<article class="elementor-post elementor-grid-item post-4216 post type-post status-publish format-standard hentry category-communiques category-press-releases" role="listitem">
+<a href="https://gra.govmu.org/gra/?p=4216" target='"_blank"'>
+				GRA PRESS COMMUNIQUE – SUSPENSION OF JOCKEY DA SILVA (08.05.2026)			</a>
+<a aria-label="Read more about GRA PRESS COMMUNIQUE – SUSPENSION OF JOCKEY DA SILVA (08.05.2026)" class="elementor-post__read-more" href="https://gra.govmu.org/gra/?p=4216" tabindex="-1" target="_blank">
+			8 May, 2026		</span>
+<a href="https://gralicensing.gra.mu/">
+<span class="elementor-icon-list-text">Online Application</span>
+</a>
+</li>
+<li class="elementor-icon-list-item">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.0.7","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"theme_builder_v2":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_variables":true,"e_pro_interactions":true},"urls":{"assets":"https:\/\/gra.govmu.org\/gra\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/gra.govmu.org\/gra\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/gra.govmu.org\/gra\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"bf3c6d4eea","atomicFormsSendForm":"7ffdd7225c"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":1472,"title":"Communiques%20%E2%80%93%20Gambling%20Regulatory%20Authority","excerpt":"","featuredImage":false}};
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/gra.govmu.org\/gra\/wp-admin\/admin-ajax.php","nonce":"b28dbf6424","urls":{"assets":"https:\/\/gra.govmu.org\/gra\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/gra.govmu.org\/gra\/index.php?rest_route=\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/gra.govmu.org\/gra\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};

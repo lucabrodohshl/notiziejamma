@@ -1,0 +1,19 @@
+                        Avviso                      </span>
+<span class="data">06/06/2026</span>
+</div>
+<a class="text-decoration-none" data-element="news-category-link" href="https://www.comune.onano.vt.it/index.php?T1=1&amp;T2=752">
+<h3 class="h5 card-title">Ordinanza n.15 del 06/06/2026</h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="card-body d-flex">
+<img alt="descrizione immagine" class="main-image" src="https://www.comune.onano.vt.it/img/STEMMA.gif" title="titolo immagine"/>
+<div class="">
+<div class="category-top cmp-list-card-img__body">
+<span class="category text-decoration-none">

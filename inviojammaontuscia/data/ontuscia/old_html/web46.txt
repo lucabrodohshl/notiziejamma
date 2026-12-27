@@ -1,0 +1,379 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html lang="it" xmlns="http://www.w3.org/1999/xhtml">
+<!--  Version: Multiflex-3 Update-7 / Overview             -->
+<!--  Date:    January 15, 2007                            -->
+<!--  Author:  Wolfgang                                    -->
+<!--  License: Fully open source without restrictions.     -->
+<!--           Please keep footer credits with a link to   -->
+<!--           Wolfgang (www.1-2-3-4.info). Thank you!     -->
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<meta content="no-cache" http-equiv="cache-control"/>
+<meta content="3600" http-equiv="expires"/>
+<meta content="2 days" name="revisit-after"/>
+<meta content="index,follow" name="robots"/>
+<meta content="Your publisher infos here ..." name="publisher"/>
+<meta content="PitSoft pitsoft@pitsoft.net " name="copyright"/>
+<meta content="Design: Wolfgang (www.1-2-3-4.info) / Modified: PitSoft" name="author"/>
+<meta content="global" name="distribution"/>
+<meta content="Your page description here ..." name="description"/>
+<meta content="Ischia di Castro, Comune di Ischia di Castro, Comune di Ischia di Castro sito web ufficiale, Sito ufficiale del Comune di Ischia di Castro, Castro, Città di Castro, Pianezze, San Giovanni, Museo, Patata, Patate" name="keywords"/>
+<link href="/css/pitsoftindex_setup.css" media="screen,projection,print" rel="stylesheet" type="text/css"/>
+<link href="/css/pitsoftindex_text.css" media="screen,projection,print" rel="stylesheet" type="text/css"/>
+<link href="/img/favicon.ico" rel="icon" type="image/x-icon" ’=""/>
+<title>Comune di Ischia di Castro</title>
+</head>
+<!-- Global IE fix to avoid layout crash when single word size wider than column width -->
+<!--[if IE]><style type="text/css"> body {word-wrap: break-word;}</style><![endif]-->
+<body>
+<p>
+<script src="/cookiechoices.js"></script>
+<script>//<![CDATA[
+document.addEventListener('DOMContentLoaded', function(event) {
+    cookieChoices.showCookieConsentBar('Avviso ai sensi del Regolamento europeo per la protezione dei dati personali n. 679/2016, GDPR: Questo sito utilizza solo cookies tecnici e di analisi che memorizzano le informazioni in connessione con lo specifico dispositivo utilizzato. Accedendo tramite links a servizi forniti da altri soggetti &egrave; possibile che siano utilizzati anche cookies di terze parti di  profilazione e raccolta dati. \n\n ',
+        'Accetto', 'Informativa sulla privacy',
+                 'http://www.comune.ischiadicastro.vt.it/index.php?T1=801');
+  });
+//]]>
+</script>
+</p>
+<!-- Main Page Container -->
+<div aria-labelledby="page-container" class="page-container">
+<!-- For alternative headers START PASTE here -->
+<!-- A. HEADER -->
+<div class="header">
+<!-- A.1 HEADER TOP -->
+<div class="header-top">
+<!-- Sitelogo and sitename -->
+<a class="sitelogo" href="index.php" title="Pagina iniziale"></a>
+<div class="sitename" style="width: 2000; height: 43">
+<!-- <h1>Comune di Ischia di Castro</h1> -->
+<!-- <h2>Provincia di Viterbo</h2> -->
+</div>
+<!-- Navigation Level 0 -->
+<div class="nav0">
+<ul>
+</ul>
+</div>
+<!-- Navigation Level 1 -->
+<div class="nav1">
+<ul>
+<li><a href="index.php" title="Vai alla pagina iniziale">Home</a></li>
+<li><a href="sitemap.xml" title="Informazioni sul sito">Info</a></li>
+<li><a href="mailto:pitsoft@tin.it" title="Contatta il Web Master">Contatti</a></li>
+</ul>
+</div>
+</div>
+<!-- A.2 HEADER MIDDLE -->
+<div class="header-middle">
+<img alt="slide1" class="slider" src="img/banner/slide1.jpg"/>
+<img alt="slide2" class="slider" src="img/banner/slide2.jpg"/>
+<img alt="slide3" class="slider" src="img/banner/slide3.jpg"/>
+<img alt="slide4" class="slider" src="img/banner/slide4.jpg"/>
+<img alt="slide5" class="slider" src="img/banner/slide5.jpg"/>
+<img alt="slide6" class="slider" src="img/banner/slide6.jpg"/>
+<img alt="slide7" class="slider" src="img/banner/slide7.jpg"/>
+<img alt="slide8" class="slider" src="img/banner/slide8.jpg"/>
+</div>
+<script>
+				var current = 0,
+					slides = document.getElementsByClassName("slider");
+
+				setInterval(function() {
+					for (var i = 0; i < slides.length; i++) {
+						slides[i].style.opacity = 0;
+					}
+					current++;
+					if (current == slides.length) { current = 0; }
+					slides[current].style.opacity = 1;
+				}, 10000);
+			</script>
+<!-- <div class="header-middle">
+
+
+      </div>-->
+<!-- A.3 HEADER BOTTOM -->
+<div class="header-bottom">
+<!-- Navigation Level 2 (Drop-down menus) -->
+<div class="nav2">
+<ul>
+<li><a href="#">Area Riservata<!--[if IE 7]><!--></a><!--<![endif]-->
+<!--[if lte IE 6]><table><tr><td><![endif]-->
+<ul>
+<li><a href="https://v3003pi.shared.vianova.it/phpmyadmin">Aggiornamento database</a></li>
+<li><a href="index.php?T1=200">Inserimento di una nuova attivita</a></li>
+</ul>
+<!--[if lte IE 6]></td></tr></table></a><![endif]-->
+</li>
+</ul>
+</div>
+</div>
+<!-- A.4 HEADER BREADCRUMBS -->
+<!-- Breadcrumbs -->
+<div class="header-breadcrumbs">
+<ul><li><a href="index.php">Home</a></li><li><a href="index.php?T1=12">Consiglio Comunale</a></li></ul>
+<!--CERCA-->
+<!-- Search form -->
+<!--   <div class="searchform">
+          <form action=".\phpmyadmin\index-login.php" method="post" class="form">
+            <fieldset>
+               <INPUT TYPE="password" NAME="pwd" SIZE="10" MAXLENGTH="30"><BR>
+                  <input type="submit" value="GO!" name="button" class="button" />
+<INPUT TYPE="submit" size="5" VALUE="Entra">
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </div>
+         -->
+<!-- For alternative headers END PASTE here -->
+<!-- B. MAIN -->
+<!-- B. MAIN -->
+<div class="main">
+<!-- B.1 MAIN NAVIGATION -->
+<div class="main-navigation">
+<!-- Navigation Level 3 -->
+<img align="left" alt="Img" border="0" src="./img/amministrazione.jpg">
+<div class="round-border-topright"></div>
+<!-- <h1 class="first">L'AMMINISTRAZIONE</h1> -->
+<!-- Navigation with grid style -->
+<dl class="nav3-grid">
+<dt><a href="index.php?T1=3">Il Sindaco</a></dt>
+<!--  <dt><a href="#">Navlink 12</a></dt>-->
+<!--  <dd>
+            <a title="f" href="../../Programmi/EasyPHP/www/comune%20prove/Amministrazione.htm">
+            Prova1</a></dd>
+          <dd><a href="#">Navlink 122</a></dd>
+            <dd><a href="#">Navlink 123</a></dd>-->
+<dt><a href="index.php?T1=4">La Giunta</a></dt>
+<dt><a href="index.php?T1=12">Il Consiglio</a></dt>
+<dt><a href="index.php?T1=22">Il Consiglio dei Giovani</a></dt>
+<dt><a href="index.php?T1=15">Il Segretario Comunale</a></dt>
+<dt><a href="index.php?T1=2">Gli Uffici</a></dt>
+<dt><a href="index.php?T1=700">Statuto</a></dt>
+<dt><a href="http://asp.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200400&amp;NodoSel=3">Regolamenti</a></dt>
+<dt><a href="index.php?T1=801">Privacy</a></dt>
+<dt><a href="index.php?T1=802">Note Legali</a></dt>
+<!-- <dt><a href="https://form.agid.gov.it/view/9404e5b5-cef9-425e-9327-4f6bb31f1da3">Dichiarazione di accessibilita' 2022</a></dt>-->
+<dt><a href="https://form.agid.gov.it/view/fae1a6d0-7fc2-11ef-9899-b96154a54aaa">Dichiarazione di accessibilita'</a></dt>
+</dl>
+<img alt="AMMINISTRAZIONE TRASPARENTE" src="./img/amministrazionetrasparenza.jpg" width="195">
+<!-- Navigation with grid style  -->
+<dl class="nav3-grid">
+<!-- <dt><a href="index.php?T1=800">Amministrazione Trasparente</a></dt> 
+             <dt><a href="http://asp.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200400">Amministrazione trasparente fino al 31-12-2021</a></dt>-->
+<dt><a href="https://www.halleyweb.com/c056031/zf/index.php/trasparenza/index/index">Amministrazione trasparente<img alt="Amministrazione Trasparente" src="./img/AMMTRASPLOGO.jpg" width="165"/></a></dt>
+<dt><a href="https://www.halleyweb.com/c056031/index.php?servizio=80">Servizi E-government</a></dt>
+<dt><a href="https://www.halleyweb.com/c056031/zf/index.php/trasparenza/index/index/categoria/144">Scadenzario</a></dt>
+<!--            <dt><a href="http://www.halleyweb.com/c056031/mc/mc_p_ricerca.php?x=5713f97116920ce3bc328afb34477595&impresa=&cod_fis=&servizio=304">Albo on line fino al 14.07.2014</a></dt> 
+            <dt><a href="http://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200400">Albo on line dal 01-07-2014 al 31-12-2021</a></dt>-->
+<dt><a href="https://www.halleyweb.com/c056031/index.php?servizio=304">Albo on line</a></dt>
+<dt><a href="https://www.halleyweb.com/c056031/index.php?servizio=306">Pubblicazioni di Matrimonio</a></dt>
+<dt><a href="index.php?T1=900">Pubblicazioni L.190/2012</a></dt>
+</dl>
+<img alt="SERVIZI" src="./img/amministrazioneservizi.jpg" width="195">
+<!-- Navigation with grid style  -->
+<dl class="nav3-grid">
+<dt><a href="http://halleyweb.com/c056031/po/po_login.php">E-Gov:Servizi al Cittadino</a></dt>
+<dt><a href="http://ischiadicastro.modulisticacomune.it">Modulistica</a></dt>
+<dt><a href="http://www.comuni.it/servizi/codfisc/">Calcolo Codice Fiscale</a></dt>
+<a href="index.php?T1=TALETE"><img align="left" alt="Modulistica TALETE" src="/img/logoTALETE.jpg" width="180"/></a>
+<a href="https://www.pagaonlinepa.it/POL_CitizenPortal/GEN_Default.aspx?idDominio=00188400568#no-back-button"><img align="left" alt="PAGOPA" src="/img/PagoPa.gif" width="180"/></a>
+<dt><a href="https://www.riscotel.it/calcoloimu/?comune=e330"><img alt="IMU" src="/img/calcoloIMU-banner-180.png" width="170"/></a></dt>
+</dl>
+<!--<div class="round-border-topright"></div>-->
+<img align="left" alt="Img" border="0" src="/img/amministrazioneinforma.jpg">
+<!--<h1 class="first">L'AMMINISTRAZIONE INFORMA</h1>-->
+<dl class="nav3-grid">
+<!--<dt><a href="http://www.halleyweb.com/c056031/zf/index.php/trasparenza/index/index/categoria/112?x=74ad8ab7997bdf3291698f7c0b66bcaf">Le delibere dell'Amministrazione</a></dt>-->
+<!--<dt><a href="http://asp.urbi.it/urbi/progs/urp/ur1DE001.sto?DB_NAME=n1200400">Le delibere dell'Amministrazione</a></dt>-->
+<dt><a href="https://www.halleyweb.com/c056031/index.php?servizio=26">Le delibere dell'Amministrazione</a></dt>
+<dt><a href="https://www.halleyweb.com/c056031/index.php?servizio=34">Bandi e Gare</a></dt>
+<dt><a href="https://www.halleyweb.com/c056031/index.php?servizio=97">Bandi di Concorso</a></dt>
+<dt><a href="https://www.halleyweb.com/c056031/index.php?servizio=36">Bilanci</a></dt>
+<a href="index.php?T1=24"><img align="left" alt="SUAP" src="./img/SUAP.gif"/></a>
+<a href="index.php?T1=24"><img align="left" alt="Impresa Italia" src="/img/impresaitaliaSUAP.jpg"/></a>
+<dt><a href="index.php?T1=10">Le aliquote IMU</a></dt>
+<dt><a href="index.php?T1=10010">Le aliquote TASI</a></dt>
+<dt><a href="index.php?T1=10020">Le tariffe TARI</a></dt>
+<dt><a href="index.php?T1=11">L'Addizionale IRPEF</a></dt>
+<!-- <dt><a href="">Modulistica</a></dt> -->
+<!--<dt><a href="http://www.corriere.it/ultima_ora/agrnews.jsp" target="_blank">Ultim'ora</a>
+<p> <OBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,4,2" WIDTH=160 HEIGHT=170>
+                         <PARAM NAME=movie VALUE="http://www.corriere.it/ultima_ora/agrnews1a.swf">
+                          <param name="base" value="http://www.corriere.it/ultima_ora">
+                          <EMBED src="http://www.corriere.it/ultima_ora/agrnews1a.swf" quality=High WIDTH=160 HEIGHT=170 TYPE="application/x-shockwave-flash" PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash"  wmode="transparent" base="http://www.corriere.it/ultima_ora"></EMBED>
+               </OBJECT>
+               </p>
+</dt> -->
+</dl>
+<a href="index.php"><h1 class="first-green">Elenco Siti tematici</h1></a>
+<p><img align="left" alt="Img" border="0" src="./img/LOGOREGIONELAZIO.jpg" width="40"/><a href="http://www.regione.lazio.it/web2/main/"><br/>Regione Lazio</a><br/><p><img align="left" alt="Img" border="0" src="./img/LOGOPROVVT.jpg" width="40"/><a href="http://www.provincia.vt.it/"><br/>Provincia di Viterbo</a><br/><p><img align="left" alt="Img" border="0" src="./img/cmontana.gif" width="40"/><a href="http://www.altatuscia.vt.it"><br/>Comunità Montana Alta Tuscia</a><br/><p><img align="left" alt="Img" border="0" src="./img/logosistemabib.jpg" width="40"/><a href="http://www.bibliolabo.it/comuni/ischia-di-castro"><br/>Sistema Bibliotecario del Lago di Bolsena</a><br/><p><img align="left" alt="Img" border="0" src="./img/LOGOSMUSEALE.jpg" width="40"/><a href="http://www.culturalazio.it/sistermusei/sist_bolsena/argomento1.php?id=18&amp;vms=40&amp;vmf=47"><br/>Sistema Museale del Lago di Bolsena</a><br/><p><img align="left" alt="Img" border="0" src="./img/cfiorito.jpg" width="40"/><a href="./CFIORITO/fototrento/fiorito.html"><br/>Comune Fiorito</a><br/><p><img align="left" alt="Img" border="0" src="./img/logogu.gif" width="40"/><a href="http://www.normattiva.it/static/index.html"><br/>Portale delle Leggi vigenti</a><br/><p><img align="left" alt="Img" border="0" src="./img/strada_olio.png" width="40"/><a href="http://www.stradadelloliodopcanino.it/Ischia.html"><br/>Strada dell'olio DOP di Canino</a><br/><p><img align="left" alt="Img" border="0" src="./img/regione-lazio-300x214.jpg" width="40"/><a href="http://www.regione.lazio.it/prl_turismo/"><br/>Regione Lazio Turismo</a><br/><p><img align="left" alt="Img" border="0" src="./img/Provincia VT Turismo.jpeg" width="40"/><a href="https://www.provincia.viterbo.gov.it/turismo.html"><br/>Provincia Viterbo Turismo</a><br/><p><img align="left" alt="Img" border="0" src="./img/crocifissodicastro.jpg" width="40"/><a href="http://www.santuariosantissimocrocifissocastro.it/index.html"><br/>SS Crocifisso di Castro</a><br/><p><img align="left" alt="Img" border="0" src="./img/parcovulci.jpg" width="40"/><a href="http://vulci.it/parco-di-vulci/"><br/>Parco di Vulci</a><br/></p></p></p></p></p></p></p></p></p></p></p></p></img></img></img></img></div> <!-- B.2 MAIN CONTENT -->
+<div class="main-content">
+<h1 class="pagetitle">Comune di Ischia di Castro</h1>
+<!-- Content unit - One column -->
+<div class="column1-unit">
+<!--          <h1>Flexible and robust template</h1>-->
+<!--        map.setCenter(new GLatLng(37.4419, -122.1419), 13);-->
+<a href="index.php?T1=1&amp;T2=800"><h1>05-05-2026 Avviso pubblico per la presentazione delle istanze per gli interventi in favore dei caregiver familiari formalmente riconosciuti</h1></a><p align="justify"><img align="left" alt="Img" border="0" src="./img/STEMMA.gif" width="100"/><br/>Il presente avviso non ha scadenza. Le domande dovranno essere inviate con gli allegati e secondo le modalità indicate in avviso.<br>
+<br>
+Per ulteriori informazioni si rimanda all'avviso in download qui sotto:<br>
+<br>
+• <a href="img/avvcaregiverfam2026.pdf" target="_blank"><i>Avviso</i> (pdf - 329 KB)</a><br>
+</br></br></br></br></br></p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=787"><h1>11-03-2026 Assegno maternita' 2026</h1></a><p align="justify"><img align="left" alt="Img" border="0" src="./img/STEMMA.gif" width="100"/><br/>La domanda, di concessione dell'assegno di maternita', deve essere presentata dai soggetti aventi diritto, nel termine perentorio di sei mesi dalla data di nascita del figlio o dalla data di ingresso nella famiglia, in caso di affidamento preadottivo o adozione.<br>
+<br>
+<i>Per maggiori informazioni si rimanda all'avviso in dowload qui sotto</i>.<br>
+<br>
+• <a href="img/assegnomaternita2026.pdf" target="_blank"><i>Avviso</i> (pdf - 195 KB)</a><br>
+</br></br></br></br></br></p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=785"><h1>26-02-2026 Avviso - Contributi per l'acquisto di latte artificiale</h1></a><p align="justify"><img align="left" alt="Img" border="0" src="./img/STEMMA.gif" width="100"/>  Il Ministero della Salute ha predisposto i fondi per i contributi per l'acquisto del latte materno artificiale (formule per lattanti) drdicato alle donne affette da condizioni patologiche che impediscono la pratica naturale dell'allattamento.<br>
+<br>
+Per richiedere l'accesso al bonus occorre presentare una dichiarazione ISEE familiare non superiore a 30mila euro.<br>
+<br>
+  Per maggiori informazioni si rimanda all'avviso in download qui sotto.<br>
+<br>
+  • <a href="img/avvbonuslatteart2026.pdf" target="_blank"><i>Avviso</i> (pdf - 204 KB)</a><br>
+  • <a href="img/avvbonuslatteart2026dom.pdf" target="_blank"><i>Domanda</i> (pdf - 274 KB)</a><br>
+  • <a href="img/avvbonuslatteart2026del240del2026feb12.pdf" target="_blank"><i>Delibera 240 del 12.02.2026</i> (pdf - 1,68 MB)</a><br>
+</br></br></br></br></br></br></br></br></br></p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=766"><h1>21-10-2025 Avviso - Cessazione validita' carta di identita' cartacea</h1></a><p align="justify"><img align="left" alt="Img" border="0" src="./img/STEMMA.gif" width="100"/><br/>Dal <b><u>03 agosto 2026</u></b> la <b><u>carta d'i identita'</u></b> rilasciata su modello <b><u>cartaceo</u></b>, indipendentemente dalla scadenza riportata sul documento, <b><u>cessera' di essere valida</u></b>.<br>
+<br>
+Per ulteriori info si rimanda all'avviso in download qui sotto.<br>
+<br>
+• <a href="img/avvscadci2026ago03isch.pdf" target="_blank"><i>Avviso</i> (pdf - 102 KB)</a><br>
+</br></br></br></br></br></p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=747"><h1>31-05-2025 Avviso pubblico per manifestazione di interesse al fine di costituire un elenco di figure professionali disponibili ad erogare le prestazioni integrative nell'ambito del progetto "Home care premium 2025-2028"</h1></a><p align="justify"><img align="left" alt="Img" border="0" src="./img/STEMMA.gif" width="100"/><br/>Al sottostantl link e' disponibile il download dell'avviso e dell'allegato A.<br>
+Le domande dovranno essere presentate entro il giorno 08/06/2025.<br>
+<br>
+• <a href="img/avv01homecareprem20252028.pdf" target="_blank"><i>Avviso e Domanda</i> (pdf - 250 KB)</a><br>
+</br></br></br></br></p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=748"><h1>31-05-2025 Avviso pubblico per manifestazione di interesse al fine di costituire un elenco di figure professionali di OSS e OSA per l'erogazione delle prestazioni integrative nell'ambito del progetto "Home care premium 2025-2028"</h1></a><p align="justify"><img align="left" alt="Img" border="0" src="./img/STEMMA.gif" width="100"/><br/>Al sottostante link e' disponibile il download dell'avviso e dell'allegato B.<br>
+Le domande dovranno essere presentate entro il giorno 08/06/2025.<br/>
+<br/>
+• <a href="img/avv02homecareprem20252028.pdf" target="_blank"><i>Avviso e domanda</i> (pdf - 210 KB)</a><br/>
+</br></p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=740"><h1>08-04-2025 Assegno maternita' 2025</h1></a><p align="justify"><img align="left" alt="Img" border="0" src="./img/STEMMA.gif" width="100"/>  L'assegno mensile di maternita' ai sensi dell'art. 74 della legge 26 marzo 2001, n. 151, da corrispondere agli aventi diritto per l'anno 2025, per le nascite, gli affidamenti preadottivi e le adozioni senza affidamento, se spettante nella misura intera, e' pari a € 407,40; per le domande relative al medesimo anno, il valore dell'indicatore della situazione economica equivalente e' pari ad € 20.382,90.<br/>
+<br/>
+  La domanda, di concessione dell'assegno di maternita', deve essere presentata dai soggetti aventi diritto, nel termine perentorio di sei mesi dalla data di nascita del figlio o dalla data di ingresso nella famiglia, in caso di affidamento preadottivo o adozione.<br/>
+<br/>
+  <i>Per maggiori info e per il modulo di domanda si rimanda al sottostante link di download</i>.<br/>
+<br/>
+  • <a href="img/assegnomaternita2025.pdf" target="_blank"><i>Avviso e modulo di domanda</i> (pdf - 206 KB)</a><br/>
+</p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=555"><h1>28-07-2022 Informativa e regolamento in materia di videosorveglianza</h1></a><p align="justify"><img align="left" alt="Img" border="0" src="./img/STEMMA.gif" width="100"/><br/>Ai seguenti link e' possibile effettuare il download di:<br>
+<br/>
+• <a href="img/regolamvideosorvegl.pdf" target="_blank">Download <i>Regolamento comunale in materia di videosorveglianza</i> (pdf - 1,59 MB)</a><br/>
+• <a href="img/informativavideosorveglianza.pdf" target="_blank">Download <i>Informativa estesa videosorveglianza cittadina per fini di sicurezza urbana</i> (pdf - 397 KB)</a><br/>
+</br></p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=241"><h1>31-12-2019 Questura di Viterbo - Divisione Polizia Amministrativa Sociale Immigrazione. Nuovi orari in vigore dal 7 gennaio 2020</h1></a><p align="justify"><a href="./img/orariuffquestvtda2020gen07.pdf" target="_blank"><img alt="Img" src="./img/orariuffquestvtda2020gen07.jpg" width="450"/></a><br/>
+</p><hr class="clear-contentunit"/><a href="index.php?T1=1&amp;T2=217"><h1>02-09-2019 T&amp;T Sport &amp; Music Network Lazio</h1></a><p align="justify"><a href="./img/ttsportmusicnetwork2019avvdom.pdf" target="_blank"><img alt="Img" src="./img/ttsportmusicnetwork2019avvdom.jpg" width="450"/></a><br/>
+</p><hr class="clear-contentunit"/>
+</div>
+<!--        <hr class="clear-contentunit" />-->
+</div>
+<!-- B.3 SUBCONTENT -->
+<div class="main-subcontent">
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">IL COMUNE</h1>
+<p class="center">Comune di Ischia di Castro<br/>Via S. Rocco, 2<br/>01010 Ischia di Castro (Vt)<br/></p>
+<p class="left">Tel. 0761 425455<br/>Fax 0761-425456<br/><a href="mailto:segreteria@comune.ischiadicastro.vt.it ">E-mail</a><br/><a href="mailto:protocollo@pec.comune.ischiadicastro.vt.it">Posta certificata</a></p>
+<p class="left">Partita Iva 00188400568<br/>Abitanti:2401 - Ischiani<br/>Estensione: 104,73 Kmq<br/>Altezza: 384 mt slm<br/>Mercato settimanale:Mercoledì<br/>Fiere Annuali: 2^ domenica di giugno e 3^ domenica di settembre<br/>Patrono: Sant´Ermete Martire (28 agosto)<br/>Prodotti tipici:<a href="http://www.comune.ischiadicastro.vt.it/index.php?T1=9000">miele, olio, formaggi, vino, dolci natalizi:  (torciglione, maccheroni  con le noci  nociatelle) - ciaccette, biche co´l tonno
+</a></p>
+</div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde"><img alt="Img" border="0" src="./img/Phonert.gif" width="20"/>Informazioni di pubblica utilità</h1>
+<dl class="nav3-grid">
+<p><a href="index.php?T1=25">Contatti</a><br/><br/>
+<a href="./ORARIUMA.pdf" target="_BLANK">Orari Uffici UMA</a> <br/><br/>
+<a href="http://www.treniitalia.it/">Orario ferroviario</a><br/><br/>
+<a href="index.php?T1=6">Indirizzi utili</a><br/><br/>
+<a href="index.php?T1=7">Cerca un Albergo, un ristorante, un negozio..</a><br/><br/>
+<a href="index.php?T1=1">Eventi</a></p><br/>
+<p><img align="left" alt="Img" border="0" src="/img/logoprotcivlazio.gif" width="35"/><a href="index.php?T1=29">Protezione Civile</a></p><br/>
+</dl></div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">Ambiente</h1>
+<dl class="nav3-grid">
+<p><img alt="Img" border="0" src="./img/ambientemini.jpg" width="20"/><a href="/documenti/DISCIPLINARECOMPOSTIERE.pdf" target="_BLANK">Compostiere: Disciplinare uso</a><br/><br/>
+<img alt="Img" border="0" src="./img/ambientemini.jpg" width="20"/><a href="/documenti/RICHIESTAASSEGNAZIONECOMPOSTIERE.pdf" target="_BLANK">Compostiere: Richiesta assegnazione</a><br/><br/></p>
+</dl></div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">AMAIschia<br/>Arte Musica Artigianato</h1>
+<dl class="nav3-grid">
+<p> <a href="/modulistica/RICHIESTASPAZIOESPOSITIVOAMA2024.docx"><img alt="Img" src="/img/word.jpg" width="40"/>Modulo richiesta spazi espositivi AMAIschia 2024</a></p>
+<p> <a href="https://www.facebook.com/AmaIschiaDiCasteo/"><img alt="Img" src="/img/amaischia.gif" width="40"/><br/>AMAIschia</a></p>
+<!--<p> <a href="/img/AMAISCHIA2018.jpg"><img src="/img/AMAISCHIA2018.jpg" width=40  Alt="Img" /></a><br>XIV AMAIschia 2018</a></p>
+<p> <a href="/img/facebook_1499361388212.jpg"><img src="/img/facebook_1499361388212.jpg" width=40 Alt="Img" /></a><br>XIII AMAIschia 2017</a></p>-->
+</dl></div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">Conoscere Ischia di Castro</h1>
+<dl class="nav3-grid">
+<p> <a href="index.php?T1=27"><img alt="Img" src="./img/BOX_HP_TURISMO.jpg" width="40"/><br/>Dati generali</a></p>
+<p><a href="index.php?T1=5"><img alt="Img" src="./img/foto1a.jpg" width="40"/><br/>Notizie storiche</a></p>
+<p><a href="index.php?T1=9000"><img alt="Img" src="./img/maccnoci.jpg" width="40"/><br/>Prodotti Tipici</a></p><p><a href="index.php?T1=9200"><img alt="Img" src="./img/bambini.jpg" width="40"/><br/>I bambini e il Comune</a></p>
+<p><a href="index.php?T1=19"><img alt="Img" src="./img/foto2a.jpg" width="40"/><br/>Da vedere...</a></p>
+<p><a href="index.php?T1=9100"><img alt="Img" src="./img/personaggio4a.jpg" width="40"/><br/>Artisti locali</a></p>
+<p><a href="./foto/foto.html" target="_BLANK"><img alt="Img" src="./img/foto3a.jpg" width="40"/><br/>Raccolta fotografica</a></p>
+<p><a href="index.php?T1=195" target="_BLANK"><img alt="Img" src="./img/BOX_HP_INFOCITTA.jpg" width="40"/>Itinerari Turistici e Naturalistici</a></p>
+<p><a href="index.php?T1=APPROF" target="_BLANK"><img alt="Img" src="/img/STEMMA.gif" width="40"/>Approfondimenti</a></p>
+</dl></div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">Museo,Biblioteca e Laboratorio di restauro</h1>
+<dl class="nav3-grid">
+<p><a href="https://museo.comune.ischiadicastro.vt.it/"><img alt="Img" src="/img/logopoloculturale.jpg" width="165"/>Visita virtuale al Museo e Biblioteca</a></p>
+<p><a href="index.php?T1=18"><img alt="Img" src="/img/2.jpg" width="40"/><br/>Il Museo Civico Archeologico</a></p>
+<p><a href="index.php?T1=20"><img alt="Img" src="/img/sistema.gif" width="40"/><br/>La Biblioteca</a></p>
+<p><a href="index.php?T1=LAB"><img alt="Img" src="/img/laboratorio.png" width="40"/><br/>Laboratorio di restauro</a></p>
+<!-- <a href="index.php?T1=28"><img src="./img/BOX_HP_MUSEO.jpg"  Alt="Img" /></a>-->
+</dl></div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">Meteo</h1>
+<dl class="nav3-grid">
+<a href="http://87.25.138.146/"><img alt="Img" src="./img/soleils-10.gif" width="180"/></a>
+</dl></div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">Mappa</h1>
+<a href="https://maps.google.it/maps?q=ischia+di+castro&amp;hl=it&amp;sll=43.355179,11.029038&amp;sspn=2.699928,4.235229&amp;t=h&amp;hnear=Ischia+di+Castro,+Viterbo,+Lazio&amp;z=15"><img align="left" alt="Img" border="0" src="./img/map.gif" width="180"/></a>
+</div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">Webcam</h1>
+<a href="http://91.143.192.75/ViewerFrame?Resolution=640x480&amp;Quality=Standard&amp;Size=STD&amp;Language=5&amp;Sound=Enable&amp;Mode=JPEG&amp;RPeriod=3&amp;SendMethod=1&amp;View=Full" target="_BLANK"><img align="left" alt="Img" border="0" src="./img/webcam.gif" width="180"/></a>
+</div>
+<!-- Subcontent unit -->
+<div class="subcontent-unit-border-verde">
+<div class="round-border-topleft"></div><div class="round-border-topright"></div>
+<h1 class="verde">Contatore visite</h1>
+<!-- Histats.com  START  (standard)-->
+<script type="text/javascript">document.write(unescape("%3Cscript src=%27http://s10.histats.com/js15.js%27 type=%27text/javascript%27%3E%3C/script%3E"));</script>
+<a href="http://www.histats.com" target="_blank" title="contatore accessi free"><script type="text/javascript">
+try {Histats.start(1,2528454,4,30,130,80,"00011010");
+Histats.track_hits();} catch(err){};
+</script></a>
+<noscript><a href="http://www.histats.com" target="_blank"><img alt="contatore accessi free" border="0" src="http://sstatic1.histats.com/0.gif?2528454&amp;101"/></a></noscript>
+<!-- Histats.com  END  -->
+</div>
+</div>
+</div>
+<!-- C. FOOTER AREA -->
+<div class="footer">
+<p>Copyright © 2013 by <a href="http://www.pitsoft.net">PitSoft</a> e <a href="http://www.comune.ischiadicastro.vt.it">Comune di Ischia di Castro</a><br/>Relizzato nell'ambito dell'Assessorato alle Innovazione Amministrativa dall'Assessore Sabrina Quintili
+<br/>Comune di Ischia di Castro Via S. Rocco, 2 - 01010 ISCHIA DI CASTRO (VT)<br/>
+TEL. 0761/425455 FAX 0761/425456 - MAIL: <a href="mailto:segreteria@comune.ischiadicastro.vt.it">segreteria@comune.ischiadicastro.vt.it</a> e PEC: <a href="mailto:protocollo@pec.comune.ischiadicastro.vt.it">protocollo@pec.comune.ischiadicastro.vt.it</a><br/>
+<a href="https://form.agid.gov.it/view/fae1a6d0-7fc2-11ef-9899-b96154a54aaa">Dichiarazione di accessibilita'- </a>
+</p>
+</div>
+</div>
+</div></div></body>
+</html>
+

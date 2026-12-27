@@ -1,0 +1,1756 @@
+
+<!DOCTYPE html>
+
+<html lang="it-IT" xml:lang="it-IT" xmlns="http://www.w3.org/1999/xhtml">
+<head id="ctl00_Head"><meta content="IE=edge" http-equiv="X-UA-Compatible"/><title>
+	Comune di Vasanello - Novità
+</title><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><meta charset="utf-8"/><meta content="text/javascript" http-equiv="Content-Script-Type"/><meta content="text/css" http-equiv="Content-Style-Type"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=6.0" name="viewport"/><meta content="#317EFB" name="theme-color"/><link href="assets\bootstrap-italia\dist\css/bootstrap-italia-comuni.min.css" rel="stylesheet"/><link href="CSS/style.css" rel="stylesheet"/><link href="Css\fontawesome-free-5.15.4-web\css\all.min.css" rel="stylesheet"/>
+<script src="JS/jquery.min.js" type="text/javascript"></script>
+<!-- window.__PUBLIC_PATH__ definisce il punto in cui c'è la cartella font di bootstrap italia -->
+<script>window.__PUBLIC_PATH__ = 'assets/bootstrap-italia/dist/fonts'</script>
+<!-- Bootstrap core JS -->
+<script async="" src="assets/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js" type="text/javascript"></script>
+<script>
+        function loadBootstrapOrRetry() {
+            if (typeof bootstrap !== "undefined") {
+                // Bootstrap è disponibile, esegui il tuo codice qui
+                bootstrap.loadFonts("assets/bootstrap-italia/dist/fonts");
+            } else {
+                // Bootstrap non è ancora disponibile, ritenta dopo 50 millisecondi
+                setTimeout(loadBootstrapOrRetry, 50);              
+            }
+        }
+
+        // Inizia il ciclo di controllo
+        loadBootstrapOrRetry();
+    </script>
+<script src="script/siscomJS.js?version=2.0" type="text/javascript"></script>
+<style id="StylePlaceholder" type="text/css"></style>
+<link href="App_Themes\css\stili-custom.css?v=1.0" rel="stylesheet"/><link href="CSS/SKIN/vsnll677/skin.css?v=1" id="ctl00_CSSSkin" rel="stylesheet" type="text/css"/><link class="icoFavicon" id="ctl00_icoFavicon" rel="icon" type="image/x-icon"/><meta content="Sito ufficiale Comune di Vasanello in provincia di Viterbo in Lazio. Informazioni sul comune, i servizi, l'amministrazione, la storia." id="MetaDescription" name="DESCRIPTION"/> <meta content="Città di Comune di Vasanello, Comune di Comune di Vasanello, Comune di Vasanello, municipio di Comune di Vasanello, uffici del comune di Comune di Vasanello, provincia di Viterbo, Regione Lazio." id="MetaKeywords" name="KEYWORDS"/> <meta content="Copyright Comune di Comune di Vasanello" id="MetaCopyright" name="COPYRIGHT"/> <meta content="Comune di Comune di Vasanello" id="MetaAuthor" name="AUTHOR"/> </head>
+<body class="MenuPushResponsive-push" id="body">
+<form action="./Notizie" autocomplete="off" id="aspnetForm" method="post" name="aspnetForm">
+<div>
+<input id="__EVENTTARGET" name="__EVENTTARGET" type="hidden" value=""/>
+<input id="__EVENTARGUMENT" name="__EVENTARGUMENT" type="hidden" value=""/>
+<input id="__VIEWSTATE" name="__VIEWSTATE" type="hidden" value="/wEPDwULLTE0NTk1NzM0MjkPZBYCZg9kFgQCAQ9kFgICDQ8WAh4EaHJlZgUeQ1NTL1NLSU4vdnNubGw2Nzcvc2tpbi5jc3M/dj0xZAIDD2QWCAIBD2QWAgIBD2QWBAICDw8WAh4LTmF2aWdhdGVVcmwFEy4uLy4uL2FyZWFSaXNlcnZhdGFkZAIKDxYCHgVWYWx1ZQUEMjIzM2QCBQ9kFgQCAw8WAh8CBQQyMjMzZAIFD2QWAmYPZBYGAgIPZBYCAgIPFgIfAgUEMjIzM2QCBA9kFgoCAQ8PFgIeBFRleHQFB05vdml0w6BkZAIFDw8WAh4HVmlzaWJsZWdkZAIHDw8WAh8DBRhFc3Bsb3JhIHR1dHRlIGxlIG5vdml0w6BkZAINDw8WAh8DBSM8c3Ryb25nPjQxPC9zdHJvbmc+IG5vdGl6aWUgdHJvdmF0ZWRkAhcPFgIfAgUEMjIzM2QCBg8WAh8CBQQyMjMzZAIHD2QWAmYPZBYCAgIPZBYIAgEPZBYCAgEPDxYCHwMFNFF1YW50byBzb25vIGNoaWFyZSBsZSBpbmZvcm1hemlvbmkgc3UgcXVlc3RhIHBhZ2luYT9kZAIJDw8WAh4ISW1hZ2VVcmwFkiFkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1nQUFBQlFDQVlBQUFCY2JUcXdBQUFBQVhOU1IwSUFyczRjNlFBQUFBUm5RVTFCQUFDeGp3djhZUVVBQUFBSmNFaFpjd0FBRHNNQUFBN0RBY2R2cUdRQUFBdndTVVJCVkhoZTdaMjdpeFJiSHNmbmY5blVlSU83Y0dGaGc3bkpaaHR0c3R3TkYzWTNHTmlORmk4WVRLQmNBeGNFSnpDUXhVQzRCZ1l1Q0JNb0dCaTQ0S2lvcU9NTFgvaFdWQlRQMXFlNlQ4ODV2L09vMHpOVjNhZXF6aGQrVEUvWDZlcnVxdC9uOXpoVlhiV2lpbnF0SzFldVRCOFZkYUVDU0ZGUlJBV1FvcUtJQ2lCRlJSRVZRSXFLSWhva0lLVnhIWjgrZi83Y3lYNHZHYVNvOTNyejVvMjZkZXVXK3ZqeDQvU1o5bFFBR2FtSXRpOWZ2bFFQSHo2c3JhOTYvUGl4dW5mdm52cjY5ZXYwbVhaVkFCbUpLRUUwRURkdTNLaU54enpIc3I3cHk1Y3Y2dmJ0MityNTgrZlRaOUkxVHltV0pTQ2xoOWk3UG4zNnBGNjhlS0h1Mzc4L0NDQk12WC8vWHQyOGVWTjkrUEJoK2t4M3NnQXBqdG1PRnJFZDVYdVlRRnkvZnIxMm9FZVBIcW5YcjEvM0hnaFRUNTgrVlhmdTNPbXNwSklxSlZhR1NnR01ocFR5d2dTQzF3RUU1Y2ZRQkJDQUFTQ0xWTGFBbEd4bVN3TkJRM3J0MnJWNjFvWUdkYWhBbUtLVUlnQlFXaTFhSllOa0twekNCd1JUbWlubHhWQUNETnVBWm54WlFhQlZRRXJVYjFab0d3SEVzMmZQMVBiMnR0cmEycXFkWWg0Z1V0U24vY04zSmppd0RaYXBra0dXSkI4UVQ1NDhVVy9mdmxYZnZuMmJqdHFkK2g2b0tDZkptQVNIWmFzQXNpQlJQK3NaR0J5NFRTRGFVZzVnTVJQSHRzbGw1cTBBMHBFa0VIb0daaG1OWmg5RWtHQkdqcW5wWEFJR0tvQzBJSFlvbVlDTU1CWWcyc3cySE1PaHBHSkdMamNWUUhZaEV3aktBWG9JZWdsNmlubUFvSXhnUERNMUdxNCtueGUxR3dFRmNBQkpqaXFBSklnWkZScEdIeEJOcHp2d1dpRGdGQTh5Q3E5akhVUmdUdjhBQ21acU5GeERPdW9kRTBHR2NvcXlLcWVTU21wdVFKYlp5QzNxdlRVUU9DN1JqZU1RVERuR2dNQzVlUTBRc05OeGZFRGl0VG96c0l6TTB3VFYwRVVRSUVqUWtPZWlrRytOSW9NMGdjVkJLQjhRbEQ3bWJ3d29Bd0FCUjJjc2pzOXBIcXlmeDd5R1paUU5qTXM1TWk1TGJHZTJjUmUvM2VoQ295eXhBQUluSnNWekNnTk9yb0hBc1RFZTQrdzR2ajdQaWIvOHovTjY3TkJQODJoVEJCVzJjMXNIUGhlaFVRRGlBd0pIZi9EZ1FmMGNPMDMzQlhvWk94TVFnQ0RYQm5LUmFzckNNYkg5MmI0RWxiNXAwSUJRNjVQT3IxNjlPdnROQkkvcERZQkE5d1drL2JIM0JWMkpBRU5RU3RtK0lRajNBdWRlMVh0QWRGL0FSdFI5QVNEd1AxR0xXU01nWUJhSmNYMUs3N2txMVdGMWlkcm5iZDRMUVBSVUtiTWVlcU9UR2RoUnVpOWdDbGIzQldPWktzMVY3Qy8yQ2Z1cTc4b0tFSnliWG9FTnE2ZEtnVUJQbGRJdnNJeHhYYzJDcEViSElyOG9wUWhhN0tNaGFPR0E0TmdjQzhEUmNYZ2NId0J3VEI0REJzdjBWR2xSZjBRR3A2d2Qwc3pld2dEUjJZRFNTUGNGbEV4QVVQcUNmb3Y5eDB3Z1BlRFExS3NtdlpRLytTbW4zMjUwb1Y0QXNyMnhxbFpXVmlwYlU1dlQ1NHFXcjl4K3U5R0ZPZ0drN1VpL3VRWWNhYmE2c1QxOVZWRlg0aFNhSEgrNzBZVjZrRUcyMWNhcUg0WW1rN0RzZ0ZZeTBXNlY4MjgzdWxEK2dHeHZxRlhoK0ttMlpsRVFBbTFWbGFTVEpxQUFqakdkZXBNL0lKdHJ0a1BiWGovVnBsb3p4OVFtSEQ4SVdnUVErZDdhVmpjcTNNYWp2dngyb3d0bEQ4aE9nNzVTOXpaZVBsSVVjdmJLL09zTWwzYitQc2NIcVcxOTdZK1lscGUvM1JqTGpPSlNBV25leU5KSko5RitOenZIQkUyYVB5bk5BVlJrckd1aC9zY0FiTmRSWUhkcTA5bUhCazdtR1VSRzVkMDIxd0swMVRXMVp2enYrbU5zWWlDMWRJdVlyMFNUNjVtTkVkdGdaT1hkdkdvYjBMd0JhWEMrOUVBcm5HeHR3d0pncm93Z0hGUm1KbDhaNWN0ZWplODVHNUFLaURHdVFMUm5hZENTQVZsRzZveVZSVEZ6bkUrQXRycXhhUUdpblhyeUhVWDJXS3V5alg1Yy8yK3VYR2FhY0lhVHgzTENVOUFUMjNtYk5FQzgyeW9DMDZibmd3NnRQR3BERmlDNWJhQjVEaER1bURzclpUc1B5MjNIdHB6Vml1VFYyRTBKbDdseUNZajczbHJtWjJBN3A2OG5CUkF4SmpxMlVpaGJHWUZFQWp4V1pWeGlCYUp6VTgzdmNRb2JOTllUQWtTOForVTRMbHpUb1ZONUlYWlNXSk9rZzV1WnFCbVFZS2IxQWhLQk1YR3lZVXp3NUF0SXNHbWRWOElocHV1eEhGczd0TXdlMVVBWExxR29VNFV6aWlYNVhTM0FtZ0FKWkEvTXQ4MUMyYVBTM0JsNzdrRFFENW1WVkw2QUdEdVNENXk2TTV3eTBlay9KaTdqQXVKbWp4QmNVaW1PRll1Nk1nUFlZK09BQkxOSGJSTG9TUFp3bGlYYVFDSFJhZzJRdHZzWHVlTjN2UjlFeE5UcmNRRHhaSThRWEY0MWxYNVlJbUQyZDQwQjRpN2J0TGFiQUNTYWxac3lsYnRQdEEyWmtXd3ppTzAwaWFXS1IvWk8zVm1QRFlnOTdUdUxpZ0c0b29xQTRzK0VNbkkzUkgzRGNYMUJ4SDdPWHBmNW5ma3Mxa2VSbnp2eVpmVjY2dS9EV0E5TXkxTGJnVHBUUU55Nk9zazVQYkpBTUhha0RhQnBPeENGNEVxVi96M0VlZ3pIckIzT2NiWVFJUDZJSHdRa21qM2s2K2JObGhMcTRTaFBRQ0pST0dpT1l5SGhSQVpsMGlGOFkwSndPWjh2U204RDdKR21lU0kvSVBMejY1ZUZBQW1OMTVJd1I3K1MvRXg3eVBDNUswOUFwTlBNWVZia0U0NXNMdk1EWXU3b01GeHl2WEZBNHM3WDVMaU9NOWFBUkQ2YnI1ZVM0NTFnSWgyK0tTTVVRUExRM0tDSUhSWHBJYnlBMkFPQ2NEbUFSQjBrNWt6K1pYWWQ3UUppTitLeDd6eFoxZ2loL0Q0T1FGTE5nTHg3OTA3ZHZYczNhSzlldlpxT3pGdDVBNUlnT3pxSG0xSzV6QWVJNVRnUnVGd0h3ZnhSVjJZUDIvbGsrZVZiaHdSa05aNjlIRUJjd0J6bmw0SG9MNy9NSFBueTVjdHFjNU5UVXlaMjh1UkpkZno0UDlVUDV2aVY3OVNmOXU5WCt3MDdlUEJnTmU1NDBBNGZQandieStNVEowN1U2K2NIV2NDVmk1WUdTTnV6RFZIaEFNSXhIRURFOGhoY3RhUlRKWnJsejBtUjJ3ZWpOamR5NjNWT1pwaXE1UnYyNS96TlQvK2RPZnVaTTJkcVp6MzA0ejVyek8vK2VtVG15S2RQbjU2Tng3aTQ5OTBMNitwN1k3ei9jOXVLN1creUNXQ3dma0FCTG96MzV2MldxV3d5eUVLQmNiU3Rxa0JyS0NIcVZ2S1dhUkdUTTBQeTlmNlpvd2dnRlcxY29kNks5Q2ZYMUQ3ZjJOcCtVRCtkT2pWejlrdVhMbFd2dmFEV3Z6ZkhlS0FUY3I2M3pHSXQ2RjJWUmZoT1pLejE5Zldsd2RMN0VxdHR6UStxTzB2bG10L3BZczA3RGpJcGN5Nm9mL3phSGpleFg2bmYvMzEvbFNFMjdFaGZBV0pGZDhQOEFLYVVlYVoyZ0oxa0tVOVAwN0s0OXBhR2hjeHk4ZUxGaFYyOU1SbVE1VWI0NFlnZHF4My9YOStaanJsUC9Yam91RHB3NElCVHd4LzZnemx1YWlHdmRDWVF0QVVjdnhxdkhiMjJKbTkzU3NzbW9OS2tyOUxQYmU1aU56UWxjSnc5ZTdidVc5b0NKZWJiSllNc1FEZzVUbzhCZ0haOEhmWC8vY2ZLMGI1ZlZ4Y3FjSHc3M0duMG8yV1FQNlA1czRkYkxvWEdUZVNXZS9IeHRud1FjS0ZySE5TOFNuL0tEVTFOVU9oZnVsSUJaTUhhVFNaMkFJbEdlUjhnNFNndjF4MTBlRjltOHZSbU9EWE96WVdzVXlEWTZ5V0VBSVhHbm1EVHhSWC9DeUNEa3d0SU9Nckhac2lhN0cvcWx3b0NMa0tPMHhQRmdjQjNhK3RGWEVlTEhvVityTzBMYUJkQXhxeGd2MktjaU9pMVA2di9UQ0hvK240dDg0aXNSZW5hSmlRRmtCR0xmZ2ZuZnZIaWYrcm4zL3BBY0szckdhdTlpcExyNk5HajlkODJWQUFadUhZZ21OeStqb3ZBeVR2NjZqdDNjV09qSWR6TWxPOTI2dFNwNlg5N1V3RmtBTkwzY09SR3BUZzZON1BCOFljTVFVd0VCYWJKMnlqNzVnS0VEVjYwSE1VZzBQZHdORzlyemRneGkrbjBObzZSbEF5U2tiZ3dOSTRkdTVIcFVDRG9NdGh5QUpIenpOcFFBV1RCQ2tHd3RiVlZHNDlUYjJSYU1yb3RHblBBNEpTVU5ySUhLb0IwSkJ5YktKOEt3ZGh1SzlDV09CT1lZeUFjS0tUdjRBVE1OclZuUU1ZY3hVd0lLSDF3ZlBPVzF2UUpCWUoyQkFqbVdjc2M3K0EwRXd3NGVMNEx6UTNJMklCZ3hpY0ZBcHBuSUNpM3RHN1c1R1ROSFNQcTYxUHd6NTA3Tnp0WERkdHYvS2lLLy9YNWE3eHVFYjlLTENWV0pTQmcraE5IWnpvVXgyZDZGQWc0WmpBR0NLamZwZU5Lby9uVmppeE5PclkyZlhheWFYSU1mWU5lei9uejU2MzNYSlJDZ2Q4QlpLZ1pvZ2tDRHFDeGpBTnFRQ0NiUEozaTJ6RFRzZVkxem1DVkR0WmtSNDRjY1p4VW1ubDZmY2g0Yjk5bndxUmphMnVyV1Y2V0JwVkJPRENFYytQb25JOERCSnc4SnlFNGR1eVkxMG1rOFRyOVdLZjROc3puWUtsR0ZQYzVZc3c0UjZsSlF3Mk1lMVh2QUlsQndCbWwvTTh5bklKeFE3N0pmVkgzNmcwZ09INkJvR2pSS2szNm5Fb3RSVXJKMHIwV3NZMExJRVZGRVJWQWlvb2k2aTBncFlRWmpuejdNcGY5V3pKSVVaTEdHWkNVK2ovSFJiRWRERmt1L2dBQUFBQkpSVTVFcmtKZ2dnPT1kZAIVDxYCHwIFBDIyMzNkAh8PFgIfAgUGRU1TSVdEZAIJDxYCHwIFBDIyMzNkZOBsYrp9qJH2IF648HGi/PRjFHyuJ0srasc6iN0SHwx1"/>
+</div>
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+<script type="text/javascript"> $(document).ready(function(){ $(".btn-responsive-home").click(function() { window.location.href = "../../Home"; }); $(".btn-responsive-search").click(function() { window.location.href = "../../Ricerca"; }); }); </script>
+<div>
+<input id="__VIEWSTATEGENERATOR" name="__VIEWSTATEGENERATOR" type="hidden" value="BB107131"/>
+</div>
+<div id="ctl00_PanelMasterTop">
+<script type="text/javascript"> function espandiVociMenu(ID) { var nomeSottovoce = 'SottovoceCategoria' + ID; var nomeLabel = 'LabelCategoria' + ID; $("[title='" + nomeSottovoce + "']").toggleClass("show"); if ($("[title='" + nomeLabel + "'").text() == '+') { $("[title='" + nomeLabel + "'").text('-'); $("[title='" + nomeLabel + "'").addClass("expanded"); } else { $("[title='" + nomeLabel + "'").text('+'); $("[title='" + nomeLabel + "'").removeClass("expanded"); }; }</script>
+<script type="text/javascript">
+    //<![CDATA[
+    var __cultureInfo = { "name": "it-IT", "numberFormat": { "CurrencyDecimalDigits": 2, "CurrencyDecimalSeparator": ",", "IsReadOnly": false, "CurrencyGroupSizes": [3], "NumberGroupSizes": [3], "PercentGroupSizes": [3], "CurrencyGroupSeparator": ".", "CurrencySymbol": "€", "NaNSymbol": "Non un numero", "CurrencyNegativePattern": 9, "NumberNegativePattern": 1, "PercentPositivePattern": 1, "PercentNegativePattern": 1, "NegativeInfinitySymbol": "-Infinito", "NegativeSign": "-", "NumberDecimalDigits": 2, "NumberDecimalSeparator": ",", "NumberGroupSeparator": ".", "CurrencyPositivePattern": 2, "PositiveInfinitySymbol": "+Infinito", "PositiveSign": "+", "PercentDecimalDigits": 2, "PercentDecimalSeparator": ",", "PercentGroupSeparator": ".", "PercentSymbol": "%", "PerMilleSymbol": "‰", "NativeDigits": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "DigitSubstitution": 1 }, "dateTimeFormat": { "AMDesignator": "", "Calendar": { "MinSupportedDateTime": "\/Date(-62135596800000)\/", "MaxSupportedDateTime": "\/Date(253402297199999)\/", "AlgorithmType": 1, "CalendarType": 1, "Eras": [1], "TwoDigitYearMax": 2029, "IsReadOnly": false }, "DateSeparator": "/", "FirstDayOfWeek": 1, "CalendarWeekRule": 2, "FullDateTimePattern": "dddd d MMMM yyyy HH:mm:ss", "LongDatePattern": "dddd d MMMM yyyy", "LongTimePattern": "HH:mm:ss", "MonthDayPattern": "d MMMM", "PMDesignator": "", "RFC1123Pattern": "ddd, dd MMM yyyy HH\u0027:\u0027mm\u0027:\u0027ss \u0027GMT\u0027", "ShortDatePattern": "dd/MM/yyyy", "ShortTimePattern": "HH:mm", "SortableDateTimePattern": "yyyy\u0027-\u0027MM\u0027-\u0027dd\u0027T\u0027HH\u0027:\u0027mm\u0027:\u0027ss", "TimeSeparator": ":", "UniversalSortableDateTimePattern": "yyyy\u0027-\u0027MM\u0027-\u0027dd HH\u0027:\u0027mm\u0027:\u0027ss\u0027Z\u0027", "YearMonthPattern": "MMMM yyyy", "AbbreviatedDayNames": ["dom", "lun", "mar", "mer", "gio", "ven", "sab"], "ShortestDayNames": ["do", "lu", "ma", "me", "gi", "ve", "sa"], "DayNames": ["domenica", "lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato"], "AbbreviatedMonthNames": ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic", ""], "MonthNames": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre", ""], "IsReadOnly": false, "NativeCalendarName": "calendario gregoriano", "AbbreviatedMonthGenitiveNames": ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic", ""], "MonthGenitiveNames": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre", ""] }, "eras": [1, "d.C.", null, 0] };//]]>
+</script>
+<div id="alto" style="display: none"><a href="#contenuto" tabindex="0" title="Link diretto al contenuto della pagina.">Vai al contenuto della pagina.</a></div>
+<!--  Fine link per saltare il menu e andare subito al contenuto%-->
+<header class="it-header-wrapper" data-bs-target="#header-nav-wrapper">
+<div class="it-header-slim-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<div class="d-lg-block navbar-brand">
+<a class="" href="https://www.regione.lazio.it" target="_blank" title="Link al sito della Regione Lazio">Regione Lazio</a>
+</div>
+<!-- link superiori di servizio ad esempio ad accessibilita', mappa, etc-->
+<div class="it-header-slim-right-zone" role="navigation">
+<a aria-label="Accedere alla propria area personale" class="btn btn-primary btn-icon btn-full" data-element="personal-area-login" href="areaRiservata" id="ctl00_ctl12_btnAccedi">
+<span aria-hidden="true" class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="assets/bootstrap-italia/dist/svg/sprites.svg#it-user"></use>
+</svg>
+</span>
+<span class="d-none d-lg-block">Accedi all'area personale</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a class="it-brand-title" href="Home" title="Home Page del sito del Comune di Vasanello">
+<img alt="Stemma dell'Ente" class="icon widthAuto" src="portals/2233/Skins/skinXhtml/Images/stemma.webp"/>
+<div class="it-brand-text">
+<div class="it-brand-title">Comune di Vasanello</div>
+</div>
+</a>
+</div>
+<div id="ctl00_ctl12_pnlSiscomRicercaHomeAGID">
+<div id="ctl00_ctl12_pnlSiscomRicercaHomeAGID">
+<div class="it-right-zone" id="ctl00_ctl12_ctl02_PanelContenitore">
+<div class="it-socials d-none d-lg-flex" id="ctl00_ctl12_ctl02_PanelSocial">
+<div class="Seguici" id="ctl00_ctl12_ctl02_PanelTestoSocial">
+<span id="ctl00_ctl12_ctl02_TestoSocial" style="margin-right:10px">Seguici su</span>
+</div>
+<div id="ctl00_ctl12_ctl02_panelRss" style="display: inline-block;">
+<a href="Rss" id="ctl00_ctl12_ctl02_LinkRss" target="_blank" title="Link alla pagina RSS - il link si apre in una nuova finestra"><svg class="icon icon-sm icon-white align-top"><use xlink:href="assets/bootstrap-italia/dist/svg/sprites.svg#it-rss"></use></svg></a>
+</div>
+</div>
+<div class="it-search-wrapper">
+<span class="d-none d-md-block">Cerca</span>
+<a aria-label="Cerca nel sito" href="Ricerca" id="ctl00_ctl12_ctl02_linkRicerca">
+<i aria-label="Cerca nel sito" class="search-link rounded-icon" data-bs-target="#search-modal" data-bs-toggle="modal" type="button">
+<svg class="icon">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-search"></use>
+</svg>
+</i>
+</a>
+</div>
+</div>
+<script type="text/javascript">
+    // Scorro in basso fino al ContenitoreFooter
+    function bottomFunction() {
+        $('html,body').animate({ scrollTop: $(".ContenitoreFooter").offset().top }, 'slow');
+    }
+</script>
+</div>
+</div>
+</div>
+</div>
+<div class="MenuPushResponsive MenuPushResponsive-vertical MenuPushResponsive-left" id="RigaMenuPush">
+<div>
+<div id="_RigaElencoMenuPush">
+<div class="contenitoreNoBorderNoTitolo">
+<div class="contenutocontainer">
+<div>
+<div id="ctl00_ctl12_pnlSiscomMenuResponsiveAGID">
+<div id="ctl00_ctl12_pnlSiscomMenuResponsiveAGID">
+<script type="text/javascript">
+    $(document).ready(function () {
+        //When btn is clicked
+        $(".btn-menu-responsive-chiudi").click(function () {
+            $("#menudiservizio").toggleClass("show");
+            $(".MenuPushElencoVoci").toggleClass("MenuPushElencoVociAttivo");
+            $(".MenuPushOverlay").toggleClass("MenuPushOverlayAttivo");
+            $(this).toggleClass("active");
+            $(document.body).toggleClass("MenuPushResponsive-push-toright");
+            $("#RigaMenuPush").toggleClass("MenuPushResponsive-open");
+        });
+    });
+</script>
+<div class="navbar-collapsable" style="padding-bottom: 24px;">
+<div class="btn-menu-responsive-chiudi" title="Chiudi">
+<span class="d-none text-black">Nascondi la navigazione</span>
+<svg class="icon">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-close-big"></use>
+</svg>
+</div>
+<div class="menu-wrapper" title="Home">
+<a class="logo-hamburger" id="ctl00_ctl12_ctl00_LinkHome"><img alt="Stemma dell'Ente" class="icon" id="ctl00_ctl12_ctl00_imgLogoEnte" src="portals/2233/Skins/skinXhtml/Images/stemma.webp" style="border-width:0px;"/>
+<div class="it-brand-text">
+<span class="it-brand-title" id="ctl00_ctl12_ctl00_lblNomeEnte">Comune di Vasanello</span>
+</div>
+</a>
+</div>
+<div class="MenuPushElencoVoci" id="ctl00_ctl12_ctl00_PanelContenitore" style="width: 100%!important; position: relative;">
+<ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="Amministrazionedettagli" title="Link alla pagina Amministrazione">Amministrazione</a></li><li class="nav-item"><a class="nav-link active" href="Notizie" title="Link alla pagina Aree Tematiche">Novità</a></li><li class="nav-item"><a class="nav-link" href="Servizi" title="Link alla pagina Servizi">Servizi</a></li><li class="nav-item"><a class="nav-link" href="Guidadettagli" title="Link alla pagina Vivere Vasanello">Vivere Vasanello</a></li></ul><div class="clear">
+</div><ul class="navbar-nav navbar-secondary mt-20"><li class="nav-item"><a class="nav-link" href="Dettaglioargomenti?IDCategoria=34024">Imposte</a></li><li class="nav-item"><a class="nav-link" href="Dettaglioargomenti?IDCategoria=34053">Trasparenza amministrativa</a></li><li class="nav-item"><a class="nav-link" href="Dettaglioargomenti?IDCategoria=34056">Urbanizzazione</a></li><li class="nav-item"><a class="nav-link" data-element="all-topics" href="Argomenti"><span class="fw-bold">Tutti gli argomenti...</span></a></li></ul>
+</div>
+</div>
+<div class="MenuPushOverlay" id="ctl00_ctl12_ctl00_pnlOverlay">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper" id="it-header-navbar-wrapper">
+<div class="container">
+<div id="row">
+<div class="col-12">
+<nav aria-label="Navigazione principale" class="navbar navbar-expand-lg has-megamenu">
+<div class="custom-navbar-toggler btn-responsive-menu">
+<svg class="icon">
+<use href="images/svg/sprites.svg#it-burger"></use>
+</svg>
+<div class="btn-responsive-home" title="Home"></div>
+<div class="btn-responsive-search" title="Ricerca"></div>
+</div>
+<div id="ctl00_ctl12_pnlSiscomMenuTematicoAGID">
+<div id="ctl00_ctl12_pnlSiscomMenuTematicoAGID">
+<div aria-hidden="true" class="navbar-collapsable" id="nav4" style="display: none;">
+<div class="overlay fade" style="display: none;"></div>
+<div class="close-div">
+<button class="btn close-menu" data-focus-mouse="false" type="button">
+<span class="d-none text-black">Nascondi la navigazione</span>
+<svg class="icon">
+<use href="images/svg/sprites.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+<div class="menu-wrapper" id="ctl00_ctl12_ctl01_PanelContenitore">
+<a aria-label="home Nome del Comune" class="logo-hamburger" href="#">
+<svg aria-hidden="true" class="icon">
+<use href="images/svg/sprites.svg#it-pa"></use>
+</svg>
+<div class="it-brand-text">
+<div class="it-brand-title">Nome del Comune</div>
+</div>
+</a>
+<nav aria-label="Principale"><ul class="navbar-nav" data-element="main-navigation"><li class="nav-item"><a class="nav-link" data-element="management" href="Amministrazionedettagli" title="Link alla pagina Amministrazione">Amministrazione</a></li><li class="nav-item"><a class="nav-link active" data-element="news" href="Notizie" title="Link alla pagina Novità">Novità</a></li><li class="nav-item"><a class="nav-link" data-element="all-services" href="Servizi" title="Link alla pagina Servizi">Servizi</a></li><li class="nav-item"><a class="nav-link" data-element="live" href="Guidadettagli" title="Link alla pagina Vivere Vasanello">Vivere Vasanello</a></li></ul></nav><div class="clear">
+</div><nav aria-label="Secondaria"><ul class="navbar-nav navbar-secondary"><li class="nav-item"><a class="nav-link" href="Dettaglioargomenti?IDCategoria=34024">Imposte</a></li><li class="nav-item"><a class="nav-link" href="Dettaglioargomenti?IDCategoria=34053">Trasparenza amministrativa</a></li><li class="nav-item"><a class="nav-link" href="Dettaglioargomenti?IDCategoria=34056">Urbanizzazione</a></li><li class="nav-item"><a class="nav-link" data-element="all-topics" href="Argomenti"><span class="fw-bold">Tutti gli argomenti...</span></a></li></ul></nav>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<input id="ctl00_ctl12_CreaStaticPage" name="ctl00$ctl12$CreaStaticPage" type="hidden" value="False"/>
+</div>
+<div id="ctl00_ContentPlaceHolder1_PanelContent">
+<div class="container" id="main-container">
+<div class="row justify-content-center">
+<div class="col-12 col-lg-10">
+<div class="cmp-breadcrumbs" role="navigation">
+<nav class="breadcrumb-container">
+<div class="breadcrumb-container" id="ctl00_ContentPlaceHolder1_ctl00_TiTroviIn1_ContenitoreTiTroviIn">
+<div class="breadcrumb-container">
+<ol class="breadcrumb p-0" data-element="breadcrumb"><li class="breadcrumb-item"><a href="Home">Home</a><span class="separator">/</span></li><li class="breadcrumb-item"><span>Novità</span></li></ol>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<div class="container">
+<div class="row justify-content-center row-shadow">
+<div class="col-12 col-lg-10">
+<div class="cmp-hero">
+<section class="it-hero-wrapper bg-white align-items-start">
+<div class="it-hero-text-wrapper pt-0 ps-0 pb-4 pb-lg-60">
+<h1 data-element="page-name">
+<span class="text-black hero-title" id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_lblIntestazione">Novità</span></h1>
+<div class="hero-text">
+<span class="text-black" id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_lblInfo">Tutte le novità comunali per i cittadini per restare aggiornati.</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+<div class="container py-5" id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_pnlInEvidenzaContainer">
+<h2 class="title-xxlarge mb-4">In evidenza</h2>
+<div class="row g-4" id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_pnlInEvidenza">
+<div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Centri Estivi 2026" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Centri%20esivi%202026.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">23</span><span class="card-day">giu</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 23 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401549"><h3 class="card-title t-primary title-large">Centri Estivi 2026</h3></a><span class="text-paragraph-card u-grey-light m-0">Il Comune di Vasanello in collaborazione con la Coop.va La Giocosa organizza dal 29/06/2026 al 31/07/2026 Centri Estivi per bambini dai 3 ai 14 anni.<br/>60,00 euro a settimana con la compartecipazione del Comune di Vasanello.<br/>Broscure informat...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-grey-card py-5">
+<div class="container">
+<h2 class="title-xxlarge mb-4"><span id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_lblTutteNovità">Esplora tutte le novità</span></h2>
+<div class="cmp-input-search">
+<div class="form-group autocomplete-wrapper mb-0">
+<div class="input-group">
+<label class="visually-hidden" for="autocomplete-autocomplete-three">cerca</label>
+<input class="autocomplete form-control" id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_txtRicerca" name="ctl00$ContentPlaceHolder1$ctl00$SiscomNewsAGID1$txtRicerca" placeholder="Cerca per parola chiave" type="search"/>
+<div class="input-group-append">
+<a class="btn btn-primary pt-2" href="javascript:__doPostBack('ctl00$ContentPlaceHolder1$ctl00$SiscomNewsAGID1$BtnFiltra','')" id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_BtnFiltra">Cerca</a>
+</div>
+<span aria-hidden="true" class="autocomplete-icon">
+<svg class="icon icon-sm icon-primary">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+</div>
+<p class="u-grey-light text-paragraph-card mt-2 mb-30 mt-lg-3 mb-lg-40" id="autocomplete-label">
+<span id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_lblRicerca"><strong>41</strong> notizie trovate</span></p>
+</div>
+</div>
+<div class="row g-4" id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_PanelDati">
+<div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Centri Estivi 2026" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Centri%20esivi%202026.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">23</span><span class="card-day">giu</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 23 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401549"><h3 class="card-title t-primary title-large">Centri Estivi 2026</h3></a><span class="text-paragraph-card u-grey-light m-0">Il Comune di Vasanello in collaborazione con la Coop.va La Giocosa organizza dal 29/06/2026 al 31/07/2026 Centri Estivi per bambini dai 3 ai 14 anni.<br/>60,00 euro a settimana con la compartecipazione del Comune di Vasanello.<br/>Broscure informat...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="L'Ufficio Tributi resterà chiuso dal 22 giugno al 03 luglio." class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/CHIUSURA%20UFF_004.%20TRIBUTI_003.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">22</span><span class="card-day">giu</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Lunedì, 22 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401498"><h3 class="card-title t-primary title-large">L'Ufficio Tributi resterà chiuso dal 22 giugno al 03 luglio.</h3></a><span class="text-paragraph-card u-grey-light m-0">Ci scusiamo per eventuali disagi.<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Servizio Scuolabus A.S. 2026/2027 - Iscrizioni" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Immagine%20scuolabus_002_001.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">28</span><span class="card-day">mag</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 28 Maggio 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=399000"><h3 class="card-title t-primary title-large">Servizio Scuolabus A.S. 2026/2027 - Iscrizioni</h3></a><span class="text-paragraph-card u-grey-light m-0">Si comunica ai genitori degli alunni delle scuole Materne, Elementari e Medie che intendono usufruire del Servizio Scuolabus per il prossimo anno scolastico, che, al fine di predisporre in modo adeguato i percorsi e le fermate dello scuolabus, sar&amp;ag...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Carta d'Identità Elettronica (CIE) - diventa &quot;a vita&quot; per i cittadini over 70" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/678194708_1405614904933659_590396799750164.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">14</span><span class="card-day">mag</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 14 Maggio 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=397638"><h3 class="card-title t-primary title-large">Carta d'Identità Elettronica (CIE) - diventa "a vita" per i cittadini over 70</h3></a><span class="text-paragraph-card u-grey-light m-0">La novità si applica esclusivamente alle CIE rilasciate dal 30 luglio 2026 a cittadini che abbiano già compiuto 70 anni al momento della domanda.<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Consiglio comunale 30-04-2026" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/WhatsApp%20Image%202026-05-05%20at%2018.07.35.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">05</span><span class="card-day">mag</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 05 Maggio 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=396664"><h3 class="card-title t-primary title-large">Consiglio comunale 30-04-2026</h3></a><span class="text-paragraph-card u-grey-light m-0">Consiglio comunale 30-04-2026<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Online un nuovo servizio per scaricare i certificati dello Stato civile dal portale ANPR" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/anpr_002.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">09</span><span class="card-day">apr</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 09 Aprile 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=391174"><h3 class="card-title t-primary title-large">Online un nuovo servizio per scaricare i certificati dello Stato civile dal portale ANPR</h3></a><span class="text-paragraph-card u-grey-light m-0">Dal 31 marzo 2026 è disponibile sul portale dell’Anagrafe Nazionale della Popolazione Residente (ANPR) un nuovo servizio che consente di ottenere in modo semplice e gratuito i certificati di Stato civile e di richiedere gli estratti di S...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="subentro della soc. Centria Srl dal 1° Aprile 2026 ad Italgas" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/image.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">20</span><span class="card-day">mar</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=2">Comunicati</a><span class="data u-grey-light">    Venerdì, 20 Marzo 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=386782"><h3 class="card-title t-primary title-large">subentro della soc. Centria Srl dal 1° Aprile 2026 ad Italgas</h3></a><span class="text-paragraph-card u-grey-light m-0">Avvio gestione da parte di Centria Srl dal 1° Aprile 2026 in subentro ad Italgas.<br/>per le segnalazioni di guasti e/o fughe gas è attivo il Centralino di Pronto Intervento al numero verde esposto<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Al via i lavori di rifacimento del tetto e consolidamento della chiesa di S.Antonio
+" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/21.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">25</span><span class="card-day">feb</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 25 Febbraio 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=384906"><h3 class="card-title t-primary title-large">Al via i lavori di rifacimento del tetto e consolidamento della chiesa di S.Antonio
+</h3></a><span class="text-paragraph-card u-grey-light m-0">Dopo lunghi anni di attesa finalmente al via, a Vasanello, i lavori di restauro e messa in sicurezza della chiesa della Madonna del Rifugio, comunemente conosciuta come chiesa di S.Antonio.
+ 
+Si tratta di un edificio di culto, terminato nel 16...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="REVOCA ORDINANZA n.3 del 03.04.2026 DI NON UTILIZZO PER USO POTABILE DELL'ACQUA EROGATA DALL'ACQUEDOTTO COMUNALE" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/SEGE20108_new_g.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">23</span><span class="card-day">apr</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 23 Aprile 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=393952"><h3 class="card-title t-primary title-large">REVOCA ORDINANZA n.3 del 03.04.2026 DI NON UTILIZZO PER USO POTABILE DELL'ACQUA EROGATA DALL'ACQUEDOTTO COMUNALE</h3></a><span class="text-paragraph-card u-grey-light m-0">IN ALLEGATO L'ORDINANZA  DEL SINDACO N. 6 DEL 23.04.2026<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Consiglio comunale 09-03-2026" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/WhatsApp%20Image%202026-03-11%20at%2013.08.38.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">11</span><span class="card-day">mar</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 11 Marzo 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=385965"><h3 class="card-title t-primary title-large">Consiglio comunale 09-03-2026</h3></a><span class="text-paragraph-card u-grey-light m-0">E' online al link https://www.youtube.com/watch?v=Nq1W7FKG-PA il consiglio comunale del 09-03-2026<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Consiglio comunale 29-12-2025" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/WhatsApp%20Image%202025-12-30%20at%2015.14.15.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">10</span><span class="card-day">gen</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Sabato, 10 Gennaio 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=377625"><h3 class="card-title t-primary title-large">Consiglio comunale 29-12-2025</h3></a><span class="text-paragraph-card u-grey-light m-0">E' online al link https://www.youtube.com/watch?v=Zz2Eiz3sdf0 il consiglio comunale del 29-12-2025<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Definitiva, in occasione della Giornata mondiale della disabilità, la redazione del Peba (piano per l'eliminazione delle barriere architettoniche)
+" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/barriere-architettoniche-spazi-pubblici.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">02</span><span class="card-day">dic</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 02 Dicembre 2025<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=375078"><h3 class="card-title t-primary title-large">Definitiva, in occasione della Giornata mondiale della disabilità, la redazione del Peba (piano per l'eliminazione delle barriere architettoniche)
+</h3></a><span class="text-paragraph-card u-grey-light m-0">Il 3 dicembre si celebra la  Giornata internazionale delle persone con disabilità.
+In occasione dell’importante ricorrenza, il comune di Vasanello ha concluso ufficialmente il percorso per la redazione del Peba (piano eliminazione ...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Consiglio comunale 27 Novembre 2025" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/WhatsApp%20Image%202025-11-28%20at%2015.21.27.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">28</span><span class="card-day">nov</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Venerdì, 28 Novembre 2025<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=373828"><h3 class="card-title t-primary title-large">Consiglio comunale 27 Novembre 2025</h3></a><span class="text-paragraph-card u-grey-light m-0">E'online al link https://www.youtube.com/watch?v=90L8M0MJgBM il consiglio comunale del 27-11-2025<br/>
+ <br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Avviso Pubblico - progetto doposcuola a.s. 2025/2026" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Doposcuola.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">21</span><span class="card-day">ott</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 21 Ottobre 2025<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=366213"><h3 class="card-title t-primary title-large">Avviso Pubblico - progetto doposcuola a.s. 2025/2026</h3></a><span class="text-paragraph-card u-grey-light m-0">Il Comune di vasanello Assessorato alla pubblica istruzione e servizi sociali e la cooperativa la Giocosa hanno attivato un servizio di doposcuola per gli alunni della scuola primaria e secondaria di primo grado presso i locali della scuola elementar...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Pagamenti tramite POS - Attivazione nuovo servizio per i cittadini." class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/images2.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">16</span><span class="card-day">ott</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 16 Ottobre 2025<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=365763"><h3 class="card-title t-primary title-large">Pagamenti tramite POS - Attivazione nuovo servizio per i cittadini.</h3></a><span class="text-paragraph-card u-grey-light m-0">Dal 16 ottobre 2025 anche in Comune sarà possibile pagare tramite POS senza alcuna commissione per l'utente, grazie ad una convenzione tra il Comune di Vasanello e Poste Italiane, gli uffici comunali sono stati dotati di due apparecchi per pag...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="ANPR - certificati anagrafici online per i cittadini" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/anpr.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">02</span><span class="card-day">ott</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 02 Ottobre 2024<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361415"><h3 class="card-title t-primary title-large">ANPR - certificati anagrafici online per i cittadini</h3></a><span class="text-paragraph-card u-grey-light m-0">I cittadini possono scaricare i certificati anagrafici online in maniera autonoma grazie al servizio dell’Anagrafe nazionale della popolazione residente (ANPR) del Ministero dell’Interno senza bisogno di recarsi allo sportello.<br/>...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="AVVISO PER MANIFESTAZIONE DI INTERESSE FINALIZZATO ALLA FORMAZIONE DI UN ELENCO DI PROFESSIONISTI ACCREDITATI PER L’ESPLETAMENTO DI SERVIZI PROFESSIONALI DIVERSI" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/stemma_002.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">22</span><span class="card-day">apr</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 22 Aprile 2025<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361480"><h3 class="card-title t-primary title-large">AVVISO PER MANIFESTAZIONE DI INTERESSE FINALIZZATO ALLA FORMAZIONE DI UN ELENCO DI PROFESSIONISTI ACCREDITATI PER L’ESPLETAMENTO DI SERVIZI PROFESSIONALI DIVERSI</h3></a><span class="text-paragraph-card u-grey-light m-0">IN ALLEGATO L'AVVISO, LA DETERMINA DI APPROVAZIONE E IL MODELLO DI MANIFESTAZIONE DI INTERESSE<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="CITTADINANZA IURE SANGUINIS - APPROVAZIONE DEL D.L. N.36/2025" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/download%20(2).webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">02</span><span class="card-day">apr</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 02 Aprile 2025<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361472"><h3 class="card-title t-primary title-large">CITTADINANZA IURE SANGUINIS - APPROVAZIONE DEL D.L. N.36/2025</h3></a><span class="text-paragraph-card u-grey-light m-0">Avviso a seguito della pubblicazione sulla Gazzetta Ufficiale S.G. n. 73 del 28 marzo 2025 del decreto-legge 28 marzo 2025, n. 36 (“Disposizioni urgenti in materia di cittadinanza”)<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Addio alla carta d'identità cartacea" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/images_002.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">29</span><span class="card-day">ott</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 29 Ottobre 2025<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=366798"><h3 class="card-title t-primary title-large">Addio alla carta d'identità cartacea</h3></a><span class="text-paragraph-card u-grey-light m-0">Scadenza validità 03 agosto 2026 - Istruzioni e modalità per la sostituzione con la Carta d'Identita' Elettronica (Cie)<br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Imu 2026" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/imu.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">28</span><span class="card-day">mag</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 28 Maggio 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361020"><h3 class="card-title t-primary title-large">Imu 2026</h3></a><span class="text-paragraph-card u-grey-light m-0">Prospetto con aliquote, scadenze e codici tributo.<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Gemellaggio Vasanello - Camerun" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/ASSESSORE-MARTINES-MINISTRO-BIDOUNG-E-SIND.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">06</span><span class="card-day">dic</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 06 Dicembre 2023<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361333"><h3 class="card-title t-primary title-large">Gemellaggio Vasanello - Camerun</h3></a><span class="text-paragraph-card u-grey-light m-0">Una importante missione in Camerun, conclusasi in questi giorni, ha visto protagonista il comune di Vasanello con il sindaco Igino Vestri e l’assessora alla Cultura e alla cooperazione Dominga Martines impegnati in incontri istituzionali a...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="CONSIGLIO COMUNALE 30-11-2023" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/WhatsApp%20Image%202023-12-05%20at%2012_001.30.06.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">05</span><span class="card-day">dic</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 05 Dicembre 2023<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361331"><h3 class="card-title t-primary title-large">CONSIGLIO COMUNALE 30-11-2023</h3></a><span class="text-paragraph-card u-grey-light m-0">E' online al link https://www.youtube.com/watch?v=1zSkvhKANxs il consiglio comunale del 30-11-2023<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Storia del gemellaggio con Dschang, ovest Camerun" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/CASA%20CULTURA%20PANORAMICA%20MISTA.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">17</span><span class="card-day">nov</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Venerdì, 17 Novembre 2023<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361319"><h3 class="card-title t-primary title-large">Storia del gemellaggio con Dschang, ovest Camerun</h3></a><span class="text-paragraph-card u-grey-light m-0"><br/>Historique du jumelage avec Dschang, Ouest Cameroun<br/><br/>History of the twinning with Dschang, western Cameroon<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="LAGO VADIMÓNE" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/10_001.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">08</span><span class="card-day">ago</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 08 Agosto 2023<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361291"><h3 class="card-title t-primary title-large">LAGO VADIMÓNE</h3></a><span class="text-paragraph-card u-grey-light m-0">Fu teatro di due cruente e cruciali battaglie della storia di Roma... e si trovava a Vasanello.<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Attivazione Canale Whistleblowing" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/whistleblowing.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">14</span><span class="card-day">lug</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Venerdì, 14 Luglio 2023<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361282"><h3 class="card-title t-primary title-large">Attivazione Canale Whistleblowing</h3></a><span class="text-paragraph-card u-grey-light m-0">E' attiva la procedura per la segnalazione di illeciti<br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt='Presentazione del Libro "Il Lago Vadimone si trovava a Vasanello" di Ardelio Loppi' class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Locandina%20evento.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">16</span><span class="card-day">nov</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 16 Novembre 2022<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361214"><h3 class="card-title t-primary title-large">Presentazione del Libro "Il Lago Vadimone si trovava a Vasanello" di Ardelio Loppi</h3></a><span class="text-paragraph-card u-grey-light m-0">Venerdi 18 novembre alle ore 16.30, presso l'Università agraria di Vasanello, si terrà la presentazione del libro di Ardelio Loppi "Il lago Vadimone si trovava a Vasanello" interverranno:<br/>Il Sindaco Igino Vestri<br/>Patrizia Augus...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Attivazione servizio WhatsApp per ricevere informazioni di pubblica utilità, aggiornamenti sui principali eventi del paese e notizie dal Comune di Vasanello" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/WhatsApp200_002.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">17</span><span class="card-day">dic</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Venerdì, 17 Dicembre 2021<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361096"><h3 class="card-title t-primary title-large">Attivazione servizio WhatsApp per ricevere informazioni di pubblica utilità, aggiornamenti sui principali eventi del paese e notizie dal Comune di Vasanello</h3></a><span class="text-paragraph-card u-grey-light m-0">Il Comune di Vasanello, attraverso la piattaforma di messaggistica istantanea WhatsApp, attiva  il servizio per informare in modo semplice e veloce i cittadini riguardo a notizie di pubblica utilità e ai principali eventi in programm...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Carta d'identità elettronica (CIE)" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/120718113650carta-identita768-elettronicajpg.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">17</span><span class="card-day">set</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Lunedì, 17 Settembre 2018<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=360644"><h3 class="card-title t-primary title-large">Carta d'identità elettronica (CIE)</h3></a><span class="text-paragraph-card u-grey-light m-0">A partire dal 1° Ottobre 2018 il Comune di Vasanello avvia il nuovo servizio di emissione della carta d’identità elettronica (CIE).<br/><br/>All'interno sono pubblicate tutte le informazioni necessarie.<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="CONSIGLIO COMUNALE 29-07-2021" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/index_020_jpg.webp" style="border-width:0px;"/>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361045"><h3 class="card-title t-primary title-large">CONSIGLIO COMUNALE 29-07-2021</h3></a><span class="text-paragraph-card u-grey-light m-0">E' online al link https://www.youtube.com/watch?v=fgeFUZzFqIk il consiglio comunale del 29-07-2021<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-12 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=3">Avvisi</a><span class="data u-grey-light">    Lunedì, 13 Aprile 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=391796"><h3 class="card-title t-primary title-large">Videosorveglianza Informazioni privacy</h3></a><span class="text-paragraph-card u-grey-light m-0">Videosorveglianza Informazioni privacy<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Bonus latte artificiale: richiesta contributo per l'acquisto di sostituti al latte materno" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/latte%20artificiale.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">19</span><span class="card-day">feb</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 19 Febbraio 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=384475"><h3 class="card-title t-primary title-large">Bonus latte artificiale: richiesta contributo per l'acquisto di sostituti al latte materno</h3></a><span class="text-paragraph-card u-grey-light m-0">Contributo a rimborso delle spese sostenute per l'acquisto del latte artificiale, dedicato alle donne affette da condizioni patologiche che impediscono la pratica naturale dell'allattamento (Decreto Ministeriale del 31 agosto 2021 ).<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-12 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Venerdì, 29 Agosto 2025<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361509"><h3 class="card-title t-primary title-large">Carta d'identità elettronica (CIE)</h3></a><span class="text-paragraph-card u-grey-light m-0">La Carta di Identità Elettronica (CIE) è l'unica identità fisica e digitale certificata<br/>dallo Stato Italiano.<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Vidimazione registro dei volontari" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Registro.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">09</span><span class="card-day">dic</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Lunedì, 09 Dicembre 2024<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361440"><h3 class="card-title t-primary title-large">Vidimazione registro dei volontari</h3></a><span class="text-paragraph-card u-grey-light m-0">Il Registro dei volontari è un registro importantissimo per la tutela dei volontari che prestano le loro attività presso l’ente. La vidimazione del Registro è uno step fondamentale per assicurare la sua operatività e...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="AFFRESCO PORTICO CHIESA MADONNA DELLE GRAZIE" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/3.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">28</span><span class="card-day">nov</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 28 Novembre 2023<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361324"><h3 class="card-title t-primary title-large">AFFRESCO PORTICO CHIESA MADONNA DELLE GRAZIE</h3></a><span class="text-paragraph-card u-grey-light m-0">“Il sorriso di Giulia 2.0” Elementi di possibile attribuzione dell’affresco della Madonna delle Grazie di Vasanello a Raffaello Sanzio, ed identificazione del ritratto nel soggetto storico Giulia Farnese<br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Segnalazione guasti pubblica illuminazione" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Numero.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">01</span><span class="card-day">gen</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 01 Gennaio 2020<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361039"><h3 class="card-title t-primary title-large">Segnalazione guasti pubblica illuminazione</h3></a><span class="text-paragraph-card u-grey-light m-0">Contattare il numero di verde segnalando la via del guasto e il numero civico in prossimità del guasto.<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="CIMITERO COMUNALE" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/stemma_007.webp" style="border-width:0px;"/>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=361038"><h3 class="card-title t-primary title-large">CIMITERO COMUNALE</h3></a><span class="text-paragraph-card u-grey-light m-0">CIMITERO COMUNALE<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Pubblicato il piano per la riduzione degli inquinanti del 40%" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/index_003.png" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">12</span><span class="card-day">mar</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 12 Marzo 2019<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=360711"><h3 class="card-title t-primary title-large">Pubblicato il piano per la riduzione degli inquinanti del 40%</h3></a><span class="text-paragraph-card u-grey-light m-0">Continua il percorso virtuoso del Comune di Vasanello.
+La prima tappa è stata l’adesione con Delibera di Consiglio Comunale n. 26 del 16/06/2018 all’iniziativa Patto dei Sindaci dell’Unione Europea con l’obiettivo di r...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Nota informativa per l'attivazione della Carta Nazionale dei Servizi - Tessera Sanitaria" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/TS-CNS%20Lazio%20Homepage.png" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">21</span><span class="card-day">feb</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 21 Febbraio 2019<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=360705"><h3 class="card-title t-primary title-large">Nota informativa per l'attivazione della Carta Nazionale dei Servizi - Tessera Sanitaria</h3></a><span class="text-paragraph-card u-grey-light m-0">Istruzioni per attivare e usufruire di tutti i servizi on line della CNS - TS<br/><br/>
+A partire da dicembre 2011 i cittadini del Lazio hanno cominciato a ricevere gratuitamente la nuova Tessera Sanitaria Elettronica, che svolge piu’ funzio...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Segnalazione guasti pubblica illuminazione" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Numero%20verde%20pubblica%20illuminazione_001.png" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">13</span><span class="card-day">nov</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 13 Novembre 2018<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=360678"><h3 class="card-title t-primary title-large">Segnalazione guasti pubblica illuminazione</h3></a><span class="text-paragraph-card u-grey-light m-0">CERTI DI UNA TOTALE COLLABORAZIONE E AL FINE DI GARANTIRE UNA MAGGIORE EFFICIENZA DEL SERVIZIO, SI PREGA DI CONTATTARE IL NUMERO VERDE PER SEGNALARE GUASTI ALLA PUBBLICA ILLUMINAZIONE<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Segnalazione guasti pubblica illuminazione" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/Numero%20verde%20pubblica%20illuminazione.png" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">15</span><span class="card-day">mag</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 15 Maggio 2018<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=360595"><h3 class="card-title t-primary title-large">Segnalazione guasti pubblica illuminazione</h3></a><span class="text-paragraph-card u-grey-light m-0">Contattare il numero verde per segnalare guasti alla pubblica illuminazione<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Uno spazio che...vorrei" class="rounded-top img-fluid img-responsive" src="portals/2233/SiscomImmaginiNews/images%20(1).jpg" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">15</span><span class="card-day">mar</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Martedì, 15 Marzo 2016<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=360280"><h3 class="card-title t-primary title-large">Uno spazio che...vorrei</h3></a><span class="text-paragraph-card u-grey-light m-0">la città dei bambini e delle bambine<br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="container py-5" id="argomento">
+<h2 class="title-xxlarge mb-4">Esplora per categoria</h2>
+<div class="row g-4" id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_pnlCategorie">
+<div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-12 order-1 order-md-2">
+<div class="card-body">
+<a class="text-decoration-none d-block" data-element="news-category-link" href="Notizie?idCat=1"><h3 class="card-title t-primary title-large">Notizie</h3></a><span class="text-paragraph-card u-grey-light m-0">Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-12 order-1 order-md-2">
+<div class="card-body">
+<a class="text-decoration-none d-block" data-element="news-category-link" href="Notizie?idCat=2"><h3 class="card-title t-primary title-large">Comunicati</h3></a><span class="text-paragraph-card u-grey-light m-0">Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-12 order-1 order-md-2">
+<div class="card-body">
+<a class="text-decoration-none d-block" data-element="news-category-link" href="Notizie?idCat=3"><h3 class="card-title t-primary title-large">Avvisi</h3></a><span class="text-paragraph-card u-grey-light m-0">Bandi di gara, avvisi di concorso e tutte le opportunità per cittadini e imprese.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-3 mb-10 DINAMICOROUTINDELMODULO">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-12 order-1 order-md-2">
+<div class="card-body">
+<a class="text-decoration-none d-block" href="Eventi"><h3 class="card-title t-primary title-large">Eventi</h3></a><span class="text-paragraph-card u-grey-light m-0">Tutti gli eventi, le iniziative e i luoghi d'interesse per scoprire e vivere il territorio comunale.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="ctl00_PanelMasterBottom">
+<div class="bg-primary">
+<div class="container">
+<div class="row d-flex justify-content-center bg-primary">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-lg-80 pb-lg-80" id="">
+<div class="card shadow card-wrapper" data-element="feedback" id="feedback">
+<div class="cmp-rating__card-first" id="ctl00_ctl13_SiscomFeedback1_pnlVoti">
+<div class="card-header border-0">
+<h2 class="title-medium-2-semi-bold mb-0" data-element="feedback-title">
+<span id="ctl00_ctl13_SiscomFeedback1_lblTitolo">Quanto sono chiare le informazioni su questa pagina?</span></h2>
+</div>
+<div class="card-body">
+<fieldset class="rating">
+<legend class="visually-hidden">Valuta da 1 a 5 stelle la pagina</legend>
+<input id="star5a" name="ratingA" type="radio" value="5"/>
+<label class="full rating-star active" data-element="feedback-rate-5" for="star5a">
+<svg aria-labelledby="first-star" class="icon icon-sm" role="img">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="first-star">Valuta 5 stelle su 5</span>
+</label>
+<input id="star4a" name="ratingA" type="radio" value="4"/>
+<label class="full rating-star active" data-element="feedback-rate-4" for="star4a">
+<svg aria-labelledby="second-star" class="icon icon-sm" role="img">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="second-star">Valuta 4 stelle su 5</span>
+</label>
+<input id="star3a" name="ratingA" type="radio" value="3"/>
+<label class="full rating-star active" data-element="feedback-rate-3" for="star3a">
+<svg aria-labelledby="third-star" class="icon icon-sm" role="img">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="third-star">Valuta 3 stelle su 5</span>
+</label>
+<input id="star2a" name="ratingA" type="radio" value="2"/>
+<label class="full rating-star active" data-element="feedback-rate-2" for="star2a">
+<svg aria-labelledby="fourth-star" class="icon icon-sm" role="img">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="fourth-star">Valuta 2 stelle su 5</span>
+</label>
+<input id="star1a" name="ratingA" type="radio" value="1"/>
+<label class="full rating-star active" data-element="feedback-rate-1" for="star1a">
+<svg aria-labelledby="fifth-star" class="icon icon-sm" role="img">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="fifth-star">Valuta 1 stelle su 5</span>
+</label>
+</fieldset>
+</div>
+</div>
+<div class="cmp-rating__card-second d-none" data-step="3" id="ctl00_ctl13_SiscomFeedback1_pnlFine">
+<div class="card-header border-0 mb-0">
+<h2 class="title-medium-2-bold mb-0" id="rating-feedback">Grazie, il tuo parere ci aiuterà a migliorare il servizio!</h2>
+</div>
+</div>
+<div class="form-rating d-none">
+<div class="d-none" data-step="1">
+<div class="cmp-steps-rating">
+<fieldset class="fieldset-rating-one" data-element="feedback-rating-positive" id="fieldset-rating-one">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">Quali sono stati gli aspetti che hai preferito?
+                                                </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-1" name="rating1" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-1">Le indicazioni erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-2" name="rating1" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-2">Le indicazioni erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-3" name="rating1" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-3">Capivo sempre che stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-4" name="rating1" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-4">Non ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-5" name="rating1" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+<fieldset class="fieldset-rating-two" data-element="feedback-rating-negative" id="fieldset-rating-two">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">Dove hai incontrato le maggiori difficoltà?
+                                                </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-6" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-6">A volte le indicazioni non erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-7" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-7">A volte le indicazioni non erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-8" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-8">A volte non capivo se stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-9" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-9">Ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item radioFeedback">
+<input id="radio-10" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-10">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow">
+<button class="btn btn-outline-primary fw-bold me-4 btn-back2" type="button">Indietro</button>
+<button class="btn btn-primary fw-bold btn-next" type="button">Avanti</button>
+</div>
+</div>
+<div class="d-none" data-step="2">
+<div class="cmp-steps-rating">
+<fieldset>
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow mb-5">
+<legend class="d-block d-lg-inline">Vuoi aggiungere altri dettagli?                      </legend>
+<span class="step">2/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="form-group">
+<label for="TxtNoteFeedback">Dettaglio</label>
+<input aria-describedby="TxtNoteFeedbackDescription" class="form-control" data-element="feedback-input-text" id="TxtNoteFeedback" maxlength="200" name="ctl00$ctl13$SiscomFeedback1$TxtNoteFeedback" type="text">
+<small class="form-text" id="TxtNoteFeedbackDescription">Inserire massimo 200 caratteri</small>
+</input></div>
+<br/>
+<img id="ctl00_ctl13_SiscomFeedback1_imgCaptcha" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAABQCAYAAABcbTqwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAvwSURBVHhe7Z27ixRbHsfnf9nUeIO7cGFhg7nJZhttstwNF3Y3GNiNFi8YTKBcAxcEJzCQxUC4BgYuCBMoGBi44KioqOMLX/hWVBTP1qe6T885v/Oo0zNV3aeqzhd+TE/X6eruqt/n9zhVXbWiinqtK1euTB8VdaECSFFRRAWQoqKICiBFRREVQIqKIhokIKVxHZ8+f/7cyX4vGaSo93rz5o26deuW+vjx4/SZ9lQAGamIti9fvlQPHz6sra96/Pixunfvnvr69ev0mXZVABmJKEE0EDdu3KiNxzzHsr7py5cv6vbt2+r58+fTZ9I1TymWJSClh9i7Pn36pF68eKHu378/CCBMvX//Xt28eVN9+PBh+kx3sgApjtmOFrEd5XuYQFy/fr12oEePHqnXr1/3HghTT58+VXfu3OmspJIqJVaGSgGMhpTywgSC1wEE5cfQBBCAASCLVLaAlGxmSwNBQ3rt2rV61oYGdahAmKKUIgBQWi1aJYNkKpzCBwRTminlxVACDNuAZnxZQaBVQErUb1ZoGwHEs2fP1Pb2ttra2qqdYh4gUtSn/cN3JjiwDZapkkGWJB8QT548UW/fvlXfvn2bjtqd+h6oKCfJmASHZasAsiBRP+sZGBy4TSDaUg5gMRPHtsll5q0A0pEkEHoGZhmNZh9EkGBGjqnpXAIGKoC0IHYomYCMMBYg2sw2HMOhpGJGLjcVQHYhEwjKAXoIegl6inmAoIxgPDM1Gq4+nxe1GwEFcABJjiqAJIgZFRpGHxBNpzvwWiDgFA8yCq9jHURgTv8ACmZqNFxDOuodE0GGcoqyKqeSSmpuQJbZyC3qvTUQOC7RjeMQTDnGgMC5eQ0QsNNxfEDitTozsIzM0wTV0EUQIEjQkOeikG+NIoM0gcVBKB8QlD7mbwwoAwABR2csjs9pHqyfx7yGZZQNjMs5Mi5LbGe2cRe/3ehCoyyxAAInJsVzCgNOroHAsTEe4+w4vj7Pib/8z/N67NBP82hTBBW2c1sHPhehUQDiAwJHf/DgQf0cO033BXoZOxMQgCDXBnKRasrCMbH92b4Elb5p0IBQ65POr169OvtNBI/pDYBA9wWk/bH3BV2JAENQStm+IQj3Aude1XtAdF/ARtR9ASDwP1GLWSMgYBaJcX1K77kq1WF1idrnbd4LQPRUKbMeeqOTGdhRui9gClb3BWOZKs1V7C/2Cfuq78oKEJybXoENq6dKgUBPldIvsIxxXc2CpEbHIr8opQha7KMhaOGA4NgcC8DRcXgcHwBwTB4DBsv0VGlRf0QGp6wd0szewgDR2YDSSPcFlExAUPqCfov9x0wgPeDQ1KsmvZQ/+Smn3250oV4Asr2xqlZWVipbU5vT54qWr9x+u9GFOgGk7Ui/uQYcaba6sT19VVFX4hSaHH+70YV6kEG21caqH4Ymk7DsgFYy0W6V8283ulD+gGxvqFXh+Km2ZlEQAm1VlaSTJqAAjjGdepM/IJtrtkPbXj/Vplozx9QmHD8IWgQQ+d7aVjcq3Majvvx2owtlD8hOg75S9zZePlIUcvbK/OsMl3b+PscHqW197Y+Ylpe/3RjLjOJSAWneyNJJJ9F+NzvHBE2aPynNAVRkrGuh/scAbNdRYHdq09mHBk7mGURG5d021wK01TW1Zvzv+mNsYiC1dIuYr0ST65mNEdtgZOXdvGob0LwBaXC+9EArnGxtwwJgrowgHFRmJl8Z5cteje85G5AKiDGuQLRnadCSAVlG6oyVRTFznE+AtrqxaQGinXryHUX2WKuyjX5c/2+uXGaacIaTx3LCU9AT23mbNEC82yoC06bngw6tPGpDFiC5baB5DhDumDsrZTsPy23HtpzViuTV2E0Jl7lyCYj73lrmZ2A7p68nBRAxJjq2UihbGYFEAjxWZVxiBaJzU83vcQobNNYTAkS8Z+U4LlzToVN5IXZSWJOkg5uZqBmQYKb1AhKBMXGyYUzw5AtIsGmdV8IhpuuxHFs7tMwe1UAXLqGoU4UziiX5XS3AmgAJZA/Mt81C2aPS3Bl77kDQD5mVVL6AGDuSD5y6M5wy0ek/Ji7jAuJmjxBcUimOFYu6MgPYY+OABLNHbRLoSPZwliXaQCHRag2QtvsXueN3vR9ExNTrcQDxZI8QXF41lX5YImD2d40B4i7btLabACSalZsylbtPtA2ZkWwziO00iaWKR/ZO3VmPDYg97TuLigG4ooqA4s+EMnI3RH3DcX1BxH7OXpf5nfks1keRnzvyZfV66u/DWA9My1LbgTpTQNy6Osk5PbJAMHakDaBpOxCF4EqV/z3EegzHrB3OcbYQIP6IHwQkmj3k6+bNlhLq4ShPQCJROGiOYyHhRAZl0iF8Y0JwOZ8vSm8D7JGmeSI/IPLz65eFAAmN15IwR7+S/Ex7yPC5K09ApNPMYVbkE45sLvMDYu7oMFxyvXFA4s7X5LiOM9aARD6br5eS451gIh2+KSMUQPLQ3KCIHRXpIbyA2AOCcDmARB0k5kz+ZXYd7QJiN+Kx7zxZ1gih/D4OQFLNgLx7907dvXs3aK9evZqOzFt5A5IgOzqHm1K5zAeI5TgRuFwHwfxRV2YP2/lk+eVbhwRkNZ69HEBcwBznl4HoL7/MHPny5ctqc5NTUyZ28uRJdfz4P9UP5viV79Sf9u9X+w07ePBgNe540A4fPjwby+MTJ07U6+cHWcCVi5YGSNuzDVHhAMIxHEDE8hhctaRTJZrlz0mR2wejNjdy63VOZpiq5Rv25/zNT/+dOfuZM2dqZz304z5rzO/+emTmyKdPn56Nx7i4990L6+p7Y7z/c9uK7W+yCWCwfkABLoz35v2WqWwyyEKBcbStqkBrKCHqVvKWaRGTM0Py9f6ZowggFW1cod6K9CfX1D7f2Np+UD+dOjVz9kuXLlWvvaDWvzfHeKATcr63zGIt6F2VRfhOZKz19fWlwdL7EqttzQ+qO0vlmt/pYs07DjIpcy6of/zaHjexX6nf/31/lSE27EhfAWJFd8P8AKaUeaZ2gJ1kKU9P07K49paGhcxy8eLFhV29MRmQ5Ub44Ygdqx3/X9+ZjrlP/XjouDpw4IBTwx/6gzluaiGvdCYQtAUcvxqvHb22Jm93SssmoNKkr9LPbe5iNzQlcJw9e7buW9oCJebbJYMsQDg5To8BgHZ8HfX//cfK0b5fVxcqcHw73Gn0o2WQP6P5s4dbLoXGTeSWe/HxtnwQcKFrHNS8Sn/KDU1NUOhfulIBZMHaTSZ2AIlGeR8g4Sgv1x10eF9m8vRmODXOzYWsUyDY6yWEAIXGnmDTxRX/CyCDkwtIOMrHZsia7G/qlwoCLkKO0xPFgcB3a+tFXEeLHoV+rO0LaBdAxqxgv2KciOi1P6v/TCHo+n4t84isRenaJiQFkBGLfgfnfvHif+rn3/pAcK3rGau9ipLr6NGj9d82VAAZuHYgmNy+jovAyTv66jt3cWOjIdzMlO926tSp6X97UwFkANL3cORGpTg6N7PB8YcMQUwEBabJ2yj75gKEDV60HMUg0PdwNG9rzdgxi+n0No6RlAySkbgwNI4du5HpUCDoMthyAJHzzNpQAWTBCkGwtbVVG49Tb2RaMrotGnPA4JSUNrIHKoB0JBybKJ8KwdhuK9CWOBOYYyAcKKTv4ATMNrVnQMYcxUwIKH1wfPOW1vQJBYJ2BAjmWcsc7+A0Eww4eL4LzQ3I2IBgxicFAppnICi3tG7W5GTNHSPq61Pwz507NztXDdtv/KiK//X5a7xuEb9KLCVWJSBg+hNHZzoUx2d6FAg4ZjAGCKjfpeNKo/nVjixNOrY2fXayaXIMfYNez/nz5633XJRCgd8BZKgZogkCDqCxjANqQCCbPJ3i2zDTseY1zmCVDtZkR44ccZxUmnl6fch4b99nwqRja2urWV6WBpVBODCEc+PonI8DBJw8JyE4duyY10mk8Tr9WKf4NsznYKlGFPc5Ysw4R6lJQw2Me1XvAIlBwBml/M8ynIJxQ77JfVH36g0gOH6BoGjRKk36nEotRUrJ0r0WsY0LIEVFERVAiooi6i0gpYQZjnz7Mpf9WzJIUZLGGZCU+j/HRbEdDFku/gAAAABJRU5ErkJggg==" style="border-width:0px;"/>
+<a class="btn btn-primary btn-xs" href="javascript:__doPostBack('ctl00$ctl13$SiscomFeedback1$ButtonCambiaCodice','')" id="ctl00_ctl13_SiscomFeedback1_ButtonCambiaCodice" style="color:Black;">Ricrea Immagine</a>
+<br/>
+<span class="labelpassword" id="ctl00_ctl13_SiscomFeedback1_Label43" style="display:inline-block;width:260px;">Digita il codice visualizzato:</span>
+<input class="input-sm form-control FMAc" id="ctl00_ctl13_SiscomFeedback1_txtPassword" maxlength="6" name="ctl00$ctl13$SiscomFeedback1$txtPassword" style="width:160px;" type="text">
+</input></div>
+</fieldset>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow">
+<button class="btn btn-outline-primary fw-bold me-4 btn-back" type="button">Indietro</button>
+<input class="btn btn-primary fw-bold" id="ctl00_ctl13_SiscomFeedback1_btnSalva" name="ctl00$ctl13$SiscomFeedback1$btnSalva" type="submit" value="Avanti">
+</input></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<input id="valueRating" name="ctl00$ctl13$SiscomFeedback1$valueRating" type="hidden" value="0">
+<input id="valueDescrizione" name="ctl00$ctl13$SiscomFeedback1$valueDescrizione" type="hidden">
+<input id="ctl00_ctl13_SiscomFeedback1_telefono" name="ctl00$ctl13$SiscomFeedback1$telefono" type="hidden">
+<input id="ctl00_ctl13_SiscomFeedback1_Email" name="ctl00$ctl13$SiscomFeedback1$Email" type="hidden">
+<div id="ctl00_ctl13_pnlSiscomContattaIlComuneHomeAgid">
+<div id="ctl00_ctl13_pnlSiscomContattaIlComuneHomeAgid">
+<div class="bg-grey-card shadow-contacts">
+<div class="container">
+<div class="row d-flex justify-content-center p-contacts">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body">
+<h2 class="title-medium-2-semi-bold">
+<span id="ctl00_ctl13_ctl01_lblContattaIlComune">Contatta il comune</span></h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" href="Domandefrequenti" id="ctl00_ctl13_ctl01_btnDomandeFrequenti">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span></a></li>
+<li>
+<a class="list-item" data-element="contacts" href="Richiestaassistenza" id="ctl00_ctl13_ctl01_btnRichAssistenza">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi assistenza</span></a></li>
+<li>
+<a class="list-item" href="tel:+39%200761%2040891" id="ctl00_ctl13_ctl01_btnTelefono">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-hearing"></use>
+</svg>
+<span id="ctl00_ctl13_ctl01_lblTelefono">Chiama il numero +39 0761 40891</span></a></li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://www.servizipubblicaamministrazione.it/servizi/prenotaappuntamenti/login.Aspx?CE=vsnll677" id="ctl00_ctl13_ctl01_btnPrenotaAppuntamento">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota appuntamento</span></a></li>
+</ul>
+<div id="ctl00_ctl13_ctl01_pnlProblemiInCitta">
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in città</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" href="mailto:protocollo@comune.vasanello.vt.it?subject=Segnalazione Disservizio" id="ctl00_ctl13_ctl01_btnDisservizio">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio </span></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="it-footer" id="footer">
+<div id="ctl00_ctl13_pnlSiscomPiePaginaAGID">
+<div id="ctl00_ctl13_pnlSiscomPiePaginaAGID">
+<style type="text/css">
+    .e-mail:before {
+        content: attr(data-website) "\0040" attr(data-user);
+        unicode-bidi: bidi-override;
+        direction: rtl;
+    }
+
+    .cryptedmail:after {
+        content: attr(data-name) "@" attr(data-domain) "." attr(data-tld);
+    }
+</style>
+<div class="it-footer-main">
+<div class="container" id="ctl00_ctl13_ctl00_PanelContenitore">
+<div class="row" id="ctl00_ctl13_ctl00_PanelIntestazioneFooter">
+<div class="col-12 footer-items-wrapper logo-wrapper">
+<div class="it-brand-wrapper it-brand-wrapper-siscom">
+<a href="Home" id="ctl00_ctl13_ctl00_LinkHomeStemma"><img alt="Stemma dell'Ente" class="icon widthAuto" id="ctl00_ctl13_ctl00_ImageStemma" src="portals/2233/Skins/SkinXhtml/Images/StemmaFooter.webp" style="border-width:0px;"/><div class="it-brand-text" id="ctl00_ctl13_ctl00_PanelEnte">
+<span class="no_toc" id="ctl00_ctl13_ctl00_LabelRagSoc">Comune di Vasanello</span>
+</div></a>
+</div>
+</div>
+</div>
+<div class="row" id="ctl00_ctl13_ctl00_PanelContenitoreFooter">
+<div class="col-md-3 footer-items-wrapper" id="ctl00_ctl13_ctl00_panelAmministrazioneContainer">
+<h3 class="footer-heading-title">Amministrazione</h3>
+<div id="ctl00_ctl13_ctl00_panelAmministrazione">
+<ul class="footer-list"><li><a href="Areeamministrative">Aree amministrative</a></li><li><a href="Documenti">Documenti e dati</a></li><li><a href="Entifondazioni">Enti e fondazioni</a></li><li><a href="Organidigoverno">Organi di governo</a></li><li><a href="Personaleamministrativo">Personale amministrativo</a></li><li><a href="Politici">Politici</a></li><li><a href="Uffici">Uffici</a></li></ul>
+</div>
+</div>
+<div class="col-md-6 footer-items-wrapper" id="ctl00_ctl13_ctl00_pnlCategorieServizio">
+<h3 class="footer-heading-title">Categorie di servizio</h3>
+<div class="row">
+<div class="col-md-6" id="ctl00_ctl13_ctl00_pnlCategorieServizio1">
+<ul class="footer-list"><li><a href="Servizi?IDCategoria=22773">Ambiente</a></li><li><a href="Servizi?IDCategoria=22774">Anagrafe e stato civile</a></li><li><a href="Servizi?IDCategoria=22776">Autorizzazioni</a></li><li><a href="Servizi?IDCategoria=22777">Catasto e urbanistica</a></li></ul>
+</div>
+<div class="col-md-6" id="ctl00_ctl13_ctl00_pnlCategorieServizio2">
+<ul class="footer-list"><li><a href="Servizi?IDCategoria=22781">Imprese e commercio</a></li><li><a href="Servizi?IDCategoria=22784">Tributi, finanze e contravvenzioni</a></li></ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper" id="ctl00_ctl13_ctl00_panelNovitaVivereIlComuneContainer">
+<h3 class="footer-heading-title">Novità</h3>
+<ul class="footer-list"><li><a href="Notizie?idCat=1">Notizie</a></li><li><a href="Notizie?idCat=2">Comunicati</a></li><li><a href="Notizie?idCat=3">Avvisi</a></li></ul>
+<h3 class="footer-heading-title">
+<span id="ctl00_ctl13_ctl00_lblViviereIlComune">Vivere il comune</span></h3>
+<ul class="footer-list"><li><a href="Luoghi">Luoghi</a></li><li><a href="Eventi">Eventi</a></li></ul>
+</div>
+<div class="col-md-3 mt-md-4 footer-items-wrapper">
+<h3 class="footer-heading-title">
+<span id="ctl00_ctl13_ctl00_LabelContatti">Contatti</span></h3>
+<div class="row">
+<div class="col-md-12">
+<div id="ctl00_ctl13_ctl00_PanelColonnaFooter1">
+<div class="footer-list" id="ctl00_ctl13_ctl00_InternoColonna1">
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_LabelIndirizzo">Via Roma, 30</span>
+<br/>
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_LabelCapIndirizzo">01030 Vasanello (VT)</span>
+<br/>
+<div id="ctl00_ctl13_ctl00_PanelDescrRegImprese">
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_LabelDescrRegImprese">C.F. 00221130560</span>
+</div>
+<div id="ctl00_ctl13_ctl00_PanelTelefono">
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_LabelTelefono">Telefono: <a class="FooterLinkContatti" href="tel:+39 0761 40891">+39 0761 40891</a> </span>
+</div>
+<div id="ctl00_ctl13_ctl00_PanelFax">
+</div>
+<div id="ctl00_ctl13_ctl00_PanelAltriDati">
+<div id="ctl00_ctl13_ctl00_PanelEmail">
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_Label12">E-mail:</span>
+<a class="cryptedmail FooterLinkContatti" data-domain="comune.vasanello.vt" data-name="protocollo" data-tld="it" href="#" onclick='window.location.href = "mailto:" + this.dataset.name + "@" + this.dataset.domain + "." + this.dataset.tld; return false;' title="Invia mail alla casella di posta elettronica istituzionale dell'Ente"></a>
+</div>
+<div id="ctl00_ctl13_ctl00_Panel1">
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_Label11">PEC:  </span>
+<a class="cryptedmail FooterLinkContatti" data-domain="pec" data-name="comune.vasanello.vt" data-tld="it" href="#" onclick='window.location.href = "mailto:" + this.dataset.name + "@" + this.dataset.domain + "." + this.dataset.tld; return false;' title="Invia una mail alla casella di posta elettronica certificata dell'Ente utilizzando preferibilmente solo caselle di posta certificata"></a>
+</div>
+<div id="ctl00_ctl13_ctl00_PanelVarie">
+</div>
+</div>
+<div id="ctl00_ctl13_ctl00_PanelURP">
+<a class="FooterLinkContatti" href="Uffici?IDUfficio=30010" id="ctl00_ctl13_ctl00_HyperLinkURP" title="Vai alla pagina Ufficio relazioni con il pubblico">Ufficio relazioni con il pubblico</a>
+</div>
+<div id="ctl00_ctl13_ctl00_PanelUffici">
+<a class="FooterLinkContatti" href="Ufficidettagli" id="ctl00_ctl13_ctl00_LinkUffici" title="Link alla pagina degli uffici e degli orari">Uffici e orari</a>
+</div>
+<div id="ctl00_ctl13_ctl00_PanelNumeriUtili">
+<a class="FooterLinkContatti" href="Numeriutili" id="ctl00_ctl13_ctl00_LinkNumeriUtili" title="Link alla pagina dei numeri utili dell'Ente">Numeri utili</a>
+</div>
+</div>
+</div>
+<div id="ctl00_ctl13_ctl00_PanelDPO">
+<h3 class="footer-heading-title mt-30">Contatti D.P.O.</h3>
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_lblEmailDPO">E-mail:</span>
+<a class="cryptedmail FooterLinkContatti" data-domain="protonmail" data-name="chiara.frangione" data-tld="com" href="#" onclick='window.location.href = "mailto:" + this.dataset.name + "@" + this.dataset.domain + "." + this.dataset.tld; return false;' title="Invia mail alla casella di posta elettronica del DPO"></a>
+<br/>
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_lblPecDPO">PEC:</span>
+<a class="cryptedmail FooterLinkContatti" data-domain="pecordineavvocatipisa" data-name="chiara.frangione" data-tld="it" href="#" onclick='window.location.href = "mailto:" + this.dataset.name + "@" + this.dataset.domain + "." + this.dataset.tld; return false;' title="Invia una mail alla casella di posta elettronica certificata del DPO utilizzando preferibilmente solo caselle di posta certificata"></a>
+<br/>
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_lblUlterioriDati">Responsabile: Avv. Chiara Frangione</span><br/>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 mt-md-4 footer-items-wrapper">
+<h3 class="footer-heading-title">
+<span id="ctl00_ctl13_ctl00_Label1">Link Utili</span></h3>
+<div class="row">
+<div class="col-md-6" id="ctl00_ctl13_ctl00_PanelColonnaFooter3">
+<div class="footer-list" id="ctl00_ctl13_ctl00_InternoColonna3">
+<ul class="footer-list"><li><a class="FooterLinkContatti" href="http://www.provincia.viterbo.gov.it/" title="Vai alla pagina Provincia di Viterbo">Provincia di Viterbo</a></li><li><a class="FooterLinkContatti" href="https://www.regione.lazio.it" title="Vai alla pagina Regione Lazio">Regione Lazio</a></li></ul>
+</div>
+</div>
+<div class="col-md-6" id="ctl00_ctl13_ctl00_InternoColonna2">
+<ul class="footer-list">
+<li>
+<a accesskey="2" class="FooterLinkContatti" data-element="privacy-policy-link" href="Paginedelcomune?ID=12862" id="ctl00_ctl13_ctl00_HyperLink2" title="Link alla pagina Privacy">Informativa privacy</a></li>
+<li>
+<a class="FooterLinkContatti" data-element="legal-notes" href="Paginedelcomune?ID=12863" id="ctl00_ctl13_ctl00_HyperLink3" title="Link alla pagina Note legali">Note legali</a></li>
+<li>
+<a class="FooterLinkContatti" data-element="accessibility-link" href="https://form.agid.gov.it/view/xxxxx/" id="ctl00_ctl13_ctl00_HyperLink9" title="Link alla pagina della Dichiarazione di accessibilità">Dichiarazione di accessibilità</a></li>
+<li>
+</li>
+</ul>
+<a class="FooterLinkContatti" href="Menu?IDVoceMenu=313712" title="Vai alla pagina Amministrazione trasparente">Amministrazione trasparente</a><div>
+<a class="FooterLinkContatti" data-element="faq" href="Domandefrequenti" title="Vai alle domande frequenti">Leggi le FAQ</a>
+</div><a class="FooterLinkContatti d-block" data-element="report-inefficiency" href="mailto:protocollo@comune.vasanello.vt.it?subject=Segnalazione Disservizio">Segnalazione disservizio</a><a class="FooterLinkContatti d-block" href="https://www.servizipubblicaamministrazione.it/servizi/prenotaappuntamenti/login.Aspx?CE=vsnll677">Prenotazione appuntamento</a><a class="FooterLinkContatti d-block" href="Richiestaassistenza">Richiesta d'assistenza</a>
+</div>
+</div>
+</div>
+<div class="col-md-3 mt-md-4 footer-items-wrapper" id="ctl00_ctl13_ctl00_PanelSeguici">
+<h3 class="footer-heading-title">Seguici su</h3>
+<div class="list-inline text-start social" id="ctl00_ctl13_ctl00_PanelSocial">
+<div class="list-inline-item" id="ctl00_ctl13_ctl00_PanelRss">
+<a href="Rss" id="ctl00_ctl13_ctl00_LinkRss" target="_blank" title="Link alla pagina Rss dell'Ente"><svg class="icon icon-sm icon-white align-top"><use xlink:href="assets/bootstrap-italia/dist/svg/sprites.svg#it-rss"></use></svg></a>
+</div>
+</div>
+<div class="footer-list" id="ctl00_ctl13_ctl00_PanelNewsletter">
+<a class="FooterLinkContatti" href="Newsletter" id="ctl00_ctl13_ctl00_LinkNewsletter" title="Link alla pagina newsletter dell'Ente">Newsletter</a>
+</div>
+</div>
+</div>
+<div class="row" id="ctl00_ctl13_ctl00_PanelFooterBottom">
+<div class="col-12 footer-items-wrapper" id="ctl00_ctl13_ctl00_PanelLinkPiePagina">
+<div class="footer-bottom">
+<a accesskey="4" class="FooterLinkContatti" href="Datimonitoraggio" id="ctl00_ctl13_ctl00_HyperLink4" title="Link alla pagina Dati Monitoraggio">Dati monitoraggio</a>
+<a accesskey="5" class="FooterLinkContatti" href="Servizi" id="ctl00_ctl13_ctl00_HyperLink5" title="Link alla pagina dei Servizi">Servizi</a>
+<a class="FooterLinkContatti" href="Login" id="ctl00_ctl13_ctl00_HyperLink8" title="Credits">Credits</a>
+<a class="FooterLinkContatti" href="Mappasito" id="ctl00_ctl13_ctl00_HlMappaSito" title="MappaSito">Mappa del Sito</a>
+</div>
+</div>
+</div>
+<div class="clear"></div>
+<div id="ctl00_ctl13_ctl00_PanelWebAnalitiics">
+</div>
+<div class="Footer_copyright" id="ctl00_ctl13_ctl00_PanelFooterCopyright">
+<span class="FooterTestoContatti" id="ctl00_ctl13_ctl00_LabelFooterCopyright">© Comune di Vasanello - Tutti i diritti riservati</span>
+</div>
+<div class="clear"></div>
+<div class="back-to-top overflow-hidden cursorPointer" data-bs-toggle="backtotop" id="backToTop">
+<svg class="icon icon-white" style="transform: scale(1.75); left: 1px;">
+<use href="assets/bootstrap-italia/dist/svg/sprites.svg#it-collapse"></use></svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<input id="ScrollTop" name="ScrollTop" type="hidden">
+<input id="ctl00_ctl13_CreaStaticPage" name="ctl00$ctl13$CreaStaticPage" type="hidden" value="False">
+<script>
+    function loadBootstrapOrRetry() {
+        if (typeof bootstrap !== "undefined") {
+            // Bootstrap è disponibile, esegui il tuo codice qui
+            bootstrap.loadFonts("assets/bootstrap-italia/dist/fonts");
+        } else {
+            // Bootstrap non è ancora disponibile, ritenta dopo 50 millisecondi
+            setTimeout(loadBootstrapOrRetry, 50);
+        }
+    }
+
+    // Inizia il ciclo di controllo
+    loadBootstrapOrRetry();
+
+    //accessibilità
+    let defaultFontSize = 0;
+    let highContrast = false;
+    let linksHighlighted = false;
+    const touchedElements = new Map();
+
+    function increaseFontSize() {
+            defaultFontSize += 1;
+        //    document.body.style.fontSize = defaultFontSize + '%';
+        changeFontSize(1.1);
+    }
+
+    function decreaseFontSize() {
+            defaultFontSize -= 1;
+        //    document.body.style.fontSize = defaultFontSize + '%';
+        changeFontSize(0.9);
+    }
+
+    function changeFontSize(factor) {
+        const all = document.querySelectorAll('a,span, p');// document.querySelectorAll('*');
+   
+        all.forEach(el => {
+
+            const computed = window.getComputedStyle(el);
+            const current = parseFloat(computed.fontSize);
+
+            if (!touchedElements.has(el)) {
+                const original = el.getAttribute('style') || '';
+                touchedElements.set(el, original);
+            }
+
+            if (!isNaN(current)) {
+                el.style.fontSize = (current * factor) + 'px';
+            }
+        });
+        savePreferences();
+    }
+
+    function resetAccessibility() {
+        touchedElements.forEach((originalStyle, el) => {
+            el.setAttribute('style', originalStyle);
+        });
+        touchedElements.clear();
+
+        // Extra: reset body background, text color, speech synthesis
+        document.body.style.backgroundColor = '';
+        document.body.style.color = '';
+        window.speechSynthesis.cancel();
+
+        cursorMode = 3;
+        cycleCursorMode();
+
+        linksHighlighted = false;
+        document.body.classList.remove('bg-dark', 'text-white', 'cursor-large', 'highlight-links', 'dyslexia-font');
+        dyslexiaOn = false;
+
+        savePreferences();
+
+        localStorage.removeItem('accessPrefs');
+    }
+
+    function toggleContrast() {
+        if (!highContrast) {
+            document.body.style.backgroundColor = '#000';
+            document.body.style.color = '#fff';
+        } else {
+            document.body.style.backgroundColor = '';
+            document.body.style.color = '';
+        }
+        highContrast = !highContrast;
+        savePreferences();
+    }
+
+    //function resetAccessibility() {
+    //    defaultFontSize = 100;
+    //    document.body.style.fontSize = '';
+    //    document.body.style.backgroundColor = '';
+    //    document.body.style.color = '';
+    //    highContrast = false;
+    //    window.speechSynthesis.cancel();
+    //}
+
+    function leggiPagina() {
+        let testo = document.body.innerText;
+        let sintesi = window.speechSynthesis;
+        let messaggio = new SpeechSynthesisUtterance(testo);
+
+        messaggio.lang = 'it-IT'; // Imposta la lingua italiana
+        messaggio.rate = 1; // Velocità della voce
+        messaggio.pitch = 1; // Tonalità della voce
+
+        sintesi.speak(messaggio);
+        savePreferences();
+    }
+
+    function toggleToolbar() {
+        let toolbar = document.getElementById("accessibility-toolbar");
+        let options = document.getElementById("accessibility-options");
+
+        if (toolbar.classList.contains("collapsed")) {
+            toolbar.classList.remove("collapsed");
+            options.style.display = "flex";
+        } else {
+            toolbar.classList.add("collapsed");
+            options.style.display = "none";
+        }
+        savePreferences();
+    }
+
+    function toggleHighlightLinks() {
+        document.body.classList.toggle('highlight-links');
+        linksHighlighted = !linksHighlighted;
+        savePreferences();
+    }
+
+    let cursorMode = 0; // 0 = nessuna, 1 = grande, 2 = guida, 3 = spotlight
+    function cycleCursorMode() {
+        // Reset
+        document.body.classList.remove('cursor-large');
+        document.getElementById('spotlight').style.display = 'none';
+        document.getElementById('readingGuide').style.display = 'none';
+        document.removeEventListener('mousemove', updateSpotlight);
+        document.removeEventListener('mousemove', updateGuide);
+
+        // Next mode
+        cursorMode = (cursorMode + 1) % 4;
+        if (cursorMode === 1) {
+            document.body.classList.add('cursor-large');
+        } else if (cursorMode === 2) {
+            document.getElementById('spotlight').style.display = 'block';
+            document.addEventListener('mousemove', updateSpotlight);
+        } else if (cursorMode === 3) {
+            document.getElementById('readingGuide').style.display = 'block';
+            document.addEventListener('mousemove', updateGuide);
+        }
+        savePreferences();
+    }
+    function updateSpotlight(e) {
+        const spot = document.getElementById('spotlight');
+        spot.style.setProperty('--spotX', e.clientX + 'px');
+        spot.style.setProperty('--spotY', e.clientY + 'px');
+        savePreferences();
+    }
+    function updateGuide(e) {
+        document.getElementById('readingGuide')
+            .style.setProperty('--guideY', (e.clientY - 15) + 'px');
+        savePreferences();
+    }
+
+    let dyslexiaOn = false;
+    function toggleDyslexiaFont() {
+        document.body.classList.toggle('dyslexia-font');
+        dyslexiaOn = !dyslexiaOn;
+        savePreferences();
+    }
+
+    // Salva preferenze
+    function savePreferences() {
+        const prefs = {
+            highContrast,
+            linksHighlighted,
+            dyslexiaOn,
+            cursorMode,
+            fontSize: defaultFontSize
+        };
+        localStorage.setItem('accessPrefs', JSON.stringify(prefs));
+    }
+
+    // Applica preferenze al caricamento
+    function loadPreferences() {
+        
+        const prefs = JSON.parse(localStorage.getItem('accessPrefs'));
+        if (!prefs) return;
+
+        if (prefs.highContrast) toggleContrast();
+        if (prefs.linksHighlighted) toggleHighlightLinks();
+        if (prefs.dyslexiaOn) toggleDyslexiaFont();
+
+        defaultFontSize = prefs.fontSize;
+
+        for (let i = 0; i < prefs.cursorMode; i++) {
+            cycleCursorMode();
+        }
+
+        // Modifica la dimensione base
+        if (defaultFontSize > 0) {
+            for (let i = 0; i < defaultFontSize; i++) {
+                changeFontSize(1.1);
+            }
+        } else if (defaultFontSize < 0) {
+            for (let i = 0; i < Math.abs(defaultFontSize); i++) {
+                changeFontSize(0.9);
+            }
+        }
+    }
+
+    setTimeout(function () {  loadPreferences(); }, 0);
+
+</script>
+<nav class="accessibility-toolbar d-flex justify-content-center align-items-center collapsed" id="accessibility-toolbar">
+<a onclick="toggleToolbar()" title="Accessibilità">
+<svg class="icon fillColor" style="width: 40px; height: 40px;">
+<use href="App_Themes/Images/Icon/accessibility-icon.svg"></use>
+</svg></a>
+<div id="accessibility-options" style="display: none; margin-left: 10px; margin-right: 10px">
+<a class="btn btn-sm btn-light btnAccessibility" data-focus-mouse="false" onclick="increaseFontSize()">A+</a>
+<a class="btn btn-sm btn-light btnAccessibility" data-focus-mouse="false" onclick="decreaseFontSize()">A-</a>
+<a class="btn btn-sm btn-light btnAccessibility" data-focus-mouse="false" onclick="leggiPagina();"><i class="fa fas fa-volume-up"></i>Leggi </a>
+<a class="btn btn-sm btn-light btnAccessibility" data-focus-mouse="false" onclick="cycleCursorMode()"><i class="fa fas fa-mouse-pointer"></i>Cursore</a>
+<a class="btn btn-sm btn-light btnAccessibility" data-focus-mouse="false" onclick="toggleHighlightLinks()"><i class="fa fas fa-link"></i>Evidenzia Link</a>
+<a class="btn btn-sm btn-light btnAccessibility" data-focus-mouse="false" onclick="toggleDyslexiaFont()" style="font-family: 'OpenDyslexic', sans-serif !important;"><i class="fa fas fa-font"></i>Dislessia</a>
+<a class="btn btn-sm btn-primary btnAccessibility" onclick="resetAccessibility()"><i class="fa fas fa-undo"></i>Reset</a>
+</div>
+</nav>
+<div id="readingGuide"></div>
+<div id="spotlight"></div>
+</input></input></input></input></input></input></div>
+<script type="text/javascript">
+//<![CDATA[
+localStorage.setItem('pathFavicon', 'portals/2233/Skins/skinXhtml/Images/stemma_Favicon.png');//]]>
+</script>
+</form>
+</body>
+</html>

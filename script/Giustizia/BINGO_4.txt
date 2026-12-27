@@ -1,0 +1,15 @@
+**Consiglio di Stato respinge l'appello di Partenopea S.r.l. su accesso agli atti di Agenzia delle Dogane e dei Monopoli**
+
+Il Consiglio di Stato, in sede giurisdizionale (Sezione Sesta), ha emesso una sentenza il 14 maggio 2025, respingendo il ricorso presentato da Partenopea S.r.l. contro l'Agenzia delle Dogane e dei Monopoli (ADM). La controversia riguarda l'accesso agli atti relativi a una transazione del 13 maggio 2020 tra ADM e le società HBG GAMING srl e INNOVALIA srl, e in particolare, al parere dell'Avvocatura Generale dello Stato connesso a tale transazione.
+
+Partenopea S.r.l. aveva richiesto l'accesso sia alla transazione che al parere legale. ADM aveva parzialmente accolto l'istanza, fornendo accesso al documento transattivo ma negando l'accesso al parere dell'Avvocatura, in seguito all'opposizione di quest'ultima. Il Tribunale Amministrativo Regionale (TAR) per il Lazio aveva respinto il ricorso di Partenopea, motivando che il parere legale si riferiva a una controversia processuale ancora pendente in Cassazione, e quindi escluso dal diritto d'accesso documentale.
+
+Partenopea S.r.l. ha appellato la sentenza del TAR, contestando l'omessa pronuncia su alcune eccezioni sollevate e la violazione dei principi di buon andamento e trasparenza. La società sosteneva che l'accesso al parere era necessario per difendere i propri interessi giuridici e che il diniego violava l'art. 24 comma 7 della legge n. 241/1990.
+
+Il Consiglio di Stato ha respinto l'appello, confermando la decisione del TAR. La motivazione del diniego si basa sulla natura del parere dell'Avvocatura, equiparabile agli atti espressione del rapporto tra cliente e avvocato, e quindi non rientrante tra gli atti accessibili, essendo relativi a liti in potenza o in atto che necessitano di riservatezza in ordine alle strategie comportamentali sostanziali e processuali.
+
+Il Consiglio di Stato ha richiamato un orientamento consolidato, secondo cui l'accesso non può essere accordato nel caso in cui il documento sia stato espresso al fine di definire una strategia una volta insorto un determinato contenzioso, ovvero una volta iniziate situazioni potenzialmente idonee a sfociare in un giudizio.
+
+Inoltre, il Consiglio di Stato ha evidenziato che l'appellante non ha sviluppato nei motivi d'appello ragionamenti particolari per confutare l'assunto del Tribunale territoriale, ribadendo piuttosto le tesi attoree di primo grado. Il parere legale reso dall'Avvocatura Generale dello Stato rientra nei casi di esclusione previsti dall'art. 2 del DPCM n. 200 del 1996, che prevede la sottrazione all'accesso dei pareri resi in relazione a lite in potenza o in atto e la inerente corrispondenza.
+
+La sentenza del Consiglio di Stato ribadisce l'importanza di bilanciare il diritto d'accesso con la necessità di garantire la riservatezza delle strategie difensive delle pubbliche amministrazioni, soprattutto in contesti di contenzioso legale. La soccombenza di Partenopea S.r.l. ha determinato la condanna alla rifusione delle spese di lite in favore dell'Agenzia delle Dogane e dei Monopoli, liquidate in 2.000 €, oltre accessori di legge, se dovuti.

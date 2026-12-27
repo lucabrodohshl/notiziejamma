@@ -1,0 +1,1629 @@
+<!DOCTYPE html>
+
+<html lang="rs">
+<head>
+<script type="text/javascript">
+(function(){
+window["loaderConfig"] = "/TSPD/?type=21";
+})();
+
+</script>
+<script src="/TSPD/?type=18" type="text/javascript"></script>
+<apm_do_not_touch>
+<script type="text/javascript">
+(function(){
+window.iaB=!!window.iaB;try{(function(){(function(){var O=-1,O={ZZ:++O,jo:"false"[O],Z:++O,Oi:"false"[O],oZ:++O,IiZ:"[object Object]"[O],Jj:(O[O]+"")[O],ZI:++O,jj:"true"[O],iZ:++O,Zs:++O,Jo:"[object Object]"[O],L:++O,Js:++O,L_s:++O,l_s:++O};try{O.oi=(O.oi=O+"")[O.Zs]+(O.O_=O.oi[O.Z])+(O.Io=(O.o_+"")[O.Z])+(!O+"")[O.ZI]+(O.z_=O.oi[O.L])+(O.o_="true"[O.Z])+(O.Lj="true"[O.oZ])+O.oi[O.Zs]+O.z_+O.O_+O.o_,O.Io=O.o_+"true"[O.ZI]+O.z_+O.Lj+O.o_+O.Io,O.o_=O.ZZ[O.oi][O.oi],O.o_(O.o_(O.Io+'"\\'+O.Z+O.Zs+O.Z+O.jo+"\\"+O.iZ+O.ZZ+"("+O.z_+"\\"+O.Z+O.Js+
+O.Z+"\\"+O.Z+O.L+O.ZZ+O.jj+O.O_+O.jo+"\\"+O.iZ+O.ZZ+"\\"+O.Z+O.L+O.Js+"\\"+O.Z+O.Zs+O.Z+"\\"+O.Z+O.Zs+O.L+O.Jj+O.O_+"\\"+O.Z+O.L+O.Js+"['\\"+O.Z+O.L+O.ZZ+O.Oi+"\\"+O.Z+O.Js+O.Z+"false"[O.oZ]+O.O_+O.Oi+O.Jj+"']\\"+O.iZ+O.ZZ+"===\\"+O.iZ+O.ZZ+"'\\"+O.Z+O.L+O.ZI+O.z_+"\\"+O.Z+O.L+O.oZ+"\\"+O.Z+O.Zs+O.Z+"\\"+O.Z+O.Zs+O.L+"\\"+O.Z+O.iZ+O.Js+"')\\"+O.iZ+O.ZZ+"{\\"+O.Z+O.oZ+"\\"+O.Z+O.Z+"\\"+O.Z+O.L+O.L+O.Oi+"\\"+O.Z+O.L+O.oZ+"\\"+O.iZ+O.ZZ+O.jj+O.Jj+"\\"+O.Z+O.L+O.L+O.Jo+"\\"+O.Z+O.Js+O.Z+O.Lj+"\\"+O.Z+
+O.Zs+O.oZ+"\\"+O.Z+O.Zs+O.ZI+"\\"+O.Z+O.L+O.ZZ+"\\"+O.iZ+O.ZZ+"=\\"+O.iZ+O.ZZ+"\\"+O.Z+O.L+O.Js+"\\"+O.Z+O.Zs+O.Z+"\\"+O.Z+O.Zs+O.L+O.Jj+O.O_+"\\"+O.Z+O.L+O.Js+"['\\"+O.Z+O.L+O.ZZ+O.Oi+"\\"+O.Z+O.Js+O.Z+"false"[O.oZ]+O.O_+O.Oi+O.Jj+"'].\\"+O.Z+O.L+O.oZ+O.jj+"\\"+O.Z+O.L+O.ZZ+"false"[O.oZ]+O.Oi+O.Jo+O.jj+"(/.{"+O.Z+","+O.iZ+"}/\\"+O.Z+O.iZ+O.Js+",\\"+O.iZ+O.ZZ+O.jo+O.Lj+"\\"+O.Z+O.Zs+O.L+O.Jo+O.z_+"\\"+O.Z+O.Zs+O.Z+O.O_+"\\"+O.Z+O.Zs+O.L+"\\"+O.iZ+O.ZZ+"(\\"+O.Z+O.Js+O.ZZ+")\\"+O.iZ+O.ZZ+"{\\"+O.Z+
+O.oZ+"\\"+O.Z+O.Z+"\\"+O.Z+O.Z+"\\"+O.Z+O.Z+"\\"+O.Z+O.L+O.oZ+O.jj+O.z_+O.Lj+"\\"+O.Z+O.L+O.oZ+"\\"+O.Z+O.Zs+O.L+"\\"+O.iZ+O.ZZ+"(\\"+O.Z+O.Js+O.ZZ+"\\"+O.iZ+O.ZZ+"+\\"+O.iZ+O.ZZ+"\\"+O.Z+O.Js+O.ZZ+").\\"+O.Z+O.L+O.ZI+O.Lj+O.IiZ+"\\"+O.Z+O.L+O.ZI+O.z_+"\\"+O.Z+O.L+O.oZ+"("+O.oZ+",\\"+O.iZ+O.ZZ+O.iZ+")\\"+O.Z+O.oZ+"\\"+O.Z+O.Z+"\\"+O.Z+O.Z+"});\\"+O.Z+O.oZ+"}\\"+O.Z+O.oZ+'"')())()}catch(Z){O%=5}})();var zo=52;
+try{var Zo,io,Io=z(997)?0:1,Lo=z(679)?0:1,SZ=z(875)?0:1,_Z=z(19)?1:0;for(var oO=(z(887),0);oO<io;++oO)Io+=(z(985),2),Lo+=(z(323),2),SZ+=(z(972),2),_Z+=z(438)?3:2;Zo=Io+Lo+SZ+_Z;window.lj===Zo&&(window.lj=++Zo)}catch(ZO){window.lj=Zo}var sO=!0;function _(O){var Z=arguments.length,S=[],J=1;while(J<Z)S[J-1]=arguments[J++]-O;return String.fromCharCode.apply(String,S)}
+function IO(O){var Z=94;!O||document[_(Z,212,199,209,199,192,199,202,199,210,215,177,210,191,210,195)]&&document[_(Z,212,199,209,199,192,199,202,199,210,215,177,210,191,210,195)]!==I(Z,212,199,209,199,192,202,195)||(sO=!1);return sO}function I(O){var Z=arguments.length,S=[];for(var J=1;J<Z;++J)S.push(arguments[J]-O);return String.fromCharCode.apply(String,S)}function s(O,Z){O+=Z;return O.toString(36)}function JO(){}IO(window[JO[s(1086802,zo)]]===JO);IO(typeof ie9rgb4!==s(1242178186147,zo));
+IO(RegExp("\x3c")[I(zo,168,153,167,168)](function(){return"\x3c"})&!RegExp(s(42837,zo))[s(1372153,zo)](function(){return"'x3'+'d';"}));
+var lO=window[_(zo,149,168,168,149,151,156,121,170,153,162,168)]||RegExp(_(zo,161,163,150,157,176,149,162,152,166,163,157,152),_(zo,157))[I(zo,168,153,167,168)](window["\x6e\x61vi\x67a\x74\x6f\x72"]["\x75\x73e\x72A\x67\x65\x6et"]),oz=+new Date+(z(312)?6E5:873979),Oz,Zz,Sz,_z=window[_(zo,167,153,168,136,157,161,153,163,169,168)],Iz=lO?z(687)?21414:3E4:z(665)?6805:6E3;
+document[I(zo,149,152,152,121,170,153,162,168,128,157,167,168,153,162,153,166)]&&document[I(zo,149,152,152,121,170,153,162,168,128,157,167,168,153,162,153,166)](I(zo,170,157,167,157,150,157,160,157,168,173,151,156,149,162,155,153),function(O){var Z=39;document[I(Z,157,144,154,144,137,144,147,144,155,160,122,155,136,155,140)]&&(document[I(Z,157,144,154,144,137,144,147,144,155,160,122,155,136,155,140)]===s(1058781944,Z)&&O[_(Z,144,154,123,153,156,154,155,140,139)]?Sz=!0:document[I(Z,157,144,154,144,
+137,144,147,144,155,160,122,155,136,155,140)]===s(68616527627,Z)&&(Oz=+new Date,Sz=!1,jz()))});function jz(){if(!document[_(58,171,175,159,172,179,141,159,166,159,157,174,169,172)])return!0;var O=+new Date;if(O>oz&&(z(961)?632532:6E5)>O-Oz)return IO(!1);var Z=IO(Zz&&!Sz&&Oz+Iz<O);Oz=O;Zz||(Zz=!0,_z(function(){Zz=!1},z(384)?1:0));return Z}jz();var oZ=[z(382)?17795081:26454698,z(913)?2147483647:27611931586,z(853)?2018901576:1558153217];
+function OZ(O){var Z=88;O=typeof O===s(1743045588,Z)?O:O[_(Z,204,199,171,204,202,193,198,191)](z(584)?49:36);var S=window[O];if(!S||!S[I(Z,204,199,171,204,202,193,198,191)])return;var J=""+S;window[O]=function(O,Z){Zz=!1;return S(O,Z)};window[O][I(Z,204,199,171,204,202,193,198,191)]=function(){return J}}for(var zZ=(z(285),0);zZ<oZ[s(1294399153,zo)];++zZ)OZ(oZ[zZ]);IO(!1!==window[_(zo,157,149,118)]);window.lI=window.lI||{};window.lI.O_s="08a86a121316e80021ecd797342449314c87f5961adda9a6cc31dc08afe4b205663342fa2ca30f1b53fcd4de18e807be5670ff578cd232775d6fbcc2204fc86ed52891923efbabec2ca74941c57797b902099edf72fcb79c6916db7d5e97bc69432d4cce0cb3f0ad4329323abd346750910df662d21b5417918b3052a3bed082be3e22afff59edc0d4b4d07ae4a084839659970878c503e46cc5400565b23eb7f2e612396069730927fa0c7134f53714fbd685f8968caed3cc1d2546b0eb274fb08e25922a6261af3e1a61a7c8714eeafac817cf8494de3e60be9cd2c76c566b3063456dbeed2a96cce1ce4ebe78a1b5";
+function sZ(O){var Z=+new Date,S;!document[I(87,200,204,188,201,208,170,188,195,188,186,203,198,201,152,195,195)]||Z>oz&&(z(170)?6E5:315877)>Z-Oz?S=IO(!1):(S=IO(Zz&&!Sz&&Oz+Iz<Z),Oz=Z,Zz||(Zz=!0,_z(function(){Zz=!1},z(236)?1:0)));return!(arguments[O]^S)}function z(O){return 490>O}(function(O){O||setTimeout(function(){var O=setTimeout(function(){},250);for(var S=0;S<=O;++S)clearTimeout(S)},500)})(!0);})();}catch(x){}finally{ie9rgb4=void(0);};function ie9rgb4(a,b){return a>>b>>0};
+
+})();
+
+</script>
+</apm_do_not_touch>
+<script src="/TSPD/08d458e5bfab2000f00305919f9078cfb5c1915d8cec8fe3de8867512fbdbe5d4073561ffc7cb1ee?type=17" type="text/javascript"></script>
+<link href="/static/img/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="/static/img/favicon.png" rel="icon" type="image/x-icon"/>
+<link href="/static/frameworks/bootstrap-4.5.3-dist/css/bootstrap.css" rel="stylesheet"/>
+<link href="/static/style.css" rel="stylesheet"/>
+<link href="/static/frameworks/textEditorExternal/summernote-bs4.css" rel="stylesheet"/>
+<link href="/static/frameworks/select2/css/select2.css" rel="stylesheet"/>
+<link href="/static/frameworks/fontawesome-free-5.15.2-web/css/all.css" rel="stylesheet"/>
+<title>Uprava za igre na sreću</title>
+</head>
+<body>
+<!-- sidebar menu mobile -->
+<div class="bs-canvas-overlay bs-canvas-anim bg-dark position-fixed w-100 h-100"></div>
+<!-- end sidebar menu mobile -->
+<div class="fixed-top">
+<nav class="navbar navbar-expand-xl bg-light text-blue home_content_layout" id="topnav">
+<!-- for mobile -->
+<div class="d-flex d-lg-none justify-content-between align-items-center w-100">
+<div class="d-inline-flex w-75 align-items-center justify-content-start">
+<span><a class="nav-link text-blue p-0 mr-sm-2 mr-xs-0" href="/rsc/qa">
+                    ПИТАЊА И ОДГОВОРИ</a></span>
+<span><a class="nav-link text-blue p-0 mr-sm-2 mr-xs-0" href="/rsc/linkovi">
+                    ЛИНКОВИ</a></span>
+<span><a class="nav-link text-blue p-0 mr-sm-2 mr-xs-0" href="/rsc/sitemap">МАПА САЈТА</a></span>
+<span><a class="nav-link text-blue p-0 mr-sm-2 mr-xs-0" href="https://covid19.rs/" target="_blank">COVID-19</a></span>
+</div>
+<div class="w-25 d-inline-flex align-items-center justify-content-end">
+<ul class="navbar-nav mr-3 d-inline" style="display: contents !important;">
+<li class="nav-item mr-3">
+<a class="nav-link text-blue font-weight-bold" href="/rsc/aktuelnosti">ЋИР</a>
+</li>
+<li class="nav-item mr-3">
+<a class="nav-link text-blue" href="/rsl/aktuelnosti">LAT</a>
+</li>
+<li class="nav-item mr-3">
+<a class="nav-link text-blue" href="/en/aktuelnosti">EN</a>
+</li>
+</ul>
+</div>
+</div>
+<!-- end for mobile -->
+<div class="d-lg-inline-flex d-none justify-content-between w-100 font-size-16">
+<div class="d-inline-flex w-50 align-items-center justify-content-start">
+<span><a class="nav-link text-blue p-0 mr-xl-4 mr-lg-2 mr-md-0" href="/rsc/qa">
+                    ПИТАЊА И ОДГОВОРИ</a></span>
+<span><a class="nav-link text-blue p-0 mr-xl-4 mr-lg-2 mr-md-0" href="/rsc/linkovi">
+                    ЛИНКОВИ</a></span>
+<span><a class="nav-link text-blue p-0 mr-xl-4 mr-lg-2 mr-md-0" href="/rsc/sitemap">МАПА САЈТА</a></span>
+<span><a class="nav-link text-blue p-0 mr-xl-4 mr-lg-2 mr-md-0" href="https://covid19.rs/" target="_blank">COVID-19</a></span>
+</div>
+<div class="d-lg-inline-flex align-items-center">
+<form action="/rsc/pretraga" class="form-inline top-menu-tools" method="post">
+<div class="input-group md-form form-sm form-2 pl-0 mr-xl-3 mr-lg-2 mr-md-1">
+<input aria-label="" class="form-control lime-border text-blue w-250" id="searchField" name="search" placeholder="" type="text"/>
+<div class="input-group-append mr-xl-3 mr-lg-2 mr-md-1">
+<button class="input-group-text lime lighten-2 bg-blue doSearch cursor-pointer" type="submit"><img src="/static/img/iconSearch.svg"/></button>
+</div>
+</div>
+</form>
+<div class="appZoom p-0 ml-xl-1 ml-lg-1 ml-md-1 mr-xl-2 mr-lg-2 mr-md-1 top-menu-tools">
+<div class="d-flex flex-column align-items-center mt-2" style="width: 50%; height: 100%;">
+<a class="nav-link h-100 p-0 m-0 font-size-25 text-center" href="#" id="small">-</a>
+</div>
+<div class="d-flex flex-column align-items-center mt-2" style="width: 50%; height: 100%;">
+<a class="nav-link font-size-25 text-center p-0 m-0" href="#" id="large">+</a>
+</div>
+</div>
+<div class="d-inline-flex align-items-center p-0 ml-xl-3 ml-lg-2 ml-md-1 top-menu-tools">
+<span>
+<a class="nav-link text-blue appLangActive font-weight-bold p-0 mr-xl-4 mr-lg-3 mr-md-1" href="/rsc/aktuelnosti">ЋИР</a>
+</span>
+<span>
+<a class="nav-link text-blue appLang p-0 mr-xl-4 mr-lg-3 mr-md-1" href="/rsl/aktuelnosti">LAT</a>
+</span>
+<span>
+<a class="nav-link text-blue appLang p-0 mr-xl-4 mr-lg-3 mr-md-1" href="/en/aktuelnosti">EN</a>
+</span>
+</div>
+<div class="d-inline-flex align-items-center ml-xl-4 ml-lg-2 ml-md-1">
+<span>
+<a class="nav-link not-allowed appSocialMedia p-0 mr-xl-4 mr-lg-3 mr-md-1" href="#">
+<i aria-hidden="true" class="fab fa-instagram text-secondary font-size-25"></i>
+</a>
+</span>
+<span>
+<a class="nav-link not-allowed appSocialMedia p-0 mr-xl-4 mr-lg-3 mr-md-1" href="#">
+<i aria-hidden="true" class="fab fa-facebook text-secondary font-size-25"></i>
+</a>
+</span>
+<span>
+<a class="nav-link not-allowed appSocialMedia p-0 mr-xl-4 mr-lg-3 mr-md-1" href="#">
+<i aria-hidden="true" class="fab fa-linkedin text-secondary font-size-25"></i>
+</a>
+</span>
+</div>
+</div>
+</div>
+</nav>
+<nav class="navbar navbar-expand navbar-light m-0 home_content_layout" id="botnav">
+<div class="row p-0 m-0 justify-content-between align-items-center w-100">
+<div class="col-6 col-xl-3 p-0 m-0">
+<div class="d-inline-flex align-items-center justify-content-between w-100">
+<a href="/rsc">
+<div class="d-inline-flex align-items-center">
+<img class="pt-1 pb-1 img-fluid w-110 ml-xl-n3 ml-md-n4 ml-sm-n4" id="logo" src="/static/img/logoS.svg"/>
+<div class="logo-text">
+<p class="text-left">РЕПУБЛИКА СРБИЈА</p>
+<p class="text-left">МИНИСТАРСТВО ФИНАНСИЈА</p>
+<p class="text-left font-size-25 font-weight-bold">УПРАВА ЗА ИГРЕ НА СРЕЋУ</p>
+</div>
+</div>
+</a>
+</div>
+</div>
+<div class="col-4 d-xl-none">
+<div class="row no-gutters align-items-center justify-content-end">
+<button aria-controls="bs-canvas-right" aria-expanded="false" class="hamburgerButtton navbar-toggler bg-white text-white d-xl-none d-md-inline d-sm-inline" data-target="#bs-canvas-right" data-toggle="canvas">
+<span class="fa fa-bars fa-2x"></span>
+</button>
+</div>
+</div>
+<div class="collapse navbar-collapse col-xl-9 align-items-end justify-content-center px-1 d-none d-xl-block" id="navbarNavDropdown">
+<div id="mainMenu">
+<ul class="navbar-nav pb-sm-1 mr-xl-auto d-xl-inline-flex d-lg-none d-sm-none d-md-none mt-lg-0 ml-sm-n3">
+<li class="nav-item dropdown mainMenuItem">
+<a aria-expanded="false" class="nav-link dropdown-toggle text-white mr-2" data-toggle="dropdown" id="navbarDropdownMenuLink"> О НАМА </a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu bg-blue subMenu1">
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/uprava">
+                                                        УПРАВА
+                                                    </a>
+</li>
+<li class="dropdown-submenu subMenu1Item">
+<a class="dropdown-item dropdown-toggle text-white" href="/rsc/kzapolozaje">ЗАПОШЉАВАЊЕ</a>
+<ul class="dropdown-menu bg-blue subMenu2">
+<li class="dropdown-submenu subMenu2Item">
+<a class="dropdown-item text-white" href="/rsc/kzapolozaje">
+                                                                    КОНКУРСИ ЗА ПОЛОЖАЈЕ
+                                                                </a>
+</li>
+<li class="dropdown-submenu subMenu2Item">
+<a class="dropdown-item text-white" href="/rsc/kzairmesta">
+                                                                    КОНКУРСИ ЗА ИЗВРШИЛАЧКА РАДНА МЕСТА
+                                                                </a>
+</li>
+</ul></li>
+</ul>
+</li></ul>
+
+<li class="nav-item mainMenuItem">
+<a class="nav-link text-white" href="/rsc/statisticki_podaci">
+                                        СТАТИСТИЧКИ ПОДАЦИ
+                                    </a>
+</li>
+<li class="nav-item dropdown mainMenuItem">
+<a aria-expanded="false" class="nav-link dropdown-toggle text-white mr-2" data-toggle="dropdown" id="navbarDropdownMenuLink"> ПРОПИСИ </a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu bg-blue subMenu1">
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/zakoni">
+                                                        ЗАКОНИ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/uredbe">
+                                                        УРЕДБЕ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/pravilnici">
+                                                        ПРАВИЛНИЦИ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/odluke">
+                                                        ОДЛУКЕ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/uputstva">
+                                                        УПУТСТВА
+                                                    </a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown mainMenuItem">
+<a aria-expanded="false" class="nav-link dropdown-toggle text-white mr-2" data-toggle="dropdown" id="navbarDropdownMenuLink"> ДОКУМЕНТА </a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu bg-blue subMenu1">
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/informator">
+                                                        ИНФОРМАТОР О РАДУ
+                                                    </a>
+</li>
+<li class="dropdown-submenu subMenu1Item">
+<a class="dropdown-item dropdown-toggle text-white" href="/rsc/zkontrolneliste">ИНСПЕКЦИЈСКИ НАДЗОР</a>
+<ul class="dropdown-menu bg-blue subMenu2">
+<li class="dropdown-submenu subMenu2Item">
+<a class="dropdown-item text-white" href="/rsc/zkontrolneliste">
+                                                                    КОНТРОЛНЕ ЛИСТЕ
+                                                                </a>
+</li>
+<li class="dropdown-submenu subMenu2Item">
+<a class="dropdown-item text-white" href="/rsc/kontrolneliste">
+                                                                    ПЛАН ИНСПЕКЦИЈСКОГ НАДЗОРА
+                                                                </a>
+</li>
+</ul></li>
+</ul>
+<li class="dropdown-submenu subMenu1Item">
+<a class="dropdown-item dropdown-toggle text-white" href="/rsc/smernice">ЗСПНФТ</a>
+<ul class="dropdown-menu bg-blue subMenu2">
+<li class="dropdown-submenu subMenu2Item">
+<a class="dropdown-item text-white" href="/rsc/smernice">
+                                                                    СМЕРНИЦЕ
+                                                                </a>
+</li>
+<li class="dropdown-submenu subMenu2Item">
+<a class="dropdown-item text-white" href="/rsc/indikatori">
+                                                                    ИНДИКАТОРИ
+                                                                </a>
+</li>
+<li class="dropdown-submenu subMenu2Item">
+<a class="dropdown-item text-white" href="/rsc/preporuke">
+                                                                    ПРЕПОРУКЕ
+                                                                </a>
+</li>
+<li class="dropdown-submenu subMenu2Item">
+<a class="dropdown-item text-white" href="/rsc/npriz">
+                                                                    НАЦИОНАЛНА ПРОЦЕНА РИЗИКА
+                                                                </a>
+</li>
+</ul></li>
+
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/javnenabavke">
+                                                        ЈАВНЕ НАБАВКЕ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/budzet">
+                                                        БУЏЕТ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/zastita">
+                                                        ЗАШТИТА ПОДАТАКА О ЛИЧНОСТИ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/zastitau">
+                                                        ЗАШТИТА УЗБУЊИВАЧА
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/otabla">
+                                                        ОГЛАСНА ТАБЛА
+                                                    </a>
+</li>
+
+</li>
+<li class="nav-item dropdown mainMenuItem">
+<a aria-expanded="false" class="nav-link dropdown-toggle text-white mr-2" data-toggle="dropdown" id="navbarDropdownMenuLink"> ПРИРЕЂИВАЧИ </a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu bg-blue subMenu1">
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/spisakpnaziv">
+                                                        СПИСАК ПРИРЕЂИВАЧА
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/spisakplokacije">
+                                                        ЛОКАЦИЈЕ ПРИРЕЂИВАЧА
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/kakododsd">
+                                                        КАКО ДО ДОБИЈАЊА ОДОБРЕЊА
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/izvestaji">
+                                                        ОБРАСЦИ ЗА ИЗВЕШТАВАЊЕ
+                                                    </a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown mainMenuItem">
+<a aria-expanded="false" class="nav-link dropdown-toggle text-white mr-2" data-toggle="dropdown" id="navbarDropdownMenuLink"> ОДГОВОРНО КЛАЂЕЊЕ </a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu bg-blue subMenu1">
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/zodnelegalnog">
+                                                        ЗАШТИТА ОД НЕЛЕГАЛНОГ КЛАЂЕЊА
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/usamorizko">
+                                                        УПИТНИК ЗА САМОПРОЦЕНУ РИЗИКА ОД КОЦКАЊА
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/oklad">
+                                                        ОДГОВОРНО КЛАЂЕЊЕ - ПРИРЕЂИВАЧИ
+                                                    </a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown mainMenuItem">
+<a aria-expanded="false" class="nav-link dropdown-toggle text-white mr-2" data-toggle="dropdown" id="navbarDropdownMenuLink"> ОВЛАШЋЕНЕ ЛАБОРАТОРИЈЕ </a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu bg-blue subMenu1">
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/olaboratorije">
+                                                        ОВЛАШЋЕНЕ ЛАБОРАТОРИЈЕ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/olica">
+                                                        ОВЛАШЋЕНА ПРАВНА ЛИЦА ЗА ПОПРАВКУ
+                                                    </a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown mainMenuItem">
+<a aria-expanded="false" class="nav-link dropdown-toggle text-white mr-2 active" data-toggle="dropdown" id="navbarDropdownMenuLink"> ВЕСТИ </a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu bg-blue subMenu1">
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/aktuelnosti">
+                                                        АКТУЕЛНОСТИ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/saopstenja">
+                                                        САОПШТЕЊА
+                                                    </a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown mainMenuItem">
+<a aria-expanded="false" class="nav-link dropdown-toggle text-white mr-2" data-toggle="dropdown" id="navbarDropdownMenuLink"> АРХИВА </a>
+<ul aria-labelledby="navbarDropdownMenuLink" class="dropdown-menu bg-blue subMenu1">
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/ainformator">
+                                                        ИНФОРМАТОР О РАДУ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/abudzet">
+                                                        БУЏЕТ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/aostdok">
+                                                        ОСТ. ДОКУМЕНТИ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/ajavnenabavke">
+                                                        ЈАВНЕ НАБАВКЕ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/azaposlenje">
+                                                        ЗАПОШЉАВАЊЕ
+                                                    </a>
+</li>
+<li class="subMenu1Item">
+<a class="dropdown-item text-white" href="/rsc/aotabla">
+                                                        ОГЛАСНА ТАБЛА
+                                                    </a>
+</li>
+</ul>
+</li>
+<li class="nav-item mainMenuItem">
+<a class="nav-link text-white" href="/rsc/kontakt">
+                                        КОНТАКТ
+                                    </a>
+</li>
+
+</div>
+</div>
+</div>
+</nav>
+</div>
+<div class="bs-canvas bs-canvas-anim bs-canvas-right position-fixed bg-light h-100" id="bs-canvas-right">
+<div class="w-100 h-100">
+<ul class="hamburgerMenuMain bg-secondary">
+<li class="hamburgerMenuMainItem">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle text-wrap text-black-50"> О НАМА </a>
+<ul class="hamburgerMenuSubMenu">
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/uprava">
+                                            УПРАВА
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem">
+<a class="dropdown-toggle text-wrap text-black-50">ЗАПОШЉАВАЊЕ</a>
+<ul class="hamburgerMenuSubMenuLevel2">
+<li class="hamburgerMenuSubItem">
+<a class="text-black-50 text-wrap" href="/rsc/kzapolozaje">
+                                                        КОНКУРСИ ЗА ПОЛОЖАЈЕ
+                                                    </a>
+</li>
+<li class="hamburgerMenuSubItem">
+<a class="text-black-50 text-wrap" href="/rsc/kzairmesta">
+                                                        КОНКУРСИ ЗА ИЗВРШИЛАЧКА РАДНА МЕСТА
+                                                    </a>
+</li>
+</ul></li>
+</ul>
+</li></ul>
+
+<li class="hamburgerMenuMainItem text-wrap">
+<a class="nav-link text-wrap text-black-50" href="/rsc/statisticki_podaci">
+                            СТАТИСТИЧКИ ПОДАЦИ
+                        </a>
+</li>
+<li class="hamburgerMenuMainItem">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle text-wrap text-black-50"> ПРОПИСИ </a>
+<ul class="hamburgerMenuSubMenu">
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/zakoni">
+                                            ЗАКОНИ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/uredbe">
+                                            УРЕДБЕ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/pravilnici">
+                                            ПРАВИЛНИЦИ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/odluke">
+                                            ОДЛУКЕ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/uputstva">
+                                            УПУТСТВА
+                                        </a>
+</li>
+</ul>
+</li>
+<li class="hamburgerMenuMainItem">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle text-wrap text-black-50"> ДОКУМЕНТА </a>
+<ul class="hamburgerMenuSubMenu">
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/informator">
+                                            ИНФОРМАТОР О РАДУ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem">
+<a class="dropdown-toggle text-wrap text-black-50">ИНСПЕКЦИЈСКИ НАДЗОР</a>
+<ul class="hamburgerMenuSubMenuLevel2">
+<li class="hamburgerMenuSubItem">
+<a class="text-black-50 text-wrap" href="/rsc/zkontrolneliste">
+                                                        КОНТРОЛНЕ ЛИСТЕ
+                                                    </a>
+</li>
+<li class="hamburgerMenuSubItem">
+<a class="text-black-50 text-wrap" href="/rsc/kontrolneliste">
+                                                        ПЛАН ИНСПЕКЦИЈСКОГ НАДЗОРА
+                                                    </a>
+</li>
+</ul></li>
+</ul>
+<li class="hamburgerMenuSubItem">
+<a class="dropdown-toggle text-wrap text-black-50">ЗСПНФТ</a>
+<ul class="hamburgerMenuSubMenuLevel2">
+<li class="hamburgerMenuSubItem">
+<a class="text-black-50 text-wrap" href="/rsc/smernice">
+                                                        СМЕРНИЦЕ
+                                                    </a>
+</li>
+<li class="hamburgerMenuSubItem">
+<a class="text-black-50 text-wrap" href="/rsc/indikatori">
+                                                        ИНДИКАТОРИ
+                                                    </a>
+</li>
+<li class="hamburgerMenuSubItem">
+<a class="text-black-50 text-wrap" href="/rsc/preporuke">
+                                                        ПРЕПОРУКЕ
+                                                    </a>
+</li>
+<li class="hamburgerMenuSubItem">
+<a class="text-black-50 text-wrap" href="/rsc/npriz">
+                                                        НАЦИОНАЛНА ПРОЦЕНА РИЗИКА
+                                                    </a>
+</li>
+</ul></li>
+
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/javnenabavke">
+                                            ЈАВНЕ НАБАВКЕ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/budzet">
+                                            БУЏЕТ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/zastita">
+                                            ЗАШТИТА ПОДАТАКА О ЛИЧНОСТИ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/zastitau">
+                                            ЗАШТИТА УЗБУЊИВАЧА
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/otabla">
+                                            ОГЛАСНА ТАБЛА
+                                        </a>
+</li>
+
+</li>
+<li class="hamburgerMenuMainItem">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle text-wrap text-black-50"> ПРИРЕЂИВАЧИ </a>
+<ul class="hamburgerMenuSubMenu">
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/spisakpnaziv">
+                                            СПИСАК ПРИРЕЂИВАЧА
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/spisakplokacije">
+                                            ЛОКАЦИЈЕ ПРИРЕЂИВАЧА
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/kakododsd">
+                                            КАКО ДО ДОБИЈАЊА ОДОБРЕЊА
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/izvestaji">
+                                            ОБРАСЦИ ЗА ИЗВЕШТАВАЊЕ
+                                        </a>
+</li>
+</ul>
+</li>
+<li class="hamburgerMenuMainItem">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle text-wrap text-black-50"> ОДГОВОРНО КЛАЂЕЊЕ </a>
+<ul class="hamburgerMenuSubMenu">
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/zodnelegalnog">
+                                            ЗАШТИТА ОД НЕЛЕГАЛНОГ КЛАЂЕЊА
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/usamorizko">
+                                            УПИТНИК ЗА САМОПРОЦЕНУ РИЗИКА ОД КОЦКАЊА
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/oklad">
+                                            ОДГОВОРНО КЛАЂЕЊЕ - ПРИРЕЂИВАЧИ
+                                        </a>
+</li>
+</ul>
+</li>
+<li class="hamburgerMenuMainItem">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle text-wrap text-black-50"> ОВЛАШЋЕНЕ ЛАБОРАТОРИЈЕ </a>
+<ul class="hamburgerMenuSubMenu">
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/olaboratorije">
+                                            ОВЛАШЋЕНЕ ЛАБОРАТОРИЈЕ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/olica">
+                                            ОВЛАШЋЕНА ПРАВНА ЛИЦА ЗА ПОПРАВКУ
+                                        </a>
+</li>
+</ul>
+</li>
+<li class="hamburgerMenuMainItem">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle text-wrap text-black-50 current"> ВЕСТИ </a>
+<ul class="hamburgerMenuSubMenu">
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/aktuelnosti">
+                                            АКТУЕЛНОСТИ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/saopstenja">
+                                            САОПШТЕЊА
+                                        </a>
+</li>
+</ul>
+</li>
+<li class="hamburgerMenuMainItem">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle text-wrap text-black-50"> АРХИВА </a>
+<ul class="hamburgerMenuSubMenu">
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/ainformator">
+                                            ИНФОРМАТОР О РАДУ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/abudzet">
+                                            БУЏЕТ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/aostdok">
+                                            ОСТ. ДОКУМЕНТИ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/ajavnenabavke">
+                                            ЈАВНЕ НАБАВКЕ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/azaposlenje">
+                                            ЗАПОШЉАВАЊЕ
+                                        </a>
+</li>
+<li class="hamburgerMenuSubItem text-wrap">
+<a class="text-black-50 text-wrap" href="/rsc/aotabla">
+                                            ОГЛАСНА ТАБЛА
+                                        </a>
+</li>
+</ul>
+</li>
+<li class="hamburgerMenuMainItem text-wrap">
+<a class="nav-link text-wrap text-black-50" href="/rsc/kontakt">
+                            КОНТАКТ
+                        </a>
+</li>
+
+</div>
+</div>
+<div class="container-fluid w-100 p-0" id="cont" style="position: relative; top: 270px; min-height: calc(100% - 270px)">
+<div class="container-fluid w-100 p-0" style="padding-bottom: 149px !important">
+<div>
+<div class="container-fluid home_content_layout">
+<div class="row m-0 p-0">
+<div class="col-12 col-xl-2 p-0">
+<ul class="ml-0 pl-0 w-100 d-flex d-xl-block">
+<li class="w-xl-100 mr-2 mb-3">
+<h3 class="w-100 badge bg-blue text-white font-size-20" id="side_menu_header">
+        ВЕСТИ
+      </h3>
+</li>
+<li class="d-none d-xl-block">
+<a class="text-blue line_h mr-2" href="/rsc/aktuelnosti">
+<u> АКТУЕЛНОСТИ </u>
+</a>
+</li>
+<li class="d-none d-xl-block">
+<a class="text-blue line_h mr-2" href="/rsc/saopstenja">
+         САОПШТЕЊА 
+      </a>
+</li>
+</ul>
+</div>
+<div class="col-xl-10 col-12">
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Саопштење Управе за игре на срећу поводом рада платформе „STOPKOCKI.RS“
+                                            
+                                        </p>
+<p class="date header-color">09-10-2026</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<div align="justify">Поводом објављивања платформе „stopkocki.rs“ која приказује локације објеката у којима се приређују игре на срећу и њихову удаљеност од образовних установа, као и њихову међусобну удаљеност, Управа за игре на срећу указује да је Законом о играма на срећу („Сл. гласник РС“, бр. 18/20 и 94/24) прописан начин на који се утврђује да ли одређена локација испуњава прописане услове за приређивање посебних игара на срећу на аутоматима, односно клађење.</div><div align="justify"><br/>Наиме, удаљеност, односно најкраћи безбедни пешачки пут, утврђује се на основу уверења Републичког геодетског завода, као надлежног органа за издавање уверења, а које се издаје на основу прибављене претходне документације, мишљења вештака саобраћајне струке о најкраћем безбедном пешачком путу и елабората о извршеном мерењу тог пута од стране овлашћене геодетске организације, односно геометра.</div><div align="justify"><br/></div><div align="justify">С тим у вези, податак о географској удаљености приказан на интернет мапи „OpenStreetMap“ или другим интернет платформама не представља меродаван доказ о испуњености, односно неиспуњености, законом прописаних услова локације.</div><div align="justify"><br/>Удаљеност између основних и средњих школа и кладионица, односно аутомат клубова, као и међусобна удаљеност кладионица и аутомат клубова не утврђује се и не мери на произвољан начин (корацима, ваздушном линијом, уз помоћ мобилних телефона, „Google Maps“-а, „OpenStreetMap“-а и слично), већ се сходно одредбама Закона о играма на срећу утврђује на основу најкраћег безбедног пешачког пута, и то од најближе ивице зграде образовне установе до улаза у кладионицу, односно аутомат клуб, а када је у питању међусобна удаљеност кладионица и аутомат клубова, од најближег улаза у један објекат до најближег улаза у други објекат.</div><div align="justify"><br/>Приликом утврђивања најкраће путање за пешаке, обавезно се разматра и безбедност те путање. Овлашћени геометар и вештак саобраћајне струке изласком на терен утврђују стање на терену, између осталог одређују безбедност путање за пешаке и тачну најближу ивицу зграде образовне установе, односно тачно место улаза у кладионицу или аутомат клуба од кога се мери.</div><div align="justify"><br/>Дакле, иако је на платформи „stopkocki.rs“ наведено да су локације кладионица и аутомат клубова преузете са интернет презентације Управе за игре на срећу, ове локације и њихове  удаљености не могу се узети као тачне, будући да се мерењем наведене удаљености преко дигиталних мапа не може утврдити која је путања безбедна за пешаке, нити се може прецизно одредити где се тачно налази улаз кладионице, односно аутомат клуба, као ни најближа ивица зграде школе.</div><div align="justify"><br/>Такође, важно је указати да се међусобна удаљеност од 100 метара између два објекта у којима се приређују посебне игре на срећу примењује од 11. априла 2020. године када је Законом о играма на срећу („Сл. гласник РС“, бр. 18/20) први пут уведено ово ограничење у погледу удаљености, те је одредбом члана 138. став 3. тог закона прописано да се ограничење у погледу удаљености између два аутомат клуба, или између две кладионице, односно између аутомат клуба и кладионице или играчнице не примењује за локацију на којој је приређивач имао одобрење за приређивање посебних игара на срећу на аутоматима, односно за приређивање посебних игара на срећу – клађење, пре почетка примене овог закона.<br/><br/>Према томе, минимална удаљеност од 100 метара између два објекта у којима се приређују игре на срећу примењује се за сваку нову локацију одобрену почев од 11. априла 2020. године, док се за локације одобрене пре наведеног датума ово ограничење не примењује. <br/><br/>Ова платформа не узима у обзир ни ову законску норму, па тако приказује велики број локација које „наводно“ не испуњавају законски услов њихове међусобне удаљености од 100 метара.<br/><br/>Подношење великог броја генерисаних представки Управи за игре на срећу на основу нетачних података објављених на овој платформи, указују на чињеницу да се исте не користе за стварно указивање на незаконитост, већ ради остваривања интереса који нису у складу са циљем ради ког је право на представку установљено.     <br/><br/>У том смислу тенденциозност објављивања ове платформе се нарочито огледа у чињеници да су наведени подаци о локацијама јавно доступни у оквиру Регистра игара на срећу на интернет презентацији Управе за игре на срећу, те сматрамо да нема места ни оправдања за изношење недокументованих, нетачних информација којима се узнемирава и обмањује јавност.<br/><br/>Будући да подношење очигледно неоснованих представки указује на злоупотребу права на исту, Управа за игре на срећу предузеће мере ради омогућавања несметаног и правилног рада државног органа, укључујући и пријаву надлежним органима.   <br/><br/>Напослетку, указујемо да игре на срећу представљају законом уређену и дозвољену делатност која се може обављати искључиво под условима прописаним Законом о играма на срећу и подзаконским актима донетим на основу тог закона, док Управа за игре на срећу континуирано врши контролу законитости пословања приређивача и предузима мере из своје надлежности, које у случајевима када се утврди да приређивач не испуњава услове локације имају за последицу одузимање одобрења за предметну локацију, те ће и убудуће, у оквиру својих надлежности, наставити да предузима мере ради обезбеђивања примене прописа и законитог приређивања игара на срећу. <br/></div>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/198">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Смернице за заштиту корисника од нелегалног клађења путем интернета
+                                            
+                                        </p>
+<p class="date header-color">18-05-2026</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>„НЕЛЕГАЛНЕ ИГРЕ НА СРЕЋУ НА ИНТЕРНЕТУ - ПРЕПОЗНАТИ, ИЗБЕЋИ, ПРИЈАВИТИ"</p><p><br/></p><p>Управа за игре на срећу Министарства финансија Републике Србије и Удружење приређивача игара на срећу СПИС израдили су информативно-едукативну брошуру посвећену проблематици неовлашћеног приређивања игара на срећу путем интернета. Документ је настао као резултат заједничког ангажовања, са циљем подизања свести јавности о ризицима повезаним са нелегалним играма на срећу на интернету.</p><p><br/></p><p>
+</p><p>Брошура пружа свеобухватан преглед кључних тема: од објашњења шта су нелегалне игре на срећу и како их разликовати од законитих понуда, до конкретних упутстава за препознавање упозоравајућих знакова и маркетиншких замки које неовлашћени приређивачи користе. Посебна пажња посвећена је заштити малолетних лица, чије је учешће у играма на срећу изричито забрањено важећим прописима Републике Србије.</p><p><br/></p><p>
+</p><p>Документ такође садржи практичну контролну листу коју сви могу користити пре коришћења било које онлајн платформе за игре на срећу, као и јасно упутство о начину пријављивања сумњивих понуда Управи за игре на срећу. За питања у вези са зависношћу од игара на срећу, брошура упућује на релевантне контакте за стручну помоћ.</p><p><br/></p><p>
+</p><p>Грађанима се препоручује да пре коришћења било које онлајн понуде (преко интернета) провере да ли се приређивач налази на званичном Списку приређивача доступном на веб презентацији Управе за игре на срећу.</p><p><br/></p><p>
+</p><p>Брошура (Смернице) и контролна листа се могу видети у посебном одељку <a href="https://uis.gov.rs/rsc/zodnelegalnog" style="background-color: rgb(255, 255, 255);" target="_blank">Одговорно клађење</a>.</p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/194">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="
+                                            Смернице за заштиту корисника од нелегалног клађења путем интернета
+                                        " class="w-article-image rounded" src="/static/uploads/3878_vizual1.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Обавештење Управе за игре на срећу
+                                            
+                                        </p>
+<p class="date header-color">17-04-2025</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Управа за игре на срећу обавештава све приређиваче игара на срећу и заинтересована лица,  да су  на сајту Управе доступна усвојена подзаконска акта за спровођење Закона о играма на срећу („Службени гласник РС“ бр. 18/20 и 94/24), односно нови правилници као и пречишћени текстови измена и допуна постојећих правилника.</p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/185">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Измењена Уредба о ближим условима, начину и поступку за издавање дозволе за приређивање посебних игара на срећу у играчницама
+                                            
+                                        </p>
+<p class="date header-color">25-03-2025</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Уредба о изменама Уредбе о ближим условима, начину и поступку за издавање дозволе за приређивање посебних игара на срећу у играчницама објављена је у Службеном гласнику РС, број 27/2025 од 24.03.2025. године и ступа на снагу осмог дана од дана објављивања, односно од 01.04.2025.године.<br/><br/>У наведеној уредби измењен је минималан износ накнаде у понуди за добијање дозволе са 500.000 евра на 1.000.000 евра.  <br/><br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/182">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Обавештење o промени структуре позива на број одобрења од 01.01.2025. године
+                                            
+                                        </p>
+<p class="date header-color">07-02-2025</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Почев од 01.01.2025. године почела је примена одредбе прописане Правилником о условима и начину вођења рачуна за уплату јавних прихода и распоред средстава са тих рачуна, која се односи на формирање позива на број одобрења по моделу 97 код уплате јавних прихпода и примања. <br/>Информација о начину плаћања републичких административних такси, као и свих накнада за приређивање игара на срећу налази се на следећем линку: <a href="https://uis.gov.rs/rsc/kakododsd" target="_blank">https://uis.gov.rs/rsc/kakododsd</a><br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/179">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Обавештење о роковима за усклађивање пословања приређивача, овлашћених лабораторија и правних лица за поправку столова и аутомата за игре на срећу са изменама, односно допунама одредаба Закона о играма на срећу („Службени гласник РС“, бр. 18/20, 94/2024)
+                                            
+                                        </p>
+<p class="date header-color">31-12-2024</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Управа за игре на срећу обавештава све приређиваче игара на срећу, овлашћене лабораторије и правна лица за поправку столова и аутомата за игре на срећу, да је чланом 68. Закона о изменама и допунама Закона о играма на срећу („Службени гласник РС“, бр. 94/2024) који је ступио на снагу 06.12.2024. године, а у примени је од 06.01.2025. године, прописана обавеза усклађивања пословања приређивача са изменама, односно допунама одредаба Закона о играма на срећу („Службени гласник РС“, бр. 18/20), и то:<br/>-    У року од 180 дана од дана почетка примене Закона о изменама и допунама Закона о играма на срећу, односно од 06.01.2025. године, приређивачи су дужни да ускладе своје пословање са обавезом подношења захтева у електронском облику преко информационо – комуникационог система Управе, која је прописана у чл. 8а, 37, 40, 43, 46, 68, 69, 83, 84, 96. и 97. Закона о играма на срећу, као и да своје пословање ускладе са изменама, односно допунама одредаба чл. 6, 49, 62, 73, 88, 89, 95, 95а, 102а, 102б, 113а и 115б. овог закона;<br/>-    У року од 180 дана од дана почетка примене Закона о изменама и допунама Закона о играма на срећу, односно од 06.01.2025. године, овлашћене лабораторије и правна лица за поправку столова и аутомата за игре на срећу дужна су да ускладе своје пословање са новим одредбама члана 115а Закона о играма на срећу;<br/>-    До 1. јануара 2026. године, приређивачи су дужни да своје пословање ускладе са изменама, односно допунама одредаба чл. 44, 94. и 115. Закона о играма на срећу, као и са одредбама чл. 50, 64. и 81. овог закона;<br/>-    До 1. јула 2026. године, приређивачи посебних игара на срећу на аутоматима, односно посебних игара на срећу - клађење дужни су да своје пословање ускладе са допунама члана 59. и одредбама новог члана 81а Закона о играма на срећу;<br/>Такође, обавештавамо приређиваче да се накнаде за одобрења и приређивање игара на срећу у складу са изменама, односно допунама одредаба чл. 54, 75, 76, 90, 91, 101. и 102. Закона о играма на срећу обрачунавају од првог дана следећег месеца од дана почетка примене Закона о изменама и допунама Закона о играма на срећу, односно почев од 01.02.2025. године.<br/>Накнаде за одобрење, односно приређивање за сваку посебну, неодвојиву целину мултиаутомата у складу са изменама, односно допунама одредаба чл. 75. и 76. Закона о играма на срећу, обрачунавају се од првог дана следећег месеца од дана истека рока од 180 дана од дана почетка примене Закона о изменама и допунама Закона о играма на срећу, односно почев од 01.08.2025. године. <br/><br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/173">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Усвојен Закон о изменама и допунама Закона о играма на срећу
+                                            
+                                        </p>
+<p class="date header-color">06-12-2024</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Управа за игре на срећу обавештава приређиваче и заинтересована лица да је Народна скупштина Републике Србије дана 27.11.2024. године, усвојила Закон о изменама и допунама Закона о играма на срећу, који је објављен у Службеном гласнику РС, број 94/2024 од 28.11.2024. године.<br/>Закон о изменама и допунама Закона о играма на срећу ступа на снагу осмог дана од дана објављивања, односно 06.12.2024. године, а примењује се по истеку 30 дана од дана ступања на снагу, почев од 06.01.2025. године. <br/>Закон о изменама и допунама Закона о играма на срећу, као и пречишћен текст Закона о играма на срећу са усвојеним изменама и допунама, објављен је на веб презентацији Управе за игре на срећу <a href="https://www.uis.gov.rs/rsc/zakoni" target="_blank">https://www.uis.gov.rs/rsc/zakoni</a>.<br/><br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/170">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Примена Закона о играма на срећу у вези 100 метара међусобне удаљености објеката у којима се приређују игре на срећу
+                                            
+                                        </p>
+<p class="date header-color">21-10-2024</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Поводом  учесталог иступања у јавности и тумачења одредаба чл.67. и 82.  Закона о играма на срећу („Службени гласник РС“, број 18/2020), у циљу истинитог и тачног информисања јавности, Управа за игре на срећу даје следеће саопштење:<br/><br/>Утврђивање испуњености услова за добијање одобрења за приређивање посебних игара на срећу на аутоматима и посебних игара на срећу-клађење, Управа за игре на срећу  обавља у управном поступку, који се води по захтеву правног лица за добијање одобрења за приређивање.<br/><br/>Један од законом прописаних услова за давање одобрења за приређивање посебних игара на срећу на аутоматима и посебних игара на срећу - клађење јесте и услов локације садржан у одредбама члана 67. став 3. и члана 82. став 3. Закона о играма на срећу („Службени гласник РС“, број 18/2020), којима је прописана минимална међусобна удаљеност од 100 метара између два објеката у којима се приређују игре на срећу.<br/><br/>На основу важеће законске регулативе у области игара на срећу која се односи на локацијске услове, указујемо на одредбе члана 138. став 3. Закона о играма на срећу („Службени гласник РС“, број 18/2020) којим је прописано да се изузетно од одредбе члана 67. став 3. и члана 82. став 3. Закона, ограничење у погледу удаљености између два аутомат клуба, или између две кладионице, односно између аутомат клуба и кладионице или играчнице не примењује за локацију на којој је приређивач имао одобрење за приређивање посебних игара на срећу на аутоматима, односно за приређивање посебних игара на срећу – клађење, пре почетка примене овог закона.<br/><br/>Сходно наведеном, ограничење у погледу међусобне удаљености од 100 метара између два објекта у којима се приређују игре на срећу, не примењује се за локацију на којој је приређивач имао одобрење за приређивање посебних игара на срећу на аутоматима, односно за приређивање посебних игара на срећу - клађење, пре почетка примене Закона о играма на срећу (“Службени гласник РС“, бр.18/2020), већ само за локације које се отварају од 11.04.2020. године, односно од дана примене важећег Закона.<br/><br/>Као пример када се примењује прописани изузетак из члана 138. став 3. Закона о играма на срећу („Службени гласник РС“, број 18/2020) могу послужити објекти за игре на срећу у Београду на Зеленом венцу, који се често наводе као објекти који не испуњавају законске услове о међусобној удаљености.<br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/158">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Jавнa расправa о Нацрту закона о изменама и допунама Закона о играма на срећу
+                                            
+                                        </p>
+<p class="date header-color">11-09-2024</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Министарствo финансија обавештава јавност да ће у периоду од 11. септембра до 30. септембра 2024. године спроводити јавну расправу о Нацрту Закона о изменама и допунама Закона о играма на срећу (у даљем тексту: Нацрт закона).<br/><br/>Министарство финансија позива све заинтересоване учеснике да узму учешће у јавној расправи и да своје примедбе, предлоге и сугестије доставе путем електронске поште на адресу: igrenasrecu@mfin.gov.rs, путем портала е-Консултације и писaним путем на адресу: Министарство финансија, Кнеза Милоша 20, 11000 Београд, са назнаком „Јавна расправа о Нацрту закона о изменама и допунама Закона о играма на срећу”.<br/> <br/>Примедбе, предлози и сугестије достављају се на обрасцу који се може преузети уз текст Нацрта закона, у садржају наведеном на обрасцу.<br/><br/>Текст Нацрта закона о изменама и допунама Закона о играма на срећу, као и остала документа можете пронаћи овде:</p><p><br/></p><p><a href="https://uis.gov.rs/static/uploads/2324_Nacrt_zakona_o_izmenama_i_dopunama_zakona_o_igrama_na_srecu.pdf" target="_blank">Нацрт закона о изменама и допунама закона о играма на срећу</a></p><p><a href="https://uis.gov.rs/static/uploads/2315_Zakljucak_o_sprovodjenju_javne_rasprave.pdf" target="_blank">Закључак о спровођењу јавне расправе</a></p><p><a href="https://uis.gov.rs/static/uploads/2321_Obrazlozenje_i_pregled_odredaba_koje_se_menjaju_i_dopunjuju.pdf" target="_blank">Образложење и преглед одредаба које се мењају и допуњују</a></p><p><a href="https://uis.gov.rs/static/uploads/2318_Program_javne_rasprave.pdf" target="_blank">Програм јавне расправе</a></p><p><a href="https://uis.gov.rs/static/uploads/2312_Obrazac_za_primedbe.doc">Образац за примедбе</a><br/></p><p><a href="https://uis.gov.rs/static/uploads/2420_uis-websit-post.pdf" target="_blank">Извештај о спроведеној јавној расправи</a><br/><br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/152">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Обавештење Управе за игре на срећу 
+                                            
+                                        </p>
+<p class="date header-color">29-12-2023</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Управа за игре на срећу Републике Србије обавештава приређиваче игара на срећу, државне институције и јавност да се од среде 03.01.2024 године захтеви приређивача и други поднесци подносе преко писарнице на адреси Београд, улица Балканска бр. 53, где се налазе и пословне просторије Управе за игре на срећу.<br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/149">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ О ПРЕСЕЉЕЊУ УПРАВЕ ЗА ИГРЕ НА СРЕЋУ
+                                            
+                                        </p>
+<p class="date header-color">28-11-2023</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p>Управа за игре на срећу Републике Србије обавештава приређиваче игара на срећу, државне институције и јавност да ће се од петка 01.12.2023. године пословне просторије Управе налазити на новој адреси у Београду, улица Балканска број 53.</p><p><br/>Захтеви приређивача и други поднесци се подносе, за сада, преко писарнице на досадашњој адреси Београд, улица Омладинских бригада број 1 (СИВ 3).</p><p><br/>О свим будућим изменама, Управа за игре на срећу издаће благовремено обавештење.<br/><br/><br/><br/>Управа за игре на срећу Републике Србије<br/><br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/140">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">10-10-2022</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+                                        
+                                            Управа за игре на срећу обавештава све приређиваче посебних игара на срећу преко средстава електронске комуникације да је дана 07.10.2022. године, на основу одредаба Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу преко средстава електронске комуникације („Службени гласник РС“, бр.152/20), донетo Упутство о измени и допуни Упутства за интеграцију информационо – комуникационог система приређивача са информационим системом Управе за игре на срећу и пречишћен текст Упутства за интеграцију информационо – комуникационог система приређивача са информационим системом Управе за игре на срећу.
+                                        
+                                    </div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/134">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">29-07-2022</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+                                        
+                                            Управа за игре на срећу обавештава све приређиваче посебних игара на срећу на аутоматима, посебних игара на срећу у играчницама, посебних игара на срећу – клађење и посебних игара на срећу преко средстава електронске комуникације да је дана 28.07.2022. године, на основу одредаба Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу преко средстава електронске комуникације („Службени гласник РС“, бр.152/20), Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу – клађење („Службени гласник РС“,бр.152/20), Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу на аутоматима („Службени гласник РС“, бр.152/20) и Правилника о садржини евиденција о основицама за обрачунавање и плаћање накнаде за приређивање посебних игара на срећу у играчницама и о садржини месечног обрачуна накнаде за приређивање тих игара („Службени гласник РС“, бр.152/20) донетo <a href="https://uis.gov.rs/static/uploads/1475_Uputstvo_o_izmeni_i_dopuni_uputstva_za_integraciju_IKS.pdf" target="_blank">Упутство о измени и допуни Упутства за интеграцију информационо – комуникационог система приређивача са информационим системом Управе за игре на срећу</a> и <a href="https://uis.gov.rs/static/uploads/1481_Uputstvo_za_integraciju_IKS_preciscen_tekst.pdf" target="_blank">пречишћен текст Упутства за интеграцију информационо – комуникационог система приређивача са информационим системом Управе за игре на срећу</a>.
+                                        
+                                    </div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/128">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">09-02-2022</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<div style="text-align: justify;">Управа за игре на срећу обавештава све приређиваче игара на срећу да је у Службеном гласнику Републике Србије бр. 13 од 04.02.2022. године, објављен <a href="https://uis.gov.rs/rsc/pravilnici" style="background-color: rgb(255, 255, 255);">Правилник</a> о изгледу и садржини постера са обавештењем, односно изгледом и садржином упозорења о забрани учествовања малолетних лица у играма на срећу уз одговарајући текст упозорења о превенцији болести зависности, који ступа на снагу осам дана од дана објављивања у „Службеном гласнику Републике Србије”, односно 12.02.2022. године.</div><div style="text-align: justify; ">У складу са чланом 3. став 11. наведеног правилника, постер прописаног изгледа и садржине графички припремљен за штампу у .pdf формату, можете преузети на <a href="https://uis.gov.rs/static/uploads/1358_poster.pdf" target="_blank">интернет презентацији Управе за игре</a> на срећу и Министарства здравља.</div>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/122">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">01-11-2021</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<div style="text-align: justify;">Приликом усклађивања пословања приређивача посебних игара на срећу у складу са чланом 138. Закона о играма на срећу (“Сл.гласник РС”, бр. 18/2020) пристигао је одређени број питања приређивача. Одговори могу да се виде <a href="https://uis.gov.rs/rsc/qa" style="background-color: rgb(255, 255, 255);" target="_blank">овде</a> као и у секцији Питања и одговори  у горњем менију сајта Управе.</div>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/113">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">01-11-2021</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<div style="text-align: justify;">Управа за игре на срећу обавештава све приређиваче посебних игара на срећу на аутоматима, посебних игара на срећу у играчницама, посебних игара на срећу – клађење и посебних игара на срећу преко средстава електронске комуникације да је дана 29.10.2021. године, на основу одредаба Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу преко средстава електронске комуникације („Службени гласник РС“, бр.152/20), Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу – клађење („Службени гласник РС“,бр.152/20), Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу на аутоматима („Службени гласник РС“, бр.152/20) и Правилника о садржини евиденција о основицама за обрачунавање и плаћање накнаде за приређивање посебних игара на срећу у играчницама и о садржини месечног обрачуна накнаде за приређивање тих игара („Службени гласник РС“, бр.152/20) донетo <a href="https://uis.gov.rs/static/uploads/1202_Izmena_i_dopuna_uputstva_konacno_29102021-.pdf" style="background-color: rgb(255, 255, 255);" target="_blank">Упутство о изменама и допунама Упутства за интеграцију информационо – комуникационог система приређивача са информационим системом Управе за игре на срећу</a> и <a href="https://uis.gov.rs/static/uploads/1205_uputstvo_29102021-PRECISCEN_TEKST.pdf" style="background-color: rgb(255, 255, 255);" target="_blank">пречишћен текст Упутства за интеграцију информационо – комуникационог система приређивача са информационим системом Управе за игре на срећу.</a></div>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/119">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">04-06-2021</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p style="text-align: justify; ">Управа за игре на срећу обавештава све приређиваче посебних игара на срећу на аутоматима, посебних игара на срећу у играчницама, посебних игара на срећу – клађење и посебних игара на срећу преко средстава електронске комуникације да је дана 03.06.2021. године, на основу одредаба Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу преко средстава електронске комуникације („Службени гласник РС“, бр.152/20), Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу – клађење („Службени гласник РС“,бр.152/20), Правилника о информационо-комуникационом систему за приређивање посебних игара на срећу на аутоматима („Службени гласник РС“, бр.152/20) и  Правилника о садржини евиденција о основицама за обрачунавање и плаћање накнаде за приређивање посебних игара на срећу у играчницама и о садржини месечног обрачуна накнаде за приређивање тих игара („Службени гласник РС“, бр.152/20) донето <a href="https://uis.gov.rs/static/uploads/878_Uputstvo_za_integraciju_informaciono-komunikacionog_sistema_prireivaca_sa_informacionim_sistemom_Uprave_za_igre_na_srecu.pdf" target="_blank">Упутство за интеграцију информационо – комуникационог система приређивача са информационим системом</a> Управе за игре на срећу.</p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/95">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">04-06-2021</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p style="text-align: justify; ">Управа за игре на срећу обавештава све приређиваче посебних игара на срећу да су правна лица „Central point“ д.о.о. Београд и „Game lab“ д.о.о. Београд, решењем министра финансија овлашћени за поправку столова и аутомата за игре на срећу, на начин и по поступку који је прописан одредбама Закона о играма на срећу („Службени гласник РС“, бр. 18/2020) и подзаконским актима у области приређивања посебних игара на срећу.</p><p style="text-align: justify; "><br/></p><p style="text-align: justify; ">     1. Central point doo:
+</p><p style="text-align: justify; ">         <a href="http://www.central-point.net" target="_blank">www.central-point.net</a></p><p style="text-align: justify; ">         <a href="mailto:centralpoint@sbb.rs" target="_blank">centralpoint@sbb.rs</a>
+</p><p style="text-align: justify; ">         Тел. + 381 11 3283-291</p><p style="text-align: justify; ">                 + 381 11 2928-774<br/></p><p style="text-align: justify; "><br/></p><p style="text-align: justify; ">     2. Game lab doo: 
+</p><p style="text-align: justify; ">         <a href="mailto:game.lab.beograd@gmail.com" target="_blank">game.lab.beograd@gmail.com</a></p><p style="text-align: justify; ">         Тел.  +381 62 460-374<br/></p><p style="text-align: justify; "><br/></p><p style="text-align: justify; "><br/></p><p style="text-align: justify; ">
+</p><p style="text-align: justify; ">
+</p><p style="text-align: justify; ">
+</p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/98">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">01-06-2021</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p style="text-align: justify;">Управа за игре на срећу обавештава све приређиваче посебних игара на срећу да је министар финансија донео решење којим је Математички факултет – Универзитета у Београду, овлашћен да обавља послове лабораторије на начин и по поступку који је прописан одредбама Закона о играма на срећу и подзаконским актима у области приређивања посебних игара на срећу. 
+</p><p style="text-align: justify; ">Имајући у виду наведено, послове овлашћене лабораторије обављају Математички факултет – Универзитета у Београду и Војнотехнички институт у Београду при Министарству одбране.</p><p style="text-align: justify; "><br/></p><p style="text-align: justify; ">      1. Војнотехнички институт:</p><p style="text-align: justify; ">          Ратка Ресановића 1, 11030 Београд, Србија</p><p style="text-align: justify; ">          <a href="http://vti.mod.gov.rs/infolab/" style="background-color: rgb(255, 255, 255);" target="_blank">http://vti.mod.gov.rs/infolab/</a><br/></p><p style="text-align: justify; ">          <a href="mailto:infolab@vti.vs.rs" target="_blank">infolab@vti.vs.rs</a></p><p style="text-align: justify; ">          Тел:    +381 11 250 83 08<br/></p><p style="text-align: justify; ">          Факс: +381 11 250 84 74
+</p><p style="text-align: justify; "><br/></p><p style="text-align: justify;">      2. Математички факултет:</p><p style="text-align: justify;">          Студентски трг 16, Београд, Србија</p><p style="text-align: justify;">          <a href="http://ispitivanje.matf.bg.ac.rs/" target="_blank">http://ispitivanje.matf.bg.ac.rs/</a>
+</p><p style="text-align: justify;">          <a href="mailto:ispitivanje@matf.bg.ac.rs" style="background-color: rgb(255, 255, 255);" target="_blank">ispitivanje@matf.bg.ac.rs</a><br/></p><p style="text-align: justify;">          Tел:   +381 64 828 40 92</p><p style="text-align: justify;">
+<br/><br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/92">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="
+                                            ОБАВЕШТЕЊЕ
+                                        " class="w-article-image rounded" src="/static/uploads/875_MAT_FAKS_.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">17-03-2021</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p style="text-align: justify; ">Управа за игре на срећу обавештава заинтересоване да су на сајту доступне усвојене измене и допуне правилника, и то: Правилник o изменама и допунама правилника о техничким и функционалним карактеристикама столова и аутомата за игре на срећу, начину и поступку испитивања испуњености потребних услова („Службени гласники РС“ бр. 22/2021) и Правилник о изменама и допунама правилника о условима за обављање поправке столова и аутомата за игре на срећу („Службени гласники РС“ бр. 22/2021.). Наведени правилници примењују се од 01. априла 2021. године.</p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/89">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="image" class="w-article-image rounded" src="/static/img/defImgBig.png"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">18-01-2021</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p style="text-align: justify; ">Обавештавамо вас, да ће почев од 15.01.2021. године, у складу са Правилником о техничким и функционалним карактеристикама столова и аутомата за игре на срећу, начину и поступку испитивања испуњености потребних услова („Службени гласник РС“ бр. 152/20), који је ступио на снагу дана 26.12.2020. године, испитивање испуњености техничких и функционалних карактеристика столова и аутомата за игре на срећу обављати лабораторија овлашћена од стране министра финансија, односно Војнотехнички институт.</p><p style="text-align: justify; "><br/></p><p style="text-align: justify; ">          Војнотехнички институт:</p><p style="text-align: justify; ">          Ратка Ресановића 1, 11030 Београд, Србија</p><p style="text-align: justify; ">          <a href="http://vti.mod.gov.rs/infolab/" target="_blank">http://vti.mod.gov.rs/infolab/</a> </p><p style="text-align: justify; ">          <a href="маилто:infolab@vti.vs.rs" target="_blank">infolab@vti.vs.rs</a> </p><p style="text-align: justify; ">          Тел:    +381 11 250 83 08</p><p style="text-align: justify; ">          Факс: +381 11 250 84 74</p><p style="text-align: justify; "> </p><p style="text-align: justify; "> </p><p style="text-align: justify; "> </p><p style="text-align: justify; "> </p><p style="text-align: justify; "> </p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/72">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="
+                                            ОБАВЕШТЕЊЕ
+                                        " class="w-article-image rounded" src="/static/uploads/215_Pravila.jpg"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">14-01-2021</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p style="text-align: justify; ">Управа за игре на срећу обавештава заинтересоване да могу да погледају актуелну Уредбу о мерама за спречавање и сузбијање заразне болести COVID-19 ("Службени гласник РС", бр. 151 од 15. децембра 2020, 152 од 18. децембра 2020, 153 од 21. децембра 2020, 156 од 25. децембра 2020, 158 од 29. децембра 2020, 1 од 11. јануара 2021.) овде : <a href="http://www.pravno-informacioni-sistem.rs/SlGlasnikPortal/eli/rep/sgrs/vlada/uredba/2020/151/1/reg" target="_blank">Уредбе</a></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/70">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="
+                                            ОБАВЕШТЕЊЕ
+                                        " class="w-article-image rounded" src="/static/uploads/212_covid.jpg"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                ОБАВЕШТЕЊЕ
+                                            
+                                        </p>
+<p class="date header-color">25-12-2020</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p style="text-align: justify;">Управа за игре на срећу обавештава заинтересоване да су на сајту доступна усвојена подзаконска акта за спровођење Закона о играма на срећу (“Службени гласник РС” 18/20 од 03.03.2020. године).</p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/46">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="
+                                            ОБАВЕШТЕЊЕ
+                                        " class="w-article-image rounded" src="/static/uploads/218_Uredbe.jpg"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Е-ДОСТАВА
+                                            
+                                        </p>
+<p class="date header-color">16-11-2020</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<p style="text-align: justify; ">Управа за игре на срећу, уз подршку Канцеларије за информационе технологије и електронску управу, омогућила је на Порталу еУправа доставу електронских решења за приређивање посебних игара на срећу на аутоматима, клађење и преко средстава електронске комуникације, као и других потребних обавештења и аката. Ова услуга омогућава брзу, једноставну, поуздану и бесплатну доставу докумената.</p><p style="text-align: justify;"><br/></p><p style="text-align: justify; ">Уколико приређивач жели да му се документа достављају електронским путем, неопходно је да се региструје на Порталу еУправа како би му се доделило Јединствено електронско сандуче – еСандуче и на тај начин омогућило коришћење услуге електронске доставе.</p><p style="text-align: justify;"><br/></p><p style="text-align: justify;">Приређивач који се регистровао на Порталу еУправа треба о томе да обавести Управу за игре на срећу на е-mail:<a href="mailto:igre.na.srecu@uis.gov.rs" target="_blank">igre.na.srecu@uis.gov.rs</a></p><p style="text-align: justify;"><br/></p><p style="text-align: justify; ">Уколико електронски документ не буде преузет у року од 24h, достављање ће бити покушано поново, о чему ће у Јединственом електронском сандучету – еСандучету бити остављено обавештење. Када протекне 15 дана од дана остављања обавештења сматраће се да је електронски документ уручен.</p><p style="text-align: justify;"><br/></p><p style="text-align: justify;">Приређивачи који нису корисници Портала еУправа наведена решења добијаће на стандардни начин – преко јавног поштанског оператора.</p><p style="text-align: justify;"><br/></p><p style="text-align: justify; ">У прилогу је упутство за регистрацију на Порталу еУправа. За сва додатна питања приређивач може да се обрати Канцеларији за ИТ и еУправу путем е-мејл адресе <a href="mailto:office@ite.gov.rs" target="_blank">office@ite.gov.rs</a> или преко портала еУправе <a href="https://euprava.gov.rs/kontakt" target="_blank">https://euprava.gov.rs/kontakt</a></p><p style="text-align: justify; "><br/></p><p><br/></p>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/45">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="
+                                            Е-ДОСТАВА
+                                        " class="w-article-image rounded" src="/static/uploads/221_E-dostava.jpg"/>
+</div>
+</div>
+</div>
+<div class="row mb-3 pb-3">
+<div class="col-xl-8 col-md-6 col-12 pb-md-3 pb-sm-3">
+<div class="d-block">
+<div class="d-flex justify-content-between align-items-center w-100 pr-4 mb-4">
+<p class="header-color home-header w-75 font-size-20">
+                                            
+                                                Уредба о мерама за спречавање и сузбијање заразне болести COVID-19
+                                            
+                                        </p>
+<p class="date header-color">07-05-2020</p>
+</div>
+<div class="max-height-145 overflow-hidden">
+<div style="text-align: justify;">Обавештавамо вас да је Влада Републике Србије донела Уредбу о мерама за спречавање и сузбијање заразне болести COVID-19, која је објављена у Службеном гласнику Републике Србије“ бр. 66 од 07. маја 2020. године.</div><div style="text-align: justify; "><b>Приређивачи посебних и класичних игара на срећу могу наставити са приређивањем игара у објектима под условом да буду примењене све превентивне мере које се односе на спречавање ширења заразне болести COVID-19, којима се осигурава безбедност запослених и безбедност корисника услуга (ограничен број лица у просторији, одржавање физичке дистанце, односно међусобног растојања између два лица од најмање два метра, а у случају мањег растојања уз примену стаклене, пластичне или сличне баријере, обавезна дезинфекција просторија, подова, мобилијара, машина, алата и уређаја за рад после пружене услуге сваком појединачном кориснику, обавезна употреба заштитних средстава тј. маски, како од стране запослених тако и корисника услуга) и да у том смислу донесу посебан план примене мера, као саставни део акта о процени ризика који се доноси у складу са законом и прописима из области безбедности и здравља на раду.</b></div><div style="text-align: justify;"><br/></div><div style="text-align: justify;">Даном ступања на снагу ове уредбе престаје да важи Одлука о ограничењу организовања игара на срећу („Службени гласник РС”, бр. 49/20 и 60/20).</div><div style="text-align: justify;"><br/></div><div style="text-align: justify;">Ову уредбу као и остале одлуке Владе Републике Србије можете пронаћи <a href="http://www.pravno-informacioni-sistem.rs/fp/covid19" target="_blank">овде</a>.</div>
+</div>
+<div class="col-12 p-0 m-0">
+<a class="text-blue" href="/rsc/aktuelnosti/47">
+                                            прочитај више...
+                                        </a>
+</div>
+</div>
+</div>
+<div class="col-xl-4 col-md-6 col-12 m-0 p-0 h-200 bg-transparent">
+<div class="w-100 text-center overflow-hidden">
+<img alt="
+                                            Уредба о мерама за спречавање и сузбијање заразне болести COVID-19
+                                        " class="w-article-image rounded" src="/static/uploads/75_download_2.jpeg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row justify-content-lg-between justify-content-md-between justify-content-sm-center pt-5 pb-5 pl-0 pr-0 ml-0 mr-0 home_content_layout border-top">
+<div class="banner p-sm-0 p-md-0 pt-3 pb-3 mb-3 align-items-center mb-2 mt-2">
+<div class="hovereffect img-fluid w-300 rounded">
+<img alt="test" class="img-fluid banner-img" src="/static/uploads/2174_LOGO_RAP.png"/>
+<a href="https://rap.euprava.gov.rs/privreda/institucija/154/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%B0%20%D0%B7%D0%B0%20%D0%B8%D0%B3%D1%80%D0%B5%20%20%D0%BD%D0%B0%20%D1%81%D1%80%D0%B5%D1%9B%D1%83 ">
+<div class="overlay">
+<h2>
+                                Регистар административних поступака (РАП) 
+                            </h2>
+</div>
+</a>
+</div>
+</div>
+<div class="banner p-sm-0 p-md-0 pt-3 pb-3 mb-3 align-items-center mb-2 mt-2">
+<div class="hovereffect img-fluid w-300 rounded">
+<img alt="test" class="img-fluid banner-img" src="/static/uploads/353_eUprava_cyr.png"/>
+<a href="https://euprava.gov.rs/">
+<div class="overlay">
+<h2>
+                                еУправа
+                            </h2>
+</div>
+</a>
+</div>
+</div>
+<div class="banner p-sm-0 p-md-0 pt-3 pb-3 mb-3 align-items-center mb-2 mt-2">
+<div class="hovereffect img-fluid w-300 rounded">
+<img alt="test" class="img-fluid banner-img" src="/static/uploads/359_Ministarstvo_finansija_cyr_copy.png"/>
+<a href="https://www.mfin.gov.rs/en">
+<div class="overlay">
+<h2>
+                                Министарство финансија
+                            </h2>
+</div>
+</a>
+</div>
+</div>
+<div class="banner p-sm-0 p-md-0 pt-3 pb-3 mb-3 align-items-center mb-2 mt-2">
+<div class="hovereffect img-fluid w-300 rounded">
+<img alt="test" class="img-fluid banner-img" src="/static/uploads/1429_Slika-01.png"/>
+<a href="/rsc/udruzenje_priredjivaca">
+<div class="overlay">
+<h2>
+                                УДРУЖЕЊА ПРИРЕЂИВАЧА ИГАРА НА СРЕЋУ
+                            </h2>
+</div>
+</a>
+</div>
+</div>
+<div class="banner p-sm-0 p-md-0 pt-3 pb-3 mb-3 align-items-center mb-2 mt-2">
+<div class="hovereffect img-fluid w-300 rounded">
+<img alt="test" class="img-fluid banner-img" src="/static/uploads/356_Javne_nabavke_Blue_cyr.png"/>
+<a href="http://www.ujn.gov.rs/">
+<div class="overlay">
+<h2>
+                                Канцеларија за јавне набавке
+                            </h2>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="page-footer appFooter font-small bg-blue text-white py-2 footer-text">
+<p class="text-center mb-0 font-weight-bold">Република Србија</p>
+<p class="text-center mb-0 font-weight-bold">Министарство финансија</p>
+<p class="text-center mb-0 font-weight-light">Управа за игре на срећу</p>
+<p class="text-center mb-0 font-weight-light">Балканска 53, 11000 Београд</p>
+<p class="text-center mb-0 font-weight-light">Тел: +381 11 765 2701</p>
+<p class="text-center mb-0">
+<span class="font-weight-light">Е-маил: </span>
+<a class="font-weight-bold" href="#">igre.na.srecu@uis.gov.rs</a>
+</p>
+</footer>
+</div>
+<script src="/static/frameworks/textEditorExternal/popper.min.js"></script>
+<script src="/static/frameworks/jquery/jquery.js"></script>
+<script src="/static/frameworks/bootstrap-4.5.3-dist/js/bootstrap.js"></script>
+<script src="/static/frameworks/textEditorExternal/summernote-bs4.js"></script>
+<script src="/static/frameworks/select2/js/select2.full.js"></script>
+<script src="/static/frameworks/select2/js/i18n/sr-Cyrl.js"></script>
+<script src="/static/js/common/AjaxCtrl.js"></script>
+<script src="/static/js/website/NavbarCtrl.js"></script>
+<script src="https://www.google.com/recaptcha/api.js"></script>
+<script>
+      $(document).ready(function () {
+        let navbarCtrl = new NavbarCtrl();
+        $("#small").click(function () {
+          $("#cont").removeClass("big");
+          $(".article-text").removeClass("article-text-big");
+          $(".announcement-text").css("-webkit-line-clamp", "3");
+        });
+
+        $("#large").click(function () {
+          $("#cont").addClass("big");
+          $(".article-text").addClass("article-text-big");
+          $(".announcement-text").css("-webkit-line-clamp", "2");
+        });
+
+        let scroll_start = 0;
+        let startchange = $("#cont");
+        let offset = startchange.offset();
+        if (startchange.length) {
+          $(document).scroll(function () {
+            scroll_start = $(this).scrollTop();
+            if (scroll_start > offset.top - 200) {
+              $("#topnav").css({
+                "padding-top": "3px",
+                "padding-bottom": "3px",
+                transition: "padding 0.25s",
+              });
+              $("#botnav").css({
+                "padding-top": "3px",
+                "padding-bottom": "3px",
+                transition: "padding 0.25s",
+              });
+            } else if (scroll_start == 0) {
+              $("#topnav").css({
+                "padding-top": "15px",
+                "padding-bottom": "15px",
+                transition: "padding 0.25s",
+              });
+              $("#botnav").css({
+                "padding-top": "15px",
+                "padding-bottom": "15px",
+                transition: "padding 0.25s",
+              });
+            }
+          });
+        }
+      });
+      $(document).ready(function ($) {
+        var bsDefaults = {
+            offset: false,
+            overlay: true,
+            width: "70%",
+          },
+          bsMain = $(".bs-offset-main"),
+          over;
+        bsOverlay = $(".bs-canvas-overlay");
+
+        $('[data-toggle="canvas"][aria-expanded="false"]').on(
+          "click",
+          function () {
+            var canvas = $(this).data("target"),
+              opts = $.extend({}, bsDefaults, $(canvas).data()),
+              prop = $(canvas).hasClass("bs-canvas-right")
+                ? "margin-right"
+                : "margin-left";
+
+            if (opts.width === "100%") opts.offset = false;
+
+            $(canvas).css("width", opts.width);
+            if (opts.offset && bsMain.length) bsMain.css(prop, opts.width);
+
+            $(canvas + " .bs-canvas-close").attr("aria-expanded", "true");
+            $('[data-toggle="canvas"][data-target="' + canvas + '"]').attr(
+              "aria-expanded",
+              "true"
+            );
+            if (opts.overlay && bsOverlay.length) bsOverlay.addClass("show");
+            return false;
+          }
+        );
+
+        $(".bs-canvas-close, .bs-canvas-overlay").on("click", function () {
+          var canvas, aria;
+          if ($(this).hasClass("bs-canvas-close")) {
+            canvas = $(this).closest(".bs-canvas");
+            aria = $(this).add(
+              $(
+                '[data-toggle="canvas"][data-target="#' +
+                  canvas.attr("id") +
+                  '"]'
+              )
+            );
+            if (bsMain.length)
+              bsMain.css(
+                $(canvas).hasClass("bs-canvas-right")
+                  ? "margin-right"
+                  : "margin-left",
+                ""
+              );
+          } else {
+            canvas = $(".bs-canvas");
+            aria = $('.bs-canvas-close, [data-toggle="canvas"]');
+            if (bsMain.length)
+              bsMain.css({
+                "margin-left": "",
+                "margin-right": "",
+              });
+          }
+          canvas.css("width", "");
+          aria.attr("aria-expanded", "false");
+          if (bsOverlay.length) bsOverlay.removeClass("show");
+          return false;
+        });
+        //Menu item dropdown
+        $(".hamburgerMenuMainItem").click((e) => {
+          let dropdownContent = e.target.nextElementSibling;
+          if (dropdownContent.style.display === "block") {
+            e.target.setAttribute("style", "font-weight: normal");
+            dropdownContent.style.display = "none";
+          } else {
+            e.target.setAttribute("style", "font-weight: bold");
+            dropdownContent.style.display = "block";
+          }
+        });
+        $(".hamburgerMenuSubItem").click((e) => {
+          let dropdownContent = e.target.nextElementSibling;
+          if (
+            !dropdownContent.getAttribute("display") ||
+            dropdownContent.getAttribute("display") == "none"
+          ) {
+            e.target.setAttribute("style", "font-weight: bold");
+            dropdownContent.setAttribute("display", "block");
+          }
+          if (dropdownContent.style.display === "block") {
+            e.target.setAttribute("style", "font-weight: normal");
+            dropdownContent.setAttribute("display", "none");
+          }
+        });
+      });
+    </script>
+</body>
+</html>

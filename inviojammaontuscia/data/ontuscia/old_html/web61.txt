@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>News - ASL VITERBO</title>
+<meta content="News" name="description"/>
+<meta content="News" property="og:title"/>
+<meta content="News" property="og:description"/>
+<meta content="page" property="og:type"/>
+<meta content="it-IT" property="og:locale"/>
+<meta content="https://www.asl.vt.it/news" property="og:url"/>
+<meta content="page" name="twitter:card"/>
+<meta content="News" name="twitter:title"/>
+<meta content="News" name="twitter:description"/>
+<meta content="https://www.asl.vt.it/news" name="twitter:url"/>
+<meta content="ASL VITERBO" name="twitter:site"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"page","description":"News"}</script>
+<meta content="Pixell SRL" name="author"/>
+<link href="https://asl.vt.it/img/brand/favicon.png" rel="icon"/>
+<link href="/css/frontend.css?id=7beb88b78f59cfb85c5b" rel="stylesheet"/>
+<link href="https://asl.vt.it/css/jssocials.css" rel="stylesheet"/>
+<link href="https://asl.vt.it/css/jssocials-theme-flat.css" rel="stylesheet"/>
+<link href="https://asl.vt.it/css/jquery-ui/themes/all.css" rel="stylesheet"/>
+<link href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.min.css" rel="stylesheet"/>
+<script>
+        function lcw() {
+            return {
+                chatButtonProps: {
+                    styleProps: {
+                        iconStyleProps: {
+                            borderWidth: "4px",
+                            borderColor: "#05263E",
+                            height: "54px",
+                            width: "54px",
+                            backgroundSize: "100% 100%",
+                            backgroundColor: "white"
+                        },
+                        generalStyleProps: {
+                            width: "200px"
+                        },
+                        titleStyleProps: {
+                            maxWidth: "180px",
+                            padding: "0px"
+                        },
+                        subtitleStyleProps: {
+                            width: "100%",
+                            padding: "0px"
+                        }
+                    }
+                },
+                headerProps: {
+                    styleProps: {
+                        generalStyleProps: {
+                            backgroundColor: "#05263E"
+                        },
+                        iconStyleProps: {
+                            backgroundColor: "white",
+                            borderRadius: "50%"
+                        }
+                    }
+                },
+                styleProps: {
+                    generalStyles: {
+                        width: "500px",
+                        height: "500px"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+<div id="app">
+<header class="header">
+<div class="top-header">
+<div class="custom-container-larger">
+<div class="top-header-title">
+<a aria-label="Apri la campagna informativa" class="text-white" href="https://www.salutelazio.it/" target="_blank">
+                    Salute Lazio
+                </a>
+</div>
+</div>
+</div>
+<div class="main-header">
+<div class="custom-container-larger">
+<div class="main-header-container">
+<div class="main-header-logo">
+<a href="https://www.asl.vt.it">
+<picture>
+<img alt="Asl Viterbo" src="https://asl.vt.it/storage/img/logo-asl-viterbo.svg" width="300"/>
+</picture>
+</a>
+</div>
+<div class="main-header-banner-campaign only-desktop">
+</div>
+<div class="main-header-social only-desktop">
+<span>
+  Seguici su
+</span>
+<ul>
+<li>
+<a href="https://www.youtube.com/channel/UCs8vnl7njeNwk7MtbNSvh_Q" target="_blank">
+<img alt="Asl Viterbo Canale Youtube" src="https://asl.vt.it/storage/img/icons/youtube.svg"/>
+</a>
+</li>
+<li>
+<a href="https://www.instagram.com/asl_viterbo/" target="_blank">
+<img alt="Asl Viterbo Canale Instagram" src="https://asl.vt.it/storage/img/icons/instagram.svg"/>
+</a>
+</li>
+<li>
+<a href="https://www.facebook.com/AslViterbo" target="_blank">
+<img alt="Asl Viterbo Canale Facebook" src="https://asl.vt.it/storage/img/icons/facebook.svg"/>
+</a>
+</li>
+<li>
+<a href="https://www.linkedin.com/in/asl-viterbo-7a7a4815b/" target="_blank">
+<img alt="Asl Viterbo Canale Linkedin" src="https://asl.vt.it/storage/img/icons/linkedin.svg"/>
+</a>
+</li>
+<li>
+<a href="https://twitter.com/AslViterbo/" target="_blank">
+<img alt="Asl Viterbo Canale Twitter" src="https://asl.vt.it/storage/img/icons/icon_x.svg"/>
+</a>
+</li>
+</ul> </div>
+<div class="menu-mobile-trigger menu-mobile-trigger-box only-mobile">
+<div class="menu-mobile-trigger-bg">
+<picture>
+<img alt="Apri il menu" class="menu-mobile-trigger is-visible" src="https://asl.vt.it/storage/img/icons/menu-mobile-trigger.svg"/>
+<img alt="Chiudi il menu" class="close-menu-mobile-trigger" src="https://asl.vt.it/storage/img/icons/close-menu-mobile.svg"/>
+</picture>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="main-menu">
+<div class="main-menu-top">
+<div class="custom-container-larger">
+<div class="main-menu-top-container">
+<ul class="main-menu-top-list-parent">
+<li>
+<a href="https://www.asl.vt.it/azienda">Azienda</a>
+</li>
+<li>
+<a href="https://aslviterbo.contrasparenza.it/trasparenza/">Amministrazione Trasparente</a>
+</li>
+<li>
+<a href="https://www.asl.vt.it/albo-pretorio">Albo pretorio</a>
+</li>
+<li>
+<a href="https://www.asl.vt.it/concorsi-e-gare">Concorsi e Gare</a>
+</li>
+<li>
+<a href="https://www.asl.vt.it/protezione-dei-dati">Protezione  dei dati</a>
+</li>
+<li>
+<a href="https://asl.vt.it/formazione">Formazione</a>
+</li>
+<li>
+<a href="https://www.asl.vt.it/modulistica">Modulistica</a>
+</li>
+<li>
+<a href="https://www.asl.vt.it/#asl-informa">Asl Informa</a>
+</li>
+<li class="reserved-area">
+<a href="https://asl.vt.it/login">
+<img alt="Entra nell'area riservata ai dipendenti" src="https://asl.vt.it/storage/img/icons/area-riservata.svg"/>
+                            Accesso <br/> dipendenti
+                        </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="main-menu-bottom">
+<div class="custom-container-larger">
+<div class="main-menu-bottom-container">
+<ul class="main-menu-bottom-list-parent">
+<li class="main-menu-bottom-element-parent">
+<span>
+            Come fare per
+        </span>
+<div class="main-menu-bottom-submenu">
+<div class="custom-container-larger">
+<div class="main-menu-bottom-submenu-container">
+<ul>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/scelta-e-revoca-del-medico-o-pediatra">
+                                        Scelta e revoca del medico o pediatra
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/accesso-agli-atti-accesso-civico-generalizzato">
+                                        Accesso agli atti e Accesso Civico
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/prenotazione-o-disdetta-visite-ed-esami">
+                                        Prenotazione o disdetta visite ed esami
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/ricovero-e-dimissione">
+                                        Ricovero e Dimissione
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/pagamento-ticket-ed-esenzioni">
+                                        Pagamento Ticket ed Esenzioni
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/cartella-clinica-e-certificazioni">
+                                        Rilascio della cartella clinica e altra documentazione sanitaria
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/ritiro-referti">
+                                        Ritiro Referti
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/libera-professione">
+                                        Libera Professione
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/adi-assistenza-domiciliare-integrata">
+                                        Assistenza domiciliare - ADI
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/medicina-legale">
+                                        Patenti, Porto d’armi e Certificazioni medico legali
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/protesi-ausili-e-prodotti-alimentari">
+                                        Protesi, ausili e prodotti alimentari
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/dat-disposizioni-anticipate-di-trattamento">
+                                        DAT-Disposizioni Anticipate di Trattamento
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/donazione-organi-e-tessuti">
+                                        Donazione Organi e Tessuti
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/assistenza-sanitaria-all-estero">
+                                        Assistenza sanitaria all'estero
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/farmaci-e-farmacovigilanza">
+                                        Farmaci e Farmacovigilanza
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/pma-procreazione-medicalmente-assistita">
+                                        PMA – Procreazione Medicalmente Assistita
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/strutture-di-ricovero-o-assistenza-accreditate-rsa-e-lungodegenza">
+                                        Strutture di Ricovero o Assistenza Accreditate (RSA e Lungodegenza)
+                                    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="main-menu-bottom-element-parent">
+<span>
+            Guida ai servizi
+        </span>
+<div class="main-menu-bottom-submenu">
+<div class="custom-container-larger">
+<div class="main-menu-bottom-submenu-container">
+<ul>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/il-tuo-distretto">
+                                        Il Tuo Distretto
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/ospedali">
+                                        Ospedali
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/case-della-comunita">
+                                        Case della Comunità
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/pronto-soccorso-tutti">
+                                        Pronto Soccorso
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/ambufest-asl-viterbo">
+                                        Ambufest
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/ambulatori-ospedalieri-e-territoriali">
+                                        Ambulatori ospedalieri e territoriali
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/c-o-c-centrale-operativa-cronicita">
+                                        Centrali operative
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/consultori">
+                                        Consultori
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/csm-centro-di-salute-mentale">
+                                        CSM - Centro di Salute Mentale
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/cup-centro-unico-di-prenotazione">
+                                        CUP – Centro Unico di Prenotazione
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/disabile-adulto">
+                                        Disabile Adulto
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/dsm-dipartimento-di-salute-mentale">
+                                        DSM – Dipartimento di Salute Mentale
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/guardia-medica">
+                                        Guardia Medica
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/laboratorio-di-igiene-industriale-centro-di-riferimento-regionale-amianto">
+                                        Laboratorio di Igiene Industriale-Centro di Riferimento Regionale Amianto
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/medicina-del-viaggiatore">
+                                        Medicina del viaggiatore
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/medicina-legale">
+                                        Medicina Legale Territoriale
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/painf-ambulatori-infermieristici-asl-viterbo">
+                                        PaInf - Ambulatori Infermieristici
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/pat-presidi-ambulatoriali-territoriali">
+                                        PAT- Presidi Ambulatoriali Territoriali
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/pua-punto-unico-di-accesso">
+                                        PUA – Punto Unico di Accesso
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/punti-prelievi">
+                                        Punti Prelievi
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/rete-locale-di-cure-palliative">
+                                        Rete locale di cure palliative
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/rete-della-riabilitazione">
+                                        Rete della Riabilitazione
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/serd-servizio-per-le-dipendenze">
+                                        Ser.D – Servizio per le Dipendenze
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/servizio-sociale">
+                                        Servizio Sociale
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/servizio-veterinario">
+                                        Servizio Veterinario
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/sian-servizi-igiene-alimenti-nutrizione">
+                                        SIAN – Servizio Igiene Alimenti e Nutrizione
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/sisp-servizio-di-igiene-e-sanita-pubblica">
+                                        SISP — Servizio di Igiene e Sanità Pubblica
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/spresal-servizio-di-prevenzione-e-sicurezza-degli-ambienti-di-lavoro">
+                                        SPRESAL — Servizio di Prevenzione e Sicurezza degli Ambienti di Lavoro
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/tsmree-tutela-salute-mentale-e-riabilitazione-dell-eta-evolutiva">
+                                        TSMREE — Tutela Salute Mentale e Riabilitazione dell'Età Evolutiva
+                                    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="main-menu-bottom-element-parent">
+<span>
+            Bisogni di salute
+        </span>
+<div class="main-menu-bottom-submenu">
+<div class="custom-container-larger">
+<div class="main-menu-bottom-submenu-container">
+<ul>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centri-per-la-continuita-assistenziale-e-per-la-presa-in-carico-assistenziale">
+                                        Centri per la continuità assistenziale e per la presa in carico assistenziale
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/ambulatorio-disturbi-della-nutrizione-e-dell-alimentazione-dna">
+                                        Ambulatorio Disturbi della nutrizione e dell’alimentazione (Dna)
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-diabetologico">
+                                        Centro Diabetologico
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-di-prevenzione-e-cura-del-tabagismo">
+                                        Centro di prevenzione e cura del tabagismo
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-per-l-antimicrobico-resistenza">
+                                        Centro per l'antimicrobico resistenza
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-per-la-brest-unit">
+                                        Centro per la Breast Unit
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-di-riferimento-per-la-diagnosi-e-la-terapia-delle-malattie-reumatologiche-autoimmuni">
+                                        Centro per la diagnosi e la terapia delle malattie reumatologiche autoimmuni
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-tao">
+                                        Centro TAO
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/c-o-c-centrale-operativa-cronicita">
+                                        Centrali operative
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/dipendenze">
+                                        Dipendenze
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/emergenze">
+                                        Emergenze
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/farmaci-e-farmacovigilanza">
+                                        Farmaci e Farmacovigilanza
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/malattie-rare">
+                                        Malattie Rare
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/nutrizione-clinica-e-accessi-vascolari">
+                                        Nutrizione Clinica e Accessi Vascolari
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/psicologia-aziendale-reparto-belcolle">
+                                        Psicologia Aziendale
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/radiologia-domiciliare">
+                                        Radiologia Domiciliare
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/rete-locale-di-cure-palliative">
+                                        Rete locale di cure palliative
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/rete-odontoiatrica">
+                                        Rete Odontoiatrica
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/rete-della-riabilitazione">
+                                        Rete della Riabilitazione
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/serd-servizio-per-le-dipendenze">
+                                        Ser.D – Servizio per le Dipendenze
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/servizio-sociale">
+                                        Servizio Sociale
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/terapia-del-dolore-e-cure-palliative">
+                                        Terapia del dolore e Cure palliative
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-di-allergologia-clinica-pediatrica-e-dell-adulto">
+                                        Centro di allergologia clinica pediatrica e dell'adulto
+                                    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="main-menu-bottom-element-parent">
+<span>
+            Servizi online
+        </span>
+<div class="main-menu-bottom-submenu">
+<div class="custom-container-larger">
+<div class="main-menu-bottom-submenu-container">
+<ul>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/fascicolo-sanitario-elettronico1" target="'_blank'">
+                                        Fascicolo Sanitario Elettronico
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/pronto-soccorso" target="'_blank'">
+                                        Pronto soccorso in tempo reale
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/prenotazione-visita-specialistica" target="'_blank'">
+                                        Prenotazione o disdetta prestazioni sanitarie
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/monitoraggio-tempi-di-attesa?inheritRedirect=true" target="'_blank'">
+                                        Monitoraggio liste attesa
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/pagaonline" target="'_blank'">
+                                        Pagaonline
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/ricerca-medici" target="'_blank'">
+                                        Ricerca medici e pediatri di famiglia
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/scarica-il-tuo-referto" target="'_blank'">
+                                        Referto Online
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="http://2.228.19.93/farmaturni/farmacie.php" target="'_blank'">
+                                        Farmacia di turno
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/stampa-tessera-sanitaria-regionale" target="'_blank'">
+                                        Stampa Tessera Sanitaria
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/controllo-acque-arsenico-e-fluoruri">
+                                        Controllo acque: arsenico e fluoruri
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/screening-prenota-smart" target="'_blank'">
+                                        Prenota screening oncologici
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://sistemats1.sanita.finanze.it/portale/web/guest" target="'_blank'">
+                                        Per i medici prescrittori: certificazioni di malattia on-line
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.salutelazio.it/prenota-screening-hcv" target="'_blank'">
+                                        Prenota screening HCV
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://www.funzionepubblica.gov.it/it/il-dipartimento/cruscotto-degli-scioperi-nel-pubblico-impiego/" target="'_blank'">
+                                        Cruscotto degli scioperi nel pubblico impiego
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/autocertificazione-esenzioni-ticket-da-reddito">
+                                        Autocertificazione esenzioni Ticket da reddito
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/scelta-del-medico-e-del-pediatra">
+                                        Scelta del medico e del pediatra
+                                    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="main-menu-bottom-element-parent">
+<span>
+            Dedicato a
+        </span>
+<div class="main-menu-bottom-submenu">
+<div class="custom-container-larger">
+<div class="main-menu-bottom-submenu-container">
+<ul>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/donne">
+                                        Donne
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/imprese">
+                                        Imprese
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/uomini">
+                                        Uomini
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/cittadini-stranieri">
+                                        Cittadini Stranieri
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/bambini-0-14-anni">
+                                        Bambini (0–14 anni)
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/scuola">
+                                        Scuola
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/adolescenti-14-anni">
+                                        Adolescenti  (&gt;14 anni)
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/animali">
+                                        Animali
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/anziani">
+                                        Anziani
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/farmaci-e-farmacovigilanza">
+                                        Farmaci e Farmacovigilanza
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/persone-con-disabilita">
+                                        Persone con disabilità
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/volontariato">
+                                        Volontariato
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/allattamento">
+                                        Allattamento
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/la-partoanalgesia-nella-asl-di-viterbo">
+                                        La partoanalgesia nella Asl di Viterbo
+                                    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="main-menu-bottom-element-parent">
+<span>
+            Prevenzione
+        </span>
+<div class="main-menu-bottom-submenu">
+<div class="custom-container-larger">
+<div class="main-menu-bottom-submenu-container">
+<ul>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/piano-aziendale-della-prevenzione">
+                                        Piano Aziendale della Prevenzione
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/arbovirosi">
+                                        Arbovirosi
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-di-prevenzione-e-cura-del-tabagismo">
+                                        Centro di prevenzione e cura del tabagismo
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-per-l-antimicrobico-resistenza">
+                                        Centro per l'antimicrobico resistenza
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/epidemiologia-e-registro-tumori">
+                                        Epidemiologia e Registro Tumori 
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/luoghi-di-lavoro-che-promuovono-salute">
+                                        Luoghi di Lavoro che promuovono Salute
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/screening-hcv-epatite-c">
+                                        Screening HCV (Epatite C)
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/screening-oncologici">
+                                        Screening Oncologici
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/scuole-che-promuovono-salute">
+                                        Scuole che promuovono Salute
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/vaccinazioni">
+                                        Vaccinazioni
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/centro-tao">
+                                        Centro TAO
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/laboratorio-di-igiene-industriale-centro-di-riferimento-regionale-amianto">
+                                        Laboratorio di Igiene Industriale-Centro di Riferimento Regionale Amianto
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/serd-servizio-per-le-dipendenze">
+                                        Ser.D – Servizio per le Dipendenze
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/servizio-veterinario">
+                                        Servizio Veterinario
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/sian-servizi-igiene-alimenti-nutrizione">
+                                        SIAN – Servizio Igiene Alimenti e Nutrizione
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/sisp-servizio-di-igiene-e-sanita-pubblica">
+                                        SISP — Servizio di Igiene e Sanità Pubblica
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/spresal-servizio-di-prevenzione-e-sicurezza-degli-ambienti-di-lavoro">
+                                        SPRESAL — Servizio di Prevenzione e Sicurezza degli Ambienti di Lavoro
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/attivita-sportiva">
+                                        Attività sportiva
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/estate-sicura">
+                                        Ondate di calore Estate 2026
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/passi-d-argento-un-sistema-di-sorveglianza-sui-bisogni-della-popolazione-ultra-64enne">
+                                        PASSI d’Argento, un sistema di sorveglianza sui bisogni della popolazione ultra 64enne
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/piccoli-passi-per-te-grandi-passi-per-la-salute-di-tutti">
+                                        Piccoli PASSI per te, grandi PASSI per la salute di tutti
+                                    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="main-menu-bottom-element-parent">
+<a href="/urp-ufficio-relazioni-con-il-pubblico">Urp</a>
+</li>
+<li class="main-menu-bottom-element-parent">
+<span>
+            Contatti
+        </span>
+<div class="main-menu-bottom-submenu">
+<div class="custom-container-larger">
+<div class="main-menu-bottom-submenu-container">
+<ul>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/contatti-asl-viterbo">
+                                        Contatti
+                                    </a>
+</li>
+<li class="main-menu-bottom-submenu-element">
+<a href="https://asl.vt.it/ufficio-stampa-comunicazioni-istituzionali-e-aziendali">
+                                        Ufficio Stampa, Comunicazioni Istituzionali e Aziendali
+                                    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li> </ul>
+</div>
+</div>
+</div>
+</div></header>
+<main>
+<section class="content-internal-page bg-light-grey">
+<div class="custom-container">
+<div class="content-internal-page-container">
+<div class="content-internal-page-text">
+<div class="content-internal-page-top">
+<div class="breadcrumbs">
+<a href="https://asl.vt.it">Home</a>
+<span>/</span>
+<a class="" href="/#asl-informa">
+                Asl Informa
+            </a>
+<span>/</span>
+<a class="active-element" href="#">
+                News
+            </a>
+</div>
+<div class="share-page">
+<ul>
+<li>
+<a class="accessibility-link-email" href="#">
+<img alt="Condividi tramite email" src="https://asl.vt.it/storage/img/icons/share-mail.svg"/>
+</a>
+</li>
+<li>
+<span class="print-page">
+<img alt="Stampa la pagina" src="https://asl.vt.it/storage/img/icons/print.svg"/>
+</span>
+</li>
+<li>
+<a class="social-share" href="#">
+<img alt="Condividi sui social" src="https://asl.vt.it/storage/img/icons/share.svg"/>
+</a>
+</li>
+</ul>
+</div>
+<div aria-labelledby="Condividi sui Social" class="modal fade in" id="social-share-modal" role="dialog" tabindex="-1">
+<div class="modal-dialog" role="document">
+<div class="modal-content">
+<div class="modal-header text-center">
+<h4 class="modal-title" id="socialShare">Condividi sui Social</h4>
+<button aria-label="Chiudi" class="close" data-dismiss="modal" type="button"><span aria-hidden="true">×</span></button>
+</div>
+<div class="modal-body text-center">
+<div id="share"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="content-internal-page-main">
+<h1 class="title-internal-pages">
+                        News
+                    </h1>
+<div class="search-internal">
+<form action="/news" class="form-inline my-2 my-lg-0 pb-3" method="GET">
+<div class="input-group w-100">
+<label class="sr-only" for="search-input">
+                Cerca
+            </label>
+<input class="form-control" id="search-input" name="search" placeholder="Cerca tra le news" type="search"/>
+<div class="input-group-append">
+<button aria-label="Avvia ricerca" class="btn btn-primary" type="submit">
+<i aria-hidden="true" class="fas fa-search"></i>
+</button>
+</div>
+</div>
+</form>
+</div>
+<div class="news-grid">
+<div class="news-grid-container">
+<div class="single-news" data-id="news-0">
+<div class="single-news-content">
+<div class="single-news-content-top">
+<span class="date-news">
+                     27-06-2026
+                 </span>
+<picture>
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/news.svg"/>
+</picture>
+</div>
+<div class="image-container" style="background-image: url(https://www.asl.vt.it/uploads/immagini/newsEventiAggiornamenti/img_6a3f6d4425fbb0.63677319_25132125729246265.jpeg);">
+</div>
+<span class="title-single-news">
+                 Dalla "Fatica di crescere" ai cammini che costruiscono futuro: la Asl di Viterbo a Santiago con la carovana di Juppiter
+             </span>
+<a class="read-more" href="https://asl.vt.it/news/620">
+<picture class="text-right">
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/arrow-right-dark.svg"/>
+</picture>
+</a>
+</div>
+</div>
+<div class="single-news" data-id="news-1">
+<div class="single-news-content">
+<div class="single-news-content-top">
+<span class="date-news">
+                     15-06-2026
+                 </span>
+<picture>
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/news.svg"/>
+</picture>
+</div>
+<div class="image-container" style="background-image: url(https://www.asl.vt.it/uploads/immagini/newsEventiAggiornamenti/img_6a2fdc7c28ced1.70185843_24112021740817910.png);">
+</div>
+<span class="title-single-news">
+                 Estate 2026: attivi i servizi di Guardia turistica a Tarquinia e Montalto Marina
+             </span>
+<a class="read-more" href="https://asl.vt.it/news/612">
+<picture class="text-right">
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/arrow-right-dark.svg"/>
+</picture>
+</a>
+</div>
+</div>
+<div class="single-news" data-id="news-2">
+<div class="single-news-content">
+<div class="single-news-content-top">
+<span class="date-news">
+                     04-06-2026
+                 </span>
+<picture>
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/news.svg"/>
+</picture>
+</div>
+<div class="image-container" style="background-image: url(https://www.asl.vt.it/uploads/immagini/newsEventiAggiornamenti/img_6a218174f2f054.89591278_23171214568743655.jpeg);">
+</div>
+<span class="title-single-news">
+                 Turno di ballottaggio per l’elezione del Sindaco domenica 7 e lunedì 8 giugno 2026: tutte le info
+             </span>
+<a class="read-more" href="https://asl.vt.it/news/607">
+<picture class="text-right">
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/arrow-right-dark.svg"/>
+</picture>
+</a>
+</div>
+</div>
+<div class="single-news" data-id="news-3">
+<div class="single-news-content">
+<div class="single-news-content-top">
+<span class="date-news">
+                     23-05-2026
+                 </span>
+<picture>
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/news.svg"/>
+</picture>
+</div>
+<div class="image-container" style="background-image: url(https://www.asl.vt.it/uploads/immagini/newsEventiAggiornamenti/img_6a118de7aa66a8.87602590_22125825271629825.jpeg);">
+</div>
+<span class="title-single-news">
+                 La “Cittadella della salute” alla Città a colori 2026
+             </span>
+<a class="read-more" href="https://asl.vt.it/news/603">
+<picture class="text-right">
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/arrow-right-dark.svg"/>
+</picture>
+</a>
+</div>
+</div>
+<div class="single-news" data-id="news-4">
+<div class="single-news-content">
+<div class="single-news-content-top">
+<span class="date-news">
+                     22-05-2026
+                 </span>
+<picture>
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/news.svg"/>
+</picture>
+</div>
+<div class="image-container" style="background-image: url(https://www.asl.vt.it/uploads/immagini/newsEventiAggiornamenti/img_6a105f2cc6aae3.60346016_22048326387409326.jpeg);">
+</div>
+<span class="title-single-news">
+                 Soriano nel Cimino, inaugurata la Casa della comunità: nuovi servizi e sanità di prossimità per il cuore della Tuscia
+             </span>
+<a class="read-more" href="https://asl.vt.it/news/602">
+<picture class="text-right">
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/arrow-right-dark.svg"/>
+</picture>
+</a>
+</div>
+</div>
+<div class="single-news" data-id="news-5">
+<div class="single-news-content">
+<div class="single-news-content-top">
+<span class="date-news">
+                     21-05-2026
+                 </span>
+<picture>
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/news.svg"/>
+</picture>
+</div>
+<div class="image-container" style="background-image: url(https://www.asl.vt.it/uploads/immagini/newsEventiAggiornamenti/img_6a0ebddf65fff2.66730951_21941496991458250.jpeg);">
+</div>
+<span class="title-single-news">
+                 Civita Castellana: riapre oggi all’Andosilla l’area chirurgica
+             </span>
+<a class="read-more" href="https://asl.vt.it/news/600">
+<picture class="text-right">
+<img alt="Leggi di più" src="https://asl.vt.it/storage/img/icons/arrow-right-dark.svg"/>
+</picture>
+</a>
+</div>
+</div>
+</div>
+<nav>
+<ul class="pagination">
+<li aria-disabled="true" aria-label="« Precedente" class="page-item disabled">
+<span aria-hidden="true" class="page-link">‹</span>
+</li>
+<li aria-current="page" class="page-item active"><span class="page-link">1</span></li>
+<li class="page-item"><a class="page-link" href="https://asl.vt.it/news?page=2">2</a></li>
+<li class="page-item"><a class="page-link" href="https://asl.vt.it/news?page=3">3</a></li>
+<li class="page-item"><a class="page-link" href="https://asl.vt.it/news?page=4">4</a></li>
+<li class="page-item"><a class="page-link" href="https://asl.vt.it/news?page=5">5</a></li>
+<li class="page-item"><a class="page-link" href="https://asl.vt.it/news?page=6">6</a></li>
+<li aria-disabled="true" class="page-item disabled"><span class="page-link">...</span></li>
+<li class="page-item"><a class="page-link" href="https://asl.vt.it/news?page=38">38</a></li>
+<li class="page-item"><a class="page-link" href="https://asl.vt.it/news?page=39">39</a></li>
+<li class="page-item">
+<a aria-label="Successiva »" class="page-link" href="https://asl.vt.it/news?page=2" rel="next">›</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="content-internal-page-bottom">
+<div class="advice-container">
+</div>
+<div aria-hidden="true" aria-labelledby="exampleModalLabel" class="modal fade" id="error_reporting" role="dialog" tabindex="-1">
+<form action="" enctype="multipart/form-data" id="urp-reporting-form">
+<div class="modal-dialog" role="document">
+<div class="modal-content">
+<div class="modal-header">
+<h5 class="modal-title" id="exampleModalLabel">Segnalazione Errori</h5>
+<button aria-label="Close" class="close" data-dismiss="modal" type="button">
+<span aria-hidden="true">×</span>
+</button>
+</div>
+<div class="modal-body">
+<input id="er_recaptcha" name="recaptcha" type="hidden"/>
+<div class="form-group">
+<label class="col-form-label" for="er_fullname">Nome e cognome *</label>
+<input class="form-control" id="er_fullname" name="fullname" type="text"/>
+</div>
+<div class="form-group">
+<label class="col-form-label" for="er_telephone">Telefono *</label>
+<input class="form-control" id="er_telephone" name="telephone" type="text"/>
+</div>
+<div class="form-group">
+<label class="col-form-label" for="er_email">Email *</label>
+<input class="form-control" id="er_email" name="email" type="email"/>
+</div>
+<div class="form-group">
+<label class="col-form-label" for="er_message">Messaggio *</label>
+<textarea class="form-control" id="er_message" name="message"></textarea>
+</div>
+<div class="form-group">
+<label class="col-form-label" for="er_attachment"></label>
+<input accept="image/*" class="form-control" id="er_attachment" type="file"/>
+</div>
+</div>
+<div class="modal-footer">
+<button class="btn btn-secondary" data-dismiss="modal" type="button">Chiudi</button>
+<button class="btn btn-primary" id="er_submit" type="submit">Invia messaggio</button>
+</div>
+</div>
+</div>
+</form>
+</div>
+<div class="share-page">
+<ul>
+<li>
+<a class="accessibility-link-email" href="#">
+<img alt="Condividi tramite email" src="https://asl.vt.it/storage/img/icons/share-mail.svg"/>
+</a>
+</li>
+<li>
+<span class="print-page">
+<img alt="Stampa la pagina" src="https://asl.vt.it/storage/img/icons/print.svg"/>
+</span>
+</li>
+<li>
+<a class="social-share" href="#">
+<img alt="Condividi sui social" src="https://asl.vt.it/storage/img/icons/share.svg"/>
+</a>
+</li>
+</ul>
+</div>
+<div aria-labelledby="Condividi sui Social" class="modal fade in" id="social-share-modal" role="dialog" tabindex="-1">
+<div class="modal-dialog" role="document">
+<div class="modal-content">
+<div class="modal-header text-center">
+<h4 class="modal-title" id="socialShare">Condividi sui Social</h4>
+<button aria-label="Chiudi" class="close" data-dismiss="modal" type="button"><span aria-hidden="true">×</span></button>
+</div>
+<div class="modal-body text-center">
+<div id="share"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sidebar-sub-internal">
+<div class="sidebar-sub-internal-menu">
+<span>ASL INFORMA</span>
+<ul>
+<li>
+<a class="link-internal-pages" href="/news">
+                    NEWS
+                </a>
+</li>
+<li>
+<a class="link-internal-pages" href="/eventi">
+                    EVENTI
+                </a>
+</li>
+<li>
+<a class="link-internal-pages" href="/approfondimenti">
+                    APPROFONDIMENTI
+                </a>
+</li>
+</ul>
+</div>
+<div class="useful-info-box flex-direction">
+<div class="useful-info-single-box Liste d'attesa" style="background-color:#ecca4f">
+<a href="https://www.asl.vt.it/info-liste-di-attesa">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Liste d'attesa" src="/storage/featured-categories/a25e1a70844fbdac0211d85535fe199f.png"/>
+</picture>
+</div>
+<span style="color: rgb(47,40,16)">
+                    Liste d'attesa
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Pnrr NextGenerationEU" style="background-color:#4867fe">
+<a href="https://www.asl.vt.it/ammodernamento-del-parco-tecnologico-e-digitale-ospedaliero">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Pnrr NextGenerationEU" src="/storage/featured-categories/65fb677a5b8fa6bfbb9dcf8546ad0f8d.png"/>
+</picture>
+</div>
+<span style="color: rgb(14,21,51)">
+                    Pnrr NextGenerationEU
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Ondate di calore Estate 2026" style="background-color:#efbea3">
+<a href="https://www.asl.vt.it/estate-sicura" target="_blank">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Ondate di calore Estate 2026" src="/storage/featured-categories/7f345b423b2f970fd286e76d4dfe76e6.png"/>
+</picture>
+</div>
+<span style="color: rgb(48,38,33)">
+                    Ondate di calore Estate 2026
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Questionari di gradimento" style="background-color:#72eec5">
+<a href="https://www.asl.vt.it/questionari-di-gradimento">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Questionari di gradimento" src="/storage/featured-categories/19476a81658a79a8ceb76e5d8a3bb898.png"/>
+</picture>
+</div>
+<span style="color: rgb(23,48,39)">
+                    Questionari di gradimento
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Farmacie di turno" style="background-color:#eee4c9">
+<a href="https://farmaciediturno.asl.vt.it/farmaturni/farmacie.php" target="_blank">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Farmacie di turno" src="/storage/featured-categories/d5bde28131cd1ee069efa508b740e99f.png"/>
+</picture>
+</div>
+<span style="color: rgb(48,46,40)">
+                    Farmacie di turno
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Arsenico e fluoruri" style="background-color:#3d868d">
+<a href="https://www.asl.vt.it/controllo-acque-arsenico-e-fluoruri">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Arsenico e fluoruri" src="/storage/featured-categories/af22ec426a1eaf976b61eb6d4c3502bd.png"/>
+</picture>
+</div>
+<span style="color: rgb(12,27,28)">
+                    Arsenico e fluoruri
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Programmi screening oncologici" style="background-color:#69bc78">
+<a href="https://www.asl.vt.it/screening-oncologici">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Programmi screening oncologici" src="/storage/featured-categories/8762c81c14e29579b14711144dba821f.png"/>
+</picture>
+</div>
+<span style="color: rgb(21,38,24)">
+                    Programmi screening oncologici
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Screening HCV (Epatite C)" style="background-color:#f6e6e0">
+<a href="https://www.asl.vt.it/screening-hcv-epatite-c">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Screening HCV (Epatite C)" src="/storage/featured-categories/0b8a0881068dad6257a9eaa3ced403f0.png"/>
+</picture>
+</div>
+<span style="color: rgb(49,46,45)">
+                    Screening HCV (Epatite C)
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Donazione di organi e tessuti" style="background-color:#ed6a60">
+<a href="https://www.asl.vt.it/donazione-organi-e-tessuti">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Donazione di organi e tessuti" src="/storage/featured-categories/841770c8a00ddb449b39d387bccc2f3d.png"/>
+</picture>
+</div>
+<span style="color: rgb(47,21,19)">
+                    Donazione di organi e tessuti
+                </span>
+</a>
+</div>
+<div class="useful-info-single-box Farmacovigilanza" style="background-color:#9ba2d6">
+<a href="https://www.asl.vt.it/farmacovigilanza">
+<div class="box-image">
+<picture>
+<img alt="Leggi di più su Farmacovigilanza" src="/storage/featured-categories/76edcc0972229a90250328a929ddd085.png"/>
+</picture>
+</div>
+<span style="color: rgb(31,32,43)">
+                    Farmacovigilanza
+                </span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="main-footer">
+<div class="custom-container-smaller">
+<div class="main-footer-container">
+<div class="main-footer-logo">
+<a href="https://asl.vt.it">
+<picture>
+<img alt="Asl Viterbo" src="https://asl.vt.it/storage/img/logo-asl-viterbo-white.svg"/>
+</picture>
+</a>
+</div>
+<div class="main-footer-address">
+<span>
+                        Azienda Sanitaria Locale <br/>
+                        Viterbo - Via E. Fermi, 15 <br/>
+                        P:IVa 01455570562 <br/>
+<span class="footer-span">
+<p><b>Codice Univoco Ufficio:</b> UF9IAK</p>
+<p><b>Denominazione IPA Ufficio:</b> Azienda Unità Sanitaria Locale Viterbo </p>
+<p><b>PEC:</b> <a class="text-white" href="mailto:prot.gen.asl.vt.it@legalmail.it">prot.gen.asl.vt.it@legalmail.it</a></p>
+</span>
+</span>
+</div>
+<div class="main-footer-social">
+<span>
+  Seguici su
+</span>
+<ul>
+<li>
+<a href="https://www.youtube.com/channel/UCs8vnl7njeNwk7MtbNSvh_Q" target="_blank">
+<img alt="Asl Viterbo Canale Youtube" src="https://asl.vt.it/storage/img/icons/youtube.svg"/>
+</a>
+</li>
+<li>
+<a href="https://www.instagram.com/asl_viterbo/" target="_blank">
+<img alt="Asl Viterbo Canale Instagram" src="https://asl.vt.it/storage/img/icons/instagram.svg"/>
+</a>
+</li>
+<li>
+<a href="https://www.facebook.com/AslViterbo" target="_blank">
+<img alt="Asl Viterbo Canale Facebook" src="https://asl.vt.it/storage/img/icons/facebook.svg"/>
+</a>
+</li>
+<li>
+<a href="https://www.linkedin.com/in/asl-viterbo-7a7a4815b/" target="_blank">
+<img alt="Asl Viterbo Canale Linkedin" src="https://asl.vt.it/storage/img/icons/linkedin.svg"/>
+</a>
+</li>
+<li>
+<a href="https://twitter.com/AslViterbo/" target="_blank">
+<img alt="Asl Viterbo Canale Twitter" src="https://asl.vt.it/storage/img/icons/icon_x.svg"/>
+</a>
+</li>
+</ul> </div>
+</div>
+</div>
+</div>
+<div class="bottom-footer">
+<ul>
+<li>
+<a href="/sitemap.xml">
+                    Sitemap
+                </a>
+</li>
+<li>
+<a href="https://www.asl.vt.it/protezione-dei-dati">
+                    Privacy Policy
+                </a>
+</li>
+<li>
+<a href="/cookie-policy.pdf" target="_blank">
+                    Cookie Policy
+                </a>
+</li>
+<li>
+<a href="https://form.agid.gov.it/view/48b4a9b0-8d34-11ef-95f0-69eb6550774d" target="_blank">
+                    Dichiarazione di accessibilità
+                </a>
+</li>
+<li>
+<a href="https://pixell.it" target="_blank">
+                    Agenzia di comunicazione Pixell
+                </a>
+</li>
+</ul>
+</div>
+</footer>
+<!-- Matomo Image Tracker-->
+<img alt="" referrerpolicy="no-referrer-when-downgrade" src="https://www.asl.vt.it/matomo/matomo.php?idsite=1&amp;rec=1" style="border:0">
+<!-- End Matomo -->
+</img></div>
+<script data-app-id="ae500ddf-7acb-436f-a4e6-d4ea8b083d77" data-customization-callback="lcw" data-lcw-version="prod" data-org-id="884a2721-9d9a-ef11-8a66-000d3ab39c76" data-org-url="https://m-884a2721-9d9a-ef11-8a66-000d3ab39c76.eu.omnichannelengagementhub.com" id="Microsoft_Omnichannel_LCWidget" src="https://oc-cdn-public-eur.azureedge.net/livechatwidget/scripts/LiveChatBootstrapper.js" v2=""></script>
+<script src="/js/manifest.js?id=4633a74ae2e77da0bb3f"></script>
+<script src="/js/vendor.js?id=fea41b76810a06bb0445"></script>
+<script src="https://asl.vt.it/js/gsap.min.js"></script>
+<script src="https://asl.vt.it/js/scrollmagic/scrollMagic.min.js"></script>
+<script src="https://asl.vt.it/js/scrollmagic/plugins/animation.gsap.min.js"></script>
+<script src="https://asl.vt.it/js/scrollmagic/plugins/debug.addIndicators.min.js"></script>
+<script src="/js/frontend.js?id=9226523c9c65d0f91696"></script>
+<script src="https://asl.vt.it/js/jssocials.min.js"></script>
+<script src="https://asl.vt.it/js/growl.min.js"></script>
+<script>
+        $('.accessibility-link-email').on('click', function() {
+            let subject = encodeURIComponent("Guarda questa pagina sul portale ASL");
+            let link = window.location.href;
+            let body = encodeURIComponent("Ho trovato queste informazioni") + " " + link;
+            window.open(`mailto:?subject=${subject}&body=${body}`);
+        });
+    </script>
+<script src="https://www.google.com/recaptcha/api.js?render=6Le7v_AiAAAAAJTvke4CAFTNlS1fzmCHPNUbSHFp"></script>
+<script>
+        grecaptcha.ready(function() {
+            grecaptcha.execute('6Le7v_AiAAAAAJTvke4CAFTNlS1fzmCHPNUbSHFp', {
+                action: 'contact'
+            }).then(function(token) {
+
+                if (token) {
+                    document.getElementById('er_recaptcha').value = token;
+
+                    $('#urp-reporting-form').submit(function(e) {
+
+                        e.preventDefault();
+
+                        let url = `https://asl.vt.it/admin/email/urp-reporting`;
+                        let formData = new FormData();
+                        formData.append('fullname', document.getElementById('er_fullname').value);
+                        formData.append('telephone', document.getElementById('er_telephone').value);
+                        formData.append('email', document.getElementById('er_email').value);
+                        formData.append('message', document.getElementById('er_message').value);
+
+                        const attachment = document.getElementById('er_attachment').files[0];
+                        formData.append('attachment', attachment);
+                        formData.append('recaptcha', token);
+                        formData.append('_token', '2a43bOEHhwsmMIqnP7yHMJ9ZE9STCRu8aElSjhML')
+
+                        fetch(url, {
+                                method: 'POST',
+                                body: formData
+                            })
+                            .then(response => response.json())
+                            .then(data => {
+
+                                if (data.status == 400) {
+
+                                    for (let [elem, message] of Object.entries(data.messages)) {
+
+                                        let input = document.querySelector(`[name="${elem}"]`);
+                                        input.classList.add('is-invalid');
+
+                                        let div = document.createElement('div');
+                                        div.className = 'invalid-feedback';
+                                        div.innerHTML =
+                                            `<h6 class="text-danger">${messages}</h6>`;
+
+                                        input.parentNode.append(div);
+                                    }
+                                    return;
+                                }
+
+                                $.bootstrapGrowl(
+                                    "Grazie per il tuo feedback! Abbiamo preso in carico la tua segnalazione.", {
+                                        'type': 'success'
+                                    });
+
+                                $('#error_reporting').modal('hide');
+                                $('#er_submit').prop('disabled', false);
+
+                                e.target.reset();
+
+                            }).catch(function(err) {
+
+                                $.bootstrapGrowl(
+                                    "Si è verificato un errore, riprova più tardi.", {
+                                        'type': 'danger'
+                                    });
+                            })
+                    });
+                }
+            });
+        });
+    </script>
+<script>
+        $('.accessibility-link-email').on('click', function() {
+            let subject = encodeURIComponent("Guarda questa pagina sul portale ASL");
+            let link = window.location.href;
+            let body = encodeURIComponent("Ho trovato queste informazioni") + " " + link;
+            window.open(`mailto:?subject=${subject}&body=${body}`);
+        });
+    </script>
+</body>
+</html>

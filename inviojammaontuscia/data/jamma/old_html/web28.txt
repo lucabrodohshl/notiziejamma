@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+
+<html lang="en" ng-app="AgemApp">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="" name="description"/>
+<meta content="" name="author"/>
+<meta content="/" name="host"/>
+<title>AGEM</title>
+<!-- Bootstrap core CSS -->
+<link href="agem/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Fontawesome CSS -->
+<link href="agem/vendor/font-awesome/css/font-awesome.css" rel="stylesheet"/>
+<link href="agem/vendor/owlcarousel/css/owl.carousel.min.css" rel="stylesheet"/>
+<link href="agem/vendor/owlcarousel/css/owl.theme.default.min.css" rel="stylesheet"/>
+<!-- Theme CSS -->
+<link href="agem/assets/css/style.css" rel="stylesheet"/>
+<!-- -->
+<link href="favicon.png" rel="shortcut icon"/>
+</head>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+body{
+	font-family: "IBM Plex Sans", sans-serif !important;
+}
+</style>
+<style type="text/css">
+	[ng\:cloak],
+	[ng-cloak],
+	[data-ng-cloak],
+	[x-ng-cloak],
+	.ng-cloak,
+	.x-ng-cloak {
+		display: none !important;
+	}
+</style>
+<style>
+	.header-banner {
+		position: relative;
+		width: 100%;
+		height: 160px;
+		overflow: hidden;
+
+		/* Background Image */
+		background: url('agem/assets/images/header/bannerHeader.jpg') center center/cover no-repeat;
+	}
+
+	/* Dark overlay */
+	.header-banner::before {
+		content: '';
+		position: absolute;
+		inset: 0;
+		background: rgba(70, 0, 15, 0.45);
+	}
+
+	/* Logo Center */
+	.logo {
+		position: absolute;
+		top: 30%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		z-index: 2;
+	}
+
+	.logo img {
+		width: 320px;
+		max-width: 90%;
+	}
+
+	/* White Curve Bottom */
+	.curve {
+		position: absolute;
+		bottom: -70px;
+		left: -5%;
+		width: 110%;
+		height: 140px;
+		background: #fff;
+		border-radius: 50%;
+		z-index: 1;
+	}
+	h4.mb-2.faluRed-text.ng-binding {
+    font-size: 24px !important;
+    font-weight: bold;
+}
+
+
+.amcharts-balloon-div{
+    background:#7B1B38 !important;
+    color:#FFFFFF !important;
+    border:none !important;
+    border-radius:0 !important;
+    padding:0 !important;
+    box-shadow:none !important;
+}
+.cardRed + .cardRed{
+	margin-left: 5px !important;
+}
+.f16{
+	font-size: 16px !important;
+}
+
+
+.chartTool{
+    background:#7B1B38;
+    color:#fff;
+    padding:8px 12px;
+    border-radius:3px;
+    text-align:center;
+    line-height:1.2;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+
+.chartDate{
+    font-size:11px;
+    font-weight:600;
+}
+
+.chartValue{
+    font-size:24px;
+    font-weight:700;
+}
+.btn-secondary:hover{
+	background-color: #7B1B38 !important;
+}
+.mains-date-sec .card-body {
+    border-radius: 0px 0px 110px 0px;
+    filter: drop-shadow(-0.557px 3.961px 4px rgba(0,0,0,0.16));
+    background-color: #ffffff;
+    height: auto !important;
+}
+
+.mains-date-sec {
+    background: transparent !important;
+    height: auto !important;
+    text-align: left;
+}
+
+.mains-date-sec .row {
+    flex-direction: column;
+}
+
+.mains-date-sec .row .col {
+    flex-basis: unset;
+}
+
+.mains-date-sec .row .col .card-text {
+    text-align: left;
+}
+.agem-owl-carousel .owl-carousel .owl-nav .arrow {
+    filter: brightness(0);
+}
+.owl-carousel.owl-drag .owl-item .item.ng-scope {
+    border-radius: 20px;
+    filter: drop-shadow(-0.557px 3.961px 4px rgba(0,0,0,0.16));
+    background-color: #ffffff;
+    overflow: hidden;
+}
+.mains-date-sec .row .col .card-text p {
+    color: #001f24;
+}
+
+h6.faluRed-text.card-title-h6.ng-binding {
+    color: #001f24;
+}
+.card-title-h {
+    display: flex;
+    justify-content: start;
+    /* align-items: center; */
+    height: 30px;
+    margin-bottom: 0px !important;
+    font-size: 19px;
+    color: #001f24 !important;
+}
+.mb-5.card.card-bg.border-0.rounded-0 .card-body h1{
+	font-size: 56px !important;
+}
+/* .mains-date-sec .row .col .card-text h2,.mains-date-sec .row .col .card-text p{
+	font-size: 16px !important;
+} */
+ .carousel-link h5.font-weight-bold.ng-binding {
+    font-size: 18px;
+    color: #373737;
+}
+
+
+
+.owl-carousel.owl-drag .owl-item .item.ng-scope {
+    border-radius: 20px;
+    filter: drop-shadow(-0.557px 3.961px 4px rgba(0, 0, 0, 0.16));
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+#companyNews .card.border-0.rounded-0 {
+    min-height: auto;
+}
+
+#companyNews .card.border-0.rounded-0 .card-body {
+	margin-top: 8px;
+    margin-bottom: 8px;
+    height: 460px;
+    overflow: auto;
+}
+/* CUSTOM SCROLLBAR */
+#companyNews .card.border-0.rounded-0 .card-body{
+    overflow-y: auto;
+    scrollbar-width: thin;              /* Firefox */
+    scrollbar-color: #7B1B38 #EFEFEF;  /* Firefox */
+}
+
+/* CHROME, EDGE, SAFARI */
+#companyNews .card.border-0.rounded-0 .card-body::-webkit-scrollbar{
+    width: 8px;
+}
+
+#companyNews .card.border-0.rounded-0 .card-body::-webkit-scrollbar-track{
+    background: #EFEFEF;
+    border-radius: 10px;
+}
+
+#companyNews .card.border-0.rounded-0 .card-body::-webkit-scrollbar-thumb{
+    background: #7B1B38;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#companyNews .card.border-0.rounded-0 .card-body::-webkit-scrollbar-thumb:hover{
+    background: #5e122c;
+}
+
+
+
+</style>
+<body>
+<div class="container-fluid" ng-controller="SiteController">
+<div class="loaderWrap" ng-hide="dataHasLoaded">
+<div class="loader">Loading...</div>
+</div>
+<div class="row">
+<main class="col-md-12 ml-sm-auto col-lg-12 px-0" role="main">
+<!-- Header -->
+<!-- <header class="d-flex justify-content-between justify-content-md-center flex-wrap flex-md-nowrap align-items-center pt-3 mb-3 border-bottom header-bg">
+            <button class="navbar-toggler d-inline-block d-md-none" type="button">
+              <span class="navbar-toggler-icon">
+                <img src="agem/assets/images/menu-button.png" alt="" class="img-fluid">
+              </span>
+            </button>
+            <figure>
+              <img src="agem/assets/images/AGEM_Index.png" alt="" class="img-fluid">
+            </figure>
+          </header> -->
+<header class="header-banner">
+<!-- Center Logo -->
+<div class="logo">
+<img alt="AGEM INDEX" src="agem/assets/images/header/Logo.png"/>
+</div>
+<!-- Bottom Curve -->
+<div class="curve"></div>
+</header>
+<!-- Page content -->
+<div class="px-4" role="page-content">
+<!-- Chart -->
+<section class="mb-5 agemIndexChart">
+<div class="chart-header">
+<div class="mb-5 card card-bg border-0 rounded-0">
+<div class="card-body p-2 rouded-0 border-0">
+<div class="row align-items-center">
+<div class="col-lg-6 col-md-6 col-sm-12 first-content">
+<div class="row align-items-center">
+<div class="col-12 col-sm-12 col-md-5 text-right">
+<h2 class="mb-0 faluRed-text">Current AGEM Index Value</h2>
+</div>
+<div class="col-12 col-sm-12 col-md-7 date-section">
+<h1 class="card-text mb-0 font-weight-normal display-3 faluRed-text goldenBrown-text" ng-cloak="" ng-show="toprow[0].ValueFormatted">
+														{{toprow[0].ValueFormatted}}</h1>
+<p class="mb-0" ng-cloak="" ng-show="toprow[0].rDate">{{toprow[0].rDate
+														| date:"MMM' '''yy"}}</p>
+</div>
+</div>
+</div>
+<div class="col-lg-6 col-md-6 col-sm-12">
+<div class="card-group">
+<div class="card text-white cardRed faluRed-bg border-top-0 border-bottom-0 border-white rounded-0 border-left-0" style="border-radius: 5px !important;">
+<div class="card-body">
+<div class="card-text text-center top-box">
+<h5 class="mb-0 text-uppercase font-weight-semibold">Vs.
+																Prior Month</h5>
+<h2 class="mb-0 font-weight-bold" ng-cloak="">
+																{{toprow[0].PriorPeriodChg}}% <span class="caret-white">
+<i aria-hidden="true" class="fa {{toprow[0].PriorSign}} caret-lg"></i></span></h2>
+</div>
+</div>
+</div>
+<div class="card text-white cardRed faluRed-bg border-0 rounded-0" style="border-radius: 5px !important;">
+<div class="card-body">
+<div class="card-text text-center top-box">
+<h5 class="mb-0 text-uppercase font-weight-semibold">Vs.
+																Prior Year</h5>
+<h2 class="mb-0 font-weight-bold" ng-cloak="">
+																{{toprow[0].PriorYearChg}}% <span class="caret-white">
+<i aria-hidden="true" class="fa {{toprow[0].PriorYearSign}} caret-lg"></i></span></h2>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<am-chart class="chart-body" height="350px" id="myFirstChart" ng-if="chartLoaded" options="amChartOptions"></am-chart>
+</section>
+<section class="mb-3">
+<h2 class="sr-only">AGEM Index Companies</h2>
+<div class="table-responsive">
+<table class="table table-striped table-sm table-agem mb-0">
+<caption>Powered by <span class="sprite-icon power-icon"> </span> <a href="http://appliedanalysis.com/" target="_blank">Applied Analysis</a> and
+									<span class="sprite-icon paw-icon"> </span> <a href="https://myresearcher.com" target="_blank">myResearcher.com</a>
+</caption>
+<thead>
+<tr>
+<th rowspan="2">
+<span>AGEM Index Companies</span>
+</th>
+<th colspan="3">
+<span>Stock Price</span>
+</th>
+<th colspan="2">
+<span>Percent Change</span>
+</th>
+<th rowspan="2">
+<span>Index Contribution</span>
+</th>
+</tr>
+<tr>
+<th>
+<span class="break-date f16" ng-cloak="">{{dates.cDate}}</span>
+</th>
+<th>
+<span class="break-date f16" ng-cloak="">{{dates.preDate}}</span>
+</th>
+<th>
+<span class="break-date f16" ng-cloak="">{{dates.preYear}}</span>
+</th>
+<th>
+<span class="f16">vs. Prior Month</span>
+</th>
+<th>
+<span class="f16">vs. Prior Year</span>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr ng-click="showDetail(d)" ng-if="d.id!= '2439011' " ng-repeat="d in agemtable">
+<td>
+<div>
+<h5 class="mb-0 font-weight-bold companie-name"><span ng-cloak="">{{d.Name}}</span></h5>
+<h6 class="mb-0"><span><em ng-cloak="">{{ d.stock === "Nasdaq: LNW (US$)" ?
+															"ASX: LNW (AU$)" : d.stock }}</em></span></h6>
+</div>
+</td>
+<td>
+<span class="font-weight-bold" ng-cloak="">{{d.ValueFormatted}}</span>
+</td>
+<td>
+<span ng-cloak="">{{d.PriorPeriod}}</span>
+</td>
+<td>
+<span ng-cloak="">{{d.PriorYear}}</span>
+</td>
+<td>
+<span ng-cloak="">{{d.PriorPeriodChg}}</span>
+<span>
+<i aria-hidden="true" class="fa {{d.PriorSign}}"></i>
+</span>
+</td>
+<td>
+<span ng-cloak="">{{d.PriorYearChg}}</span>
+<span>
+<i aria-hidden="true" class="fa {{d.PriorYearSign}}"></i>
+</span>
+</td>
+<td>
+<span ng-cloak="">{{d.contri}}</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="mb-5">
+<h4 class="mb-2 faluRed-text" ng-cloak="">{{narratives.date}}</h4>
+<p class="lead-sm font-weight-normal" ng-bind-html="narratives.narrative | unsafe"></p>
+<div class="d-flex justify-content-end mt-4">
+<button class="btn btn-secondary" ng-click="preModal()" type="button">View Previous
+								Months</button>
+</div>
+</section>
+<section class="mb-5 card card-bg border-0 rounded-0">
+<div class="card-body">
+<h4 class="mb-3 faluRed-text text-center" style="font-size: 40px;">Major U.S. Stock Market Indices*</h4>
+<div class="card-deck text-center">
+<div class="card border-0 rounded-0 mains-date-sec" ng-repeat="s in stock">
+<div class="card-body">
+<h5 class="card-title mb-3 faluRed-text font-weight-bold text-uppercase card-title-h" ng-cloak="">{{s.Alias}}</h5>
+<h6 class="faluRed-text card-title-h6" ng-cloak="">{{s.rDate | date:"MMM' '''yy"}}
+										</h6>
+<h1 class="card-text mb-4 font-weight-normal display-4 faluRed-text goldenBrown-text main-box-centent" ng-cloak="">{{s.ValueFormatted}}</h1>
+<div class="row">
+<div class="col">
+<div class="card-text">
+<p class="faluRed-text mb-0 month-wise">Change from Last Month</p>
+<h2 class="goldenBrown-text font-weight-bold" ng-cloak="">
+														{{s.PriorPeriodChg}}%</h2>
+</div>
+</div>
+<div class="col">
+<div class="card-text">
+<p class="faluRed-text mb-0 year-wise">Change from Last Year</p>
+<h2 class="goldenBrown-text font-weight-bold" ng-cloak="">
+														{{s.PriorYearChg}}%</h2>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<h5 class="mb-3 faluRed-text notice-text">*Adjusted Closing Price</h5>
+</div>
+</section>
+<!--  Company News -->
+<section class="mb-5 card card-bg border-0 rounded-0 agem-owl-carousel" id="companyNews">
+<div class="card-body news-bg">
+<h4 class="mb-3 faluRed-text text-center">AGEM Company News</h4>
+<div class="row">
+<div class="col-12 px-5">
+<wrap-owlcarousel class="owl-carousel owl-theme" ng-if="loadCarousel">
+</wrap-owlcarousel>
+</div>
+</div>
+</div>
+</section>
+<div class="space">
+<section class="mb-5">
+<h4 class="mb-2 faluRed-text">The AGEM Index</h4>
+<p class="lead-sm font-weight-normal">The Association of Gaming Equipment Manufacturers
+								(AGEM) produces the monthly AGEM Index that comprises nine global gaming suppliers
+								throughout the world. A total of five suppliers are based in the United States and are
+								listed on the NYSE, Nasdaq or OTC market, while three trade on the Australian exchange
+								and one on the Tokyo exchange. The index is computed based on the month-end stock price
+								(adjusted for dividends and splits) of each company and weighted based on approximation
+								of market capitalization. Market capitalizations for manufacturers trading on foreign
+								exchanges have been converted to US dollar-equivalents as of month-end for comparability
+								purposes. The AGEM Index is based on a 100-point value as of January 2005. Company stock
+								prices and the AGEM Index contributions may be revised as necessary due to stock splits,
+								reverse stock splits, mergers, acquisitions and other business activities.</p>
+</section>
+<section class="mb-5">
+<h4 class="mb-2 faluRed-text">About AGEM</h4>
+<p class="lead-sm font-weight-normal">AGEM is an international trade association
+								representing manufacturers of electronic gaming devices, systems, lotteries, and
+								components for the gaming industry. The Association works to further the interests of
+								gaming equipment manufacturers throughout the world. Through political action, tradeshow
+								partnerships, information dissemination and good corporate citizenship, the members of
+								AGEM work together to create benefits for every company within the organization.
+								Together, AGEM and its member organizations have assisted regulatory commissions and
+								participated in the legislative process to solve problems and create a positive business
+								environment.</p>
+</section>
+<section class="mb-5">
+<h4 class="mb-2 faluRed-text">About Applied Analysis</h4>
+<p class="lead-sm font-weight-normal">The AGEM index and overview is prepared by <a href="http://appliedanalysis.com/">Applied Analysis</a> (AA). AA is a Nevada-based
+								advisory services firm providing consultation services for public and private entities.
+								The company utilizes extensive experience in economics, information technology and
+								finance to provide a wide range of services, including urban economic consulting,
+								financial advisory services, market analysis, public policy analysis, hospitality
+								industry and gaming consulting, and information system and technology consulting.</p>
+</section>
+</div>
+</div> <!-- /page content -->
+<!-- Footer -->
+</main>
+</div>
+</div>
+<!-- Bootstrap core JavaScript -->
+<script src="agem/vendor/jquery/jquery.min.js"></script>
+<script src="agem/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="agem/vendor/owlcarousel/js/owl.carousel.js"></script>
+<script src="agem/assets/js/amcharts.js"></script>
+<script src="agem/assets/js/angular-combined.js"></script>
+<script>
+
+		var myApp = angular.module("AgemApp", ['ui.bootstrap', 'amChartsDirective']);
+		myApp.run(["$rootScope", function (a) {
+			var b = $("meta[name='host']").attr("content");
+			a.baseUrl = b
+			//a.baseUrl= 'http://localhost/GIT/agemindex/';
+		}])
+		myApp.controller("SiteController", ["SiteService", "$rootScope", "$scope", "$http", "$uibModal", "$timeout", "$q", function (a, b, c, d, e, t, q) {
+			c.dataHasLoaded = false;
+			c.loadCarousel = false;
+			c.chartLoaded = false;
+
+			q.all([a.getServices(), a.getAGEM()]).then(function (a) {
+				var e = a[0].data
+				if (typeof e == "undefined") {
+					alert("Something went wrong,Please try again later.")
+				}
+				c.agemtable = e.agem, c.toprow = e.index, c.stock = e.stock, c.dates = e.dates
+
+				c.narratives = a[1].narratives, c.companies = a[1].companies
+
+				angular.forEach(c.agemtable, function (val, key) {
+					var ki = '_' + val.id
+					val.image = a[1].companies[ki].logo
+					val.stock = a[1].companies[ki].stock_symbol
+					val.website = a[1].companies[ki].website
+				});
+				// console.log(JSON.parse(c.toprow[0].trend.graph));
+				c.amChartOptions = {
+					data: JSON.parse(c.toprow[0].trend.graph),
+					type: "serial",
+					fontFamily: "IBM Plex Sans",
+
+					categoryField: "date",
+					autoMargins: false,
+					marginTop: 30,
+					marginLeft: 38,
+					marginBottom: 30,
+					marginRight: 20,
+					dataDateFormat: "YYYY-MM-DD",
+					numberFormatter: { precision: 1, decimalSeparator: '.', thousandsSeparator: ',' },
+					// usePrefixes : true,
+					// prefixesOfBigNumbers : [
+					// 		{number:1e+3,prefix:"K"},
+					// 		{number:1e+6,prefix:"M"},
+					// 		{number:1e+9,prefix:"B"},
+					// 		{number:1e+12,prefix:"T"},
+					// 		{number:1e+15,prefix:"P"},
+					// 		{number:1e+18,prefix:"E"},
+					// 		{number:1e+21,prefix:"Z"},
+					// 		{number:1e+24,prefix:"Y"}],
+
+					categoryAxis: {
+						// labelsEnabled:false,  
+						gridPosition: "start",
+						fontFamily: "IBM Plex Sans",
+
+						parseDates: true,
+						minPeriod: "MM",
+						dashLength: 1,
+						gridAlpha: 0,
+						axisColor: "#56565A",
+						equalSpacing: true,
+						axisAlpha: 1,
+						offset: 0,
+						gridPosition: "start",
+						autoGridCount: false,
+						gridCount: 10,
+						tickLength: 0,
+					},
+					chartCursor: {
+						cursorColor: '#7B1B38',
+						fontFamily: "IBM Plex Sans",
+
+						categoryBalloonDateFormat: "MMM 'YY",
+					},
+					valueAxes: [{
+						axisColor: '#7B1B38',
+						axisThickness: 0,
+						fontFamily: "IBM Plex Sans",
+
+						gridAlpha: 0,
+						tickLength: 0,
+						position: "left",
+						dashLength: 3,
+						gridAlpha: 0.5,
+						precision: 0,
+					}],
+
+				graphs: [{
+				lineAlpha: 1,
+				fillAlphas: 0,
+				lineThickness: 3,
+				hideBulletsCount: 0,
+				valueField: 'value',
+				lineColor: '#7B1B38',
+
+				balloonText:
+				"<div style='background:#7B1B38; color:#fff; padding:6px 12px; text-align:center;'>" +
+				"<div style='font-size:12px; font-weight:600; margin-bottom:2px;'>[[category]]</div>" +
+				"<div style='font-size:22px; font-weight:700; line-height:1;'>[[value]]</div>" +
+				"</div>",
+				precision: 2
+				}],
+
+				balloon: {
+					borderAlpha: 0,
+					fillAlpha: 0,
+					shadowAlpha: 0,
+					cornerRadius: 0,
+					horizontalPadding: 0,
+					verticalPadding: 0
+				}
+
+				}
+				c.dataHasLoaded = true
+				c.chartLoaded = true
+				c.loadCarousel = true
+			});
+
+			c.showDetail = function (f) {
+				c.dataHasLoaded = false;
+				var r = a.getDetail(f.id);
+				r.then(function (a) {
+					f.trend = a.data.graph
+					var modalInstance = e.open({
+						templateUrl: 'template/chart-modal.html',
+						windowClass: 'agem-modal show',
+						size: 'lg',
+						backdropClass: 'modal-backdrop h-full',
+						resolve: {
+							company: function () {
+								return f
+							}
+						},
+						controller: 'ModalInstanceCtrl',
+						controllerAs: '$ctrl',
+					});
+					c.dataHasLoaded = true
+				})
+			}
+			c.preModal = function () {
+				c.dataHasLoaded = false;
+				var r = a.getDates();
+				r.then(function (a) {
+					c.pdfdates = a.dates
+					var modalInstance = e.open({
+						templateUrl: 'template/pre-modal.html',
+						windowClass: 'agem-modal show',
+						controller: 'PreModalCtrl',
+						controllerAs: '$pctrl',
+						resolve: {
+							ccd: function () {
+								return c
+							}
+						},
+					});
+					c.dataHasLoaded = true
+				})
+			}
+		}])
+		myApp.filter('unsafe', function ($sce) {
+			return function (val) {
+				return $sce.trustAsHtml(val);
+			};
+		});
+		myApp.controller('PreModalCtrl', ["SiteService", "$uibModalInstance", "$scope", "$window", "ccd", function (a, b, c, w, cc) {
+			var $pctrl = this;
+			$pctrl.close = function () {
+				b.close();
+			};
+			$pctrl.rdates = cc.pdfdates
+		}]);
+		myApp.controller('ModalInstanceCtrl', ["$scope", "$uibModalInstance", "company", "$timeout", function (a, b, c, t) {
+			var $ctrl = this;
+			$ctrl.company = c;
+
+			$ctrl.close = function () {
+				b.close();
+			};
+
+			a.mChartOptions = t(function () {
+				return {
+					data: JSON.parse(c.trend),
+					type: "serial",
+					categoryField: "date",
+					fontFamily: "IBM Plex Sans",
+					autoMargins: false,
+					marginTop: 10,
+					marginLeft: 10,
+					marginBottom: 30,
+					marginRight: 10,
+					categoryAxis: {
+						labelsEnabled: false,
+						gridPosition: "start",
+						fontFamily: "IBM Plex Sans",
+						parseDates: true,
+						minPeriod: "MM",
+						dashLength: 0,
+						gridAlpha: 0,
+						axisColor: "#7B1B38",
+						equalSpacing: true,
+						axisAlpha: 1,
+						offset: 2,
+						gridPosition: "start",
+						autoGridCount: false,
+						gridCount: 10,
+						tickLength: 0,
+					},
+					valueAxes: [{
+						labelsEnabled: false,
+						axisColor: '#7B1B38',
+						fontFamily: "IBM Plex Sans",
+						axisThickness: 0,
+						gridAlpha: 0,
+						tickLength: 0,
+						position: "left",
+						dashLength: 3,
+						gridAlpha: 0.5,
+						gridColor: "#7B1B38",
+						precision: 0,
+					}],
+					chartCursor: {
+						cursorColor: '#FFFFFF',
+						// cursorColor: '#7B1B38',
+						fontFamily: "IBM Plex Sans",
+						categoryBalloonDateFormat: "MMM 'YY",
+					},
+					// graphs: [{
+					// 	lineAlpha: 1,
+					// 	fillAlphas: 1,
+					// 	lineThickness: 4,
+					// 	hideBulletsCount: 0,
+					// 	valueField: 'value',
+					// 	lineColor: '#7B1B38',
+
+					// 	// balloonText : '[[value]]',	
+					// 	balloonText: 'Year: [[category]]<br>Value: [[value]]',
+					// 	precision: 2
+					// }]
+
+					graphs: [{
+						lineAlpha: 1,
+						fillAlphas: 1,
+						lineThickness: 3,
+						hideBulletsCount: 0,
+						valueField: 'value',
+						lineColor: '#7B1B38',
+
+						balloonText:
+						"<div style='background:#7B1B38; color:#fff; padding:6px 12px; text-align:left;'>" +
+						"<div style='font-size:12px; font-weight:600; margin-bottom:2px;'>Year: [[category]]</div>" +
+						"<div style='font-size:12px; font-weight:600; line-height:1;'>Value: [[value]]</div>" +
+						"</div>",
+						precision: 2
+					}],
+
+					balloon: {
+						borderAlpha: 0,
+						fillAlpha: 0,
+						shadowAlpha: 0,
+						cornerRadius: 0,
+						horizontalPadding: 0,
+						verticalPadding: 0
+					}
+
+				}
+			}, 100)
+		}]);
+
+		myApp.factory("SiteService", ["$rootScope", "$http", "$q", function (a, b, c) {
+			var e = {
+				getServices: function () {
+					var e = c.defer();
+					return b({
+						method: "GET",
+						url: a.baseUrl + "files/home.php",
+						headers: {
+							"Content-Type": "application/x-www-form-urlencoded"
+						}
+					}).then(function (a) {
+						e.resolve(a.data)
+					}).catch(function (a) {
+						alert("Error!Something went wrong!");
+					}), e.promise
+				},
+				getAGEM: function () {
+					var e = c.defer();
+					return b({
+						method: "GET",
+						url: "/agem/home",
+						headers: {
+							"Content-Type": "application/x-www-form-urlencoded"
+						}
+					}).then(function (a) {
+						e.resolve(a.data)
+					}).catch(function (a) {
+						alert("Error!Something went wrong!");
+					}), e.promise
+				},
+				getDetail: function (f) {
+					var e = c.defer(),
+						g = {
+							_ids: f
+						};
+					return b({
+						method: "POST",
+						url: "/files/home.php",
+						headers: {
+							"Content-Type": "application/x-www-form-urlencoded"
+						},
+						data: $.param(g)
+					}).then(function (a) {
+						e.resolve(a.data)
+					}).catch(function (a) {
+						alert("Error!Something went wrong!");
+					}), e.promise
+				},
+				getDates: function () {
+					var e = c.defer();
+					return b({
+						method: "GET",
+						url: "https://agemindex.com/agem/home/pdfdates",
+						headers: {
+							"Content-Type": "application/x-www-form-urlencoded"
+						}
+					}).then(function (a) {
+						e.resolve(a.data)
+					}).catch(function (a) {
+						alert("Error!Something went wrong!");
+					}), e.promise
+				}
+			};
+			return e
+		}]);
+		myApp.directive('wrapOwlcarousel', ['$timeout', function (t) {
+			return {
+				restrict: 'E',
+				templateUrl: 'template/carousel.html',
+				link: function (scope, element, attrs) {
+					t(function () {
+						$(element).owlCarousel({
+							loop: true,
+							margin: 20,
+							nav: true,
+							navText: [
+								"<img src='agem/assets/images/left_arrow.png' alt='' class='arrow left-arrow'>",
+								"<img src='agem/assets/images/right_arrow.png' alt='' class='arrow right-arrow'>"
+							],
+							responsive: {
+								0: {
+									items: 1
+								},
+								600: {
+									items: 2
+								},
+								1000: {
+									items: 3
+								}
+							}
+						});
+					}, 100)
+				}
+			};
+		}]); 
+	</script>
+</body>
+</html>

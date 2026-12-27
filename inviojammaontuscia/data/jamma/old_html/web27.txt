@@ -1,0 +1,924 @@
+
+<!DOCTYPE html>
+
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en"> <![endif]-->
+<!--[if IE 7]> <html class="no-js ie7 oldie" lang="en"> <![endif]-->
+<!--[if IE 8]> <html class="no-js ie8 oldie" lang="en"> <![endif]-->
+<!--[if IE 9]> <html class="no-js ie9" lang="en"> <![endif]-->
+<!--[if IE 10]> <html class="no-js ie10" lang="en"> <![endif]-->
+<!--[if IE 11]> <html class="no-js ie11" lang="en"> <![endif]-->
+<!--[if gt IE 11]><!-->
+<html class="no-js" itemscope="" itemtype="http://schema.org/Product" lang="en" prefix="og: http://ogp.me/ns#">
+<!--<![endif]-->
+<!--<![endif]-->
+<head>
+<!-- Begin Meta -->
+<meta content="IGT is the global leader in gaming. We deliver entertaining and responsible gaming experiences from Gaming Machines and Lotteries to Sports Betting and Digital." name="description"/>
+<meta content="Newsroom" itemprop="name"/>
+<meta content="IGT is the global leader in gaming. We deliver entertaining and responsible gaming experiences from Gaming Machines and Lotteries to Sports Betting and Digital." itemprop="description"/>
+<meta content="https://www.igt.com/IGTSitecore/BrandAssets/images/LOGO_IGT_RGB_4COL-BLUE.png" itemprop="image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Newsroom" name="twitter:title"/>
+<meta content="IGT is the global leader in gaming. We deliver entertaining and responsible gaming experiences from Gaming Machines and Lotteries to Sports Betting and Digital." name="twitter:description"/>
+<meta content="@igtnews" name="twitter:site"/>
+<meta content="@igtnews" name="twitter:creator"/>
+<meta content="https://www.igt.com/IGTSitecore/BrandAssets/images/LOGO_IGT_RGB_4COL-BLUE.png" name="twitter:image:src"/>
+<meta content="Newsroom" name="og:title"/>
+<meta content="IGT is the global leader in gaming. We deliver entertaining and responsible gaming experiences from Gaming Machines and Lotteries to Sports Betting and Digital." name="og:description"/>
+<meta content="https://www.igt.com/IGTSitecore/BrandAssets/images/LOGO_IGT_RGB_4COL-BLUE.png" name="og:image"/>
+<meta content="https://www.igt.com/explore-igt/news" name="og:url"/>
+<meta content="IGT.com" name="og:site"/>
+<meta content="Website" name="og:type"/>
+<!-- Viewport -->
+<link href="/~/media/6758305a2dae49a0bf9efd806560712f.png" rel="apple-touch-icon-precomposed" sizes="57x57" type="image/png"/>
+<link href="/~/media/c5950824cfca4cd69336d340c82ddb10.png" rel="apple-touch-icon-precomposed" sizes="72x72" type="image/png"/>
+<link href="/~/media/471956c33ea3463cbed16c8b270741ff.png" rel="apple-touch-icon-precomposed" sizes="114x114" type="image/png"/>
+<link href="/~/media/490d4f17dbff42eb84ad560ae644a374.png" rel="apple-touch-icon-precomposed" sizes="144x144" type="image/png"/>
+<link href="/~/media/3a118b7572364a0e9aaa8bd8de644312.png" rel="shortcut icon" type="image/x-icon"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- Canonical Tag -->
+<link href="https://www.igt.com/explore-igt/news" rel="canonical"/>
+<!-- End Meta -->
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1" name="viewport"/>
+<!-- OneTrust Cookies Consent Notice start for igt.com 
+<script type="text/javascript" src="https://cdn.cookielaw.org/consent/2e2bad77-a351-4b90-afe8-9d52339b2dcf/OtAutoBlock.js"></script>
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="2e2bad77-a351-4b90-afe8-9d52339b2dcf"></script>
+ -->
+<!-- OneTrust Cookies Consent Notice end for igt.com -->
+<!-- Transcend IGT & Everi Instance Cookies Consent Notice Start for igt.com -->
+<script data-cfasync="false" src="https://transcend-cdn.com/cm/0a5ac52d-e032-465f-a02c-d06628438572/airgap.js"></script>
+<script src="/igtsitecore/js/cm.user.js"></script>
+<!-- Transcend IGT & Everi Instance Cookies Consent Notice End for igt.com -->
+<!-- Google Tag Manager May 2026 -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TFMBT9ZF');</script>
+<!-- End Google Tag Manager May 2026 -->
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CD078WML98"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+ 
+  gtag('config', 'G-CD078WML98');
+</script>
+<!-- Cumulus Campaign 2026 -->
+<script async="" src="https://tag.simpli.fi/sifitag/bae2b2e4-20dc-4896-98a4-d25cefa13f8b"></script>
+<!-- Cumulus Campaign END -->
+<!-- Investor Relations March 26 2024 -->
+<script src="https://secure.smartenterprisewisdom.com/js/780360.js" type="text/javascript"></script>
+<noscript><img src="https://secure.smartenterprisewisdom.com/780360.png" style="display:none;"/></noscript>
+<!-- End Investor Relations March 26 2024 -->
+<!-- Plausible August 8 2023 -->
+<script data-domain="igt.com" defer="" src="https://plausible.io/js/script.outbound-links.file-downloads.tagged-events.exclusions.js"></script>
+<!--  data-exclude="/careers*" -->
+<script>window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+<!-- End Plausible August 8 2023 -->
+<!-- Google Tag Manager July 13 2022 -->
+<script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-KNTHD2S');
+</script>
+<!-- End Google Tag Manager -->
+<!-- Production: -->
+<!-- CSS: -->
+<link href="/IGTSitecore/css/sub-pages-new.css" rel="stylesheet" type="text/css"/>
+<!-- Commented 11/21/2024 for issue -->
+<!-- <link rel="stylesheet" href="//media.igt.com/demo/horizon_inspect.css"> -->
+<link href="/IGTSitecore/css/extensions/magictools/magiczoomplus.css" media="screen" rel="stylesheet" type="text/css"/>
+<link href="/IGTSitecore/css/extensions/magictools/magicscroll.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/IGTSitecore/css/extensions/magictools/magic360.css" rel="stylesheet" type="text/css"/>
+<!-- JavaScript: -->
+<script crossorigin="anonymous" src="https://kit.fontawesome.com/8e6b433183.js"></script>
+<script crossorigin="anonymous" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" src="//cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script async="" crossorigin="anonymous" integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D" src="//cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js"></script>
+<!-- Below changed to use local version 8/10/2024 -->
+<!-- <script src="//code.jquery.com/jquery-3.6.0.min.js"></script> -->
+<script src="/IGTSitecore/js/libs/jquery-3.6.0.min.js"></script>
+<!-- Below changed to use local version 8/10/2024 -->
+<!-- below added 11/7/23 by GC for autocomplete for header and global search page -->
+<!-- <script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js" crossorigin="anonymous"></script> -->
+<script src="/IGTSitecore/js/libs/jquery-ui-1.12.1.min.js"></script>
+<script src="/IGTSitecore/js/igt-masthead.js"></script>
+<script src="/IGTSitecore/js/storycard.js"></script>
+<script src="/IGTSitecore/js/extensions/magictools/magiczoomplus.js" type="text/javascript"></script>
+<script src="/IGTSitecore/js/extensions/magictools/magicscroll.js" type="text/javascript"></script>
+<script src="/IGTSitecore/js/extensions/magictools/magic360.js" type="text/javascript"></script>
+<!-- Start Custom Head Code -->
+<!-- End Custom Head Code -->
+<!-- Start Sitecore Tracking -->
+<meta content="639161522286093544" name="VIcurrentDateTime"/>
+<meta content="/" name="VirtualFolder"/>
+<script src="/layouts/system/VisitorIdentification.js" type="text/javascript"></script>
+<!-- End Sitecore Tracking -->
+<title>News | IGT</title>
+</link></head>
+<body class="" data-pageguid="67C4600B" data-pagename="News" data-region="Western Europe">
+<!-- Google Tag Manager May 2026 (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-TFMBT9ZF" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager May 2026 (noscript) -->
+<!-- Google Tag Manager (noscript) July 13 2022 -->
+<!-- End Google Tag Manager (noscript) -->
+<div class="main_wrapper clearfix">
+<!-- Start Navigation -->
+<div class="fixed-top" data-hideglobalsearch="false" data-hideuserfirstname="false" data-hideuserloginlogout="false" data-roles="" data-userisloggedin="false" id="igt-masthead">
+<div class="bg-darkblue text-smaller d-none d-md-block" id="igt-masthead-top">
+<div class="container-xxl">
+<div class="row align-items-center">
+<div class="col col-xl-3" id="igt-top-menu-tagline">
+                    A Global Leader in Gaming
+                </div>
+<div class="col">
+<div class="d-flex justify-content-end align-items-center">
+<div class="d-none d-xl-block" id="igt-top-menu-links">
+<a class="btn bg-darkblue text-smaller lh-1 plausible-event-name=Nav" href="/explore-igt/careers">Careers </a><a class="btn bg-darkblue text-smaller lh-1 plausible-event-name=Nav" href="////www.igt.com/explore-igt/investor-relations">Investors </a><a class="btn bg-darkblue text-smaller lh-1 plausible-event-name=Nav" href="/explore-igt/news">News </a><a class="btn bg-darkblue text-smaller lh-1 plausible-event-name=Nav" href="/explore-igt/news/events">Events </a>
+</div>
+<div class="d-flex user-login-status" id="">
+<!-- User logged in -->
+<div class="user-is-logged-in-container user-login-status-dropdown" id="" style="display: none;">
+<button class="btn bg-mediumblue text-smaller dropdown-toggle" id="user-is-logged-in" type="button">
+<i class="fa-solid fa-circle-user me-1"></i> Hi <span class="igt-user-first-name-wrapper"></span>!
+                </button>
+<div class="user-login-status-dropdown-links shadow-lg">
+<a class="btn igt-logout-link" href="#">
+<i class="fa-solid fa-right-from-bracket me-2"></i> Logout
+                    </a>
+</div>
+</div>
+<!-- User is logged out -->
+<div class="user-is-logged-out-container user-login-status-dropdown" id="" style="display: none;">
+<button class="btn bg-mediumblue text-black text-smaller dropdown-toggle" id="user-is-logged-out" type="button">
+<i class="fa-solid fa-circle-user me-1"></i> Your Account
+                </button>
+<div class="user-login-status-dropdown-links shadow-lg">
+<a class="btn igt-login-link" href="#">
+<i class="fa-solid fa-right-to-bracket me-2"></i> Login
+                    </a>
+<a class="btn igt-create-account-link" href="#">
+<i class="fa-solid fa-right-from-bracket me-2"></i> Create
+                        account
+                    </a>
+</div>
+</div>
+<!-- Logout -->
+<div class="user-is-logged-in-noname-container user-login-status-dropdown" id="" style="display: none;">
+<a class="btn bg-mediumblue text-smaller igt-logout-link" href="#">
+<i class="fa-solid fa-right-from-bracket me-2"></i> Logout
+                </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="igt-masthead-main-flyout">
+<div class="bg-blue text-smaller py-2" id="igt-masthead-main">
+<div class="container-xxl">
+<div class="row align-items-center">
+<div class="col">
+<a class="d-inline-block d-xl-block text-decoration-none igt-logo plausible-event-name=Nav" href="/">
+<img alt="IGT" class="img-fluid" src="/igtsitecore/images/igt_logo.png"/>
+</a>
+</div>
+<div class="col-12 col-lg-9 col-xl-10 order-xl-1 igt-masthead-main-search mt-3 mb-2 mt-lg-0 mb-lg-0" style="display: none;">
+<div class="d-block d-lg-flex justify-content-end">
+<div class="w-100">
+<div class="d-block d-sm-flex">
+<div class="igt-search-dropdown">
+<select class="global_search_drop_down_list form-select bg-lightergray">
+<option selected="selected" value="site">Site Search</option>
+<option value="games">Casino and VLT Games</option>
+<option value="par">Programs / Par Sheets</option>
+</select>
+</div>
+<div class="igt-search-input-box w-100 mt-2 mt-sm-0">
+<input class="text input global_search_text_box form-control form-search w-100 rounded-0" placeholder="Search..." type="text"/>
+</div>
+<div class="igt-search-button d-flex mt-2 mt-sm-0">
+<input class="btn bg-darkorange" title="Search" type="button" value="Search"/>
+<button class="btn bg-blue ms-2" id="hide-search-box" type="button">
+<i class="fa-solid fa-times d-none d-xl-inline"></i>
+<span class="d-xl-none">Cancel</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col col-xl-9 d-none d-xl-block igt-masthead-main-menu">
+<div class="text-verlag text-uppercase text-center igt-masthead-main-links">
+<a class="btn bg-blue py-2 px-0 fw-bold lh-1 mx-2 mx-xl-3 dropdown-toggle plausible-event-name=Nav" data-igt-hover-flyout-target="#igt-meganav-flyout-937A6673" data-pageguid="7D3151E0" href="/products-and-services/fintech" role="navigation">FinTech </a><a class="btn bg-blue py-2 px-0 fw-bold lh-1 mx-2 mx-xl-3 dropdown-toggle plausible-event-name=Nav" data-igt-hover-flyout-target="#igt-meganav-flyout-22F92FF6" data-pageguid="B4ED089D" href="/products-and-services/gaming" role="navigation">Gaming </a><a class="btn bg-blue py-2 px-0 fw-bold lh-1 mx-2 mx-xl-3 plausible-event-name=Nav" href="/products-and-services/playdigital">PlayDigital </a><a class="btn bg-blue py-2 px-0 fw-bold lh-1 mx-2 mx-xl-3 dropdown-toggle plausible-event-name=Nav" data-igt-hover-flyout-target="#igt-meganav-flyout-FA63B93C" data-pageguid="8FE3ED64" href="/explore-igt/about-igt" role="navigation">About Us </a><a class="btn bg-blue py-2 px-0 fw-bold lh-1 mx-2 mx-xl-3 plausible-event-name=Nav" href="/explore-igt/about-igt/global-sustainability">Sustainability </a>
+</div>
+</div>
+<div class="col text-end igt-masthead-main-search-button">
+<button aria-label="Search" class="btn bg-blue p-2 lh-1" id="show-search-box" style="display: none;" title="Search" type="button">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+<button aria-label="Show Mobile Navigation" class="btn bg-blue p-2 lh-1 d-xl-none" id="igt-mobile-nav-show" type="button">
+<i class="fa-solid fa-bars"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="position-absolute w-100 igt-not-showing-flyout" id="igt-masthead-flyout">
+<!-- MAIN NAV -->
+<div class="bg-white w-100" id="igt-mobile-nav" style="display: none;">
+<a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" data-igt-mobile-nav-target="igt-meganav-flyout-937A6673" data-pageguid="7D3151E0" href="#" role="navigation">FinTech <i class="fa-solid fa-angle-right float-end"></i></a><a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" data-igt-mobile-nav-target="igt-meganav-flyout-22F92FF6" data-pageguid="B4ED089D" href="#" role="navigation">Gaming <i class="fa-solid fa-angle-right float-end"></i></a><a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" href="/products-and-services/playdigital">PlayDigital <i class="fa-solid fa-angle-right float-end"></i></a><a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" data-igt-mobile-nav-target="igt-meganav-flyout-FA63B93C" data-pageguid="8FE3ED64" href="#" role="navigation">About Us <i class="fa-solid fa-angle-right float-end"></i></a><a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" href="/explore-igt/about-igt/global-sustainability">Sustainability <i class="fa-solid fa-angle-right float-end"></i></a> <a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" href="/explore-igt/careers">Careers <i class="fa-solid fa-angle-right float-end"></i></a><a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" href="////www.igt.com/explore-igt/investor-relations">Investors <i class="fa-solid fa-angle-right float-end"></i></a><a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" href="/explore-igt/news">News <i class="fa-solid fa-angle-right float-end"></i></a><a class="btn p-3 d-block text-verlag text-uppercase text-start fw-bold lh-1 igt-mobile-nav-button" href="/explore-igt/news/events">Events <i class="fa-solid fa-angle-right float-end"></i></a>
+<div class="d-flex user-login-status" id="">
+<!-- User logged in -->
+<div class="user-is-logged-in-container user-login-status-dropdown" id="" style="display: none;">
+<button class="btn bg-mediumblue text-smaller dropdown-toggle" id="user-is-logged-in" type="button">
+<i class="fa-solid fa-circle-user me-1"></i> Hi <span class="igt-user-first-name-wrapper"></span>!
+                </button>
+<div class="user-login-status-dropdown-links shadow-lg">
+<a class="btn igt-logout-link" href="#">
+<i class="fa-solid fa-right-from-bracket me-2"></i> Logout
+                    </a>
+</div>
+</div>
+<!-- User is logged out -->
+<div class="user-is-logged-out-container user-login-status-dropdown" id="" style="display: none;">
+<button class="btn bg-mediumblue text-smaller dropdown-toggle" id="user-is-logged-out" type="button">
+<i class="fa-solid fa-circle-user me-1"></i> Your Account
+                </button>
+<div class="user-login-status-dropdown-links shadow-lg">
+<a class="btn igt-login-link" href="#">
+<i class="fa-solid fa-right-to-bracket me-2"></i> Login
+                    </a>
+<a class="btn igt-create-account-link" href="#">
+<i class="fa-solid fa-right-from-bracket me-2"></i> Create
+                        account
+                    </a>
+</div>
+</div>
+<!-- Logout -->
+<div class="user-is-logged-in-noname-container user-login-status-dropdown" id="" style="display: none;">
+<a class="btn bg-mediumblue text-smaller igt-logout-link" href="#">
+<i class="fa-solid fa-right-from-bracket me-2"></i> Logout
+                </a>
+</div>
+</div>
+</div>
+<!-- FinTech -->
+<div class="igt-meganav-flyout bg-white w-100" id="igt-meganav-flyout-937A6673" style="display: none;">
+<div class="d-flex d-xl-none align-items-center fw-bold text-verlag p-3 igt-meganav-flyout-back-container">
+<button class="btn p-3 py-2 me-3 back-to-main" type="button">
+<i class="fa-solid fa-angle-left"></i>
+</button>
+<strong class="fw-bold">FinTech</strong>
+</div>
+<div class="igt-meganav-flyout-box bg-white shadow-lg">
+<div class="container-xxl p-0">
+<div class="row row-cols-1 g-0 m-0">
+<div class="col">
+<div class="row justify-content-center g-0">
+<!-- MAIN PANEL -->
+<div class="col-12 col-md-8 col-xl-9">
+<div class="igt-main-panel-container p-3 p-xl-4">
+<div class="row row-cols-1 row-cols-xl-4 row-cols-xxl-4 gy-4">
+</div>
+<a class="btn bg-blue d-block d-xl-none text-start p-3 text-verlag fw-bold text-uppercase lh-1 igt-meganav-flyout-view-all" href="/products-and-services/fintech">
+                                            View all FinTech <i class="fa-solid fa-angle-right float-end"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Gaming -->
+<div class="igt-meganav-flyout bg-white w-100" id="igt-meganav-flyout-22F92FF6" style="display: none;">
+<div class="d-flex d-xl-none align-items-center fw-bold text-verlag p-3 igt-meganav-flyout-back-container">
+<button class="btn p-3 py-2 me-3 back-to-main" type="button">
+<i class="fa-solid fa-angle-left"></i>
+</button>
+<strong class="fw-bold">Gaming</strong>
+</div>
+<div class="igt-meganav-flyout-box bg-white shadow-lg">
+<div class="container-xxl p-0">
+<div class="row row-cols-1 g-0 m-0">
+<div class="col">
+<div class="row justify-content-center g-0">
+<!-- MAIN PANEL -->
+<div class="col-12 col-md-8 col-xl-9">
+<div class="igt-main-panel-container p-3 p-xl-4">
+<div class="row row-cols-1 row-cols-xl-4 gy-4">
+<div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                Products <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<a class="d-none d-xl-flex w-100 subnav-header-link plausible-event-name=Nav" href="/products-and-services/gaming"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Products
+                </strong>
+</div>
+</a> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="https://www.igt.com/products-and-services/gaming/video-poker-emea" target="_blank" title="This link will open in a new tab.">Video Poker </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/vlt-emea">VLT/Distributed </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/sportsbetting">Sports Betting | PlaySports </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/electronic-table-games">Electronic Table Games </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/multi-level-progressives">Multi-Level Progressives </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/core-video">Core Video </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/uk-products">UK Products </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/mechanical-reels">Mechanical Reels </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/promotions/multi-game">Multi-Game </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/salones-espana">Salones España </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block fw-bold plausible-event-name=Nav" href="//www.igt.com/products-and-services/gaming#AllProducts" target="_blank" title="This link will open in a new tab.">Browse All Products <i class="fas fa-angle-double-right"></i></a></div>
+</div>
+</div><div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                Systems &amp; Hardware <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<span class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="#"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Systems &amp; Hardware
+                </strong>
+</div>
+</span> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/systems">Systems </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/products-and-services/gaming/cabinets">Cabinets </a></div>
+</div>
+</div><div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                Downloads <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<span class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="#"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Downloads
+                </strong>
+</div>
+</span> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/media-downloads.aspx">Media Downloads - Games </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/media-downloads-systems.aspx">Media Downloads - Systems </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/media-downloads-cabinets.aspx">Media Downloads - Cabinets </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/recent-downloads.aspx">Recent Downloads </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/web-plugins.aspx">Web Plugins </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/ipc-config-admin.aspx">IPC Config Upload </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/international-license-manager.aspx">International License Manager </a></div>
+</div>
+</div><div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                Programs <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<span class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="#"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Programs
+                </strong>
+</div>
+</span> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/program-and-par-search.aspx">PAR Search </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/cns.aspx">CNs </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/cds/CDSApps">STARS Customer </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//support.igt.com/apps/cds-reports-guide.aspx">STARS Reports Guide </a></div>
+</div>
+</div>
+</div>
+<a class="btn bg-blue d-block d-xl-none text-start p-3 text-verlag fw-bold text-uppercase lh-1 igt-meganav-flyout-view-all" href="/products-and-services/gaming">
+                                            View all Gaming <i class="fa-solid fa-angle-right float-end"></i>
+</a>
+</div>
+</div>
+<!-- EXTRA PANEL -->
+<div class="col igt-subnav-extra-column">
+<div class="bg-backgroundgray h-100 p-3 p-xl-4">
+<div class="row row-cols-1">
+<div class="col subnav-header-column subnav-header-icon-description"><a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="/products-and-services/gaming/games"> <img alt="Games Search" class="img-fluid subnav-header-icon-img me-3" src="/-/media/7946a13f868f4d3b98a47452012a1dcd.ashx">
+<div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Games Search
+                </strong>
+<p class="text-mediumgrey text-smaller mb-0 subnav-header-description">
+                        Search our vast library of games, ranging from our latest releases to classic hits!
+                    </p>
+</div>
+</img></a> <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-1 subnav-header-list-parent g-0">
+</div>
+</div><div class="col subnav-header-column subnav-header-icon-description"><a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="/promotions/multi-game"> <img alt="Multi-Game" class="img-fluid subnav-header-icon-img me-3" src="/-/media/6a213c54ebbb4914bce870772e1fd1e3.ashx"/>
+<div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Multi-Game
+                </strong>
+<p class="text-mediumgrey text-smaller mb-0 subnav-header-description">
+                        Indulge in variety and flexibility with winning multi-game editions, featuring fruit games, bonus games, and more.
+                    </p>
+</div>
+</a> <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-1 subnav-header-list-parent g-0">
+</div>
+</div><div class="col subnav-header-column subnav-header-icon-description"><a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="/products-and-services/gaming/multi-level-progressives"> <img alt="Multi-Level Progressives" class="img-fluid subnav-header-icon-img me-3" src="/-/media/eef293e339c44b56ab5433da14c41e59.ashx"/>
+<div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Multi-Level Progressives
+                </strong>
+<p class="text-mediumgrey text-smaller mb-0 subnav-header-description">
+                        Top performing Multi-Level Progressives that combine entertaining themes, proven mechanics and the massive jackpots players seek.
+                    </p>
+</div>
+</a> <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-1 subnav-header-list-parent g-0">
+</div>
+</div><div class="col subnav-header-column subnav-header-icon-description"><a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="/products-and-services/gaming/core-video"> <img alt="Core Video" class="img-fluid subnav-header-icon-img me-3" src="/-/media/0bc00c52ffdc4fdeb7686fa3b50aa497.ashx"/>
+<div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Core Video
+                </strong>
+<p class="text-mediumgrey text-smaller mb-0 subnav-header-description">
+                        View top-performing and latest video slot titles that will immerse players in a world of endless possibilities.
+                    </p>
+</div>
+</a> <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-1 subnav-header-list-parent g-0">
+</div>
+</div><div class="col subnav-header-column subnav-header-icon-description"><a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="//support.igt.com/"> <img alt="Global Support" class="img-fluid subnav-header-icon-img me-3" src="/-/media/56d2ad3826254e418781f058469b340c.ashx"/>
+<div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Global Support
+                </strong>
+<p class="text-mediumgrey text-smaller mb-0 subnav-header-description">
+                        Email Us: support@igt.com
+                    </p>
+</div>
+</a> <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-1 subnav-header-list-parent g-0">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- About Us -->
+<div class="igt-meganav-flyout bg-white w-100" id="igt-meganav-flyout-FA63B93C" style="display: none;">
+<div class="d-flex d-xl-none align-items-center fw-bold text-verlag p-3 igt-meganav-flyout-back-container">
+<button class="btn p-3 py-2 me-3 back-to-main" type="button">
+<i class="fa-solid fa-angle-left"></i>
+</button>
+<strong class="fw-bold">About Us</strong>
+</div>
+<div class="igt-meganav-flyout-box bg-white shadow-lg">
+<div class="container-xxl p-0">
+<div class="row row-cols-1 g-0 m-0">
+<div class="col">
+<div class="row justify-content-center g-0">
+<!-- MAIN PANEL -->
+<div class="col-12 col-md-8 col-xl-9">
+<div class="igt-main-panel-container p-3 p-xl-4">
+<div class="row row-cols-1 row-cols-xl-4 row-cols-xxl-4 gy-4">
+<div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                About Us <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="/explore-igt/about-igt"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    About Us
+                </strong>
+</div>
+</a> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/about-igt/who-we-are">Who We Are </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/about-igt/management-team">Management Team </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/about-igt/compliance">Compliance </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/about-igt/global-sustainability">Global Sustainability </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/about-igt/contact-us---about-igt">Contact Us </a></div>
+</div>
+</div><div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                News <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="/explore-igt/news"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    News
+                </strong>
+</div>
+</a> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/news/news">Newsroom </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/news/events">Events </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/news/awards-and-honors">Awards and Honors </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/news/media-line">Media Line </a></div>
+</div>
+</div><div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                Careers <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="/explore-igt/careers"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Careers
+                </strong>
+</div>
+</a> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="//jobs.igt.com/" target="_blank" title="This link will open in a new tab.">Find Jobs </a></div>
+</div>
+</div><div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                Investor Relations <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="////www.igt.com/explore-igt/investor-relations"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    Investor Relations
+                </strong>
+</div>
+</a> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="////www.igt.com/explore-igt/investor-relations">ESG </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="////www.igt.com/explore-igt/investor-relations">Financials </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="////www.igt.com/explore-igt/investor-relations">Stock Information </a></div><div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="////www.igt.com/explore-igt/investor-relations">Investor Resources </a></div>
+</div>
+</div><div class="col subnav-header-column subnav-header-child-pages hidingchildlink"> <a class="btn d-block d-xl-none p-3 px-0 lh-1 fw-bold text-uppercase text-verlag text-start text-blue subnav-header-child-pages-button" href="#" role="button">
+                IGT Supplier Portal <i class="fa-solid fa-angle-down float-end"></i>
+</a>
+<a class="d-flex w-100 subnav-header-link plausible-event-name=Nav" href="/explore-igt/igt-supplier-portal"> <div>
+<strong class="d-block subnav-header-title text-darkgrey lh-1">
+<span class="subnav-header-all-text d-xl-none">All </span>
+                    IGT Supplier Portal
+                </strong>
+</div>
+</a> <hr class="d-none d-xl-block my-0 opacity-0"/>
+<div class="row row-cols-1 row-cols-md-1 row-cols-xl-1 row-cols-xl-1 subnav-header-list-parent g-0">
+<div class="col"><a class="btn p-3 lh-1 text-start text-small subnav-child-link d-block plausible-event-name=Nav" href="/explore-igt/igt-supplier-portal/igt-supplier-portal-form">IGT Potential Supplier Form </a></div>
+</div>
+</div>
+</div>
+<a class="btn bg-blue d-block d-xl-none text-start p-3 text-verlag fw-bold text-uppercase lh-1 igt-meganav-flyout-view-all" href="/explore-igt/about-igt">
+                                            View all About Us <i class="fa-solid fa-angle-right float-end"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+    $(function () {
+        window.igtLoginLogout({
+            loggedInUserFirstName: "",
+            loginUrl: "/igt/login",
+            logoutUrl: "/igt/logout",
+            createAccountUrl: "//support.igt.com/membership/create-account.aspx",
+            yourProfileUrl: "",
+        });
+        window.igtMastheadSearch({
+            siteSearchUrl: "/site-search",
+            gameSearchUrl: "/products-and-services/gaming/games",
+            programSearchUrl: "//support.igt.com/apps/program-and-par-search.aspx",
+            enableAutocomplete: true,
+        });
+    });
+</script>
+<!-- End Navigation -->
+<div class="content scroll_area">
+<div class="">
+<!-- pb-4 -->
+<div id="bannerplaceholder">
+<div class="carousel slide carousel-fade" data-bs-ride="carousel" data-igt-component="Banner Carousel" id="BannerE4322688">
+<div class="carousel-indicators d-none d-md-flex" style="display: none;">
+</div>
+<div class="carousel-inner" style="">
+<div class="carousel-item text-center text-white bg-gradient-blue" data-igt-component="Banner Carousel Slide" data-igt-editcarouselid="EditCarouselC30E1D35">
+<div class="carousel-body position-relative d-md-flex w-100 align-items-center">
+<img alt="" class="img-fluid w-100" height="300" src="/-/media/6165ceb838a8439d88f3418659e6b4fd.ashx?h=300&amp;iar=0&amp;w=1680&amp;hash=C02D79D21EE1DC453BB4D7A4662DDF05" width="1680"/> <div class="position-md-absolute w-100 py-0 py-lg-4" style="z-index: 370;">
+<div class="container">
+<div class="row">
+<div class="col-12 text-center">
+<h2><h2 class="text-white h1 text-largest" style="text-shadow: 3px 3px 10px black;"><strong>Redefining the industry, one story at a time.</strong></h2></h2>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#BannerE4322688" style="display: none;" type="button">
+<i class="fa fa-angle-left"></i>
+<span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" data-bs-slide="next" data-bs-target="#BannerE4322688" style="display: none;" type="button">
+<i class="fa fa-angle-right"></i>
+<span class="visually-hidden">Next</span>
+</button>
+</div>
+<script>
+        $(function() {
+            var carouselId = "BannerE4322688";
+            var $carousel = $("#" + carouselId);
+            var $indicatorContainer = $carousel.children(".carousel-indicators");
+            var $slideContainer = $carousel.children(".carousel-inner");
+            var $prevButton = $carousel.children(".carousel-control-prev");
+            var $nextButton = $carousel.children(".carousel-control-next");
+            var $slides = $slideContainer.children(".carousel-item");
+            if ($slides.length > 0) $slides.first().addClass("active");
+            if ($slides.length > 1) {
+                for (var i = 0; i < $slides.length; i++) {
+                    $indicatorContainer.append('<button type="button" data-bs-target="#' + carouselId + '" data-bs-slide-to="' + i + '" class="' + (i == 0 ? "active" : "") + '" aria-current="' + (i == 0 ? "true" : "false") + '" aria-label="Slide ' + (i + 1) + '"></button>');
+                }
+                $indicatorContainer.css("display", "");
+                $prevButton.css("display", "");
+                $nextButton.css("display", "");
+            }
+        });
+    </script>
+</div>
+<!-- Sticky Nsv -->
+<!-- Sticky Nsv End -->
+<!-- New Breadcrumbs Location -->
+<div data-igt-component="Breadcrumb Module" style="z-index: 400; border-top: 1px solid rgba(0,0,0,.1)">
+<nav aria-label="breadcrumb" class="igt-breadcrumb container py-3">
+<ol class="breadcrumb m-0 p-0 text-smaller text-verlag">
+<li class="breadcrumb-item xp-2 xpe-0"><a href="/"><i class="fa-solid fa-house d-xl-none"></i><span class="d-none d-xl-inline">Home</span></a></li>
+<li class="breadcrumb-item breadcrumb-has-child xp-2 xpe-0" data-category-name="Explore IGT">
+<a href="/explore-igt"><i class="fa-solid fa-ellipsis d-lg-none"></i><span class="d-none d-lg-inline">Explore IGT</span></a>
+</li>
+<li aria-current="page" class="breadcrumb-item breadcrumb-has-child xp-2 xpe-0 active" data-category-name="Newsroom">
+<span class="fw-bold text-mediumgrey">Newsroom</span>
+</li>
+</ol>
+</nav>
+</div>
+<!-- End Breadcrumbs -->
+<!-- Start H1 -->
+<div class="container-body"> <!--  pt-4 -->
+<div class="container-templates mt-3 mt-sm-4 mt-lg-5">
+<div class="container mb-5 mvc-index-title" style="">
+<div class="row align-items-center">
+<div class="col-sm-9 subpage_subhead">
+<h1 class="mb-0">
+                        Newsroom
+                    </h1>
+</div>
+<div class="col-sm-3 subpage_subhead text-end d-none d-md-block">
+</div>
+</div>
+</div>
+</div>
+</div> <!-- End H1 -->
+<div id="mainplaceholder">
+<div data-igt-component="Section" style="background-repeat: no-repeat; background-attachment: scroll;">
+<div class="container">
+<div class="row" data-igt-component="Row 1">
+<div class="col">
+<div class="" data-igt-component="Text">
+<h2>See What's New at IGT</h2>
+<p> As the industry leader, we are committed to sharing the latest information.  Read about our efforts to drive gaming innovation, support our customers, and promote the industry as a whole worldwide.</p>
+</div>
+</div>
+</div>
+<div class="row row-cols-1 my-4" data-igt-component="Row 2">
+<div class="col-12 col-lg-8 my-2 col">
+<div class="p-2 card shadow-none bg-orange" data-card-structured-layout="Image Right" data-card-structured-onhover="" data-igt-component="Card Structured" id="" loading="lazy">
+<div class="row">
+<div class="col order-md-last">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/news" target="" title="News Releases"><img alt="News" class="img-fluid rounded w-100 p-3" height="327" src="/-/media/2f96cdf5a49b4651a75e8d512d5f21c9.ashx?h=327&amp;iar=0&amp;w=327&amp;hash=CB9CE55E20C2C8F8C737AFA02E703AF1" width="327"/></a>
+</div>
+<div class="col">
+<div class="card-body">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/news" target="" title="News Releases"><h2 class="">News Releases</h2></a>
+<p>Read the latest news about IGT.</p>
+<a class="btn bg-white text-black plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/news" target="" title="News Releases">Learn More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-4 my-2 col">
+<div class="h-100 card shadow-none bg-lightblue" data-card-structured-layout="Image Background" data-card-structured-onhover="" data-igt-component="Card Structured" id="" loading="lazy">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/media-line" target="" title="Media Line"></a> <div class="card-img-overlay p-4 bg-bg-darkblue">
+<div class="row Value" data-igt-card="Overlay Row">
+<div class="col Value" data-igt-card="Overlay Column">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/media-line" target="" title="Media Line"><h2 class="">Media Line</h2></a>
+<p class="mb-4 text-white">We have a well-established Media Line that is answered 24-hours a day, seven days a week to ensure that all inquiries are properly channeled.</p>
+<a class="btn bg-white text-black plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/media-line" target="" title="Media Line">Learn More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row row-cols-1 my-4" data-igt-component="Row 3">
+<div class="col-12 col-lg-8 my-2 col">
+<div class="p-2 card shadow-none bg-darkblue" data-card-structured-layout="Image Right" data-card-structured-onhover="" data-igt-component="Card Structured" id="" loading="lazy">
+<div class="row">
+<div class="col order-md-last h-100">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/events" target="" title="Events"><img alt="" class="img-fluid rounded w-100 p-3" height="327" src="/-/media/e51c30e0e8ed46ed8fc08d460a4917f9.ashx?h=327&amp;iar=0&amp;w=327&amp;hash=35799504DFFF01A052E01C9FF4566FB4" width="327"/></a>
+</div>
+<div class="col">
+<div class="card-body p-4">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/events" target="" title="Events"><h2 class="">Events</h2></a>
+<p class="mb-4 text-white">We share our proven solutions and disseminate key financial results at events and presentations around the world.</p>
+<a class="btn bg-white text-black plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/events" target="" title="Events">Learn More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-4 my-2 col">
+<div class="h-100 card shadow-none bg-mediumblue" data-card-structured-layout="Image Background" data-card-structured-onhover="" data-igt-component="Card Structured" id="" loading="lazy">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/awards-and-honors" target="" title="Awards and Honors"></a> <div class="card-img-overlay p-4 bg-bg-darkblue">
+<div class="row Value" data-igt-card="Overlay Row">
+<div class="col Value" data-igt-card="Overlay Column">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/awards-and-honors" target="" title="Awards and Honors"><h2 class="">Awards and Honors</h2></a>
+<p class="mb-4 text-white">We're proud of our long history of award-winning innovation and leadership.</p>
+<a class="btn bg-white text-black plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt/news/awards-and-honors" target="" title="Awards and Honors">Learn More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="d-none col">
+</div>
+</div>
+</div>
+</div>
+<div data-igt-component="Section" style="background-repeat: no-repeat; background-attachment: scroll;">
+<div class="container pt-5 pb-4">
+<div class="row justify-content-center mt-5" data-igt-component="Row 1">
+<div class="col-xxl-10 col">
+<div class="row row-cols-1 row-cols-md-3 gy-4 gx-md-5" data-igt-component="Row 3">
+<div class="col">
+<div class="border-0 card shadow-none bg-white" data-card-structured-layout="Image Top" data-card-structured-onhover="" data-igt-component="Card Structured" id="" loading="lazy">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt" target="" title="Find Jobs"><img alt="" class="card-img-top img-fluid mb-2" height="130" src="/-/media/2095bec4550a495c90c0991307dbcfa6.ashx?h=130&amp;iar=0&amp;w=230&amp;hash=140B838976A493C8C5D9085F8347D392" width="230"/></a> <div class="card-body p-0">
+<a class="plausible-event-name=Button+Click" href="https://www.igt.com/explore-igt" target="" title="Find Jobs"><h4 class="">Find Jobs</h4></a>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="border-0 card shadow-none bg-white" data-card-structured-layout="Image Top" data-card-structured-onhover="" data-igt-component="Card Structured" id="" loading="lazy">
+<a class="plausible-event-name=Button+Click" href="/explore-igt/investor-relations" target="" title="Investor Relations"><img alt="" class="card-img-top img-fluid mb-2" height="130" src="/-/media/6195aaf0448b485384fa8e7ccbd5482f.ashx?h=130&amp;iar=0&amp;w=230&amp;hash=727DA4369B4D172B0EA746483EF90F65" width="230"/></a> <div class="card-body p-0">
+<a class="plausible-event-name=Button+Click" href="/explore-igt/investor-relations" target="" title="Investor Relations"><h4 class="">Investor Relations</h4></a>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="border-0 card shadow-none bg-white" data-card-structured-layout="Image Top" data-card-structured-onhover="" data-igt-component="Card Structured" id="" loading="lazy">
+<a class="plausible-event-name=Button+Click" href="/explore-igt/news" target="" title="News"><img alt="News" class="card-img-top img-fluid mb-2" height="130" src="/-/media/eb7bd7d164c14da4b4735bd910cd424e.ashx?h=130&amp;iar=0&amp;w=230&amp;hash=3D032E511E41909C4F6E504A36CFF596" width="230"/></a> <div class="card-body p-0">
+<a class="plausible-event-name=Button+Click" href="/explore-igt/news" target="" title="News"><h4 class="">News</h4></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="relatedlinksplaceholder">
+</div>
+</div>
+<div id="IgtModalEditContainer" style="display: none;">
+</div>
+<div class="container-main-footer">
+<!-- Start Footer -->
+<div class="content footer container-footer bg-blue" data-target="footer" id="ir_footer">
+<div class="container pt-4 pb-4">
+<footer>
+<div class="row">
+<div class="col-12">
+<div class="row footer_top">
+<div class="col-8 col-sm-5 col-xl-2 footer_logo">
+<img alt="IGT is the global leader in gaming" src="/igtsitecore/images/igt_logo.png"/>
+</div>
+</div>
+<div class="footer_mid clearfix">
+<ul class="text_links list-unstyled">
+<li class=""> <a class="plausible-event-name=Button+Click" id="footer_legal_link" title="Licenses">Licenses <i class="fa fa-angle-down"></i></a></li><li class=""><a class="plausible-event-name=Button+Click" href="/privacy-notice">Privacy Notice </a></li><li class=""><a class="plausible-event-name=Button+Click" href="//privacy.everi.com/policies" target="_blank" title="This link will open in a new tab.">Data Privacy Request </a></li><li class=""><a class="plausible-event-name=Button+Click" href="/terms-of-use">Terms of Use </a></li><li class=""><a class="plausible-event-name=Button+Click" href="/trademarks">Trademarks </a></li>
+</ul>
+<div id="footer_legal" style="display: none;">
+<!-- start gc content -->
+<div class="row">
+<div class="twelve columns">
+<small class="malta_small" style="color: #fff; margin: 20px 0 0 0; font-size: 14px; line-height: 19px;">IGT and affiliate companies hold more than 500 global gaming licenses, governed by state, provincial, national, tribal, and other governmental gaming agencies. In accordance with jurisdictional legislation, IGT is required to disclose that it is licensed and regulated by:</small>
+</div>
+</div>
+<!-- end gc -->
+<!-- start gc content -->
+<div class="row">
+<div class="twelve columns">
+<div style="margin-top:20px;">
+<!--<a href="https://registers.gamblingcommission.gov.uk/41794" target="_blank">-->
+<img alt="Gambling Commission" class="malta_img" src="//www.igt.com/-/media/7f485bc58e7e4defa359b4f64f3c5f17.ashx" style="margin: 20px 0 0 0; width: 100px; display: inline"/>
+</div>
+<small class="malta_small" style="color: #fff; margin: 0; font-size: 10px; line-height: 12px;">IGT, IGT D&amp;B d.o.o. Beograd, IGT EMEA Gaming Kft, IGT Europe Gaming BV, IGT (Gibraltar) Limited, IGT Malta Casino Limited, IGT Technology Development (Beijing) Company Limited, IGT-UK Gaming Limited, IGT UK Interactive Limited,  IGT (UK2) Limited, and ISB Albion Limited are licensed and regulated in Great Britain by the Gambling Commission under account numbers 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64569">64569</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64572">64572</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64571">64571</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64575">64575</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64577">64577</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/60415">60415</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64574">64574</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64568">64568</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64570">64570</a>, 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/64576">64576</a> and 
+<a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/54705">54705</a>.</small>
+</div>
+</div>
+<!-- end gc -->
+<!-- start malta content -->
+<div class="row">
+<div class="twelve columns pt-3">
+<img alt="Malta" class="malta_img" src="//www.igt.com/-/media/225888dbe16a43a2a0c970b65e737e15.ashx" style="margin: 0 0 0 0; width: 50px;"/>
+<small class="malta_small" style="color: #fff; margin: 0; font-size: 10px; line-height: 12px;">IGT Europe Gaming B.V. (C 800448704) having registered office at Galwin 2, Amsterdam, 1046AW, the Netherlands is licensed by the Malta Gaming Authority, holding license number MGA/CRP/359/2017 issued on 1st August 2018. The license authorizes IGT Europe Gaming BV to offer Type 1 (Casino) Critical Gaming Supplies.</small>
+</div>
+<div class="twelve columns pt-3">
+<img alt="Malta" class="malta_img" src="//www.igt.com/-/media/225888dbe16a43a2a0c970b65e737e15.ashx" style="margin: 0 0 0 0; width: 50px;"/>
+<small class="malta_small" style="color: #fff; margin: 0; font-size: 10px; line-height: 12px;">IGT Malta Casino Ltd (C 40930) having registered office at 35 Triq id-Dejqa, Valletta, VLT 1434, Malta is licensed by the Malta Gaming Authority, holding license number MGA/CRP/168/2007 issued on 1st August 2018. The license authorizes IGT Malta Casino Ltd to offer Type 1 (Casino) Critical Gaming Supplies.</small>
+</div>
+<div class="twelve columns pt-3">
+<img alt="Malta" class="malta_img" src="//www.igt.com/-/media/225888dbe16a43a2a0c970b65e737e15.ashx" style="margin: 0 0 0 0; width: 50px;"/>
+<small class="malta_small" style="color: #fff; margin: 0; font-size: 10px; line-height: 12px;">ISB Magma Ltd (C 89637) having registered office at 35 Straight Street, Valletta, VLT 1434, Malta is licensed by the Malta Gaming Authority, holding license number MGA/B2B/624/2018 issued on 12th May 2021. The license authorizes ISB Magma Ltd to offer Type 1 (Casino) Critical Gaming Supplies.</small>
+</div>
+</div>
+<!-- end -->
+</div>
+</div>
+<hr/>
+<div class="footer_bot clearfix">
+<p class="igt_copyright">© 2026 IGT. All rights reserved.</p>
+<ul class="icon_links">
+<li class=""><a class="plausible-event-name=Button+Click" href="//www.facebook.com/igt" target="_blank" title="This link will open in a new tab."><i class="fa fa-facebook"></i> </a></li><li class=""><a class="plausible-event-name=Button+Click" href="//www.linkedin.com/company/igt" target="_blank" title="This link will open in a new tab."><i class="fa fa-linkedin"></i> </a></li><li class=""><a class="plausible-event-name=Button+Click" href="//www.twitter.com/igtnews" target="_blank" title="This link will open in a new tab."><i class="fa-brands fa-x-twitter"></i> </a></li><li class=""><a class="plausible-event-name=Button+Click" href="//www.youtube.com/igt" target="_blank" title="This link will open in a new tab."><i class="fa fa-brands fa-youtube"></i> </a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+<!-- End Footer -->
+</div>
+</div>
+</div>
+<div id="IgtModalContainer">
+</div>
+<!-- Start Foot Code -->
+<!-- End Foot Code -->
+<!-- Multi Item Carousel incl. Video -- Greg include if page option (checkbox) is selected to show MIC -->
+<script>
+        $(function () {
+            var videoCarouselId = $(".video-carousel").attr("id");
+
+            $("#" + videoCarouselId).on('slide.bs.carousel', function (event) {
+                ///players.forEach(player => player.pauseVideo()); // Commented 5/28/2024 by GregC Because YouTube iframe API Not loading.
+            });
+			
+			$(".modal .btn-close").click(function(){
+			  ///$(".igt-video iframe")[0].pauseVideo(); // Commented 5/28/2024 by GregC Because YouTube iframe API Not loading.
+			});
+        });
+
+        function createCarousel(selector, minPerSlide, cloneIdSuffix) {
+            let items = document.querySelectorAll(selector);
+
+            items.forEach((el) => {
+                let next = el.nextElementSibling;
+                for (let i = 1; i < minPerSlide; i++) {
+                    if (!next) {
+                        next = items[0];
+                    }
+                    let cloneChild = next.cloneNode(true);
+                    if (cloneIdSuffix) {
+                        let cloneIframe = cloneChild.querySelector('iframe');
+                        let cloneIframeId = cloneIframe.getAttribute('id');
+                        cloneIframe.setAttribute('id', cloneIframeId + cloneIdSuffix);
+                    }
+                    el.appendChild(cloneChild.children[0]);
+                    next = next.nextElementSibling;
+                }
+            });
+        }
+
+        createCarousel('.multi-item-carousel.msc01 .carousel-item', 3);
+        createCarousel('.multi-item-carousel.msc02 .carousel-item', 3);
+        createCarousel('.multi-item-carousel.msc03.video-carousel .carousel-item', 2, 'clone');
+
+        // New
+        createCarousel('.multi-item-carousel.msc-03 .carousel-item', 3);
+        createCarousel('.multi-item-carousel.msc-04 .carousel-item', 4);
+        createCarousel('.multi-item-carousel.msc-05 .carousel-item', 5);
+        createCarousel('.multi-item-carousel.msc-06 .carousel-item', 6);
+        createCarousel('.multi-item-carousel.msc-07 .carousel-item', 7);
+        createCarousel('.multi-item-carousel.msc-08 .carousel-item', 8);
+
+        var tag = document.createElement('script');
+        tag.src = "https://www.youtube.com/iframe_api";
+        var firstScriptTag = document.getElementsByTagName('script')[0];
+        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+        var players = [];
+
+        window.onYouTubeIframeAPIReady = function () {
+            var videoCarouselId = $(".video-carousel").attr("id");
+            var allMovieIframes = document.getElementById(videoCarouselId).getElementsByTagName('iframe');
+            for (currentIFrame of allMovieIframes) {
+                players.push(new YT.Player(currentIFrame.id, { events: { 'onStateChange': onPlayerStateChange } }));
+            }
+        };
+
+        window.onPlayerStateChange = function (event) {
+            var videoCarouselId = $(".video-carousel").attr("id");
+
+            if (event.data == YT.PlayerState.PLAYING || event.data == YT.PlayerState.BUFFERING) {
+                $("#" + videoCarouselId).carousel('pause');
+            } else {
+                $("#" + videoCarouselId).carousel();
+            }
+        };
+    </script>
+<script async="" defer="" src="https://scripts.simpleanalyticscdn.com/latest.js"></script><noscript><img alt="" referrerpolicy="no-referrer-when-downgrade" src="https://queue.simpleanalyticscdn.com/noscript.gif"/></noscript>
+</body>
+</html>

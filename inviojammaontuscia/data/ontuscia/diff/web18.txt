@@ -1,0 +1,67 @@
+})('//comune.capranica.vt.it/?wordfence_lh=1&hid=032D2EBFC4FE341BEB8BD7666127FBED');
+<div class="p-3 home-message yellow">
+<div class="home-message-content">
+<p class="msg">
+                                Estate a Capranica 2026                                    <a class="btn btn-sm btn-outline-black ms-3" href="https://comune.capranica.vt.it/vivere-il-comune/eventi/estate-a-capranica-2026/">Dettagli</a>
+</p>
+</div>
+</div>
+                        755 notizie in ordine di data 
+<a class="text-decoration-none fw-semibold category cmp-list-card-img__body-heading-title underline" href="https://comune.capranica.vt.it/tipi_notizia/avvisi/">
+                                    AVVISI                            </a>
+<span class="data">25 GIU 2026</span>
+<a class="text-decoration-none" href="https://comune.capranica.vt.it/novita/apertura-iscrizioni-servizio-asilo-nido-comunale-lalbero-dei-colori-a-e-2026-2027-scadenza-presentazione-domande-24-07-2026/">
+                                    Apertura iscrizioni servizio asilo nido comunale “l’Albero dei Colori” a.e. 2026-2027.- Scadenza presentazione domande 24/07/2026 </a>
+                                Si comunica che sono aperti i termini per la presentazione delle domande di iscrizione di minori al Nido Comunale “L’Albero dei Colori” di Capranica, anno educativo 2026/2027.                            </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+<div class="card-wrapper pb-0 border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card card-img no-after sm-row rounded shadow">
+<div class="img-responsive-wrapper">
+<div class="img-responsive img-responsive-panoramic">
+<figure class="img-wrapper">
+<img src="https://comune.capranica.vt.it/wp-content/uploads/2024/01/AVVISO-ALLA-CITTADINANZA-1152x864-1-52.jpg" title="AVVISO-ALLA-CITTADINANZA-1152×864-1-52.jpg"/> </figure>
+</div>
+</div>
+<div class="card-body p-4">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold category cmp-list-card-img__body-heading-title underline" href="https://comune.capranica.vt.it/tipi_notizia/avvisi/">
+                                        avvisi                                    </a>
+<span class="data u-grey-light">
+                                        22 Giu 2026                                    </span>
+</div>
+<h4 class="title-small-semi-bold-big mb-0">
+<a class="text-decoration-none" href="https://comune.capranica.vt.it/novita/avviso-pubblico-interventi-a-sostegno-dei-cittadini-sottoposti-a-terapia-oncologica-per-lacquisto-della-parrucca/">
+                                    Avviso pubblico interventi a sostegno dei cittadini sottoposti a terapia oncologica per l’acquisto della parrucca                                    </a>
+</h4>
+<p class="pt-3 d-none d-lg-block text-paragraph-card u-grey-light">
+                                    Approvazione secondo avviso 2026 - presentazione domande entro il 30 giugno 2026                                </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+<div class="card-wrapper pb-0 border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card card-img no-after sm-row rounded shadow">
+<div class="img-responsive-wrapper">
+<div class="img-responsive img-responsive-panoramic">
+<figure class="img-wrapper">
+<img src="https://comune.capranica.vt.it/wp-content/uploads/2026/06/censimenti_permanenti_istat_bis_885x.jpg" title="censimenti_permanenti_istat_bis_885x"/> </figure>
+</div>
+</div>
+<div class="card-body p-4">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold category cmp-list-card-img__body-heading-title underline" href="https://comune.capranica.vt.it/tipi_notizia/avvisi/">
+                                        avvisi                                    </a>
+<span class="data u-grey-light">
+                                        19 Giu 26                                    </span>
+</div>
+<h4 class="title-small-semi-bold-big mb-0">
+<a class="text-decoration-none" href="https://comune.capranica.vt.it/novita/avviso-di-selezione-pubblica-per-la-formazione-di-una-graduatoria-finalizzata-al-reclutamento-di-n-4-quattro-rilevatori-per-lo-svolgimento-del-censimento-permanente-della-popolazione-e-delle-abitaz/">
+                                    Avviso di selezione pubblica per la formazione di una graduatoria finalizzata al reclutamento di n. 4 (quattro) rilevatori per lo svolgimento del censimento permanente della popolazione e delle abitazioni anno 2026 – rilevazione da lista                                    </a>
+</h4>
+<p class="pt-3 d-none d-lg-block text-paragraph-card u-grey-light">
+                                    È indetta una selezione pubblica, per soli titoli, per la predisposizione di una graduatoria da cui attingere per il reclutamento di n.4 (quattro) rilevatori nell’ambito delle operazioni del Censimento.                                </p>

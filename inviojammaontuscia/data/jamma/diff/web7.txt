@@ -1,0 +1,24 @@
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-954" id="menu-item-954"><a href="https://www.egba.eu/about-us/standards/">Standards and Codes</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-954"><a href="https://www.egba.eu/about-us/standards/">Standards and Codes</a></li>
+<img alt="European Standard on Markers of Harm Now Published – EGBA Members Commit to Alignment" class="featured-image" src="https://www.egba.eu/uploads/2026/06/CEN.png"/>
+</div>
+<div class="col-sm-8">
+<a class="news-title-link" href="https://www.egba.eu/news-post/european-standard-on-markers-of-harm-now-published-egba-members-commit-to-alignment/"><h3 class="news-title">European Standard on Markers of Harm Now Published – EGBA Members Commit to Alignment</h3></a>
+<p class="publish-date">1 June 2026</p>
+<p class="post-excerpt">Europe's leading online gambling operators support the new CEN standard on markers of harm as voluntary baseline for identifying risky gambling behaviour.  BRUSSELS, 1 JUNE 2026 – The European Gaming...</p>
+<a class="read-more-link" href="https://www.egba.eu/news-post/european-standard-on-markers-of-harm-now-published-egba-members-commit-to-alignment/">Read More <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+<div class="row news-row">
+<div class="col-sm-4">
+<img alt="Job Vacancy: Regulatory Affairs and Policy Manager" class="featured-image" src="https://www.egba.eu/uploads/2026/05/Job-Advert-Regulatory-Affairs.png"/>
+</div>
+<div class="col-sm-8">
+<a class="news-title-link" href="https://www.egba.eu/news-post/job-vacancy-regulatory-affairs-and-policy-manager/"><h3 class="news-title">Job Vacancy: Regulatory Affairs and Policy Manager</h3></a>
+<p class="publish-date">20 May 2026</p>
+<p class="post-excerpt">The European Gaming and Betting Association (EGBA) is the Brussels-based trade association representing the leading online gambling operators established, licensed, and regulated within the EU. The Role We are seeking...</p>
+<a class="read-more-link" href="https://www.egba.eu/news-post/job-vacancy-regulatory-affairs-and-policy-manager/">Read More <i class="fas fa-arrow-right"></i></a>
+</div>
+</div>
+<div class="row news-row">
+<div class="col-sm-4">

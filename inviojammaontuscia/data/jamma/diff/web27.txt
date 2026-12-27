@@ -1,0 +1,15 @@
+<!-- OneTrust Cookies Consent Notice start for igt.com 
+<!-- Google Tag Manager May 2026 -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TFMBT9ZF');</script>
+<!-- End Google Tag Manager May 2026 -->
+<!-- Cumulus Campaign 2026 -->
+<script async="" src="https://tag.simpli.fi/sifitag/bae2b2e4-20dc-4896-98a4-d25cefa13f8b"></script>
+<!-- Cumulus Campaign END -->
+<meta content="639161522286093544" name="VIcurrentDateTime"/>
+<!-- Google Tag Manager May 2026 (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-TFMBT9ZF" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager May 2026 (noscript) -->

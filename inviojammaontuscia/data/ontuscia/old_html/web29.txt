@@ -1,0 +1,2 @@
+<body onload="window.open('https://www.comune.barbaranoromano.vt.it/homepage.html');">
+</body>

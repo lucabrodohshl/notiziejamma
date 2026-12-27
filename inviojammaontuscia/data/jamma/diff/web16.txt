@@ -1,0 +1,115 @@
+<link href="/core/assets/vendor/jquery.ui/themes/base/core.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/controlgroup.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/checkboxradio.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/resizable.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/button.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/dialog.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/ajax-progress.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/align.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/autocomplete-loading.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/fieldgroup.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/container-inline.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/clearfix.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/details.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/hidden.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/item-list.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/js.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/nowrap.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/position-container.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/progress.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/reset-appearance.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/resize.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/sticky-header.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/system-status-counter.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/system-status-report-counters.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/system-status-report-general-info.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/tabledrag.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/tablesort.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/tree-child.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/views/views.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/modules/ckeditor5/css/ckeditor5.dialog.fix.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/eu_cookie_compliance/css/eu_cookie_compliance.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/theme.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/micon/bluesky/style.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/micon/dgojico/style.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/micon/fa/style.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/extlink/extlink.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/google_translator/css/element.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/google_translator/css/disclaimer.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/core/assets/vendor/normalize-css/normalize.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/action-links.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/breadcrumb.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/container-inline.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/details.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/exposed-filters.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/field.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/form.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/icons.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/inline-form.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/item-list.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/links.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/menu.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/more-link.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/pager.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/tabledrag.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/tableselect.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/tablesort.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/textarea.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/ui-dialog.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/messages.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/dialog.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/custom/dgoj_theme/css/style.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/custom/dgoj_theme/css/stop-juego-landing.css?tfl828" media="all" rel="stylesheet"/>
+<div class="views-element-container"><div class="dgoj-list dgoj-list-news view view-news view-id-news view-display-id-page_news js-view-dom-id-1a49e0ade523ba52b2d94f6252530373c66ba997e4d6aee2f3b4fb3456a0cac9">
+      Mostrando 1 - 10 de 360
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/dgoj-abre-expediente-sancionador-plataformas-polymarket-kalshi-ordena-bloqueo-sus-webs" hreflang="es"><img alt="img juego online" class="img-fluid image-style-dgoj-views" height="166" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/img_juego_online.jpg?itok=5VVwu2Dl" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-05-26T12:00:00Z">26/05/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/dgoj-abre-expediente-sancionador-plataformas-polymarket-kalshi-ordena-bloqueo-sus-webs" hreflang="es">La DGOJ abre expediente sancionador a las plataformas Polymarket y Kalshi y ordena el bloqueo de sus webs</a> </h2>
+<div class="dgoj-list-summary"> <p>Son dos plataformas de predicciones en las que se realizan apuestas y que estarían operando en España sin contar con la habilitación administrativa, incumpliendo así la normativa de juego</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/reguladores-europeos-juego-se-reunen-roma-abordar-nuevos-desafios-regulatorios-juego" hreflang="es"><img alt="Reguladores Europeos" class="img-fluid image-style-dgoj-views" height="167" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/fot1.jpg?itok=aFzuDc1g" title="Reguladores Europeos" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-05-25T12:00:00Z">25/05/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/reguladores-europeos-juego-se-reunen-roma-abordar-nuevos-desafios-regulatorios-juego" hreflang="es">Los Reguladores Europeos del juego se reúnen en Roma para abordar los nuevos desafíos regulatorios del juego online</a> </h2>
+<div class="dgoj-list-summary"> <p class="text-align-justify"><strong>• La DGOJ participa junto a autoridades de seis países europeos en un encuentro centrado en los principales retos del mercado del juego online como: los mercados predictivos, la publicidad y el juego ilegal.</strong></p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=105">Internacional</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/publicada-convocatoria-subvenciones-investigar-trastornos-derivados-actividad-juego-2026" hreflang="es"><img alt="BOE" class="img-fluid image-style-dgoj-views" height="102" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/img_subvenciones2026.png?itok=hFyIXoxd" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-05-20T12:00:00Z">20/05/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/publicada-convocatoria-subvenciones-investigar-trastornos-derivados-actividad-juego-2026" hreflang="es">Publicada la convocatoria de subvenciones para investigar los trastornos derivados de la actividad de juego en 2026</a> </h2>
+<div class="dgoj-list-summary"> <p><strong>El plazo de solicitud estará abierto hasta el 22 de junio y el presupuesto total asciende a 950.620 euros.</strong></p>
+<p>La Dirección General de Ordenación del Juego (DGOJ), perteneciente al Ministerio de Derechos Sociales, Consumo y Agenda 2030, ha convocado las subvenciones para la realización de estudios de investigación sobre los trastornos derivados de la actividad del juego, correspondientes al ejercicio 2026. El extracto de la Orden ha sido publicado en el Boletín Oficial del Estado de 20 de mayo de 2026.</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=102">Convocatorias</a></span><span><a href="novedades?topic=104">DGOJ</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/dgoj-abre-consulta-publica-modificacion-ley-regulacion-juego" hreflang="es"><img alt="imagen móvil con ruleta" class="img-fluid image-style-dgoj-views" height="167" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/img_not_mod_leyJuego_180526.png?itok=-m17oDe5" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-05-18T12:00:00Z">18/05/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/dgoj-abre-consulta-publica-modificacion-ley-regulacion-juego" hreflang="es">La DGOJ abre a consulta pública la modificación de la Ley de Regulación del Juego</a> </h2>
+<div class="dgoj-list-summary"> <p>La modificación de la norma, que lleva en vigor 15 años, busca ampliar la protección de las personas usuarias y adaptarse mejor a la constante evolución del juego digital.</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=114">Normativa</a></span> </div>
+</div></div>
+<script src="/sites/default/files/languages/es_NQ89ZklohCSqtKcW8fA4Z16aaUwD-UWM3f7sYk5AB5w.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/doubletaptogo.min.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/simplebar.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/jquery.zoom.min.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/main.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/stop-juego-landing.js?tfl828"></script>

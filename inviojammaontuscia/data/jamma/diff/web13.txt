@@ -1,0 +1,101 @@
+<meta content="The Malta Gaming Authority is hereby declaring that it has no connection with: Any reference to the MGA and/or gaming…" property="og:description"/>
+<meta content="The Malta Gaming Authority is hereby declaring that it has no connection with: Any reference to the MGA and/or gaming…" name="twitter:description"/>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://www.mga.org.mt/wp/wp-includes/blocks/heading/style.min.css */
+</style>
+<body class="blog wp-embed-responsive wp-theme-niu-theme group-blog hfeed chrome windows">
+<article class="rounded-lg overflow-hidden flex flex-col md:flex-row mb-3.5 first:mt-14 last:mb-0 post-7864 post type-post status-publish format-standard has-post-thumbnail hentry category-unauthorized-urls category-news">
+<div class="bg-purple py-4 px-7 md:py-24 md:px-8 md:w-5/12 xl:w-1/4">
+<div class="mb-1 md:text-lg font-medium uppercase">
+                  Unauthorised URLs
+                       / 
+                            News
+                        </div>
+<div>
+<time class="h4 font-bold" datetime="2026-05-29T14:30:00+00:00">
+        29 May 2026
+      </time>
+</div>
+<div class="mt-7 hidden md:block">
+<a class="btn btn-outline btn-white" href="https://www.mga.org.mt/the-mga-publishes-notice-on-unauthorised-url-4/">Read More</a>
+</div>
+</div>
+<div class="bg-grey-lighter px-7 py-6 md:py-14 xl:px-40 md:w-7/12 xl:w-3/4 flex flex-col md:flex-row items-start md:items-center">
+<header>
+<a class="text-purple" href="https://www.mga.org.mt/the-mga-publishes-notice-on-unauthorised-url-4/">
+<h2 class="h4 font-bold entry-title">
+          The MGA publishes notice on unauthorised URL
+        </h2>
+</a>
+<div class="entry-summary mt-5 md:text-lg">
+<p>The Malta Gaming Authority is hereby declaring that it has no connection with: Any reference to the MGA and/or gaming…</p>
+</div>
+</header>
+<div class="mt-7 md:hidden">
+<a class="btn btn-outline btn-purple" href="https://www.mga.org.mt/the-mga-publishes-notice-on-unauthorised-url-4/">Read More</a>
+</div>
+</div>
+</article>
+<article class="rounded-lg overflow-hidden flex flex-col md:flex-row mb-3.5 first:mt-14 last:mb-0 post-7858 post type-post status-publish format-standard has-post-thumbnail hentry category-news">
+<div class="bg-purple py-4 px-7 md:py-24 md:px-8 md:w-5/12 xl:w-1/4">
+<div class="mb-1 md:text-lg font-medium uppercase">
+                  News
+                        </div>
+<div>
+<time class="h4 font-bold" datetime="2026-05-21T10:56:11+00:00">
+        21 May 2026
+      </time>
+</div>
+<div class="mt-7 hidden md:block">
+<a class="btn btn-outline btn-white" href="https://www.mga.org.mt/mga-representative-appointed-co-chair-of-gref-infostat-working-group/">Read More</a>
+</div>
+</div>
+<div class="bg-grey-lighter px-7 py-6 md:py-14 xl:px-40 md:w-7/12 xl:w-3/4 flex flex-col md:flex-row items-start md:items-center">
+<header>
+<a class="text-purple" href="https://www.mga.org.mt/mga-representative-appointed-co-chair-of-gref-infostat-working-group/">
+<h2 class="h4 font-bold entry-title">
+          MGA representative appointed Co-Chair of GREF InfoStat Working Group
+        </h2>
+</a>
+<div class="entry-summary mt-5 md:text-lg">
+<p>The Malta Gaming Authority (MGA) announces that Erika Spiteri Bailey, Senior Executive – BI &amp; Data Analytics, has been appointed…</p>
+</div>
+</header>
+<div class="mt-7 md:hidden">
+<a class="btn btn-outline btn-purple" href="https://www.mga.org.mt/mga-representative-appointed-co-chair-of-gref-infostat-working-group/">Read More</a>
+</div>
+</div>
+</article>
+<article class="rounded-lg overflow-hidden flex flex-col md:flex-row mb-3.5 first:mt-14 last:mb-0 post-7840 post type-post status-publish format-standard has-post-thumbnail hentry category-news">
+<div class="bg-purple py-4 px-7 md:py-24 md:px-8 md:w-5/12 xl:w-1/4">
+<div class="mb-1 md:text-lg font-medium uppercase">
+                  News
+                        </div>
+<div>
+<time class="h4 font-bold" datetime="2026-05-08T09:22:23+00:00">
+        8 May 2026
+      </time>
+</div>
+<div class="mt-7 hidden md:block">
+<a class="btn btn-outline btn-white" href="https://www.mga.org.mt/mga-launches-targeted-consultation-on-proposed-ai-gaming-charter/">Read More</a>
+</div>
+</div>
+<div class="bg-grey-lighter px-7 py-6 md:py-14 xl:px-40 md:w-7/12 xl:w-3/4 flex flex-col md:flex-row items-start md:items-center">
+<header>
+<a class="text-purple" href="https://www.mga.org.mt/mga-launches-targeted-consultation-on-proposed-ai-gaming-charter/">
+<h2 class="h4 font-bold entry-title">
+          MGA launches targeted consultation on proposed AI Gaming Charter
+        </h2>
+</a>
+<div class="entry-summary mt-5 md:text-lg">
+<p>The Malta Gaming Authority (MGA) is launching a targeted consultation on a proposed AI Gaming Charter on the Ethical and…</p>
+</div>
+</header>
+<div class="mt-7 md:hidden">
+<a class="btn btn-outline btn-purple" href="https://www.mga.org.mt/mga-launches-targeted-consultation-on-proposed-ai-gaming-charter/">Read More</a>
+</div>
+</div>
+</article>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a064f372ca4eeda0',t:'MTc4MDU1NTI3Nw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"79cd273ea16f4cf78725b674eff7b78b","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"></script>
+</body>

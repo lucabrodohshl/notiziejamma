@@ -1,0 +1,120 @@
+<input id="__VIEWSTATE" name="__VIEWSTATE" type="hidden" value="/wEPDwULLTE0NTk1NzM0MjkPZBYCZg9kFgQCAQ9kFgICDQ8WAh4EaHJlZgUfQ1NTL1NLSU4vdmdubmxsNzAxL3NraW4uY3NzP3Y9MWQCAw9kFggCAQ9kFgICAQ9kFgQCAg8PFgIeC05hdmlnYXRlVXJsBRMuLi8uLi9hcmVhUmlzZXJ2YXRhZGQCCg8WAh4FVmFsdWUFBDE2OTJkAgUPZBYEAgMPFgIfAgUEMTY5MmQCBQ9kFgJmD2QWBgICD2QWAgICDxYCHwIFBDE2OTJkAgQPZBYKAgEPDxYCHgRUZXh0BQdOb3ZpdMOgZGQCBQ8PFgIeB1Zpc2libGVnZGQCBw8PFgIfAwUYRXNwbG9yYSB0dXR0ZSBsZSBub3ZpdMOgZGQCDQ8PFgIfAwUjPHN0cm9uZz4xOTwvc3Ryb25nPiBub3RpemllIHRyb3ZhdGVkZAIXDxYCHwIFBDE2OTJkAgYPFgIfAgUEMTY5MmQCBw9kFgJmD2QWAgICD2QWCAIBD2QWAgIBDw8WAh8DBTRRdWFudG8gc29ubyBjaGlhcmUgbGUgaW5mb3JtYXppb25pIHN1IHF1ZXN0YSBwYWdpbmE/ZGQCCQ8PFgIeCEltYWdlVXJsBdojZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFNZ0FBQUJRQ0FZQUFBQmNiVHF3QUFBQUFYTlNSMElBcnM0YzZRQUFBQVJuUVUxQkFBQ3hqd3Y4WVFVQUFBQUpjRWhaY3dBQURzTUFBQTdEQWNkdnFHUUFBQXptU1VSQlZIaGU3WjNOaXhSSkdzYjdmMWxZRmp6TVlSRXZpOHd5STdRWFlRK0w3R0gzTUN6RHdGNUU2dUN3c092QmhUN1l0TzU2Y0tBUExpaklvb3dIQnh3UittQ0xCdzhlZEJWMTFmWUx2L0N6YlZwUmpLMWZWcjNaa1pHUkdWbFYrUkdaRlErOGRGZFdWRlJteHZ1OHp4c2ZGVG1qcGdCWHJseUovcDQrZlZvOWVQQWcraitnSE1pOTdTb2lnblQ5SWdYUG56OVhpNHVMNnZ6NTg4TWpBVlhnNGNPSDZzNmRPK3IrL2Z2cTZkT24wWDEvOSs2ZFdsOWZINVpvRDZaQ1FVeWNPM2RPSFRseVJLMnVyZzZQQkpTSkR4OCtSSVI0L2ZwMVJKREhqeDlIaExsMTYxWVVqSzlldlJxOXhuZ2ZvenoyK2ZQbllTMSt3RHVDMUtWbWQrL2VWWWNPSFZLWEwxOGVIZ21vQzVCQUNDRUVFY0pBSG53QU12RWFjdkUrWktNODVDc0RSZjFzS2hWRWdPU2ZPblZLSFQxNnRKWHluNGVQSHo5R0RrVjY4K1RKazhqWlNIM2FBdHBEemgrQ2tLNXhEVGR1M0lpY203KzhuaVNOSzBLU3FTYUlnR2lGbXZDM2JWaGJXMU52M3J4Sk9CRU5mLzM2OVRnQ1AzdjJyTlRvNndQcVN1TUNRWWFnUDRLU29DaStxWWxORFNTUzNyNTlXOTI3ZHk5eUFFbERwZ2xaS2xCV0dsY1pRYkpPM0hmUUoybEtUV2djaVlnNFBZM0hmZXk2R3BTRlVYM09sY2J4ZjFBUUM2cFVFMGtOY0hSSkN5Q0FOSWprMUtSTmxBdG9Gb0VnT1JoSFRTU0ttV3BBS3NSNzBya2tWWktPSlNsVWdKOElCSEVnVDAzZXYzOGZPVGdrY0trQm5lbUE5aUVReEFIcDdDMHZMNnVEQncrcUN4Y3V4Q01sTjIvZWpJZ0FDWUlhZEJPQklFUG9hdkRvMGFQSThhOWR1eFlQRnpLSHdPUWlNL0FuVDU3MGJxUXJvQnBrRWtSeTZTSVlwV3hUNEJ3L2Zmb1VrZURseTVjUkVWWldWcXhxOE9MRmk2Z2M1VzFvY3FRcm9GNTBVa0dJN20vZnZvMmNYUmJPb1FRb2dxZ0I3MUZtWENXUXZzbng0OGZEbXE0R1VGZFFub2dnNG53U2VURk9uT2hiZFFvaWFrQzA1M3M1QjFTQTd5ZXlvdzRjUnkwb1Y5VWlPRHJsWVUxWGR6RVJRV1JNSHhPQ3lHU0xwQzdpc0J5VFVSMU1QdWVhOEhLcEFmMEZxWTkrUkJQZ0hHVk5WMUNUYnFHV0ZBc0h3b0ZsWGdERHVUR1p0ZFRYempCa0tzZjV5eHdDbjZsYURTWUZnYUFNTmVHNkowVVpkUVRVUkpBaWphV3ZuWkdwZjVsYkVBSUpZWVJJUWpaWlExTjFXbGNFb2lhY2ExQ1RZdkNaekxVUXBFelVrZGFWZ2JMVUpLQlp0STRnUlRGT1drY1ptZkRESmszbDZ1cWIrQnlCbThhazk2YXpCQ21DdkxRT0t5dXRDMnJTWGt3MVFZcWlqTFNPOVZoaHBLdDlDQVFwRVVYU09qYU1XRmhZVUdmUG5xMGtyU3NEazZZbFhVTG5DZUpiWTBNQUpqZFBuRGloamgwN0ZxbE5GV2xkUURrSUN0SWdJRUxXbXE2MmpOWjFIWUVnRFlQK1NOYnZUWXFnU0ZwWDlXamRKT0Q4ZkVZZ2lDZW9jb1Z3WGFOMVJlQTdJVXgwbGlCdGF3Z3dpWnFVY2IwK3BYVyt0RjlwQkdtalEvb0sxSVE5aEgzZGFMdnRhZDBvQ0NtV3A4Q1pJQW5Ed20zOEdXL1J0STcvZlVZZ2lPZGdKL3JEaHcrSHh6WTBoQlJCUXFya0g0akEvQlkrUExhaGZsU21JSUZvNVlJMGkzU0x0Q3NzVmNrSHFSd2JiR0FFbGFXbEpYWG16SmtveUdBTWdoUkZTTEZhQmxJdGhvUExDa0J0Q0dTNncxKzhlREZ5ZUl6VkNPTDBjM056YXUvZXZaR1Jrc3B4Z2dwbCtaelU4ZXJWcTJITlNkanVSU0JJQzhFb0VzNHg3dVJpMDhCQnhWa3ZYYnBrZGZqOSsvZGJIUjRsa1BJNHROUlQxWDBJQkdreEdBNTJkZUNyVmdnY1U1d1VFK2ZGMlBGRkhQdkFnUU94dy9PL0hPZTVrVGFIOXlXTkRBUnBPWWpHWlQ1M01ZN3V5M1BxVDMvN2FlRG92YzFxWm1abUpOdTVzQlR0K0NJT241WFcrSTVBa0FteHNqaHJkUkNYelM2dURHdkl3Rkl2S2tkVW5abnBxYVhoWVlINXZiK2Z0M2ZnLzN2bzYwUTViSFB2ZUpTZW1kRjkxNDVmSk1yOWJ0K3BRWFJmMkprNFh0aDY1bG43aXl5bDdRaEJsbFRQMWtBV3h3S21jK1czbzFIMzdLSkt1UGJRa1VlMjNDOWRVWXV6ZXZsWkpYeUtVNXAraFArTlh0K3ZkNm0vOXZOMk9xdDA0aVdkK2U1THJZelk1cDc2cVorZW1kRjlxYWVYMi9qTy9nMVRzL3JuUjdDc1FGQjE2bGNXMms4UXA0TnFEUzB3UHBNZnpVM3lHYVFibHlBYTBmUlJHaUwyd2s2ei9DYTFZOWZBNFNIQUlQTFBxMisvR0x3L1VKa3RhbTU1VUFlNVB3cng4ZVAvWXFJTnltelVtZWFuU1VydE9rMkNtRUZDUitwKzJJTlVXOUE2Z2lRaVQrSEk1bkRxa2FKNXNRWVhwMmRobnkySC8vSTcyeWpOdk9wdFRwWVRzNTJpcVlRNjBRY2QrSCtvaGQ4bTY0a3RWV0hlZFRwVTFFQ21Fbm1BVVpXcjFRcVNiQWpEaWZKVXdpUldMa0hNNzlrYVJXb1pqNWRucnV1NXZPNzBSeGYrckRicjM5VzNyWFBMcWI2Q3F5OWpWVGxIWkgvKy9NZWNBR0lTUFk4RW93V0o1TFg0UlpCUjBXS0N1S0thM3FnT1o5ZzZwNWI3MFo3b0VuVktHYmtaRGxIUzhUVTdyOXYzYkl6SE0zb2s2VkY2cE1aTXovcG1qYjZtQS9ZSjBlc2xuRHNyRGN5TjFuMENiZFBxMlAzREQ0azZrM0hCT0ZjamFCUlhoZkVVMTFkMGh5QVpLaURPS3hGL01Ib3pyLzY0U2Z2c3pIYTFwMDhHSnFxRUlESkV5UnhEWGlxVEIxUGg4aHhMTHp1NGxHTFgxLy9nUnBtK0pjNHQ4ZDRXOWMzOHZQcm5WeHRsRTJRMTFNaTh4dlMxRkxPczAyNEwya3VRZm9OK3JUZkd6b1Y0dlExUmYrOHcxWkgwUnlJK3VmbmR1OHRxUGpHNjQwZ0Q4cHd3QzJZL3gvRzV5QUVUM21SRVlxdnlBSU5JV3Jra3NYdnFQMzJ5SDk2OVRUdW1YYmZqR2wwcFlOb2M5N1JFc05NL0cyR3d1WG5aOEo0Z1JIQ2lPYzR0QklpR01YZnRVTC9VRzJSblQzMi9SWHNkbTcyaGNNaU5rUjFIWTQ3WVowazVMWmJwNE5sSVJ1M3NWQ1ZaYnVOYUVzZUgzNysrL3JQYUhwZlZpR0FRSkhXSkZzSVhzU2h0SFZaUk50ak5uOTM5K1pFV2Y2dllwTUliZ2tBRTZRUHdzMU1aeTBjTjZBOXdYQmFjc2Z3NzViUU9NeHZjaklqNVBwOGRwVzFJT2l3MlhqUXRTaERUZVFkT1AxQ2dPQWhvRjVpc2QzZFVyN05qUGVMOVR0cDQxNThGTnVIaitTODhEd2JseUhvU1dCbG9qQ0FRQWtWZ3RFZUlJSDBBK2YxelBpeFJ1bTl4UkV3MXFORklqcFFpaVJFSVlvbTArWFZudyttME1XenBXUEtjRStkZzNKdGRQNjhiMzJVaG8zay9IVUVpbFpJNVZUY2ZrSUJueTZNV1BGYWJaOGJVZ2RvSnd1OGFJQVdFUUJHWUx4Z1A2WkdmVkNNTUc5VVdSVk9Pbk51QVJqVE9qT2JscEZZeGpIUE1POFVVbVphU0RwMGtxWEh2dHUxV1AvNUZlMjI5dm8xcmkrNkQ4N3JNZTVHamdEa2dqYUp2UVpyTnMrWHIzdXVyZG9LZ0hLUlBSWWpoVWhFemxiRkY2c3cweFl5SWpnaVhyTWNlemMzem1UaTFHRVhsak9zeGg0blRzVU1uMUZkcWt6NnFaM1YrTXlDNUhONHNQOXE5WUVNSUhweEVHc1dEazVyYTVLR1JGSXQraEV5a01hbzA3bHArVThadERwU0tySEVSZTlxVVJVb25RU3lwbFlOemJwaE9uK3RoRmtXTnplYWNGclVUeXpqeElrRWloaG1BQ2hDRTdJSTBDclZnUzZHMXRiWGhPODJoMFU0NlJHRmVndlZGZE15WmRFTmhDcU9JQ21TbUthTkZ1RnpuU0RsRDN5Wm1CekNjMkZGbkt1K1B6Ujd0MDRvM3RHLytQU3lSUkRHQ1pCRXZXM0VnZ3A1RytiU0xTNk1FMFVISFhINXp2Vy9mdm9nd2ROZ2hVZllOYzh0K3RvSllIQ3JUQWMxRzErdXhSVzVYK3RHSGtDbzNsemZxSGpudmQzek9vbnJZRjkvK0sxSjJFOWtFZEp1cGZxUk1wRTZrVVJqLyt3aHZDS0lEUWtBWUNFSWFCbUZJeVJqbGtxVWRNV2xTamF3N3Ara3dodVBhSW44cU10cWNMbGxQWmlRdVpJTzY3S21kT3dDWXNKNUxKdkZ0NUI2b0xFUHJSUFFFaHZkNlk3Q2lvR25mVDd1aEVveEdvUm8rcEZGNThKSWdOdENwcDJGa2NTQ2tZWEVnRFpsZUhwNWhGa2NaSnlxYTBYQ1N5T3B5K3FURHV3bVNEaGo1ZlpmMHVROENCSTZNaWhPTVltUW9UcGJwMzhzR2N2UXJJQjM5ak95c3dDL1VTaERYcU5Tb1lIRWdOeHlsMmJQZDNraXg1YVFub3pnNDEyRFdNeGxCc25MNUFaSjE1NWNkSUsxNG1RSVNJVHQ5WlBDRVlEVHVVTHlrVVl4RXNZTWlJMU0rSXM4dlc2TWdoV0JObVdiVXIvN3c5M2hkbGt4R1FpeHpRQ0EvVlNyaW5OMERRWWhoK1ZFaVBuTVZrSXA3VEJyRlhFWVZLRHZnMnRBdGdqaEF1c0JOaFNDa1pyS29VWGJaSUgyVDVTempUMkJXaXpxY3dnVDNoRlVQTGpDN3pTdzMvUXVXQTFXNUJLUXVUQlZCc2tDVWhCUU1BTWlDU0ZrQ3cvNU11dklNVmdQN3UwdEhGUVJDUGJnUGVmTlZwRkNzajJLZFZKY1FDT0xBNnVwcVFubGtOeEQ1OWFDb2p4RElkd1VhRjF3ajF6VnRDQVNaRUtJK1FpQlRnUmh0NHpYR2U1VFJmNFVJQVgwSDUwZy9wQTNuV2pZQ1FTb0c2WW1RQVhXQklQcnYyUFV0TnVVWVJqa3hPcnRTUjEycEhkL0Z0cUFvSStmWU5VVXNpa0FRanlBa3dIU0N5Ty9qTVgxakNERUdHM1J5WWFKV1JZejVEdmtjaWlka1pWdlFKZ1lGZkVJZ1NBZkFjTFZPTGt6VXFvaXhha0UrNS9zRVh0MkVEUVFKQ01oQklFaEFRQTRtSXNpMDU2Y0IzVWRRa0JJUkFrYjNFQWdTRUpDRHFTTklVMUUrcUVzNzBUcUNUS3VqQllJMWcxeUNURU9qZE8wYUE1SEtSZWlEQkFUa0lCQ2tZb1NJM200RWduUUlnWXpsbzFhQ1ROS0FvZkhMUVJmdVk1M1hFQlRFZ2tER2FqRHVmVzJ5UFFKQkFnSnlFQWppQ1lKcStRaWwvZzltWVVhWGV2bDZxZ0FBQUFCSlJVNUVya0pnZ2c9PWRkAhUPFgIfAgUEMTY5MmQCHw8WAh8CBQY2VVoxV0JkAgkPFgIfAgUEMTY5MmRkjlaJN338UZMoyUQF6X3iMm0gYmsfvjkI/tCnAa6yJtU="/>
+<img alt="Tari 2026" class="rounded-top img-fluid img-responsive" src="portals/1692/SiscomImmaginiNews/pagamento%20tassa%20rifiuti_2026.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">26</span><span class="card-day">giu</span>
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Venerdì, 26 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401972"><h3 class="card-title t-primary title-large">Tari 2026</h3></a><span class="text-paragraph-card u-grey-light m-0">Invio avviso di acconto Tassa Rifiuti 2026<br/><br/></span>
+<span id="ctl00_ContentPlaceHolder1_ctl00_SiscomNewsAGID1_lblRicerca"><strong>19</strong> notizie trovate</span></p>
+<img alt="Tari 2026" class="rounded-top img-fluid img-responsive" src="portals/1692/SiscomImmaginiNews/pagamento%20tassa%20rifiuti_2026.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">26</span><span class="card-day">giu</span>
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Venerdì, 26 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401972"><h3 class="card-title t-primary title-large">Tari 2026</h3></a><span class="text-paragraph-card u-grey-light m-0">Invio avviso di acconto Tassa Rifiuti 2026<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Servizio di refezione scolastica per l'a.s. 2026/2027" class="rounded-top img-fluid img-responsive" src="portals/1692/SiscomImmaginiNews/mensa_037_007.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">22</span><span class="card-day">giu</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Lunedì, 22 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401453"><h3 class="card-title t-primary title-large">Servizio di refezione scolastica per l'a.s. 2026/2027</h3></a><span class="text-paragraph-card u-grey-light m-0">Avviso e modulo di domanda.<br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Avviso pubblico per la presentazione delle domande per l'accesso al servizio di trasporto scolastico" class="rounded-top img-fluid img-responsive" src="portals/1692/SiscomImmaginiNews/scuolabus_010_009.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">22</span><span class="card-day">giu</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Lunedì, 22 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401435"><h3 class="card-title t-primary title-large">Avviso pubblico per la presentazione delle domande per l'accesso al servizio di trasporto scolastico</h3></a><span class="text-paragraph-card u-grey-light m-0">Anno scolastico 2026 2027.<br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Orto in Condotta" class="rounded-top img-fluid img-responsive" src="portals/1692/SiscomImmaginiNews/campo%20estivo_001.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">18</span><span class="card-day">giu</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 18 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401269"><h3 class="card-title t-primary title-large">Orto in Condotta</h3></a><span class="text-paragraph-card u-grey-light m-0">Campo estivo a Vignanello<br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-12 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Giovedì, 18 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=401264"><h3 class="card-title t-primary title-large">Regione Lazio  Asl Viterbo
+Interventi a sostegno dei cittadini sottoposti a terapia oncologica per l’acquisto della parrucca.
+</h3></a><span class="text-paragraph-card u-grey-light m-0">D.G. n. 1238 del 12.06.2026- Approvazione secondo avviso anno 2026<br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Asilo nido comunale Arcobaleno: bando comunale per iscrizione per l'anno educativo 2026/2027" class="rounded-top img-fluid img-responsive" src="portals/1692/SiscomImmaginiNews/LOGO%20NIDO_007_008.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">10</span><span class="card-day">giu</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Mercoledì, 10 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=400271"><h3 class="card-title t-primary title-large">Asilo nido comunale Arcobaleno: bando comunale per iscrizione per l'anno educativo 2026/2027</h3></a><span class="text-paragraph-card u-grey-light m-0">  _<br/><br/></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="col-12 col-md-6 col-lg-4 mb-10 DINAMICOROUTINDELMODULO IMGRESPONSIVE">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-md-12 col-sm-4 order-1 order-sm-2 text-center">
+<img alt="Centro Estivo Comunale luglio 2026 presso Sporting Village di Soriano nel Cimino" class="rounded-top img-fluid img-responsive" src="portals/1692/SiscomImmaginiNews/CAMPO%20ESTIVO.webp" style="border-width:0px;"/><div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">05</span><span class="card-day">giu</span>
+</div>
+</div><div class="col-md-12 col-sm-8 order-2 order-md-2 order-sm-1">
+<div class="card-body">
+<div class="category-top">
+<a class="text-decoration-none fw-semibold" href="Notizie?idCat=1">Notizie</a><span class="data u-grey-light">    Venerdì, 05 Giugno 2026<br/></span>
+</div><a class="text-decoration-none d-block" href="Dettaglionews?IDNews=399938"><h3 class="card-title t-primary title-large">Centro Estivo Comunale luglio 2026 presso Sporting Village di Soriano nel Cimino</h3></a><span class="text-paragraph-card u-grey-light m-0">Avviso pubblico e modello di domanda.<br/></span>
+<img id="ctl00_ctl13_SiscomFeedback1_imgCaptcha" src="data:image/png;base64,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" style="border-width:0px;"/>

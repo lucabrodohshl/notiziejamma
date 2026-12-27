@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="it">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<meta content="b8RMG8KPRrQzHzAGB1JVv4gDAw4oQGh3vDgwkMYy" name="csrf-token"/>
+<title>Novità - Comune di Carbognano</title>
+<link href="/bootstrap-italia/dist/css/bootstrap-italia.min.css" rel="stylesheet"/>
+<link href="/css/agid.css?id=8e7e936f4bacc1509d74" rel="stylesheet"/>
+<link href="/css/ionicons/ionicons.min.css" rel="stylesheet"/>
+<link href="https://www.comune.carbognano.vt.it/it/menu/news" rel="canonical">
+<style>
+        
+        .background-theme-lighter {
+            background-color: rgba(1,102,68,0.1);
+        }
+    
+        :root {
+            --pui-cstm-primary: hsl(160deg,98%,20%);
+            --pui-cstm-primary-rgb: 1, 102, 68;
+            --pui-cstm-primary-hover: hsl(160deg, 98%, 30%);
+            --pui-cstm-primary-active: hsl(160deg, 98%, 33%);
+            --pui-cstm-primary-text-color: hsl(0deg, 0%, 100%);
+            --pui-cstm-secondary: hsl(160deg, 98%, 20%);
+            --pui-cstm-secondary-rgb: 1, 102, 68;
+            --pui-cstm-secondary-hover: hsl(160deg, 98%, 30%);
+            --pui-cstm-secondary-active: hsl(160deg, 98%, 33%);
+            --pui-cstm-secondary-text-color: hsl(0deg, 0%, 100%);
+        }
+    
+        .button-transparent {
+            box-shadow: inset 0 0 0 2px #016644;
+            color: #016644;
+        }
+
+        .text-button-transparent {
+            color: #016644;
+        }
+
+        .icon-button-transparent {
+            fill: #016644 !important;
+        }
+
+        .button-fill-header {
+            background-color: #016644;
+        }
+
+        .button-transparent:hover {
+            box-shadow: inset 0 0 0 2px #005b3d;
+            color: #005b3d;
+        }
+
+        .button-fill-header:hover {
+            background-color: #005b3d;
+        }
+
+        .pagination-menu .page-link[aria-current] {
+            color: #016644 !important;
+            border: 1px solid #016644 !important;
+        }
+
+        .pagination-menu .page-link:hover {
+            color: #005b3d !important;
+        }
+
+        .pagination-menu .page-link .icon-primary {
+            fill: #016644 !important;
+        }
+    
+        .responsive-table thead th {
+            background-color: #016644;
+            border: 1px solid #00472f;
+        }
+
+        .responsive-table thead th {
+            background-color: #016644;
+            border: 1px solid #00472f;
+        }
+
+        @media (min-width: 480px) {
+            .responsive-table tbody th[scope=row] {
+                border-left: 1px solid #00472f;
+                border-bottom: 1px solid #00472f;
+            }
+
+            .responsive-table tbody td {
+                border-left: 1px solid #00472f;
+                border-bottom: 1px solid #00472f;
+                border-right: 1px solid #00472f;
+            }
+
+            .responsive-table tbody td:last-of-type {
+                border-right: 1px solid #00472f;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .responsive-table tbody th[scope=row] {
+                background-color:#016644;
+            }
+        }
+    #footer-feedback {
+        background-color: #016644;
+    }#footer-banner {
+        background-color: #016644;
+    }.link-list-wrapper ul li a.list-item.active {
+        background: #016644;
+    }.it-header-slim-wrapper {
+            background-color: #00472f;
+        }
+        .it-header-slim-wrapper .it-header-slim-wrapper-content .it-header-slim-right-zone button {
+            background-color: #00472f;
+        }
+        .btn-personal {
+            background-color: #00472f!important;
+            border-color: #00472f!important;
+        }
+        .btn-personal:hover {
+            background-color: #00472f!important;
+            border-color: #00472f!important;
+        }
+        .btn-personal:active {
+            background-color: #00472f!important;
+            border-color: #00472f!important;
+        }
+        .btn-personal:focus {
+            background-color: #00472f!important;
+            border-color: #00472f!important;
+            box-shadow: none !important;
+        }.it-header-slim-wrapper .it-header-slim-wrapper-content .it-header-slim-right-zone button:hover {
+            background-color: #003d28;
+        }.it-header-center-wrapper {
+            background-color: #016644;
+        }@media (min-width: 992px) {
+            .it-header-navbar-wrapper {
+                background-color: #016644;
+            }
+        }.page-father-button {
+            background-color: #016644;
+        }
+    .navbar-alerts-link-active{
+        background-color: #016644;
+    }
+    .btn-custom {
+        background-color:#016644;
+    }
+    .btn-custom:focus {
+        box-shadow: inset 0 1px 0 rgb(255 255 255 / 15%), 0 1px 1px rgb(0 0 0 / 8%), 0 0 0 0.2rem rgba(1,102,68,0.5);
+    }
+    .btn-custom:not(:disabled):not(.disabled).active,
+    .btn-custom:not(:disabled):not(.disabled):active,
+    .btn-custom:hover {
+        background-color:#00472f;
+    }
+    .btn-custom:not(:disabled):not(.disabled).active:focus,
+    .btn-custom:not(:disabled):not(.disabled):active:focus {
+        box-shadow: inset 0 3px 5px rgb(0 0 0 / 13%), 0 0 0 0.2rem rgba(1,102,68,0.5);
+    }/*custom  css events*/
+        .events-bar {
+            background-color: #016644!important;
+        }
+        .event__detail {
+            background-color: #00472f!important;
+        }
+        .event--selected {
+            background-color: #00472f;
+        }
+        .event:active, .event:focus, .event:hover {
+            background-color: #00472f;
+        }
+        .it-calendar-wrapper .it-header-block-title {
+            background-color: #016644;
+        }
+    
+        .btn-registry {
+            background-color: #016644;
+        }
+        .btn-registry:hover {
+            background-color: #005b3d;
+        }
+        .btn-custom {
+            background-color: #016644;
+        }
+        .btn-custom:hover {
+            background-color: #005b3d;
+        }
+    
+    #progressbar .active {
+        color: #016644;
+    }
+
+    #progressbar li.active:before,
+    #progressbar li.active:after {
+        background: #016644;
+    }
+
+    .progress-bar {
+        background-color: #016644;
+    }
+
+    .funkyradio input:checked ~ label:before,
+    .funkyradio input:checked ~ label:before {
+        background-color: #016644;
+    }
+
+    .funkyradio input:empty ~ label:before,
+    .funkyradio input:empty ~ label:before {
+        background-color: #016644;
+    }
+
+    #msform .action-button {
+        background: #016644;
+    }
+
+    #msform .action-button:hover,
+    #msform .action-button:focus {
+        background-color: #005b3d;
+    }
+
+    #msform input:focus,
+    #msform textarea:focus {
+        border: 1px solid #016644;
+    }
+    
+    #left-menu .pnrr_separator .bg {
+        background-color: #016644;
+    }
+    .theme-color {
+        background-color: #016644 !important;
+    }
+    .time-events {
+        background-color: #016644 !important;
+    }
+        .btn-primary {
+            border: 2px solid #016644;
+        }
+        .btn-primary:hover {
+            border: 2px solid #005b3d;
+        }
+        .back-to-top {
+            background-color: #016644;
+        }
+        .it-header-center-wrapper .h2.no_toc {
+            background-color: #016644;
+        }
+    
+        .link-list-wrapper ul li a span {
+            color: #016644;
+        }
+    
+   .accordion.accordion-background-active .accordion-header .accordion-button[aria-expanded=true] {
+        background-color: #016644;
+    }
+    </style>
+<meta content="Sito ufficiale Comune di Carbognano" name="description"/>
+<meta content="Novità" property="og:title">
+<meta content="it_IT" property="og:locale">
+<meta content="" property="og:description">
+<meta content="website" property="og:type"/>
+<meta content="https://www.comune.carbognano.vt.it/it/menu/news" property="og:url"/>
+<meta content="https://carbognano-api.municipiumapp.it/s3/720x960/s3/1347/sito/stemma.jpg" property="og:image"/>
+<link href="https://carbognano-api.municipiumapp.it/s3/150x150/s3/1347/sito/stemma.jpg" id="favicon" rel="icon" type="image/png"/>
+<link href="https://carbognano-api.municipiumapp.it/s3/150x150/s3/1347/sito/stemma.jpg" rel="apple-touch-icon"/>
+<!-- Attenzione a buttare script lato API -->
+<script charset="UTF-8" src="//cdn.cookie-script.com/s/6653621283f582a63850f46b2f670696.js" type="text/javascript"></script>
+<script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"GovernmentOrganization","@id":"https://www.comune.carbognano.vt.it#organization","name":"Comune di Carbognano","url":"https://www.comune.carbognano.vt.it","telephone":"+39 0761 61401","email":"protocollo@comune.carbognano.vt.it","address":{"@type":"PostalAddress","streetAddress":"Piazza Castello 18, Carbognano (VT) 01030","addressLocality":"Carbognano","addressCountry":"IT"}}
+        </script>
+</meta></meta></meta></link></meta></head>
+<body class="">
+<script>
+            window.APP_DATA =
+            {"favicon":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/sito\/favicon.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/sito\/favicon.jpg","thumb":"\/s3\/1347\/sito\/favicon.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/sito\/favicon.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/sito\/favicon.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/sito\/favicon.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/sito\/favicon.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/sito\/favicon.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/sito\/favicon.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/sito\/favicon.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/sito\/favicon.jpg","default":"\/s3\/1347\/sito\/favicon.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/sito\/favicon.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/sito\/favicon.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/sito\/favicon.jpg","i320":"\/s3\/320x0\/s3\/1347\/sito\/favicon.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/sito\/favicon.jpg","i640":"\/s3\/640x0\/s3\/1347\/sito\/favicon.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/sito\/favicon.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/sito\/favicon.jpg"},"favicon_inserted":false};
+            window.environment = "production";
+        </script>
+<a class="sr-only" href="#main-content">Salta al contenuto principale</a>
+<div class="loading" id="loading-layer">
+<div class="loading__icon loading__icon--ripple">
+<div></div>
+<div></div>
+</div>
+</div>
+<header class="it-header-wrapper it-header-sticky" data-bs-position-type="fixed" data-bs-sticky-class-name="is-sticky" data-bs-target="#header-nav-wrapper" data-bs-toggle="sticky">
+<div class="it-header-slim-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content pl-0">
+<a class="d-lg-block navbar-brand" href="https://www.regione.lazio.it/" target="_blank">
+                                                    Regione Lazio
+                                            </a>
+<div class="it-header-slim-right-zone">
+<a aria-label="Accedi all'area personale" class="btn btn-primary btn-icon btn-full btn-personal" data-element="personal-area-login" href="https://www.comune.carbognano.vt.it/it/private">
+<span aria-hidden="true" class="rounded-icon">
+<svg aria-label="Accesso Utente" class="icon icon-primary">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-user"></use>
+</svg>
+</span>
+<span class="d-none d-lg-block">Accedi all'area personale</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="/">
+<span class="municipality__squared">
+<img alt="logo" src="//carbognano-api.municipiumapp.it/s3/150x150/s3/1347/sito/stemma.jpg"/>
+</span>
+<div class="ml-2 it-brand-text">
+<span class="h2 no_toc">Comune di Carbognano</span>
+</div>
+</a>
+</div>
+<div class="it-right-zone">
+<div class="it-search-wrapper">
+<span class="d-none d-md-block">Cerca</span>
+<a aria-label="Cerca" class="search-link rounded-icon" data-bs-target="#searchModal" data-bs-toggle="modal" href="#">
+<svg aria-label="Cerca" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-search"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper" id="header-nav-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<nav class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" class="custom-navbar-toggler" data-bs-target="#nav10" data-bs-toggle="navbarcollapsible" type="button">
+<svg aria-label="Menù" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav10">
+<div class="overlay"></div>
+<div class="menu-wrapper">
+<div class="close-div" style="padding:0px">
+<button class="btn close-menu" title="Chiudi menù" type="button">
+<svg aria-label="Chiudi menù" class="icon icon-close">
+<use xlink:href="/svg/agid.svg#close"></use>
+</svg>
+</button>
+</div>
+<div class="navbar-logo mobile-only">
+<div class="row align-items-center">
+<div class="col-4">
+<span class="municipality__logo pl-3">
+<img alt="logo" src="//carbognano-api.municipiumapp.it/s3/1347/sito/stemma.jpg"/>
+</span>
+</div>
+<div class="col-6">
+<span class="navbar-municipality">Comune di Carbognano</span>
+</div>
+<div class="col-2">
+</div>
+</div>
+</div>
+<ul class="navbar-nav" data-element="main-navigation" id="main-navigation">
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="management" href="https://www.comune.carbognano.vt.it/it/menu/amministrazione" target="">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="news" href="https://www.comune.carbognano.vt.it/it/menu/news" target="">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="all-services" href="https://www.comune.carbognano.vt.it/it/menu/servizi" target="">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="live" href="https://www.comune.carbognano.vt.it/it/menu/vivere-il-comune" target="">
+<span>Vivere il Comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-nav-last" id="third-navigation">
+<li class="nav-item">
+<a class="nav-link nav-link-menu nav-link-last" data-element="all-topics" href="https://www.comune.carbognano.vt.it/it/topics" target="">
+<span><b>Tutti gli argomenti</b></span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-nav-auth mobile-only">
+<li class="nav-item">
+<a class="nav-link nav-link-menu mobile-only" href="https://www.comune.carbognano.vt.it/it/private">
+<span>Accedi all'area personale</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main id="main-content">
+<section class="container-fluid container-municipium-agid px-4 my-4" id="breadcrumb">
+<div class="row">
+<div class="col px-lg-4">
+<nav aria-label="breadcrumb" class="breadcrumb-container">
+<ol class="breadcrumb" data-element="breadcrumb">
+<li class="breadcrumb-item">
+<a href="https://www.comune.carbognano.vt.it/it">Home</a>
+<span class="separator">&gt;</span>
+</li>
+<li class="breadcrumb-item">
+                            Novità
+                        </li>
+</ol>
+</nav>
+</div>
+</div>
+</section>
+<section>
+<div class="py-5">
+<div class="container-fluid container-municipium-agid px-4">
+<div class="row">
+<div class="col">
+<h2 class="mb-3" data-element="page-name">
+                        Novità
+                    </h2>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-md-6">
+<p>Le notizie, i comunicati e gli avvisi per restare aggiornati sulle ultime novità, opportunità e cosa succede nel territorio comunale.</p>
+</div>
+</div>
+<div class="row">
+<h2 class="mb-3">
+                        In evidenza
+                    </h2>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO scadenza carte d'identità cartacee" class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/logo-fine-cic.jpg" title="AVVISO scadenza carte d'identità cartacee"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        22 gennaio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/avviso-scadenza-carte-d-identita-cartacee">
+<h1 class="h5 card-title">
+                        AVVISO scadenza carte d'identità cartacee
+                    </h1>
+</a>
+<p class="card-text">
+                                            Dal 3 agosto 2026 le carte d’identità cartacee NON SARANNO PIÙ VALIDE.
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/1"><span class="chip chip-simple chip-primary"><span class="chip-label">Accesso all'informazione</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/49"><span class="chip chip-simple chip-primary"><span class="chip-label">Residenza</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/avviso-scadenza-carte-d-identita-cartacee">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Graduatoria finalizzata all'assegnazione di alloggi di edilizia residenziale pubblica" class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/immagine-2025-11-28-123007.jpg" title="Graduatoria finalizzata all'assegnazione di alloggi di edilizia residenziale pubblica"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        20 gennaio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/graduatoria-finalizzata-all-assegnazione-di-alloggi-di-edilizia-residenziale-pubblica">
+<h1 class="h5 card-title">
+                        Graduatoria finalizzata all'assegnazione di alloggi di edilizia residenziale pubblica
+                    </h1>
+</a>
+<p class="card-text">
+                                            Graduatoria finalizzata all'assegnazione di alloggi di edilizia residenziale pubblica
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/1"><span class="chip chip-simple chip-primary"><span class="chip-label">Accesso all'informazione</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/7"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza sociale</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/31"><span class="chip chip-simple chip-primary"><span class="chip-label">Integrazione sociale</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/56"><span class="chip chip-simple chip-primary"><span class="chip-label">Trasparenza amministrativa</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/graduatoria-finalizzata-all-assegnazione-di-alloggi-di-edilizia-residenziale-pubblica">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="MISURE A SOSTEGNO ALLA NATALITA' E GENITORIALITA' PREVISTE NEL PIANO TRIENNALE PICCOLI COMUNI 2025-2027 - MISURA RADICI DI FUTURO anno  2025" class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/news/avviso.jpg" title="MISURE A SOSTEGNO ALLA NATALITA' E GENITORIALITA' PREVISTE NEL PIANO TRIENNALE PICCOLI COMUNI 2025-2027 - MISURA RADICI DI FUTURO anno  2025"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        7 gennaio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/misure-a-sostegno-alla-natalita-e-genitorialita-previste-nel-piano-triennale-piccoli-comuni-2025-2027-misura-radici-di-futuro-anno-2025">
+<h1 class="h5 card-title">
+                        MISURE A SOSTEGNO ALLA NATALITA' E GENITORIALITA' PREVISTE NEL PIANO TRIENNALE PICCOLI COMUNI 2025-2027 - MISURA RADICI DI FUTURO anno  2025
+                    </h1>
+</a>
+<p class="card-text">
+                                            MISURE A SOSTEGNO ALLA NATALITA' E GENITORIALITA' PREVISTE NEL PIANO TRIENNALE PICCOLI COMUNI 2025-2027 - MISURA RADICI PER IL FUTURO ANNO 2025
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/1"><span class="chip chip-simple chip-primary"><span class="chip-label">Accesso all'informazione</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/7"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza sociale</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/39"><span class="chip chip-simple chip-primary"><span class="chip-label">Nascita</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/misure-a-sostegno-alla-natalita-e-genitorialita-previste-nel-piano-triennale-piccoli-comuni-2025-2027-misura-radici-di-futuro-anno-2025">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="bg-grey-card">
+<div class="container pnrr-search-container">
+<div class="row">
+<div class="col-12">
+<h2 class="mb-4 mt-5 mb-lg-10">Esplora tutte le novità</h2>
+</div>
+<div class="col-12 col-lg-12 pt-lg-50 pb-lg-50">
+<div class="row pnrr_search">
+<input class="pnrr_search_input col-md-10" placeholder="Cerca una parola chiave" type="text"/>
+<button class="btn btn-primary button-fill-header pnrr_search_button col-md-2" id="btn-search-pnrr-items" type="button">Invia</button>
+</div>
+<div class="pnrr-item-list row">
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="FONDO SOSTEGNO ALLA LOCAZIONE anno 2025 " class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/news/avviso.jpg" title="FONDO SOSTEGNO ALLA LOCAZIONE anno 2025 "/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        24 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/fondo-sostegno-alla-locazione-anno-2025">
+<h1 class="h5 card-title">
+                        FONDO SOSTEGNO ALLA LOCAZIONE anno 2025 
+                    </h1>
+</a>
+<p class="card-text">
+                                            Graduatoria dei beneficiari AMMESSI/NON AMMESSI a seguito dell'istruttoria di cui all'ALLEGATO (2)
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/1"><span class="chip chip-simple chip-primary"><span class="chip-label">Accesso all'informazione</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/7"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza sociale</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/fondo-sostegno-alla-locazione-anno-2025">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Open Day Asilo Nido Comunale" class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/openday-nido.png" title="Open Day Asilo Nido Comunale"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        16 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/open-day-asilo-nido-comunale">
+<h1 class="h5 card-title">
+                        Open Day Asilo Nido Comunale
+                    </h1>
+</a>
+<p class="card-text">
+                                            Martedì 23 Giugno 2026 dalle ore 10 alle ore 12
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/1"><span class="chip chip-simple chip-primary"><span class="chip-label">Accesso all'informazione</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/33"><span class="chip chip-simple chip-primary"><span class="chip-label">Istruzione</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/open-day-asilo-nido-comunale">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO APERTURA ISCRIZIONI ASILO NIDO a.s. 2026/2027" class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/set-immagini-2022/asilo_giochi.jpg" title="AVVISO APERTURA ISCRIZIONI ASILO NIDO a.s. 2026/2027"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        10 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/avviso-apertura-iscrizioni-asilo-nido-a-s-2026-2027">
+<h1 class="h5 card-title">
+                        AVVISO APERTURA ISCRIZIONI ASILO NIDO a.s. 2026/2027
+                    </h1>
+</a>
+<p class="card-text">
+                                            Invio modello di domanda e relativi allegati dal 10.06.2026 al 30.06.2026
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/1"><span class="chip chip-simple chip-primary"><span class="chip-label">Accesso all'informazione</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/avviso-apertura-iscrizioni-asilo-nido-a-s-2026-2027">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Chiusura temporanea Isola Ecologica fino al 30 Giugno 2026" class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/photo-2026-06-09-11-58-30.jpg" title="Chiusura temporanea Isola Ecologica fino al 30 Giugno 2026"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        9 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/chiusura-temporanea-isola-ecologica-fino-al-30-giugno-2026">
+<h1 class="h5 card-title">
+                        Chiusura temporanea Isola Ecologica fino al 30 Giugno 2026
+                    </h1>
+</a>
+<p class="card-text">
+                                            Servizio sostitutivo Isola Ecologica presso il parcheggio di S. Anna nei giorni 18 Giugno e 27 Giugno dalle ore 8:00 alle 11:00 - Conferimento Rifiuti ingombranti e RAEE
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/1"><span class="chip chip-simple chip-primary"><span class="chip-label">Accesso all'informazione</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/23"><span class="chip chip-simple chip-primary"><span class="chip-label">Gestione rifiuti</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/chiusura-temporanea-isola-ecologica-fino-al-30-giugno-2026">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Avviso - Iscrizione Servizio Scuolabus a.s. 2026/2027" class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/set-immagini-2022/scuolabus-colorato-2048x1398.png" title="Avviso - Iscrizione Servizio Scuolabus a.s. 2026/2027"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        8 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/avviso-iscrizione-servizio-scuolabus-a-s-2026-2027">
+<h1 class="h5 card-title">
+                        Avviso - Iscrizione Servizio Scuolabus a.s. 2026/2027
+                    </h1>
+</a>
+<p class="card-text">
+                                            Iscrizioni dal 08.06.2026 al 30.06.2026
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/33"><span class="chip chip-simple chip-primary"><span class="chip-label">Istruzione</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/avviso-iscrizione-servizio-scuolabus-a-s-2026-2027">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Servizio prelievi - Comunicazione per l' 11 giugno" class="img-object-fit-contain" src="//carbognano-api.municipiumapp.it/s3/1347/media/news/avviso.jpg" title="Servizio prelievi - Comunicazione per l' 11 giugno"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        4 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.carbognano.vt.it/it/news/servizio-prelievi-comunicazione-per-l-11-giugno">
+<h1 class="h5 card-title">
+                        Servizio prelievi - Comunicazione per l' 11 giugno
+                    </h1>
+</a>
+<p class="card-text">
+                                            Avviso consegna impegnative
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/1"><span class="chip chip-simple chip-primary"><span class="chip-label">Accesso all'informazione</span></span></a> <a class="link-argomenti" href="https://www.comune.carbognano.vt.it/it/topics/7"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza sociale</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news/servizio-prelievi-comunicazione-per-l-11-giugno">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+<div class="row my-4 pagination-menu">
+<nav aria-label="Navigazione centrata" class="pagination-wrapper justify-content-center">
+<ul class="pagination">
+<li class="page-item disabled">
+<a aria-hidden="true" class="page-link" href="https://www.comune.carbognano.vt.it/it/menu/news?page=0" tabindex="-1">
+<svg class="icon icon-primary">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-chevron-left"></use>
+</svg>
+<span class="visually-hidden">Pagina precedente</span>
+</a>
+</li>
+<li class="page-item">
+<a aria-current="page" class="page-link" href="https://www.comune.carbognano.vt.it/it/menu/news?page=1">
+<span class="d-inline-block d-sm-none">Pagina</span>1
+                                        </a>
+</li>
+<li class="page-item"><a class="page-link" href="https://www.comune.carbognano.vt.it/it/menu/news?page=2">2</a></li>
+<li class="page-item"><a class="page-link" href="https://www.comune.carbognano.vt.it/it/menu/news?page=3">3</a></li>
+<li class="page-item">
+<div class="page-link">
+<span class="d-inline-block">...</span>
+</div>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.carbognano.vt.it/it/menu/news?page=25">
+<span class="d-inline-block d-sm-none">Pagina</span>25
+                                    </a>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.carbognano.vt.it/it/menu/news?page=26">
+<span class="d-inline-block d-sm-none">Pagina</span>26
+                                    </a>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.carbognano.vt.it/it/menu/news?page=2">
+<span class="visually-hidden">Pagina successiva</span>
+<svg class="icon icon-primary">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-chevron-right"></use>
+</svg>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col">
+<h3 class="mb-4" data-element="page-name">
+                            Esplora per categoria
+                        </h3>
+</div>
+</div>
+<div class="row">
+<div class="col-12 col-md-4">
+<div class="card-wrapper card-space">
+<div class="card card-bg card-big rounded shadow">
+<div class="card-body">
+<span class="h5 card-pretitle">
+</span>
+<div class="d-flex align-items-center flex-wrap flex-sm-nowrap mt-3">
+<a class="custom-link-reference" data-element="news-category-link" href="https://www.comune.carbognano.vt.it/it/news?type=1">
+<p class="card-title h5">
+                        Notizie
+                    </p>
+</a>
+</div>
+<div class="card-text text-sans-serif">
+<p>Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune.</p>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news?type=1">
+<span class="text">
+                            Vai alla Pagina
+                        </span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-4">
+<div class="card-wrapper card-space">
+<div class="card card-bg card-big rounded shadow">
+<div class="card-body">
+<span class="h5 card-pretitle">
+</span>
+<div class="d-flex align-items-center flex-wrap flex-sm-nowrap mt-3">
+<a class="custom-link-reference" data-element="news-category-link" href="https://www.comune.carbognano.vt.it/it/news?type=2">
+<p class="card-title h5">
+                        Comunicati
+                    </p>
+</a>
+</div>
+<div class="card-text text-sans-serif">
+<p>Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali.</p>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news?type=2">
+<span class="text">
+                            Vai alla Pagina
+                        </span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-4">
+<div class="card-wrapper card-space">
+<div class="card card-bg card-big rounded shadow">
+<div class="card-body">
+<span class="h5 card-pretitle">
+</span>
+<div class="d-flex align-items-center flex-wrap flex-sm-nowrap mt-3">
+<a class="custom-link-reference" data-element="news-category-link" href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<p class="card-title h5">
+                        Avvisi
+                    </p>
+</a>
+</div>
+<div class="card-text text-sans-serif">
+<p>Bandi di gara, avvisi di concorso e tutte le opportunità per cittadini e imprese.</p>
+</div>
+<a class="read-more" href="https://www.comune.carbognano.vt.it/it/news?type=3">
+<span class="text">
+                            Vai alla Pagina
+                        </span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<section id="box-evaluate">
+<div class="theme-color">
+<div class="container">
+<div class="row d-flex justify-content-center border-container theme-color">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-lg-80 pb-lg-80" id="">
+<div class="card shadow card-wrapper card-evaluate" data-element="feedback">
+<div class="cmp-rating__card-first flex flex-direction-column align-items-center">
+<div class="card-header border-0">
+<h2 class="title-evaluate" data-element="feedback-title">Quanto sono chiare le informazioni su questa pagina?</h2>
+</div>
+<input name="type" type="hidden" value="menu.news"/>
+<input name="path" type="hidden" value="it/menu/news"/>
+<input name="lang" type="hidden" value="it"/>
+<input name="typeEvaluateId" type="hidden" value=""/>
+<div class="card-body">
+<fieldset class="rating rating-evaluate">
+<legend style="display:none">Valuta il Servizio</legend>
+<input id="star5a" name="ratingA" type="radio" value="5"/>
+<label class="full rating-star active" data-element="feedback-rate-5" for="star5a">
+<svg aria-label="star5" aria-labelledby="star5a" class="icon icon-sm" id="it-star-full-1" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star4a" name="ratingA" type="radio" value="4"/>
+<label class="full rating-star active" data-element="feedback-rate-4" for="star4a">
+<svg aria-label="star4" aria-labelledby="star4a" class="icon icon-sm" id="it-star-full-2" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star3a" name="ratingA" type="radio" value="3"/>
+<label class="full rating-star active" data-element="feedback-rate-3" for="star3a">
+<svg aria-label="star3" aria-labelledby="star3a" class="icon icon-sm" id="it-star-full-3" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star2a" name="ratingA" type="radio" value="2"/>
+<label class="full rating-star active" data-element="feedback-rate-2" for="star2a">
+<svg aria-label="star2" aria-labelledby="star2a" class="icon icon-sm" id="it-star-full-4" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star1a" name="ratingA" type="radio" value="1"/>
+<label class="full rating-star active" data-element="feedback-rate-1" for="star1a">
+<svg aria-label="star1" aria-labelledby="star1a" class="icon icon-sm" id="it-star-full-5" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+</fieldset>
+</div>
+</div>
+<div class="cmp-rating__card-second d-none" data-step="3">
+<div class="card-header border-0 mb-0">
+<h1 class="title-medium-2-bold mb-0 h4" id="rating-feedback">Grazie, il tuo parere ci aiuterà a migliorare il servizio!</h1>
+</div>
+</div>
+<div class="form-rating">
+<div data-step="1">
+<div class="cmp-steps-rating">
+<fieldset class="fieldset-rating-one d-none" data-element="feedback-rating-positive">
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">Quali sono stati gli aspetti che hai preferito?</legend>
+<h1 class="step step-first h6">1/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-1" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-1">Le indicazioni erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-2" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-2">Le indicazioni erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-3" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-3">Capivo sempre che stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-4" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-4">Non ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-5" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+<fieldset class="fieldset-rating-two d-none" data-element="feedback-rating-negative">
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                                                        Dove hai incontrato le maggiori difficoltà?
+                                                    </legend>
+<h1 class="step step-first h6">1/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-6" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-6">A volte le indicazioni non erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-7" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-7">A volte le indicazioni non erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-8" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-8">A volte non capivo se stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-9" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-9">Ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-10" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-10">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="second-fieldset d-none" data-step="2">
+<div class="cmp-steps-rating">
+<fieldset>
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow mb-3">
+<legend class="d-block d-lg-inline">
+                                                        Vuoi aggiungere altri dettagli?
+                                                    </legend>
+<h1 class="step h6">2/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="form-group evaluate-form-group">
+<label class="" for="formGroupExampleInputWithHelp">Dettaglio</label>
+<input aria-describedby="formGroupExampleInputWithHelpDescription" autocomplete='feedback-input-text"' class="form-control" data-element="feedback-input-text" id="formGroupExampleInputWithHelp" maxlength="200" type="text"/>
+<small class="form-text" id="formGroupExampleInputWithHelpDescription">
+                                                        Inserire massimo 200 caratteri</small>
+<div class="frc-captcha mt-4" data-sitekey="MQEFVR26C37UVFOK"></div>
+<small class="form-text d-none" id="captcha-mandatory">È necessario verificare che tu non sia un robot</small>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow d-none container-button-evaluate">
+<button class="btn btn-outline-primary fw-bold me-4 btn-back" type="button">precedente</button>
+<button class="btn btn-primary fw-bold btn-next" form="rating" type="submit">successivo</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="box-contacts">
+<div class="bg-grey-card pb-5 pt-0">
+<div class="container-fluid container-municipium-agid">
+<div class="row d-flex justify-content-center p-contacts">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body card-body-contacts">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" href="https://www.comune.carbognano.vt.it/it/faq">
+<svg aria-hidden="true" aria-label="Help" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span></a>
+</li>
+<li><a class="list-item" data-element="contacts" href="https://www.comune.carbognano.vt.it/it/help">
+<svg aria-hidden="true" aria-label="Mail" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi Assistenza</span></a></li>
+<li>
+<a class="list-item" href="tel:+39 0761 61401">
+<svg aria-hidden="true" aria-label="Phone" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il comune +39 0761 61401</span></a>
+</li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://www.comune.carbognano.vt.it/it/book">
+<svg aria-hidden="true" aria-label="Calendar" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota un appuntamento</span></a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in città</h2>
+<ul class="contact-list p-0">
+<li><a class="list-item" href="https://www.comune.carbognano.vt.it/it/new-issue">
+<svg aria-hidden="true" aria-label="Marker" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio</span></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="bd-example">
+<a aria-hidden="true" aria-label="Torna su" class="back-to-top back-to-top-show" data-bs-toggle="backtotop" href="#top" id="example" tabindex="-1">
+<svg aria-label="Torna su" class="icon icon-light"><use href="/bootstrap-italia/dist/svg/sprites.svg#it-arrow-up"></use></svg>
+</a>
+</div>
+<footer class="it-footer">
+<div class="it-footer-main">
+<div class="bg--blue" id="footer-banner">
+<div class="container">
+<div class="row">
+<div class="col-12 col-lg-12">
+<a class="banner-link" href="https://www.municipiumapp.it" target="_blank">
+<img alt="Scaricala ora" class="img-fluid" src="//carbognano-api.municipiumapp.it/s3/0/media/images/municipium-image.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="container-fluid container-municipium-agid">
+<div class="footer-part-container">
+<div class="row clearfix align-items-center">
+<div class="col-sm-3">
+<img alt="Eu logo" class="eu_logo" src="/images/footer/logo-eu-inverted.svg"/>
+</div>
+<div class="col-sm-4">
+<div class="it-brand-wrapper">
+<a href="/">
+<span class="municipality__squared">
+<img alt="logo" src="//carbognano-api.municipiumapp.it/s3/150x150/s3/1347/sito/stemma.jpg"/>
+</span>
+<div class="ml-2 it-brand-text">
+<span class="h2 no_toc">Comune di Carbognano</span>
+</div>
+</a>
+</div>
+</div>
+<div class="col-sm-2"></div>
+<div class="col-sm-3 footer-part-container-custom footer-seguici">
+<h1 class="h4">
+    Seguici su
+</h1>
+<ul class="list-inline text-left social">
+</ul>
+</div>
+</div>
+</div>
+<div class="py-4 footer-part-container-custom">
+<section class="lista-sezioni">
+<div class="row">
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>Amministrazione</h1>
+<ul class="footer-list clearfix">
+<li><a href="/it/page/organi-di-governo" title="Organi di governo">Organi di Governo</a></li>
+<li><a href="/it/page/aree-amministrative" title="Aree amministrative">Aree Amministrative</a></li>
+<li><a href="/it/page/uffici" title="Uffici">Uffici</a></li>
+<li><a href="/it/page/enti-e-fondazioni" title="Enti e fondazioni">Enti e fondazioni</a></li>
+<li><a href="/it/page/politici" title="Politici">Politici</a></li>
+<li><a href="/it/page/personale-amministrativo" title="Personale amministrativo">Personale Amministrativo</a></li>
+<li><a href="/it/menu/225474" title="Documenti e Dati">Documenti e dati</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>Categorie di Servizio</h1>
+<ul class="footer-list clearfix">
+<li><a href="/it/page/anagrafe-e-stato-civile?fromService=1" title="Anagrafe e stato civile">Anagrafe e stato civile</a></li>
+<li><a href="/it/page/cultura-e-tempo-libero" title="Cultura e tempo libero">Cultura e tempo libero</a></li>
+<li><a href="/it/page/vita-lavorativa" title="Vita lavorativa">Vita lavorativa</a></li>
+<li><a href="/it/page/imprese-e-commercio" title="Imprese e Commercio">Imprese e Commercio</a></li>
+<li><a href="/it/page/appalti-pubblici" title="Appalti pubblici">Appalti pubblici</a></li>
+<li><a href="/it/page/catasto-e-urbanistica" title="Catasto e urbanistica">Catasto e urbanistica</a></li>
+<li><a href="/it/page/mobilita-e-trasporti" title="Mobilità e trasporti">Mobilità e trasporti</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<div> </div>
+<ul class="footer-list clearfix">
+<li><a href="/it/page/educazione-e-formazione" title="Educazione e formazione">Educazione e formazione</a></li>
+<li><a href="/it/page/giustizia-e-sicurezza-pubblica" title="Giustizia e sicurezza pubblica">Giustizia e sicurezza pubblica</a></li>
+<li><a href="/it/page/tributi-finanze-e-contravvenzioni" title="Tributi,finanze e contravvenzioni">Tributi,finanze e contravvenzioni</a></li>
+<li><a href="/it/page/ambiente" title="Ambiente">Ambiente</a></li>
+<li><a href="/it/page/salute-benessere-e-assistenza" title="Salute, benessere e assistenza">Salute, benessere e assistenza</a></li>
+<li><a href="/it/page/autorizzazioni" title="Autorizzazioni">Autorizzazioni</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>Novità</h1>
+<ul class="footer-list clearfix">
+<li><a href="/it/news?type=1">Notizie</a></li>
+<li><a href="/it/news?type=2">Comunicati</a></li>
+<li><a href="/it/news?type=3">Avvisi</a></li>
+</ul>
+<h1>Vivere il Comune</h1>
+<ul class="footer-list clearfix">
+<li><a href="/it/point-of-interests">Luoghi</a></li>
+<li><a href="/it/events">Eventi</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>Contatti</h1>
+<p>Comune di Carbognano<br/>Piazza Castello 18, Carbognano (VT) 01030<br/>Codice Fiscale: 00219280567<br/>Partita IVA: 00219280567<br/>Codice Univoco ufficio: UFEAWQ</p>
+<p>Email: <a href="mailto:protocollo@comune.carbognano.vt.it" title="Invia email">protocollo@comune.carbognano.vt.it</a><br/>PEC: <a href="mailto:comune.carbognano@pec.it" title="Invia alla PEC">comune.carbognano@pec.it</a><br/>Centralino Unico: 076161401<br/>Fax: 0761613716</p>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<div> </div>
+<ul class="footer-list clearfix">
+<li><a data-element="appointment-booking" href="/it/book" title="Prenotazione appuntamento">Prenotazione appuntamento</a></li>
+<li><a data-element="report-inefficiency" href="/it/new-issue" title="Segnalazione disservizio">Segnalazione disservizio</a></li>
+<li><a data-element="faq" href="/it/faq" title="Accesso all'informazione">Leggi le FAQ</a></li>
+<li><a href="/it/help" title="Richiesta assistenza">Richiesta assistenza</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<div> </div>
+<ul class="footer-list clearfix">
+<li><a href="https://carbognano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza" rel="noopener" target="_blank" title="Amministrazione trasparente">Amministrazione trasparente</a></li>
+<li><a href="/it/privacy" title="Informativa privacy">Informativa privacy</a></li>
+<li><a data-element="legal-notes" href="/it/legal_notices" rel="noopener" target="_blank">Note legali</a></li>
+<li><a data-element="accessibility-link" href="https://form.agid.gov.it/view/72674e50-ca63-11ee-a7ba-9b58dd7a1089" rel="noopener" target="_blank" title="Dichiarazione di accessibilità">Dichiarazione di accessibilità</a></li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="it-footer-small-prints clearfix">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-6">
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row flex-wrap-wrap">
+<li class="list-inline-item">
+<a href="https://www.comune.carbognano.vt.it/it/feeds" title="Feed Rss">
+                    RSS
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.carbognano.vt.it/it/accessibility" title="Accessibilità">
+                    Accessibilità
+                </a>
+</li>
+<li class="list-inline-item">
+<a data-element="privacy-policy-link" href="https://www.comune.carbognano.vt.it/it/privacy" title="Privacy">
+                    Privacy
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.carbognano.vt.it/it/cookie" title="Cookie">
+                    Cookie
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.carbognano.vt.it/it/sitemap" title="Mappa del sito">
+                    Mappa del sito
+                </a>
+</li>
+<li class="list-inline-item">
+<a class="nav-link" href="https://carbognano.mycity.it/home" target="_blank">
+                                Vecchio sito
+                            </a>
+</li>
+</ul>
+</div>
+<div class="col-6">
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row justify-content-flex-end">
+<li class="list-inline-item">
+<div id="footer-copy">
+                                                                        Copyright © 2026 • Comune di Carbognano • Powered by <a href="http://www.municipiumapp.it">Municipium</a> • <a href="https://cloud.municipiumapp.it/admin">Accesso redazione</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<div aria-hidden="false" aria-labelledby="searchModalTitle" class="modal fade" id="searchModal" role="dialog" tabindex="-1">
+<div class="modal-dialog" role="document">
+<div class="modal-content py-4">
+<form action="https://www.comune.carbognano.vt.it/it/search" id="ricerca" method="post">
+<input name="_token" type="hidden" value="b8RMG8KPRrQzHzAGB1JVv4gDAw4oQGh3vDgwkMYy"/> <input name="type" type="hidden" value=""/>
+<div class="modal-header-fullsrc">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-11">
+<h1 class="modal-title" id="searchModalTitle">
+<span>Cerca</span>
+</h1>
+</div>
+<div class="col-1">
+<button aria-label="Chiudi" class="close" data-bs-dismiss="modal" type="button">
+<svg aria-label="Chiudi" class="search_icon" style="fill:black">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-close"></use>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="modal-body-search">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-lg-12 col-md-12 col-sm-12">
+<div class="form-group mt-5">
+<label class="active" for="input-search">
+                                        Inserisci i termini di ricerca
+                                    </label>
+<input autocomplete="off" id="input-search" name="search" type="text" value=""/>
+</div>
+<p>
+                                    Seleziona il tipo di contenuti in cui vuoi cercare
+                                </p>
+<div class="search-types">
+<button class="search-type btn btn-default btn-xs btn-outline-primary" data-type="" type="button">
+                                            Tutto
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="administration" type="button">
+                                            Amministrazione
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="news" type="button">
+                                            Notizie
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="servizi" type="button">
+                                            Servizi
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="events" type="button">
+                                            Eventi
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="point_of_interests" type="button">
+                                            Punti di interesse
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="life_events" type="button">
+                                            Eventi della vita
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="site_pages" type="button">
+                                            Pagine
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="garbages" type="button">
+                                            Rifiuti
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="faq" type="button">
+                                            FAQ
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="topics" type="button">
+                                            Argomenti
+                                        </button>
+</div>
+<div class="mt-5">
+<button class="btn btn-primary btn-lg btn-icon" type="submit">
+<svg aria-label="cerca nel sito" class="icon icon-white">
+<use xlink:href="/svg/agid.svg#it-search"></use>
+</svg>
+<span>cerca nel sito</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+<script src="/js/agid-home.js?id=768ce8b4217fb16b2539"></script>
+<script src="/js/all-agid-home.js?id=98c31f6098758e4cdb1e"></script>
+<script src="/js/agid.js?id=b769351908ea0a524f9a"></script>
+<script src="/js/all-agid.js?id=85c2d801798c5e190aa9"></script>
+<script src="/js/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<script src="https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1" type="module"></script>
+<script>
+
+        var items = [{"id":2011968,"slug":"fondo-sostegno-alla-locazione-anno-2025","title":"FONDO SOSTEGNO ALLA LOCAZIONE anno 2025 ","subtitle":"Graduatoria dei beneficiari AMMESSI\/NON AMMESSI a seguito dell'istruttoria di cui all'ALLEGATO (2)","excerpt":"In allegato al presente avviso la graduatoria dei beneficiari AMMESSI\/NON AMMESSI a seguito dell'istruttoria di cui all'ALLEGATO (2)...","url":"https:\/\/carbognano-api.municipiumapp.maggioli.private\/news\/2011968","published_at":"2026-06-24T10:58:59+00","published_to":null,"updated_at":"2026-06-24T11:03:17.061+00:00","locale":"it","start_date":null,"municipality_id":1347,"municipality_name":"Carbognano","address":"","aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":91,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/media\/news\/avviso.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/media\/news\/avviso.jpg","thumb":"\/s3\/1347\/media\/news\/avviso.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/media\/news\/avviso.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/media\/news\/avviso.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/media\/news\/avviso.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/media\/news\/avviso.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/media\/news\/avviso.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/media\/news\/avviso.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/media\/news\/avviso.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/media\/news\/avviso.jpg","default":"\/s3\/1347\/media\/news\/avviso.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/media\/news\/avviso.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/media\/news\/avviso.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/media\/news\/avviso.jpg","i320":"\/s3\/320x0\/s3\/1347\/media\/news\/avviso.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/media\/news\/avviso.jpg","i640":"\/s3\/640x0\/s3\/1347\/media\/news\/avviso.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/media\/news\/avviso.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/media\/news\/avviso.jpg"},"has_image":true,"argomenti":[{"name":"Accesso all'informazione","id":1},{"name":"Assistenza sociale","id":7}],"is_imported":false,"translation":"it","item_type":"N"},{"id":2008772,"slug":"open-day-asilo-nido-comunale","title":"Open Day Asilo Nido Comunale","subtitle":"Marted\u00ec 23 Giugno 2026 dalle ore 10 alle ore 12","excerpt":"Si comunica che il giorno  23 Giugno 2026 dalle ore 10 alle ore 12 si terr\u00e0 l'Open day dell'Asilo Nido Comunale di Carbognano (Plesso scolastico).In q...","url":"https:\/\/carbognano-api.municipiumapp.maggioli.private\/news\/2008772","published_at":"2026-06-16T11:33:01+00","published_to":null,"updated_at":"2026-06-16T11:37:19.169+00:00","locale":"it","start_date":null,"municipality_id":1347,"municipality_name":"Carbognano","address":"","aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":90,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/media\/openday-nido.png","i1334x750":"\/s3\/1334x750\/s3\/1347\/media\/openday-nido.png","thumb":"\/s3\/1347\/media\/openday-nido.png","i720x960":"\/s3\/720x960\/s3\/1347\/media\/openday-nido.png","site_gallery":"\/s3\/640x480\/s3\/1347\/media\/openday-nido.png","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/media\/openday-nido.png","i150x150":"\/s3\/150x150\/s3\/1347\/media\/openday-nido.png","site_banner":"\/s3\/640x320\/s3\/1347\/media\/openday-nido.png","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/media\/openday-nido.png","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/media\/openday-nido.png","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/media\/openday-nido.png","default":"\/s3\/1347\/media\/openday-nido.png","i1136x640":"\/s3\/1136x640\/s3\/1347\/media\/openday-nido.png","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/media\/openday-nido.png","i300x300":"\/s3\/300x300\/s3\/1347\/media\/openday-nido.png","i320":"\/s3\/320x0\/s3\/1347\/media\/openday-nido.png","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/media\/openday-nido.png","i640":"\/s3\/640x0\/s3\/1347\/media\/openday-nido.png","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/media\/openday-nido.png","i1280":"\/s3\/1280x0\/s3\/1347\/media\/openday-nido.png"},"has_image":true,"argomenti":[{"name":"Accesso all'informazione","id":1},{"id":33,"name":"Istruzione"}],"is_imported":false,"translation":"it"},{"id":2006048,"slug":"avviso-apertura-iscrizioni-asilo-nido-a-s-2026-2027","title":"AVVISO APERTURA ISCRIZIONI ASILO NIDO a.s. 2026\/2027","subtitle":"Invio modello di domanda e relativi allegati dal 10.06.2026 al 30.06.2026","excerpt":"AVVISO\n\u00c8 indetto BANDO per la presentazione delle domande relative all'iscrizione all'Asilo Nido Comunale di Carbognano per l'A.S. 2026\/2027. Le doman...","url":"https:\/\/carbognano-api.municipiumapp.maggioli.private\/news\/2006048","published_at":"2026-06-10T11:32:03+00","published_to":null,"updated_at":"2026-06-16T08:45:57.554+00:00","locale":"it","start_date":null,"municipality_id":1347,"municipality_name":"Carbognano","address":null,"aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":89,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","thumb":"\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","default":"\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i320":"\/s3\/320x0\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i640":"\/s3\/640x0\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/media\/set-immagini-2022\/asilo_giochi.jpg"},"has_image":true,"argomenti":[{"name":"Accesso all'informazione","id":1}],"is_imported":false,"translation":"it"},{"id":2005497,"slug":"chiusura-temporanea-isola-ecologica-fino-al-30-giugno-2026","title":"Chiusura temporanea Isola Ecologica fino al 30 Giugno 2026","subtitle":"Servizio sostitutivo Isola Ecologica presso il parcheggio di S. Anna nei giorni 18 Giugno e 27 Giugno dalle ore 8:00 alle 11:00 - Conferimento Rifiuti ingombranti e RAEE","excerpt":"Si comunica che fino al 30 Giugno 2026 l'Isola Ecologica di Carbognano rester\u00e0 chiusa per lavori di ristrutturazione.Verr\u00e0 attivato un servizio sostit...","url":"https:\/\/carbognano-api.municipiumapp.maggioli.private\/news\/2005497","published_at":"2026-06-09T11:25:30+00","published_to":null,"updated_at":"2026-06-09T11:29:27.268+00:00","locale":"it","start_date":null,"municipality_id":1347,"municipality_name":"Carbognano","address":"","aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":88,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","thumb":"\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","default":"\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i320":"\/s3\/320x0\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i640":"\/s3\/640x0\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/media\/photo-2026-06-09-11-58-30.jpg"},"has_image":true,"argomenti":[{"name":"Accesso all'informazione","id":1},{"name":"Gestione rifiuti","id":23}],"is_imported":false,"translation":"it"},{"id":2004690,"slug":"avviso-iscrizione-servizio-scuolabus-a-s-2026-2027","title":"Avviso - Iscrizione Servizio Scuolabus a.s. 2026\/2027","subtitle":"Iscrizioni dal 08.06.2026 al 30.06.2026","excerpt":"\nAVVISO\nSi rende noto che a partire dal 08 giugno 2026 al 30 giugno 2026, sono aperte le iscrizioni al Servizio di Trasporto Scolastico per l'A.S. 202...","url":"https:\/\/carbognano-api.municipiumapp.maggioli.private\/news\/2004690","published_at":"2026-06-08T06:39:25+00","published_to":null,"updated_at":"2026-06-08T06:47:44.091+00:00","locale":"it","start_date":null,"municipality_id":1347,"municipality_name":"Carbognano","address":"","aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":87,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i1334x750":"\/s3\/1334x750\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","thumb":"\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i720x960":"\/s3\/720x960\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","site_gallery":"\/s3\/640x480\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i150x150":"\/s3\/150x150\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","site_banner":"\/s3\/640x320\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","default":"\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i1136x640":"\/s3\/1136x640\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i300x300":"\/s3\/300x300\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i320":"\/s3\/320x0\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i640":"\/s3\/640x0\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png","i1280":"\/s3\/1280x0\/s3\/1347\/media\/set-immagini-2022\/scuolabus-colorato-2048x1398.png"},"has_image":true,"argomenti":[{"id":33,"name":"Istruzione"}],"is_imported":false,"translation":"it"},{"id":2003506,"slug":"servizio-prelievi-comunicazione-per-l-11-giugno","title":"Servizio prelievi - Comunicazione per l' 11 giugno","subtitle":"Avviso consegna impegnative","excerpt":"AVVISO\n SI COMUNICA CHE PER EFFETTUARE I PRELIEVI EMATICI L'11 GIUGNO 2026 LE IMPEGNATIVE ANDRANNO CONSEGNATE ENTRO LUNEDI' 8 GIUGNO....","url":"https:\/\/carbognano-api.municipiumapp.maggioli.private\/news\/2003506","published_at":"2026-06-04T07:50:21+00","published_to":null,"updated_at":"2026-06-04T11:02:25.269+00:00","locale":"it","start_date":null,"municipality_id":1347,"municipality_name":"Carbognano","address":null,"aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":86,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/media\/news\/avviso.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/media\/news\/avviso.jpg","thumb":"\/s3\/1347\/media\/news\/avviso.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/media\/news\/avviso.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/media\/news\/avviso.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/media\/news\/avviso.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/media\/news\/avviso.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/media\/news\/avviso.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/media\/news\/avviso.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/media\/news\/avviso.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/media\/news\/avviso.jpg","default":"\/s3\/1347\/media\/news\/avviso.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/media\/news\/avviso.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/media\/news\/avviso.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/media\/news\/avviso.jpg","i320":"\/s3\/320x0\/s3\/1347\/media\/news\/avviso.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/media\/news\/avviso.jpg","i640":"\/s3\/640x0\/s3\/1347\/media\/news\/avviso.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/media\/news\/avviso.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/media\/news\/avviso.jpg"},"has_image":true,"argomenti":[{"name":"Accesso all'informazione","id":1},{"name":"Assistenza sociale","id":7}],"is_imported":false,"translation":"it"}];
+        var itemIndex = 5;
+        var domain = "news";
+        var dataElementName = "news" + "-link";
+        var currentMunicipality = {"enable_eu_logo":false,"issue_url":null,"enable_fvg":false,"concilia_sandbox":true,"zip_code":"01030","enable_enhanced_issues":true,"site_header_logo_type":"default","province":{"name":"Viterbo","initials":"VT","id":26},"draft":false,"second_script":null,"telegram_link":null,"enable_valutazione":false,"url_01s":null,"active":true,"service_index_eidas":null,"site_box_color":"#016644","virtual_tour_url":null,"service_label":"","enable_ldap":false,"sandbox_client_id":null,"url_prenotazione_site":null,"id_galleries":[1062],"survey_login_code":0,"linkedin_link":null,"newsletter_enabled":false,"codice_catastale":null,"rounded_image":"450x450\/s3\/1347\/sito\/rotonda.jpg","service_provider_cieid":"","latitude":42.33267,"civil_defence_news_category_ids":[141010],"skype":null,"recaptcha_secret_key":null,"payment_login_code":0,"email":"protocollo@comune.carbognano.vt.it","enable_issues":true,"first_script":"<script type=\"text\/javascript\" charset=\"UTF-8\" src=\"\/\/cdn.cookie-script.com\/s\/6653621283f582a63850f46b2f670696.js\"><\/script>","issue_description":null,"address":"Piazza Castello 18, Carbognano (VT) 01030","auth_level_cieid":"","languages":["it"],"header_name":"Regione Lazio","enable_cns":true,"site_header_title_type":"default","news_repeating":null,"service_index":"0","url_prenotazioni_web":"https:\/\/municipium-images-production.s3-eu-west-1.amazonaws.com\/s3\/0\/allegati\/material\/index.html","import_sportello":true,"twitter_link":null,"enable_faq":false,"pnrr":true,"new_menu":{"news":"news","civil_defence":{"civil_defence_pois":"civil_defence_pois","civil_defence_levels":"civil_defence_levels","civil_defence_alerts_news":"civil_defence_alerts_news","civil_defence_informations":"civil_defence_informations","civil_defence_are_you_ready":"civil_defence_are_you_ready"},"issue":"issue","surveys":"surveys","garbage":{"recycling_areas":"recycling_areas","calendars":"calendars","garbage_collections":"garbage_collections","garbage_categories":"garbage_categories"},"payment":"payment","poi":"poi","services":"services","events":"events","prenotazioni":"prenotazioni"},"client_id":null,"block_preferencies":false,"features":{"garbage_calendar":true,"enhanced_issues":true,"issues":true,"translations":false},"hide_content":false,"codice_sap":"101016","concilia_enabled":false,"evaluation_form_link":null,"instagram_link":null,"concilia_server_ip":null,"event_homepage_template":1,"client_secret":null,"enable_widget_homepage":true,"slug":"carbognano","image":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/sito\/comune.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/sito\/comune.jpg","thumb":"\/s3\/1347\/sito\/comune.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/sito\/comune.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/sito\/comune.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/sito\/comune.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/sito\/comune.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/sito\/comune.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/sito\/comune.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/sito\/comune.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/sito\/comune.jpg","default":"\/s3\/1347\/sito\/comune.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/sito\/comune.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/sito\/comune.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/sito\/comune.jpg","i320":"\/s3\/320x0\/s3\/1347\/sito\/comune.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/sito\/comune.jpg","i640":"\/s3\/640x0\/s3\/1347\/sito\/comune.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/sito\/comune.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/sito\/comune.jpg"},"kml_url":null,"banner_visible":false,"concilia_customer_code":null,"penality_online_stamp_duty":false,"enable_eu_logo_payments":null,"pagopa_enabled":false,"favicon_inserted":false,"recaptcha_key":null,"name":"Carbognano","subdomain":"carbognano-api.municipiumapp.it","region":{"name":"Lazio","initials":"LAZ","id":10},"method_search_01s":"vector","enable_emergenza_sordi":false,"enable_estratto_conto":true,"auth_level":"https:\/\/www.spid.gov.it\/SpidL2","description":null,"codice_ipa":"c_b735","fiscal_code":"00219280567","title":null,"gastone_enabled":false,"enable_evaluate":false,"analytics_tracking_code":"","auth_level_gel":null,"pagopa_codice_tipo_debito":null,"issues_login_code":0,"authentication_avviso":false,"deaf_emergency":false,"is_aggregator":false,"frontend_permissions":{"news":"1","point_of_interests":"1","civil_defence":"1","sponsors":"1","surveys":"1","garbage":"1","payment":"1","services":"1","digital_dossier":"1","issues":"1","events":"1"},"paypal_enabled":false,"cookie_policy_active":false,"payment_login_code_avviso":null,"disable_image":false,"flickr_link":null,"enable_username_password":false,"prefix":"0761","ldap_reset_password":null,"google_plus_link":null,"authentication_spontaneo":false,"pec":"comune.carbognano@pec.it","youtube_link":null,"subdomain_site":"www.comune.carbognano.vt.it","id":1347,"fax":null,"nuovo_bo":true,"enable_spontaneo":true,"vat_code":"00219280567","enable_authentication":true,"surface":null,"events_repeating":null,"service_provider":"carbognano","jcity_gov_integrations":[{"configurations":{"codiceIpa":"c_b735","ente":"B735","enabled":true,"url":"https:\/\/pagopa.maggioli.cloud\/cfg-ms\/api\/v1\/jcity"},"recipient":"JPPA","type":"P"}],"phone":"+39 0761 61401","iban":null,"civil_defence_point_of_interest_category_ids":[],"itinerary_enabled":false,"emergenza_sordi":"<p style=\"text-align: center; font-size: 24px;\"><strong>Progetto Emergenza Sordi Polizia Locale<\/strong><\/p>\n<p style=\"text-align: left; font-size: 16px;\">Su Municipium &egrave; attiva la funzione Emergenza Sordi, segnalazioni per la Polizia Locale, dedicata a cittadini sordi, frutto di un protocollo d'intesa stipulato insieme all'Associazione Emergenza Sordi APS.<\/p>\n<p style=\"text-align: left; font-size: 16px;\">Tramite la funzione segnalazioni &egrave; attivato un canale dedicato alle segnalazioni con carattere di urgenza, che possono essere gestite con priorit&agrave; assoluta dalla Polizia Locale.<\/p>\n<p style=\"text-align: left; font-size: 16px;\">Comuni dove puoi trovare la funzione attiva:<\/p>\n<ul>\n<li style=\"text-align: left; font-size: 16px;\">Monte Compatri (RM)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Pescara (PE)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Pomezia (RM)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Aprilia (LT)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Ladispoli (RM)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Marino (RM)<\/li>\n<\/ul>\n<p style=\"text-align: left; font-size: 16px;\">Ulteriori informazioni su:<\/p>\n<p style=\"text-align: left; font-size: 16px;\"><a title=\"https:\/\/www.facebook.com\/EmergenzaSordi\/\" href=\"https:\/\/www.facebook.com\/EmergenzaSordi\/\" target=\"_blank\" rel=\"noopener\">https:\/\/www.facebook.com\/EmergenzaSordi\/<\/a><\/p>","is_name_and_surname_mandatory":true,"is_preno_sportello":false,"facebook_link":null,"service_provider_gel":null,"is_child":false,"url_logout_additional":null,"accessibility_code":"72674e50-ca63-11ee-a7ba-9b58dd7a1089","enable_my_id":false,"header_url":"https:\/\/www.regione.lazio.it\/","api_key_01s":null,"digital_dossier_services":{"estratto_conto":"estratto_conto","notifiche":"notifiche"},"menu":["news","events","garbage","issue","civil_defence","poi","surveys","services","payment","prenotazioni"],"enable_avviso":true,"civil_defence_type":"new","issue_statistics":false,"province_id":26,"preno_login_code":null,"private_section":{},"ente_my_id":null,"enable_garbage_calendar":true,"site_template":2,"info_mandatory":true,"number_faq":4,"active_dms":false,"newsletter_macro":false,"help_login_code":null,"site_logo":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/sito\/logo.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/sito\/logo.jpg","thumb":"\/s3\/1347\/sito\/logo.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/sito\/logo.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/sito\/logo.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/sito\/logo.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/sito\/logo.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/sito\/logo.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/sito\/logo.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/sito\/logo.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/sito\/logo.jpg","default":"\/s3\/1347\/sito\/logo.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/sito\/logo.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/sito\/logo.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/sito\/logo.jpg","i320":"\/s3\/320x0\/s3\/1347\/sito\/logo.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/sito\/logo.jpg","i640":"\/s3\/640x0\/s3\/1347\/sito\/logo.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/sito\/logo.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/sito\/logo.jpg"},"service_provider_fvg":null,"host":["comune.carbognano.vt.it","www.comune.carbognano.vt.it"],"id_gallery":1062,"logo":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/sito\/stemma.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/sito\/stemma.jpg","thumb":"\/s3\/1347\/sito\/stemma.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/sito\/stemma.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/sito\/stemma.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/sito\/stemma.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/sito\/stemma.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/sito\/stemma.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/sito\/stemma.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/sito\/stemma.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/sito\/stemma.jpg","default":"\/s3\/1347\/sito\/stemma.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/sito\/stemma.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/sito\/stemma.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/sito\/stemma.jpg","i320":"\/s3\/320x0\/s3\/1347\/sito\/stemma.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/sito\/stemma.jpg","i640":"\/s3\/640x0\/s3\/1347\/sito\/stemma.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/sito\/stemma.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/sito\/stemma.jpg"},"robots":null,"longitude":12.26532,"display_events_calendar":false,"citizens_number":2066,"enable_registration":false,"gdpr_enabled":true,"site_header_title":"Comune di Carbognano","subdomainPrivate":"carbognano-api.municipiumapp.maggioli.private","background":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/sito\/sfondo.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/sito\/sfondo.jpg","thumb":"\/s3\/1347\/sito\/sfondo.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/sito\/sfondo.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/sito\/sfondo.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/sito\/sfondo.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/sito\/sfondo.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/sito\/sfondo.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/sito\/sfondo.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/sito\/sfondo.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/sito\/sfondo.jpg","default":"\/s3\/1347\/sito\/sfondo.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/sito\/sfondo.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/sito\/sfondo.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/sito\/sfondo.jpg","i320":"\/s3\/320x0\/s3\/1347\/sito\/sfondo.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/sito\/sfondo.jpg","i640":"\/s3\/640x0\/s3\/1347\/sito\/sfondo.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/sito\/sfondo.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/sito\/sfondo.jpg"},"istat":56016,"sandbox_client_secret":null,"payment_login_code_spontaneo":null,"custom_menu_services":[],"concilia_server_port":null,"news_id_foreground":1946315,"url_dms":null,"whatsapp_link":null,"domain_principal":"www.comune.carbognano.vt.it","site_page_homepage":null,"gallery_mosaic":false,"favicon":{"i1440x1920":"\/s3\/1440x1920\/s3\/1347\/sito\/favicon.jpg","i1334x750":"\/s3\/1334x750\/s3\/1347\/sito\/favicon.jpg","thumb":"\/s3\/1347\/sito\/favicon.jpg","i720x960":"\/s3\/720x960\/s3\/1347\/sito\/favicon.jpg","site_gallery":"\/s3\/640x480\/s3\/1347\/sito\/favicon.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/1347\/sito\/favicon.jpg","i150x150":"\/s3\/150x150\/s3\/1347\/sito\/favicon.jpg","site_banner":"\/s3\/640x320\/s3\/1347\/sito\/favicon.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/1347\/sito\/favicon.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/1347\/sito\/favicon.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/1347\/sito\/favicon.jpg","default":"\/s3\/1347\/sito\/favicon.jpg","i1136x640":"\/s3\/1136x640\/s3\/1347\/sito\/favicon.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/1347\/sito\/favicon.jpg","i300x300":"\/s3\/300x300\/s3\/1347\/sito\/favicon.jpg","i320":"\/s3\/320x0\/s3\/1347\/sito\/favicon.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/1347\/sito\/favicon.jpg","i640":"\/s3\/640x0\/s3\/1347\/sito\/favicon.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/1347\/sito\/favicon.jpg","i1280":"\/s3\/1280x0\/s3\/1347\/sito\/favicon.jpg"},"url_sportello":"https:\/\/sportellotelematico.comune.carbognano.vt.it\/","address_issue_code":0,"enable_export":false,"site_header_color":"#016644","count_prenotazioni":4,"search_code":0,"top_blocks":0,"search_street":false};
+        var infoUser = null;
+        var path = "it\/menu\/news";
+        var widthItem = 12;
+        var open = "Aperto";
+        var close = "Chiuso";
+        var stringText = "news";
+
+        var filteredItems = [];
+
+        $(document).ready(function() {
+            $(".pnrr_search_input").keypress(function(event) {
+                if (event.which === 13) {
+                    $("#btn-search-pnrr-items").click();
+                }
+            });
+
+            $('#toggleOpen').on('click', function(e) {
+                e.preventDefault();
+                toggleParam('open');
+            });
+
+            $('#toggleClose').on('click', function(e) {
+                e.preventDefault();
+                toggleParam('close');
+            });
+
+        });
+
+        function toggleParam(param) {
+            var url = new URL(window.location.href);
+            var searchParams = url.searchParams;
+
+            if (searchParams.get(param) === '1') {
+                searchParams.delete(param);
+            } else {
+                searchParams.set(param, '1');
+            }
+            window.location.search = searchParams.toString();
+        }
+
+        if (items.length > 0) {
+            // Gestione del caricamento dei risultati al click del pulsante
+            if ($('#btn-load-other-results').length > 0) {
+                $('#btn-load-other-results').click(function () {
+                    i = itemIndex;
+                    itemsRef = filteredItems.length != 0? filteredItems : items;
+                    var resultsAdded = 0;  // Contatore per i risultati caricati
+
+                    // Carica i prossimi 5 risultati
+                    for (i; i <= itemIndex + 4 && i < itemsRef.length; i++) {
+                        var item = itemsRef[i];
+                        var id = item.site_page_id != null ? item.site_page_id : item.id;
+                        var slug = item.site_page_slug != null ? item.site_page_slug : item.slug;
+                        var url = item.url != null ? composeUrlSportello(item.url) : "/it/" + domain + "/" + (slug != null ? slug : id);
+                        // Aggiungi il risultato alla lista
+                        $('.pnrr-item-list').append(createCardHtml(item, url, open, close));
+
+                        resultsAdded++;
+                    }
+
+                    // Aggiorna itemIndex al valore finale di i
+                    itemIndex = i;
+
+                    // Se non ci sono più risultati da caricare, nascondi il pulsante
+                    if (i >= itemsRef.length) {
+                        $('#btn-load-other-results').css("display", "none");
+                    }
+
+                    // Se sono stati caricati meno di 5 risultati, significa che siamo arrivati alla fine
+                    if (resultsAdded < 5 || i >= itemsRef.length) {
+                        $('#btn-load-other-results').css("display", "none");
+                    }
+                });
+            }
+
+            // Gestione della ricerca dei risultati
+            if ($('#btn-search-pnrr-items').length > 0) {
+                $('#btn-search-pnrr-items').click(function () {
+                    let valueToSearch = $('.pnrr_search_input').val().trim().toLowerCase();
+                    let resultsContainer = $('.pnrr-item-list');
+                    resultsContainer.empty(); // Svuota i risultati precedenti
+                    let foundItems = 0; // Contatore per i risultati trovati
+                    let maxResults = 5; // Numero massimo di risultati da mostrare inizialmente
+                    filteredItems = []; // Lista degli item filtrati
+
+                    let i = 0
+                    // Filtra gli item in base alla ricerca
+                    for (i; i < items.length; i++) {
+                        let item = items[i];
+
+                        // Controlla se l'elemento corrisponde alla ricerca
+                        let matchFoundTitle  = item.title.toLowerCase().includes(valueToSearch);
+                        let matchFoundDescr = null;
+                        if(item.short_description != null)
+                            matchFoundDescr = item.short_description.toLowerCase().includes(valueToSearch);
+
+                        if (matchFoundTitle || matchFoundDescr) {
+                            filteredItems.push(item); // Aggiungi l'item ai risultati filtrati
+                            foundItems++;
+                        }
+                    }
+
+                    // Mostra i primi 5 risultati
+                    for (i = 0; i < Math.min(maxResults, filteredItems.length); i++) {
+                        let item = filteredItems[i];
+                        let id = item.site_page_id ? item.site_page_id : item.id;
+                        let slug = item.site_page_slug != null ? item.site_page_slug : item.slug;
+                        let url = item.url ? composeUrlSportello(item.url) : "/it/" + domain + "/" + (slug != null ? slug : id);
+                        resultsContainer.append(createCardHtml(item, url, open, close));
+                    }
+
+                    itemIndex = i;
+
+                    // Mostra il numero totale dei risultati trovati
+                    $("#search-results-size").text(filteredItems.length);
+
+                    // Se ci sono più di 5 risultati, mostra il pulsante per caricare altri risultati
+                    $('#btn-load-other-results').toggle(filteredItems.length > maxResults);
+
+                    // Nascondi il pulsante se la ricerca è vuota e sono stati caricati tutti i risultati
+                    if (valueToSearch === "") {
+                        $("#search-results-size").text(filteredItems.length);
+                    }
+
+                    // Se il dominio è "news", reindirizza alla pagina di ricerca
+                    if (domain === "news") {
+                        window.location.href = "/" + path + "?search=" + valueToSearch;
+                    }
+                });
+            }
+        }
+
+        /**
+         * Crea l'HTML di una card per i risultati
+         */
+        function createCardHtml(item, url, open, close) {
+            var color = 'green';
+            var stringChip = open;
+            item.open = true;
+            if (item.data_fine_domande != null) {
+                const dataFineDomande = new Date(item.data_fine_domande);
+                const oggi = new Date();
+                if (oggi > dataFineDomande) {
+                    item.open = false;
+                    color = 'red';
+                    stringChip = close;
+                }
+            }else if(item.data_scadenza != null){
+                const dataFineDomande = new Date(item.data_scadenza);
+                const oggi = new Date();
+                if (oggi > dataFineDomande) {
+                    item.open = false;
+                    color = 'red';
+                    stringChip = close;
+                }
+            }
+
+            const chipHtml = item.open != null && stringText != null && stringText == 'bandi'? `
+            <a class="custom-card-chip">
+                <div class="chip chip-simple chip-primary chip-normal ${color}">
+                    <span class="chip-label chip-label-pnrr">
+                        ${stringChip}
+                    </span>
+                </div>
+            </a>` : "";
+
+            return `
+                <div class="col-${widthItem}">
+                    <div class="card-wrapper card-space">
+                        <div class="card card-bg card-big rounded shadow">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center flex-wrap flex-sm-nowrap">
+                                    <a href="${url}" class="custom-link-reference" data-element="${dataElementName}">
+                                        <h1 class="card-title h5">${item.title}</h1>
+                                    </a>
+                                </div>
+                                ${chipHtml}
+                                ${item.short_description ? `<p class="card-text text-sans-serif">${item.short_description}</p>` : ""}
+                                <a class="read-more" href="${url}">
+                                    <span class="text">Vai alla Pagina</span>
+                                    <svg class="icon"><use xlink:href="/svg/agid.svg#it-arrow-right"></use></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function composeUrlSportello(url){
+            var urlSportello = currentMunicipality.url_sportello;
+            if(infoUser != null && infoUser.authSystem != null && infoUser.authSystem != ""){
+                var backUrl = "/" + url.replace(urlSportello, '');
+                url = urlSportello;
+                url += "auth-service/sso";
+                url += "?backUrl=" + backUrl;
+                url += "&authSystem=" + infoUser.authSystem;
+                url += "&serviceProvider=" + infoUser.serviceProvider;
+                url += "&authLevel=" + infoUser.authLevel;
+                url += "&idp=" + infoUser.idp;
+                url += "&serviceIndex=" + infoUser.serviceIndex;
+            }else if(infoUser == null && urlSportello != null){
+                var backUrl = "/" + url.replace(urlSportello, '');
+                url = urlSportello;
+                url += "auth-service/sso";
+                url += "?backUrl=" + backUrl;
+                url += "&authSystem=";
+                url += "&serviceProvider=";
+                url += "&authLevel=";
+                url += "&idp=";
+                url += "&serviceIndex=";
+            }
+            return url;
+        }
+    </script>
+</body>
+</html>

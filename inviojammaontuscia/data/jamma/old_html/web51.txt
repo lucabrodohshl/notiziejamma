@@ -1,0 +1,2757 @@
+
+<!DOCTYPE html>
+
+<html class="ltr" dir="ltr" lang="it-IT">
+<head>
+<title>Novità - Agenzia delle dogane e dei Monopoli</title>
+<meta content="initial-scale=1.0, width=device-width" name="viewport"/>
+<meta content="" name="grp_pagina"/>
+<script data-senna-track="permanent" src="https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/js/vendor/bootstrap.bundle.min.js"></script>
+<script>
+		const managedCookies = "tecnici;cookie1;cookie2";
+		const managedCookiesArray = managedCookies.split(';');
+		var cbApp = {};
+		function generateCbAppSettings() {
+			return {
+				"showBarOnClick": true,
+				"managedCookies": managedCookiesArray,
+				"cookiePrefPage": false //vedi paragrafo 1.8
+			};
+		}
+		cbApp.settings = generateCbAppSettings();
+		YETT_BLACKLIST = [];
+	</script>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<script data-senna-track="permanent" src="/portale/combo?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=7210&amp;t=1780009300317&amp;/portale/o/frontend-js-jquery-web/jquery/jquery.min.js&amp;/portale/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&amp;/portale/o/frontend-js-jquery-web/jquery/collapsible_search.js&amp;/portale/o/frontend-js-jquery-web/jquery/fm.js&amp;/portale/o/frontend-js-jquery-web/jquery/form.js&amp;/portale/o/frontend-js-jquery-web/jquery/popper.min.js&amp;/portale/o/frontend-js-jquery-web/jquery/side_navigation.js" type="text/javascript"></script>
+<link data-senna-track="permanent" href="/portale/o/frontend-theme-font-awesome-web/css/main.css" rel="stylesheet" type="text/css"/>
+<link href="https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/images/favicon.ico" rel="icon"/>
+<link data-senna-track="temporary" href="https://www.adm.gov.it/portale/novita-giochi" rel="canonical"/>
+<link data-senna-track="temporary" href="https://www.adm.gov.it/portale/novita-giochi" hreflang="it-IT" rel="alternate"/>
+<link data-senna-track="temporary" href="https://www.adm.gov.it/portale/en/novita-giochi" hreflang="en-US" rel="alternate"/>
+<link data-senna-track="temporary" href="https://www.adm.gov.it/portale/novita-giochi" hreflang="x-default" rel="alternate"/>
+<link class="lfr-css-file" data-senna-track="temporary" href="https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/css/clay.css?browserId=other&amp;themeId=TemaPortaleUnico_WAR_TemaPortaleUnicotheme&amp;minifierType=css&amp;languageId=it_IT&amp;b=7210&amp;t=1780009354000" id="liferayAUICSS" rel="stylesheet" type="text/css"/>
+<link data-senna-track="temporary" href="/portale/o/frontend-css-web/main.css?browserId=other&amp;themeId=TemaPortaleUnico_WAR_TemaPortaleUnicotheme&amp;minifierType=css&amp;languageId=it_IT&amp;b=7210&amp;t=1780009207948" id="liferayPortalCSS" rel="stylesheet" type="text/css"/>
+<link data-senna-track="temporary" href="/portale/combo?browserId=other&amp;minifierType=&amp;themeId=TemaPortaleUnico_WAR_TemaPortaleUnicotheme&amp;languageId=it_IT&amp;b=7210&amp;NewsDoganeMonopoliPortlet_INSTANCE_Ji8m1G5ozyQW:%2Fcss%2Fmain.css&amp;com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_elementocondividibriciole:%2Fcss%2Fmain.css&amp;com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_templateSearch:%2Fcss%2Fmain.css&amp;com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet:%2Fcss%2Fmain.css&amp;com_liferay_product_navigation_user_personal_bar_web_portlet_ProductNavigationUserPersonalBarPortlet:%2Fcss%2Fmain.css&amp;com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet:%2Fcss%2Fmain.css&amp;it_sogei_portlet_cookie_portlet_GestioneCookies:%2Fcss%2Fmain.css&amp;t=1780009354000" id="3f37b72a" rel="stylesheet" type="text/css"/>
+<script data-senna-track="temporary" type="text/javascript">
+	// <![CDATA[
+		var Liferay = Liferay || {};
+
+		Liferay.Browser = {
+			acceptsGzip: function() {
+				return true;
+			},
+
+			
+
+			getMajorVersion: function() {
+				return 114.0;
+			},
+
+			getRevision: function() {
+				return '537.36';
+			},
+			getVersion: function() {
+				return '114.0';
+			},
+
+			
+
+			isAir: function() {
+				return false;
+			},
+			isChrome: function() {
+				return true;
+			},
+			isEdge: function() {
+				return false;
+			},
+			isFirefox: function() {
+				return false;
+			},
+			isGecko: function() {
+				return true;
+			},
+			isIe: function() {
+				return false;
+			},
+			isIphone: function() {
+				return false;
+			},
+			isLinux: function() {
+				return false;
+			},
+			isMac: function() {
+				return false;
+			},
+			isMobile: function() {
+				return false;
+			},
+			isMozilla: function() {
+				return false;
+			},
+			isOpera: function() {
+				return false;
+			},
+			isRtf: function() {
+				return true;
+			},
+			isSafari: function() {
+				return true;
+			},
+			isSun: function() {
+				return false;
+			},
+			isWebKit: function() {
+				return true;
+			},
+			isWindows: function() {
+				return true;
+			}
+		};
+
+		Liferay.Data = Liferay.Data || {};
+
+		Liferay.Data.ICONS_INLINE_SVG = true;
+
+		Liferay.Data.NAV_SELECTOR = '#navigation';
+
+		Liferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';
+
+		Liferay.Data.isCustomizationView = function() {
+			return false;
+		};
+
+		Liferay.Data.notices = [
+			null
+
+			
+
+			
+		];
+
+		Liferay.PortletKeys = {
+			DOCUMENT_LIBRARY: 'com_liferay_document_library_web_portlet_DLPortlet',
+			DYNAMIC_DATA_MAPPING: 'com_liferay_dynamic_data_mapping_web_portlet_DDMPortlet',
+			ITEM_SELECTOR: 'com_liferay_item_selector_web_portlet_ItemSelectorPortlet'
+		};
+
+		Liferay.PropsValues = {
+			JAVASCRIPT_SINGLE_PAGE_APPLICATION_TIMEOUT: 0,
+			NTLM_AUTH_ENABLED: false,
+			UPLOAD_SERVLET_REQUEST_IMPL_MAX_SIZE: 104857600
+		};
+
+		Liferay.ThemeDisplay = {
+
+			
+
+			
+				getLayoutId: function() {
+					return '19046';
+				},
+
+				
+
+				getLayoutRelativeControlPanelURL: function() {
+					return '/portale/group/guest/~/control_panel/manage';
+				},
+
+				getLayoutRelativeURL: function() {
+					return '/portale/novita-giochi';
+				},
+				getLayoutURL: function() {
+					return 'https://www.adm.gov.it/portale/novita-giochi';
+				},
+				getParentLayoutId: function() {
+					return '19756';
+				},
+				isControlPanel: function() {
+					return false;
+				},
+				isPrivateLayout: function() {
+					return 'false';
+				},
+				isVirtualLayout: function() {
+					return false;
+				},
+			
+
+			getBCP47LanguageId: function() {
+				return 'it-IT';
+			},
+			getCanonicalURL: function() {
+
+				
+
+				return 'https\x3a\x2f\x2fwww\x2eadm\x2egov\x2eit\x2fportale\x2fnovita-giochi';
+			},
+			getCDNBaseURL: function() {
+				return 'https://www.adm.gov.it';
+			},
+			getCDNDynamicResourcesHost: function() {
+				return '';
+			},
+			getCDNHost: function() {
+				return '';
+			},
+			getCompanyGroupId: function() {
+				return '20195';
+			},
+			getCompanyId: function() {
+				return '20155';
+			},
+			getDefaultLanguageId: function() {
+				return 'it_IT';
+			},
+			getDoAsUserIdEncoded: function() {
+				return '';
+			},
+			getLanguageId: function() {
+				return 'it_IT';
+			},
+			getParentGroupId: function() {
+				return '20182';
+			},
+			getPathContext: function() {
+				return '/portale';
+			},
+			getPathImage: function() {
+				return '/portale/image';
+			},
+			getPathJavaScript: function() {
+				return '/portale/o/frontend-js-web';
+			},
+			getPathMain: function() {
+				return '/portale/c';
+			},
+			getPathThemeImages: function() {
+				return 'https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/images';
+			},
+			getPathThemeRoot: function() {
+				return '/portale/o/TemaPortaleUnico-theme';
+			},
+			getPlid: function() {
+				return '5794808';
+			},
+			getPortalURL: function() {
+				return 'https://www.adm.gov.it';
+			},
+			getScopeGroupId: function() {
+				return '20182';
+			},
+			getScopeGroupIdOrLiveGroupId: function() {
+				return '20182';
+			},
+			getSessionId: function() {
+				return '';
+			},
+			getSiteAdminURL: function() {
+				return 'https://www.adm.gov.it/portale/group/guest/~/control_panel/manage?p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view';
+			},
+			getSiteGroupId: function() {
+				return '20182';
+			},
+			getURLControlPanel: function() {
+				return '/portale/group/control_panel?refererPlid=5794808';
+			},
+			getURLHome: function() {
+				return 'https\x3a\x2f\x2fwww\x2eadm\x2egov\x2eit\x2fportale\x2fweb\x2fguest\x2fhome';
+			},
+			getUserEmailAddress: function() {
+				return '';
+			},
+			getUserId: function() {
+				return '20159';
+			},
+			getUserName: function() {
+				return '';
+			},
+			isAddSessionIdToURL: function() {
+				return false;
+			},
+			isImpersonated: function() {
+				return false;
+			},
+			isSignedIn: function() {
+				return false;
+			},
+			isStateExclusive: function() {
+				return false;
+			},
+			isStateMaximized: function() {
+				return false;
+			},
+			isStatePopUp: function() {
+				return false;
+			}
+		};
+
+		var themeDisplay = Liferay.ThemeDisplay;
+
+		Liferay.AUI = {
+
+			
+
+			getAvailableLangPath: function() {
+				return 'available_languages.jsp?browserId=other&themeId=TemaPortaleUnico_WAR_TemaPortaleUnicotheme&colorSchemeId=01&minifierType=js&languageId=it_IT&b=7210&t=1780009194750';
+			},
+			getCombine: function() {
+				return true;
+			},
+			getComboPath: function() {
+				return '/portale/combo/?browserId=other&minifierType=&languageId=it_IT&b=7210&t=1780009210759&';
+			},
+			getDateFormat: function() {
+				return '%d/%m/%Y';
+			},
+			getEditorCKEditorPath: function() {
+				return '/portale/o/frontend-editor-ckeditor-web';
+			},
+			getFilter: function() {
+				var filter = 'raw';
+
+				
+					
+						filter = 'min';
+					
+					
+
+				return filter;
+			},
+			getFilterConfig: function() {
+				var instance = this;
+
+				var filterConfig = null;
+
+				if (!instance.getCombine()) {
+					filterConfig = {
+						replaceStr: '.js' + instance.getStaticResourceURLParams(),
+						searchExp: '\\.js$'
+					};
+				}
+
+				return filterConfig;
+			},
+			getJavaScriptRootPath: function() {
+				return '/portale/o/frontend-js-web';
+			},
+			getLangPath: function() {
+				return 'aui_lang.jsp?browserId=other&themeId=TemaPortaleUnico_WAR_TemaPortaleUnicotheme&colorSchemeId=01&minifierType=js&languageId=it_IT&b=7210&t=1780009210759';
+			},
+			getPortletRootPath: function() {
+				return '/portale/html/portlet';
+			},
+			getStaticResourceURLParams: function() {
+				return '?browserId=other&minifierType=&languageId=it_IT&b=7210&t=1780009210759';
+			}
+		};
+
+		Liferay.authToken = 'oTHzV7wN';
+
+		
+
+		Liferay.currentURL = '\x2fportale\x2fnovita-giochi';
+		Liferay.currentURLEncoded = '\x252Fportale\x252Fnovita-giochi';
+	// ]]>
+</script>
+<script src="/portale/o/js_loader_config?t=1780009300342" type="text/javascript"></script>
+<script data-senna-track="permanent" src="/portale/combo?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=7210&amp;t=1780009210759&amp;/o/frontend-js-web/loader/config.js&amp;/o/frontend-js-web/loader/loader.js&amp;/o/frontend-js-web/aui/aui/aui.js&amp;/o/frontend-js-web/aui/aui-base-html5-shiv/aui-base-html5-shiv.js&amp;/o/frontend-js-web/liferay/browser_selectors.js&amp;/o/frontend-js-web/liferay/modules.js&amp;/o/frontend-js-web/liferay/aui_sandbox.js&amp;/o/frontend-js-web/misc/svg4everybody.js&amp;/o/frontend-js-web/aui/arraylist-add/arraylist-add.js&amp;/o/frontend-js-web/aui/arraylist-filter/arraylist-filter.js&amp;/o/frontend-js-web/aui/arraylist/arraylist.js&amp;/o/frontend-js-web/aui/array-extras/array-extras.js&amp;/o/frontend-js-web/aui/array-invoke/array-invoke.js&amp;/o/frontend-js-web/aui/attribute-base/attribute-base.js&amp;/o/frontend-js-web/aui/attribute-complex/attribute-complex.js&amp;/o/frontend-js-web/aui/attribute-core/attribute-core.js&amp;/o/frontend-js-web/aui/attribute-observable/attribute-observable.js&amp;/o/frontend-js-web/aui/attribute-extras/attribute-extras.js&amp;/o/frontend-js-web/aui/base-base/base-base.js&amp;/o/frontend-js-web/aui/base-pluginhost/base-pluginhost.js&amp;/o/frontend-js-web/aui/classnamemanager/classnamemanager.js&amp;/o/frontend-js-web/aui/datatype-xml-format/datatype-xml-format.js&amp;/o/frontend-js-web/aui/datatype-xml-parse/datatype-xml-parse.js&amp;/o/frontend-js-web/aui/dom-base/dom-base.js&amp;/o/frontend-js-web/aui/dom-core/dom-core.js&amp;/o/frontend-js-web/aui/dom-screen/dom-screen.js&amp;/o/frontend-js-web/aui/dom-style/dom-style.js&amp;/o/frontend-js-web/aui/event-base/event-base.js&amp;/o/frontend-js-web/aui/event-custom-base/event-custom-base.js&amp;/o/frontend-js-web/aui/event-custom-complex/event-custom-complex.js&amp;/o/frontend-js-web/aui/event-delegate/event-delegate.js&amp;/o/frontend-js-web/aui/event-focus/event-focus.js&amp;/o/frontend-js-web/aui/event-hover/event-hover.js&amp;/o/frontend-js-web/aui/event-key/event-key.js&amp;/o/frontend-js-web/aui/event-mouseenter/event-mouseenter.js&amp;/o/frontend-js-web/aui/event-mousewheel/event-mousewheel.js" type="text/javascript"></script>
+<script data-senna-track="permanent" src="/portale/combo?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=7210&amp;t=1780009210759&amp;/o/frontend-js-web/aui/event-outside/event-outside.js&amp;/o/frontend-js-web/aui/event-resize/event-resize.js&amp;/o/frontend-js-web/aui/event-simulate/event-simulate.js&amp;/o/frontend-js-web/aui/event-synthetic/event-synthetic.js&amp;/o/frontend-js-web/aui/intl/intl.js&amp;/o/frontend-js-web/aui/io-base/io-base.js&amp;/o/frontend-js-web/aui/io-form/io-form.js&amp;/o/frontend-js-web/aui/io-queue/io-queue.js&amp;/o/frontend-js-web/aui/io-upload-iframe/io-upload-iframe.js&amp;/o/frontend-js-web/aui/io-xdr/io-xdr.js&amp;/o/frontend-js-web/aui/json-parse/json-parse.js&amp;/o/frontend-js-web/aui/json-stringify/json-stringify.js&amp;/o/frontend-js-web/aui/node-base/node-base.js&amp;/o/frontend-js-web/aui/node-core/node-core.js&amp;/o/frontend-js-web/aui/node-event-delegate/node-event-delegate.js&amp;/o/frontend-js-web/aui/node-event-simulate/node-event-simulate.js&amp;/o/frontend-js-web/aui/node-focusmanager/node-focusmanager.js&amp;/o/frontend-js-web/aui/node-pluginhost/node-pluginhost.js&amp;/o/frontend-js-web/aui/node-screen/node-screen.js&amp;/o/frontend-js-web/aui/node-style/node-style.js&amp;/o/frontend-js-web/aui/oop/oop.js&amp;/o/frontend-js-web/aui/plugin/plugin.js&amp;/o/frontend-js-web/aui/pluginhost-base/pluginhost-base.js&amp;/o/frontend-js-web/aui/pluginhost-config/pluginhost-config.js&amp;/o/frontend-js-web/aui/querystring-stringify-simple/querystring-stringify-simple.js&amp;/o/frontend-js-web/aui/queue-promote/queue-promote.js&amp;/o/frontend-js-web/aui/selector-css2/selector-css2.js&amp;/o/frontend-js-web/aui/selector-css3/selector-css3.js&amp;/o/frontend-js-web/aui/selector-native/selector-native.js&amp;/o/frontend-js-web/aui/selector/selector.js&amp;/o/frontend-js-web/aui/widget-base/widget-base.js&amp;/o/frontend-js-web/aui/widget-htmlparser/widget-htmlparser.js&amp;/o/frontend-js-web/aui/widget-skin/widget-skin.js&amp;/o/frontend-js-web/aui/widget-uievents/widget-uievents.js&amp;/o/frontend-js-web/aui/yui-throttle/yui-throttle.js&amp;/o/frontend-js-web/aui/aui-base-core/aui-base-core.js" type="text/javascript"></script>
+<script data-senna-track="permanent" src="/portale/combo?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=7210&amp;t=1780009210759&amp;/o/frontend-js-web/aui/aui-base-lang/aui-base-lang.js&amp;/o/frontend-js-web/aui/aui-classnamemanager/aui-classnamemanager.js&amp;/o/frontend-js-web/aui/aui-component/aui-component.js&amp;/o/frontend-js-web/aui/aui-debounce/aui-debounce.js&amp;/o/frontend-js-web/aui/aui-delayed-task-deprecated/aui-delayed-task-deprecated.js&amp;/o/frontend-js-web/aui/aui-event-base/aui-event-base.js&amp;/o/frontend-js-web/aui/aui-event-input/aui-event-input.js&amp;/o/frontend-js-web/aui/aui-form-validator/aui-form-validator.js&amp;/o/frontend-js-web/aui/aui-node-base/aui-node-base.js&amp;/o/frontend-js-web/aui/aui-node-html5/aui-node-html5.js&amp;/o/frontend-js-web/aui/aui-selector/aui-selector.js&amp;/o/frontend-js-web/aui/aui-timer/aui-timer.js&amp;/o/frontend-js-web/liferay/dependency.js&amp;/o/frontend-js-web/liferay/dom_task_runner.js&amp;/o/frontend-js-web/liferay/events.js&amp;/o/frontend-js-web/liferay/language.js&amp;/o/frontend-js-web/liferay/lazy_load.js&amp;/o/frontend-js-web/liferay/liferay.js&amp;/o/frontend-js-web/liferay/util.js&amp;/o/frontend-js-web/liferay/global.bundle.js&amp;/o/frontend-js-web/liferay/portal.js&amp;/o/frontend-js-web/liferay/portlet.js&amp;/o/frontend-js-web/liferay/workflow.js&amp;/o/frontend-js-web/liferay/form.js&amp;/o/frontend-js-web/liferay/form_placeholders.js&amp;/o/frontend-js-web/liferay/icon.js&amp;/o/frontend-js-web/liferay/menu.js&amp;/o/frontend-js-web/liferay/notice.js&amp;/o/frontend-js-web/liferay/poller.js&amp;/o/frontend-js-web/aui/async-queue/async-queue.js&amp;/o/frontend-js-web/aui/base-build/base-build.js&amp;/o/frontend-js-web/aui/cookie/cookie.js&amp;/o/frontend-js-web/aui/event-touch/event-touch.js&amp;/o/frontend-js-web/aui/overlay/overlay.js&amp;/o/frontend-js-web/aui/querystring-stringify/querystring-stringify.js&amp;/o/frontend-js-web/aui/widget-child/widget-child.js&amp;/o/frontend-js-web/aui/widget-position-align/widget-position-align.js&amp;/o/frontend-js-web/aui/widget-position-constrain/widget-position-constrain.js" type="text/javascript"></script>
+<script data-senna-track="permanent" src="/portale/combo?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=7210&amp;t=1780009210759&amp;/o/frontend-js-web/aui/widget-position/widget-position.js&amp;/o/frontend-js-web/aui/widget-stack/widget-stack.js&amp;/o/frontend-js-web/aui/widget-stdmod/widget-stdmod.js&amp;/o/frontend-js-web/aui/aui-aria/aui-aria.js&amp;/o/frontend-js-web/aui/aui-io-plugin-deprecated/aui-io-plugin-deprecated.js&amp;/o/frontend-js-web/aui/aui-io-request/aui-io-request.js&amp;/o/frontend-js-web/aui/aui-loading-mask-deprecated/aui-loading-mask-deprecated.js&amp;/o/frontend-js-web/aui/aui-overlay-base-deprecated/aui-overlay-base-deprecated.js&amp;/o/frontend-js-web/aui/aui-overlay-context-deprecated/aui-overlay-context-deprecated.js&amp;/o/frontend-js-web/aui/aui-overlay-manager-deprecated/aui-overlay-manager-deprecated.js&amp;/o/frontend-js-web/aui/aui-overlay-mask-deprecated/aui-overlay-mask-deprecated.js&amp;/o/frontend-js-web/aui/aui-parse-content/aui-parse-content.js&amp;/o/frontend-js-web/liferay/layout_exporter.js&amp;/o/frontend-js-web/liferay/session.js&amp;/o/frontend-js-web/liferay/deprecated.js" type="text/javascript"></script>
+<script data-senna-track="temporary" src="/portale/o/js_bundle_config?t=1780009334133" type="text/javascript"></script>
+<script data-senna-track="temporary" type="text/javascript">
+	// <![CDATA[
+		
+			
+				
+		
+
+		
+
+		
+	// ]]>
+</script>
+<!-- Matomo -->
+<script data-senna-track="permanent" id="matomoAnalytics" type="text/javascript">
+  // Matomo original script
+  var _paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(["setCookieDomain", "*.www.adm.gov.it"]);
+  _paq.push(["setDomains", ["*.www.adm.gov.it/portale"]]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u = 'https://aaws-aanalytics.sogei.it/piwik/';
+    _paq.push(['setTrackerUrl', u + 'matomo.php']);
+    _paq.push(['setSiteId', '6']);
+    var d = document,
+      g = d.createElement('script'),
+      s = d.getElementsByTagName('script')[0];
+    g.type = 'text/javascript';
+    g.async = true;
+    g.defer = true;
+    g.src = u + 'matomo.js';
+    s.parentNode.insertBefore(g, s);
+  })();
+
+  // Liferay SPA Matomo interaction
+  Liferay.on('beforeNavigate', function() {
+    var referrerURL = String(window.location);
+
+    var navigationErrorEvent = Liferay.once('navigationError', function(event) {
+      endNavigateEvent.detach();
+    });
+
+    var endNavigateEvent = Liferay.once('endNavigate', function(event) {
+      navigationErrorEvent.detach();
+    //console.log("customURL:" + event.path);
+      _paq.push(["setCookieDomain", "*.www.adm.gov.it"]);
+      _paq.push(["setDomains", ["*.www.adm.gov.it/portale"]]);
+      _paq.push(['setReferrerUrl', referrerURL]);
+      _paq.push(['setCustomUrl', event.path]);
+      _paq.push(['setDownloadExtensions', ".pdf/"]);
+    _paq.push(['setDownloadClasses', "download"]);
+    //  _paq.push(['setDocumentTitle', document.title]);
+ //_paq.push(["setDocumentTitle", getMeta("grp_pagina") + document.title]);
+
+      _paq.push(['deleteCustomVariables', 'page']);
+      _paq.push(['setGenerationTimeMs', 0]);
+
+      // Da attivare se si vuole che Matomo utilizzi il tracking per i media
+      // in pagina: https://matomo.org/docs/media-analytics/
+      /* _paq.push(['MediaAnalytics::scanForMedia']); */
+
+      // Da attivare se si vuole che Matomo utilizzi il tracking per i form
+      // in pagina: https://matomo.org/docs/form-analytics/
+      /* _paq.push(['FormAnalytics::scanForForms']); */
+
+      // Da attivare se si vuole che Matomo utilizzi il content tracking nella
+      // pagina: https://matomo.org/docs/content-tracking/
+       _paq.push(['trackContentImpressionsWithinNode']); 
+
+      // Da attivare per effettuare tracking dei link verso l'esterno e dei
+      // link di download
+      _paq.push(['enableLinkTracking']);
+
+      _paq.push(['trackPageView']);
+    });
+  });
+</script>
+<!-- End Matomo Code -->
+<link class="lfr-css-file" data-senna-track="temporary" href="https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/css/main.css?browserId=other&amp;themeId=TemaPortaleUnico_WAR_TemaPortaleUnicotheme&amp;minifierType=css&amp;languageId=it_IT&amp;b=7210&amp;t=1780009354000" id="liferayThemeCSS" rel="stylesheet" type="text/css"/>
+<style data-senna-track="temporary" type="text/css">
+		#p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_cookiesGest_ a {
+  text-decoration:underline !important;
+}
+
+.ie11 .icon-agenzia:before, .icon-dogane:before, .icon-energia:before, .icon-giochi:before, .icon-tabacchi:before, .icon-virus:before {
+  font-size:0.5em;
+}
+.icon-agenzia:before, .icon-dogane:before, .icon-energia:before, .icon-giochi:before, .icon-tabacchi:before, .icon-virus:before {
+  font-size:1.1em;
+}
+	</style>
+<style data-senna-track="temporary" type="text/css">
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+				
+
+					
+
+#p_p_id_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_ .portlet-content {
+
+}
+
+
+
+
+				
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+				
+
+					
+
+#p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_ADMPortalWebContent_social_ .portlet-content {
+
+}
+
+
+
+
+				
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+			
+
+				
+
+					
+
+#p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_ADMPortalWebContent_admmenu_ .portlet-content {
+
+}
+@media screen and (max-width:991px){
+#header-bottom   .col {
+  padding: 0 !important;
+ }
+}
+
+
+
+				
+
+			
+
+		
+
+			
+
+				
+
+					
+
+#p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_ADMPortalWebContent_userAccess_ .portlet-content {
+
+}
+#header-adm-portal .haut_header {
+    background: #004080!important;}
+
+
+
+				
+
+			
+
+		
+
+			
+
+		
+
+	</style>
+<script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('frontend-js-spa-web@3.0.35/liferay/init.es', function(frontendJsSpaWeb3035LiferayInitEs) {
+(function(){
+var frontendJsSpaWebLiferayInitEs = frontendJsSpaWeb3035LiferayInitEs;
+(function() {var $ = AUI.$;var _ = AUI._;
+
+Liferay.SPA = Liferay.SPA || {};
+Liferay.SPA.cacheExpirationTime = -1;
+Liferay.SPA.clearScreensCache = false;
+Liferay.SPA.debugEnabled = false;
+Liferay.SPA.excludedPaths = ["/portale/c/document_library","/portale/documents","/portale/image"];
+Liferay.SPA.loginRedirect = '';
+Liferay.SPA.navigationExceptionSelectors = ':not([target="_blank"]):not([data-senna-off]):not([data-resource-href]):not(.web-display-aams-portlet  a):not([data-cke-saved-href]):not([data-cke-saved-href])';
+Liferay.SPA.requestTimeout = 0;
+Liferay.SPA.userNotification = {
+	message: 'Sembra che la richiesta stia impiegando più del previsto.',
+	timeout: 30000,
+	title: 'Oops'
+};
+
+frontendJsSpaWebLiferayInitEs.default.init(
+	function(app) {
+		app.setPortletsBlacklist({"com_liferay_nested_portlets_web_portlet_NestedPortletsPortlet":true,"com_liferay_site_navigation_directory_web_portlet_SitesDirectoryPortlet":true,"it_smc_sogei_newsletter_gestione_web_NewsletterGestionePortlet":true,"it_sogei_countdown_portlet_CountDownPortlet":true,"it_smc_sogei_newsletter_dogane_web_IscDoganePortlet":true,"com_liferay_login_web_portlet_LoginPortlet":true,"com_liferay_login_web_portlet_FastLoginPortlet":true});
+		app.setValidStatusCodes([221,490,494,499,491,492,493,495,220]);
+	}
+);})();})();
+});
+// ]]>
+</script><link data-senna-track="permanent" href="https://www.adm.gov.it/portale/combo?browserId=other&amp;minifierType=css&amp;languageId=it_IT&amp;b=7210&amp;t=1780009238049&amp;/portale/o/adm-search-custom-theme-theme-contributor/css/adm-search-custom-theme.css&amp;/portale/o/change-tracking-change-lists-indicator-theme-contributor/change_tracking_change_lists_indicator.css" rel="stylesheet" type="text/css"/>
+<script data-senna-track="permanent" src="https://www.adm.gov.it/portale/combo?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=7210&amp;t=1780009238049&amp;/portale/o/adm-search-custom-theme-theme-contributor/js/adm-search-custom-theme.js" type="text/javascript"></script>
+<script data-senna-track="temporary" type="text/javascript">
+	if (window.Analytics) {
+		window._com_liferay_document_library_analytics_isViewFileEntry = false;
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+Liferay.on(
+	'ddmFieldBlur', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'fieldBlurred',
+				'Form',
+				{
+					fieldName: event.fieldName,
+					focusDuration: event.focusDuration,
+					formId: event.formId,
+					page: event.page
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFieldFocus', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'fieldFocused',
+				'Form',
+				{
+					fieldName: event.fieldName,
+					formId: event.formId,
+					page: event.page
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormPageShow', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'pageViewed',
+				'Form',
+				{
+					formId: event.formId,
+					page: event.page,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormSubmit', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'formSubmitted',
+				'Form',
+				{
+					formId: event.formId
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormView', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'formViewed',
+				'Form',
+				{
+					formId: event.formId,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+// ]]>
+</script>
+</head>
+<body class="controls-visible yui3-skin-sam guest-site signed-out public-page site">
+<a class="visually-hidden-focusable m-2" href="#navbar-menu">Vai al menu principale</a>
+<a class="visually-hidden-focusable m-2" href="#main-content">Vai al contenuto principale</a>
+<div class="container-fluid p-0 portale-adm-wrapper" id="wrapper">
+<script data-senna-track="permanent" id="cookieMgmt" src="https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/js/cookie/cookie-management.min.js" type="text/javascript"></script>
+<script data-senna-track="temporary">
+		Liferay.on('allPortletsReady', function () {
+			//console.log('allPortletsReady tema');
+			var lang = cbApp.settings.ita ? 'it' : 'en';
+			cbApp.settings.cbs = new CookieBarSummary(lang);
+			var cookieBarReader = new CookieBarReader();
+			setADMCompatibleCookie(cookieBarReader.isYoutubeEnabled(), "youtube");
+			setADMCompatibleCookie(cookieBarReader.isCookie1Enabled(), "google");
+			setADMCompatibleCookie(cookieBarReader.isCookie2Enabled(), "flourish");
+		});
+
+		function setADMCompatibleCookie(enabled, name) {
+			let value = (enabled) ? "1" : "";
+			let expireDate = new Date();
+			expireDate.setMonth(expireDate.getMonth() + 1);
+			document.cookie = "adm_cookie_" + name + "=" + value + "; path=/; expires=" + expireDate.toUTCString() + ";";
+		}
+	</script>
+<div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_ portlet-static portlet-static-end portlet-barebone portlet-journal-content" id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_COOKIEBAR_">
+<span id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_COOKIEBAR"></span>
+<section class="portlet" id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_COOKIEBAR">
+<div class="portlet-content">
+<div class="autofit-float autofit-row portlet-header m-0">
+<div class="autofit-col autofit-col-end">
+<div class="autofit-section">
+<div class="visible-interaction">
+</div> </div>
+</div>
+</div>
+<div class="portlet-content-container">
+<div class="portlet-body">
+<div class="" data-fragments-editor-item-id="20109-239210742" data-fragments-editor-item-type="fragments-editor-mapped-item">
+<div class="journal-content-article" data-analytics-asset-id="239210740" data-analytics-asset-title="ADM new cookiebar new style" data-analytics-asset-type="web-content">
+<div aria-hidden="true" class="loaded bg-transparent cookiebar-tra" id="cookiebar-tra">
+<div class="container-fluid">
+<div class="cookiebar fixed-top container py-3 shadow">
+<div class="modal-content">
+<form id="cs">
+<div class="modal-header text-white border-0">
+<h1 class="h5 mb-0" id="cb-modal-header">Preferenze cookie</h1>
+<button class="btn btn-link link-white" id="cb-close" type="button">
+<i class="bi bi-x-circle bi-lg me-2"></i>Chiudi e rifiuta
+						</button>
+</div>
+<div class="modal-body">
+<div class="text-white"><p>Questo sito utilizza cookie tecnici e analytics, necessari al suo funzionamento, per i quali non è richiesto il consenso. Per alcuni servizi aggiuntivi, le terze parti fornitrici, dettagliatamente sotto individuate, possono utilizzare cookies tecnici, analytics e di profilazione. Per saperne di più consulta la <a class="font-weight-bold text-white text-uppercase text-underline" href="/portale/informativa">PRIVACY POLICY</a>. Per proseguire nella navigazione devi effettuare la scelta sui cookie di terze parti dei quali eventualmente accetti l’utilizzo. Chiudendo il banner attraverso "Chiudi e rifiuta" in alto a destra rifiuti tutti i cookie di terze parti. Puoi rivedere e modificare le tue scelte in qualsiasi momento attraverso il link <span class="font-weight-bold">Rivedi le tue scelte sui cookie</span> presente nel footer.</p>
+<h4 class="sr-only">Gestione preferenze</h4></div>
+<button aria-controls="ex-cookiebar-settings" aria-expanded="true" class="btn btn-link link-white collapse-toggle-start mb-3" data-bs-target="#ex-cookiebar-settings" data-bs-toggle="collapse" type="button">Mostra preferenze</button>
+<div class="collapse show" id="ex-cookiebar-settings">
+<div class="bg-white p-4">
+<div class="form-check form-switch mb-3">
+<input checked="" class="form-check-input" disabled="" id="embed_tecnici" name="embed_tecnici" type="checkbox"/>
+<label class="form-check-label fw-bold" for="embed_tecnici">Tecnici (necessari)</label>
+</div>
+<div class="form-check form-switch mb-3">
+<input class="form-check-input" id="embed_cookie1" name="embed_cookie1" type="checkbox"/>
+<label class="form-check-label fw-bold" for="embed_cookie1">Google</label>
+</div>
+<div class="form-check form-switch mb-3">
+<input class="form-check-input" id="embed_cookie2" name="embed_cookie2" type="checkbox"/>
+<label class="form-check-label fw-bold" for="embed_cookie2">Flourish</label>
+</div>
+</div>
+</div>
+</div>
+<div class="modal-footer justify-content-center border-0">
+<button class="btn btn-outline-white" id="cb-RejectAll" type="button">
+<i class="bi bi-x-lg me-2"></i>Rifiuta tutti<span class="visually-hidden"> i cookies</span>
+</button>
+<button class="btn btn-outline-white" id="cb-AcceptAll" type="button">
+<i class="bi bi-check-lg me-2"></i>Accetta tutti<span class="visually-hidden"> i cookies</span>
+</button>
+<button class="btn btn-outline-white" id="cb-AcceptSelected" type="button">
+<i class="bi bi-toggle-on bi-lg me-2"></i>Accetta solo<span class="visually-hidden"> i cookies</span> selezionati
+						</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<script data-senna-track="temporary">
+function getCookie(name) {
+	const nameEQ = name + "=";
+	const ca = document.cookie.split(';');
+	for (let i = 0; i < ca.length; i++) {
+		let c = ca[i];
+		while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+		if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length, c.length);
+	}
+	return null;
+}
+
+$(document).ready(function () {
+	const acceptAllBtn = $("#cb-AcceptAll");
+	const acceptSelectedBtn = $("#cb-AcceptSelected");
+	const closeBtn = $("#cb-close");
+	const rejectAllBtn = $("#cb-RejectAll");
+
+	acceptAllBtn.click(function () {
+		setADMCompatibleCookie(1, "forceReload");
+	});
+	acceptSelectedBtn.click(function () {
+		setADMCompatibleCookie(1, "forceReload");
+	});
+	closeBtn.click(function () {
+		setADMCompatibleCookie(1, "forceReload");
+	});
+	rejectAllBtn.click(function () {
+		setADMCompatibleCookie(1, "forceReload");
+	});
+
+	if (getCookie("adm_cookie_forceReload")) {
+		setADMCompatibleCookie(0, "forceReload");
+		location.reload();
+	}
+});
+</script>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<header aria-label="Funzioni di servizio">
+<link href="https://www.adm.gov.it/portale/novita-giochi" rel="canonical"/>
+<link href="https://www.adm.gov.it/portale/novita-giochi" hreflang="x-default" rel="alternate"/>
+<div class="header-top-dark bg-primary-700">
+<div class="container py-2">
+<div class="row gx-variable align-items-center">
+<div class="col">
+<a class="link-white fw-semibold" href="https://www.mef.gov.it/index.html">Ministero dell'Economia e delle finanze</a>
+</div>
+<div class="col col-auto text-end">
+<div class="portlet-boundary portlet-boundary_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_ portlet-static portlet-static-end portlet-barebone portlet-language" id="p_p_id_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_admLanguageEntryItEn_">
+<span id="p_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_admLanguageEntryItEn"></span>
+<section class="portlet" id="portlet_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_admLanguageEntryItEn">
+<div class="portlet-content">
+<div class="autofit-float autofit-row portlet-header m-0">
+<div class="autofit-col autofit-col-end">
+<div class="autofit-section">
+</div>
+</div>
+</div>
+<div class="portlet-content-container">
+<div class="portlet-body">
+<div class="dropdown">
+<button aria-expanded="false" class="btn btn-sm link-white dropdown-toggle" data-bs-toggle="dropdown" id="language" type="button">
+<span class="visually-hidden">Lingue disponibili:</span>
+ITA		</button>
+<ul aria-labelledby="language" class="dropdown-menu">
+<li>
+<a class="dropdown-item" href="/portale/c/portal/update_language?p_l_id=5794808&amp;redirect=%2Fportale%2Fnovita-giochi&amp;languageId=en_US">
+ENG							<span class="visually-hidden">: english</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header-dark bg-primary">
+<div class="container py-3 py-lg-4">
+<div class="row gx-variable align-items-center">
+<div class="col-auto d-block d-xl-none">
+<button aria-controls="navbar-menu" aria-expanded="false" class="navbar-toggler" data-bs-target="#navbar-menu" data-bs-toggle="collapse" type="button">
+<span class="visually-hidden">Apri menu principale</span>
+<i class="bi bi-list bi-2x"></i>
+</button>
+</div>
+<div class="col-auto">
+<a aria-label="Vai alla pagina Homepage" href="https://www.adm.gov.it/portale/web/guest/home" title="Agenzia delle Dogane e dei Monopoli">
+<img alt="" class="logo" src="https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/images/ADM_orizzontale-bianco.svg"/>
+</a>
+</div>
+<div class="col">
+<h1 class="h2 mb-0">Agenzia delle Dogane e dei Monopoli<small></small></h1>
+</div>
+<div class="col-auto d-none d-lg-block text-end">
+<span class="me-3">Seguici su:</span>
+<ul class="list-inline d-inline-block">
+<li class="list-inline-item">
+<a class="link-light me-2" href="https://www.facebook.com/Agenzia-Dogane-e-Monopoli-ADM-2306068542999483/" target="_blank" title="Facebook">
+<i class="bi bi-facebook bi-lg"></i>
+<span class="visually-hidden">Facebook: apre una nuova finestra</span>
+</a>
+</li>
+<li class="list-inline-item">
+<a class="link-light me-2" href="https://twitter.com/AdmGov" target="_blank" title="X">
+<i class="bi bi-twitter-x bi-lg"></i>
+<span class="visually-hidden">X: apre una nuova finestra</span>
+</a>
+</li>
+<li class="list-inline-item">
+<a class="link-light me-2" href="https://www.linkedin.com/company/agenzia-dogane-e-monopoli-adm/" target="_blank" title="LinkedIn">
+<i class="bi bi-linkedin bi-lg"></i>
+<span class="visually-hidden">LinkedIn: apre una nuova finestra</span>
+</a>
+</li>
+<li class="list-inline-item">
+<a class="link-light me-2" href="https://www.instagram.com/adm_gov/" target="_blank" title="Instagram">
+<i class="bi bi-instagram bi-lg"></i>
+<span class="visually-hidden">Instagram: apre una nuova finestra</span>
+</a>
+</li>
+<li class="list-inline-item">
+<a class="link-light me-2" href="https://www.youtube.com/user/AgenziaDogane" target="_blank" title="YouTube">
+<i class="bi bi-youtube bi-lg"></i>
+<span class="visually-hidden">YouTube: apre una nuova finestra</span>
+</a>
+</li>
+</ul>
+<form action="/portale/ricerca" class="navbar-form" name="searchForm">
+<label class="visually-hidden" for="search">Cerca nel sito:</label>
+<div class="input-group">
+<input class="form-control border-primary" id="search" name="r" placeholder="Cerca.." type="search"/>
+<button class="btn btn-light border-primary" type="submit">
+<i class="bi bi-search text-primary"></i>
+<span class="visually-hidden">Cerca</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</header>
+<div class="portlet-boundary portlet-boundary_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_ portlet-static portlet-static-end portlet-barebone portlet-navigation" id="p_p_id_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_">
+<span id="p_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet"></span>
+<section class="portlet" id="portlet_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet">
+<div class="portlet-content">
+<div class="autofit-float autofit-row portlet-header m-0">
+<div class="autofit-col autofit-col-end">
+<div class="autofit-section">
+</div>
+</div>
+</div>
+<div class="portlet-content-container">
+<div class="portlet-body">
+<nav aria-label="Menu principale" class="navbar navbar-expand-xl navbar-dark bg-primary-500 shadow">
+<h1 class="visually-hidden">Menu principale</h1>
+<div class="container">
+<div class="navbar-collapse collapse" id="navbar-menu">
+<ul class="navbar-nav me-auto">
+<li class="nav-item" id="layout_156698394">
+<a class="nav-link text-light px-2" href="https://www.adm.gov.it/portale/chi-siamo">
+<span> Chi siamo</span>
+</a>
+</li>
+<li class="nav-item dropdown" id="layout_239210693">
+<a aria-expanded="false" class="nav-link text-light px-2 dropdown-toggle" data-bs-toggle="dropdown" href="https://www.adm.gov.it/portale/sala-stampa">
+<span> Sala stampa</span>
+</a>
+<ul class="dropdown-menu border border-1 bg-white">
+<li id="layout_239210859">
+<a class="dropdown-item" href="https://www.adm.gov.it/portale/comunicati-stampa-adm">Comunicati stampa</a>
+</li>
+<li id="layout_239210695">
+<a class="dropdown-item" href="https://www.adm.gov.it/portale/rassegna-stampa">Carta stampata</a>
+</li>
+<li id="layout_239210698">
+<a class="dropdown-item" href="https://www.adm.gov.it/portale/i-video-di-adm">I Video di ADM</a>
+</li>
+<li id="layout_239210697">
+<a class="dropdown-item" href="https://www.adm.gov.it/portale/interventi-adm">Interventi</a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown" id="layout_156698389">
+<a aria-expanded="false" class="nav-link text-light px-2 dropdown-toggle active" data-bs-toggle="dropdown" href="https://www.adm.gov.it/portale/attivita">
+<span> L'attività</span>
+</a>
+<ul class="dropdown-menu border border-1 bg-white">
+<li id="layout_156698390">
+<a class="dropdown-item" href="https://www.adm.gov.it/portale/dogane">Dogane</a>
+</li>
+<li id="layout_156698391">
+<a class="dropdown-item" href="https://www.adm.gov.it/portale/giochi">Giochi</a>
+</li>
+<li id="layout_156698392">
+<a class="dropdown-item" href="https://www.adm.gov.it/portale/accise">Accise</a>
+</li>
+<li id="layout_156698393">
+<a class="dropdown-item" href="https://www.adm.gov.it/portale/antifrode-laboratori">Antifrode e laboratori</a>
+</li>
+</ul>
+</li>
+<li class="nav-item" id="layout_156698385">
+<a class="nav-link text-light px-2" href="https://www.adm.gov.it/portale/news_eventi">
+<span> Eventi</span>
+</a>
+</li>
+<li class="nav-item" id="layout_156698388">
+<a class="nav-link text-light px-2" href="https://www.adm.gov.it/portale/servizi-digitali">
+<span> Servizi digitali</span>
+</a>
+</li>
+<li class="nav-item" id="layout_156698386">
+<a class="nav-link text-light px-2" href="https://www.adm.gov.it/portale/agenda">
+<span> Agenda trasparente</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link text-light px-2 fw-normal" href="/portale/contatti">Contatti e assistenza</a></li>
+</ul>
+<form action="/portale/ricerca" class="navbar-form d-lg-none" name="searchFormMobile">
+<label class="visually-hidden" for="searchMobile">label.cerca.nel.sito:</label>
+<div class="input-group">
+<input class="form-control border-primary" id="searchMobile" name="q" placeholder="Cerca.." type="search"/>
+<button class="btn btn-primary">
+<i class="bi bi-search"></i>
+<span class="visually-hidden">Cerca</span>
+</button>
+</div>
+</form>
+<a class="btn btn-light text-primary-1 navbar-btn text-uppercase" href="https://www.adm.gov.it/portale/c/portal/login?p_l_id=5794808">
+Area Riservata				</a>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</section>
+</div>
+<section id="content">
+<div class="Layout20_80Dogane" id="main-content" role="main">
+<div class="container pr-0">
+<div class="portlet-layout row no-gutters">
+<div class="col-12 col-lg-3 portlet-column portlet-column-first">
+<div class="portlet-dropzone portlet-column-content portlet-column-content-first" id="layout-column_column-1">
+<div class="portlet-boundary portlet-boundary_com_liferay_site_navigation_site_map_web_portlet_SiteNavigationSiteMapPortlet_ portlet-static portlet-static-end portlet-barebone portlet-site-map" id="p_p_id_com_liferay_site_navigation_site_map_web_portlet_SiteNavigationSiteMapPortlet_INSTANCE_PboJ5YZi0m8M_">
+<span id="p_com_liferay_site_navigation_site_map_web_portlet_SiteNavigationSiteMapPortlet_INSTANCE_PboJ5YZi0m8M"></span>
+<section class="portlet" id="portlet_com_liferay_site_navigation_site_map_web_portlet_SiteNavigationSiteMapPortlet_INSTANCE_PboJ5YZi0m8M">
+<div class="portlet-content">
+<div class="autofit-float autofit-row portlet-header m-0">
+<div class="autofit-col autofit-col-end">
+<div class="autofit-section">
+</div>
+</div>
+</div>
+<div class="portlet-content-container">
+<div class="portlet-body">
+<nav aria-label="Menu della sezioneGiochi" class="sidebar sidebar-expand-lg sidebar-light border-0 mb-4" id="adm-left-sidebar-menu">
+<div class="sidebar-header bg-primary w-100 p-3 border-0">
+<h1 class="sidebar-title text-white fw-semibold">
+                Giochi
+                <span class="visually-hidden">
+Menu della sezione                </span>
+</h1>
+<button aria-controls="menu-left" aria-expanded="false" class="navbar-toggler collapsed d-block d-lg-none" data-bs-target="#menu-left" data-bs-toggle="collapse" type="button">
+<span class="visually-hidden">
+Menu della sezione                    Giochi
+                </span>
+<i class="bi bi-list bi-lg text-white"></i>
+</button>
+</div>
+<div class="sidebar-collapse collapse nav p-0" id="menu-left">
+<ul class="nav py-0">
+<li class="nav-item d-none">
+<a aria-label="Vai aGiochi" class="nav-link" data-senna-off="true" href="https://www.adm.gov.it/portale/giochi" title="Giochi">
+<span>
+                                Giochi
+                            </span>
+</a>
+</li>
+<li class="nav-item bg-secondary">
+<a aria-label="Vai aNovità" class="nav-link py-3 text-uppercase fw-semibold active" data-senna-off="true" href="https://www.adm.gov.it/portale/novita-giochi" title="Novità">
+                                                    Novità
+                                                </a>
+</li>
+</ul>
+</div>
+</nav>
+<script>
+$(".navbar-toggler").click(function() {
+    var collapse = $(this).attr("aria-expanded");
+    var text = $(this).attr("title").trim();
+    if (collapse == "false") {
+        $(this).attr("aria-label", "Chiudi il menu "+text);
+    }
+    else {
+        $(this).attr("aria-label", "Espandi il menu "+text);
+    }
+});
+</script>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-9 border-lg-left portlet-column portlet-column-last">
+<div class="portlet-dropzone portlet-column-content portlet-column-content-last" id="layout-column_column-2">
+<div class="portlet-boundary portlet-boundary_com_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_ portlet-static portlet-static-end portlet-barebone portlet-breadcrumb" id="p_p_id_com_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_INSTANCE_w6rdE4LVanM2_">
+<span id="p_com_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_INSTANCE_w6rdE4LVanM2"></span>
+<section class="portlet" id="portlet_com_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_INSTANCE_w6rdE4LVanM2">
+<div class="portlet-content">
+<div class="autofit-float autofit-row portlet-header m-0">
+<div class="autofit-col autofit-col-end">
+<div class="autofit-section">
+</div>
+</div>
+</div>
+<div class="portlet-content-container">
+<div class="portlet-body">
+<nav aria-label="Briciole di pane" id="_com_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_INSTANCE_w6rdE4LVanM2_breadcrumbs-defaultScreen">
+<div class="adm-breadcrumb-horizontal mt-4">
+<div class="container">
+<div class="sr-only">Ti trovi in:</div>
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a aria-label="Vai alla pagina Home" href="https://www.adm.gov.it/portale/home" title="Home">
+										Home
+									</a>
+</li>
+<li class="breadcrumb-item">
+<a aria-label="Vai alla pagina L'attività" href="https://www.adm.gov.it/portale/attivita" title="L'attività">
+										L'attività
+									</a>
+</li>
+<li class="breadcrumb-item">
+<a aria-label="Vai alla pagina Giochi" href="https://www.adm.gov.it/portale/giochi" title="Giochi">
+										Giochi
+									</a>
+</li>
+<li class="breadcrumb-item">
+<span class="fw-bold">Novità</span>
+</li>
+</ol>
+</div>
+</div>
+<div class="container mb-3">
+<div class="adm-breadcrumb-page-title mb-3">
+<h1 class="fw-bold">Novità</h1>
+<div class="flag-ita d-flex">
+<div class="col h-100 bg-success"></div>
+<div class="col h-100 bg-white"></div>
+<div class="col h-100 bg-danger"></div>
+</div>
+</div>
+</div>
+<script>
+	function moveBreadcrumb() {
+		let breadcrumbs = document.getElementsByClassName("adm-breadcrumb-horizontal");
+		for (let item of breadcrumbs) {
+			let col2 = document.getElementById("layout-column_column-2");
+			if (col2 && col2.contains(item)) {
+				let mainContent = document.getElementById("main-content");
+				mainContent.prepend(item);
+			}
+		}
+	}
+	Liferay.on("allPortletsReady", moveBreadcrumb);
+	</script>
+</nav>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="portlet-boundary portlet-boundary_NewsDoganeMonopoliPortlet_ portlet-static portlet-static-end portlet-barebone NewsDoganeMonopoli" id="p_p_id_NewsDoganeMonopoliPortlet_INSTANCE_Ji8m1G5ozyQW_">
+<span id="p_NewsDoganeMonopoliPortlet_INSTANCE_Ji8m1G5ozyQW"></span>
+<section class="portlet" id="portlet_NewsDoganeMonopoliPortlet_INSTANCE_Ji8m1G5ozyQW">
+<div class="portlet-content">
+<div class="autofit-float autofit-row portlet-header m-0">
+<div class="autofit-col autofit-col-end">
+<div class="autofit-section">
+</div>
+</div>
+</div>
+<div class="portlet-content-container">
+<div class="portlet-body">
+<div class="container py-4" id="adm-news">
+<div class="row mb-2">
+<div class="col-12">
+</div>
+</div>
+<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 gy-4">
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/298051-27052026++Viva+l+Estate.pdf/08ff3452-ca9b-24c0-2080-d450eedcb134?version=1.0&amp;t=1780470065644">[298051 del 27/05/2026] - Indizione di una nuova lotteria a estrazione istantanea con partecipazione a distanza denominata “Viva l’Estate”</a>
+					–  pubblicata il 03/06/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					03/06/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/298070-27052026++Viva+l+Estate+Super.pdf/a214255d-8818-2f14-5320-0005062e584f?version=1.0&amp;t=1780468793484">[298070 del 27/05/2026] - Indizione di una nuova lotteria a estrazione istantanea con partecipazione a distanza denominata “Viva l’Estate Super”</a>
+					–  pubblicata il 03/06/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					03/06/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/298074-27052026++Viva+l+Estate+Mini.pdf/e18f7a8b-ae3a-a2ea-aece-3c7228cf65ff?version=1.0&amp;t=1780467149023">[298074 del 27/05/2026] - Indizione di una nuova lotteria a estrazione istantanea con partecipazione a distanza denominata “Viva l’Estate Mini”</a>
+					–  pubblicata il 03/06/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					03/06/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/295977-26052026-DD+definizione+modalit%C3%A0+di+digitalizzazione+per+le+lotterie+istantanee+.pdf/d3135c13-be76-f9a5-5f60-91c43a8178bd?version=1.0&amp;t=1779785334292">[295977 del 26/05/2026] - Determinazione direttoriale per la definizione delle modalità di digitalizzazione per le lotterie istantanee fisiche</a>
+					- Pubblicata il 26/05/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					26/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/247483663/D.D.+25.05.2026%2C+prot.+n.+294694.pdf/640e332d-64ef-5eac-b118-b62e7ecd6fbb?version=1.0&amp;t=1779716250627">[294694 del 25/05/2026] – Sospensione della formula di gioco “Vinci per la Vita – Win for Life Grattacieli”.</a>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					25/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/246987305/294668+-+25052026+-+Introduzione+nuova+formula+di+gioco+Vinci+per+la+vita_Super+win+for+life.pdf/4a6b6bda-75d2-2f65-93e1-15228ba670eb?version=1.0&amp;t=1779715559151">[294668 del 25/05/2026] – Introduzione della nuova formula di gioco denominata “Vinci per la Vita – Super Win for Life”</a>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					25/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="/portale/-/pubblicazione-del-protocollo-di-comunicazione-per-le-scommesse-sportive-a-quota-fissa-psqf-5.1-bozza">Protocollo di comunicazione per le scommesse sportive a quota fissa PSQF versione 5.1 - bozza</a> - pubblicata il 25/05/2026</p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					25/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/292051-22052026++annullamento+biglietti.pdf/27ad6440-2644-af88-644b-bff3ce940731?version=1.0&amp;t=1779450990972">[292051 del 22/05/2026] - Annullamento di biglietti di lotteria istantanea oggetto di furto</a>
+					- pubblicato il 22/05/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					22/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/267451-08052026++Determina+CHIUSURA+Lotterie+Telematiche.pdf/7843a5ee-1db4-25b9-9cd0-88b1fa92528a?version=1.0&amp;t=1778567164398">[267451 del 08/05/2026] - Chiusura di sette lotterie istantanee con partecipazione a distanza e relative interfacce abbinate</a>
+					-  pubblicata il 12/05/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					12/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/265271-07052026-DD+lotteria+20X+NEW+LIT.pdf/e45126ff-4dab-0337-9e30-885731f3d4f3?version=1.1&amp;t=1778566491464">[265271 del 07/05/2026] - Indizione di una nuova lotteria a estrazione istantanea con partecipazione a distanza denominata “20X NEW LIT”</a>
+					– pubblicata il 12/05/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					12/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/265272-07052026-DD+lotteria+50X+NEW+LIT.pdf/5bc0c40f-f81d-eded-80ed-bbffb1356553?version=1.1&amp;t=1778566577034">[265272 del 07/05/2026] - Indizione di una nuova lotteria a estrazione istantanea con partecipazione a distanza denominata “50X NEW LIT”</a>
+					– pubblicata il 12/05/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					12/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/265288-07052026+-+Determina+lotteria+100X+NEW+LIT.pdf/3abb71fd-9a1e-ea3e-5b32-c7201d768eb1?version=1.0&amp;t=1778567910526">[265288 del 07/05/2026] - Indizione di una nuova lotteria a estrazione istantanea con partecipazione a distanza denominata “100X NEW LIT”</a>
+					–  pubblicata il 12/05/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					12/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/250055-29042026-Determinazione+direttoriale+lotteria+20X+NEW.pdf/d57fd9de-4c36-2e84-a347-4e5b0211a4a9?version=1.0&amp;t=1778565983695">[250055 del 29/04/2026] - Indizione di una nuova lotteria ad estrazione istantanea denominata “20X NEW”</a>
+					-  pubblicata il 12/05/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					12/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="https://www.adm.gov.it/portale/-/nuova-versione-del-protocollo-di-comunicazione-per-anagrafe-dei-conti-di-gioco-pacg-versione-3.2">Nuova versione del protocollo di comunicazione PGDA versione 3.2.0</a> </p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					08/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/250046-29042026+-+Determinazione+lotteria+100X+NEW.pdf/2969450a-f1bf-7076-06f9-f46d482dc033?version=1.0&amp;t=1777962678925">[250046 del 29/04/2026] - Indizione di una nuova lotteria ad estrazione istantanea denominata “100X NEW”</a>
+					-  pubblicata il 05/05/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					05/05/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/236967-21042026-dd+lotteria+50X+New.pdf/127604e7-d8ec-6a22-93e1-b7e58b58ea16?version=1.0&amp;t=1777270746296">[236967 del 21/04/2026] - Indizione di una nuova lotteria ad estrazione istantanea denominata “50X NEW”</a>
+					- pubblicata il 27/04/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					27/04/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/DD+SEMPLIFICAZIONE+INTERFACCE+DI+GIOCO.pdf/906a1e37-ee2f-095c-f3ab-889086168151?version=1.2&amp;t=1777363883801">[241422 del 23/04/2026] - Semplificazione interfacce di gioco</a>
+					- Pubblicata il 23/04/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					23/04/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/250006109/ELENCO+SALE+ATTIVE+31122025++del+02032026.pdf/c2d69f9d-f573-56b3-1501-c36efb2c0947?version=1.0&amp;t=1775134261700">Elenco sale bingo attive al 31 dicembre 2025</a>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					02/04/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/248501315/nuova+versione+protocollo+di+comunicazione+PACG+3.2+in+versione+bozza_PROT.pdf/a97f53a7-7a84-7861-1da8-b1d095464ce3?version=1.0&amp;t=1774003859119">[181955 del 20/03/2026] - Pubblicazione nuova versione del protocollo di comunicazione per anagrafe dei conti di gioco PACG versione 3.2</a>
+					- pubblicato il 14/01/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					20/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/Determinazione+direttoriale+lotteria+Milioni+di+Diamanti_da+pubblicare.pdf/2fda88ca-0440-e7fc-df2c-bd45a4427a19?version=1.0&amp;t=1773818433234">[168070 del 12/03/2026] - Indizione di una nuova lotteria ad estrazione istantanea denominata “Milioni di Diamanti”</a>
+					- pubblicata il 18/03/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					18/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/172899-Determ-interfaccia+Milioni+di+Diamanti+online+e+mobile.pdf/d5d14f7c-0cbb-2b15-1660-5c30f8c3579c?version=1.0&amp;t=1773818979741">[172899 del 16/03/2026] – Approvazione nuova interfaccia di gioco “Milioni di Diamanti” versione online e mobile, abbinata alla lotteria istantanea con partecipazione a distanza denominata “Milioni di Diamanti Lit”</a>
+					– pubblicata il 18/03/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					18/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/DD-169140-+lotteria+Milioni+di+Diamanti+LIT.pdf/b6aadba3-7e6c-25d8-3ae6-dbe533a3373e?version=1.0&amp;t=1773818718111">[169140 del 12/03/2026] - Indizione di una nuova lotteria ad estrazione istantanea con partecipazione a distanza denominata “Milioni di Diamanti LIT”</a>
+					- Pubblicata il 18/03/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					18/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/168890-12032026+-+Determina+Fai3+Fai4.pdf/70c40f40-e25d-7cb7-63d7-33c8c71f6bb4?version=1.1&amp;t=1773645999019">[168890 del 12/03/2026] – Introduzione della nuova modalità di gioco numerico a quota fissa denominata Fai3 Fai4</a>
+					-  pubblicata il 16/03/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					16/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/247483663/164392+-+11032026+-+Determina+Bollettino+Ufficiale+e+Notiziario+delle+estrazioni.pdf/2e469279-d238-7edb-9294-4a423afa99d7?version=1.0&amp;t=1773232491960">[164392 del 11/03/2026] – Bollettino ufficiale e Notiziario delle estrazioni</a>
+					– pubblicato il 11/03/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					11/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/Determinazione+dirigenziale+per+furto_da+pubblicare.pdf/bd9c9ab5-2bec-884c-4149-4f065a79b24e?version=1.0&amp;t=1773158519360">[162580 del 10/03/2026] – Annullamento di biglietti di lotteria istantanea oggetto di furto</a>
+					–  pubblicata il 10/03/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					10/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/143009-Determinazione+direttoriale+lotteria+Buond%C3%AC_.pdf/ff4ec75a-9aac-317f-f49a-62816f406898?version=1.0&amp;t=1772608654992">[143009 del 02/03/2026] - Indizione di una nuova lotteria ad estrazione istantanea denominata “Buondì”</a>
+					- pubblicata il 04/03/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					04/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="/portale/-/limite-di-ricarica-in-contanti-da-pvr-e-protocollo-di-comunicazione-per-anagrafe-dei-conti-di-gioco-pacg-bozza-versione-3.2">Limite di ricarica in contanti da PVR e protocollo di comunicazione per anagrafe dei conti di gioco PACG - nuova versione bozza 3.2</a></p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					02/03/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="/portale/-/protocollo-di-comunicazione-per-i-giochi-di-abilit%C3%A0-dei-giochi-di-sorte-a-quota-fissa-e-dei-giochi-di-carte-organizzati-in-forma-diversa-dal-torneo-pgda-versione-3.0.0-in-versione-definitiva-pubblicato-il-27/02/2026-">Nuova versione del protocollo di comunicazione PGDA versione 3.0.0</a></p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					27/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="/portale/web/guest/-/pubblicazione-protocollo-di-comunicazione-psqf-5.0-in-versione-definitiva">Pubblicazione protocollo di comunicazione PSQF 5.0 in versione definitiva</a></p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					27/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/26.02.2026+_+Determinazione+-+Attuazione+misure+cautelari+TAR+Lazio+per+non+ricorrenti.pdf/cbc1c881-9181-257a-a0e3-36dbea9f4537?version=1.1&amp;t=1772186105454">[135315 del 26/02/2026] - Provvisoria individuazione dell’indennita’ a carico dei concessionari di gioco del Bingo</a>
+					- pubblicata il 27/02/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					27/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/116637-18022026++furto+biglietti.pdf/91c16fba-d8a2-059f-3d5c-3e23bffad6b7?version=1.0&amp;t=1771487625324">[116637 del 18/02/2026] – Annullamento di biglietti di lotteria istantanea oggetto di furto</a>
+					- pubblicata il 19/02/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					19/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/94042-06022026+Determina+indizione+lotteria+Color+Puzzle+5%E2%82%AC+LIT.pdf/4ad1e3e0-0b5f-eed9-2da6-4ff13a134dec?version=1.0&amp;t=1770708220962">[94042 del 06/02/2026] - Indizione di una nuova lotteria a estrazione istantanea con partecipazione a distanza denominata “Color Puzzle 5€ LIT”</a>
+					- pubblicata il 10/02/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					10/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/94066-06022026+Determinazione+interfaccia+Color+Puzzle+5%E2%82%AC.pdf/ceb447de-cdf8-4c7a-068c-3c43704520bc?version=1.0&amp;t=1770708539746">[94066 del 06/02/2026] – Approvazione nuova interfaccia di gioco “Color Puzzle 5€” versione online e mobile, abbinata a lotteria istantanea con partecipazione a distanza “Color Puzzle 5€ LIT”</a>
+					- pubblicata il 10/02/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					10/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/89872-05022026++determina+di+anrogazione.pdf/66b2fc6f-7c93-bf3c-cb36-35a83134280e?version=1.1&amp;t=1770362667176">[89872 del 05/02/2026] – Abrogazione della determina n. 171885 del 25/10/2018</a>
+					- pubblicata il 06/02/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					06/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/Determinazione+direttoriale+lotteria+Color+Puzzle+10%E2%82%AC.pdf/b777df9f-7449-66ba-414a-3f2b238006eb?version=1.0&amp;t=1770191751607">[83069 del 03/02/2026] - Indizione di una nuova lotteria ad estrazione istantanea denominata “Color Puzzle 10€”</a>
+					– pubblicata il 04/02/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					04/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/Determinazione+direttoriale+lotteria+Color+Puzzle+5%E2%82%ACre.pdf/30784943-b02d-a0f0-d780-629f625cbb3a?version=1.0&amp;t=1770191209082">[83055 del 03/02/2026] - Indizione di una nuova lotteria ad estrazione istantanea denominata “Color Puzzle 5€”</a>
+					– pubblicata il 04/02/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					04/02/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/1105726/ELENCO-SALE-ATTIVE+al+31-12-2025.pdf/7c492abb-62f7-0789-b8dc-0d854b6adf99?version=1.0&amp;t=1769609529456">Elenco sale bingo attive al 31 dicembre 2025</a>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					28/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/39025-20012026+ampliamento+rete+Lotto.pdf/95a2906e-3461-85f4-e424-c5ba13d92087?version=1.0&amp;t=1769013811701">[39025 del 20/01/2026] – Ampliamento della rete di raccolta del gioco del Lotto</a>
+					- pubblicata il 21/01/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					21/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="/portale/documents/20182/242274128/Procedure+a+supporto+della+verifica+dei+protocolli+di+comunicazione+tra+il+Sistema+del+concessionario+e+il+Sistema+centralizzato+versione+1.1.pdf/58e11309-b67b-9cd6-c14a-989b8018f426?t=1768986069093">Procedure a supporto della verifica dei protocolli di comunicazione tra il Sistema del concessionario e il Sistema centralizzato versione 1.1</a></p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					21/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="/portale/web/guest/-/-35258-del-19/01/2026-circolare-n.-3/2026-disciplina-della-consulenza-giuridica-di-cui-all-articolo-10-octies-della-legge-27-luglio-2000-n.-212-recante-disposizioni-in-materia-di-statuto-dei-diritti-del-contribuente-">[35248 del 19/01/2026] – Circolare n. 3/2026 – Disciplina della consulenza giuridica di cui all’articolo 10- octies della legge 27 luglio 2000, n. 212, recante “Disposizioni in materia di statuto dei diritti del contribuente”</a></p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					19/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/27659-15012026+comm.+validazione.pdf/28f9771c-d3f8-58f7-1e1c-a7b1d703df53?version=1.0&amp;t=1769013831789">[27659 del 15/01/2026] - Commissione per il controllo delle operazioni di validazione delle giocate vincenti delle lotterie ad estrazione istantanea anche con partecipazione a distanza</a>
+					-  pubblicata il 15/01/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					15/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="https://www.adm.gov.it/portale/-/nuova-versione-del-protocollo-di-comunicazione-per-anagrafe-dei-conti-di-gioco-pacg-versione-3.1">Nuova versione del protocollo di comunicazione per anagrafe dei conti di gioco PACG versione 3.1</a></p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					14/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/BOLLETTINO+UFFICIALE+LOTTERIA+ITALIA+2025.pdf/3514ed82-4bde-b6b1-4517-5b04126dcd15?version=1.0&amp;t=1768318343073">Bollettino Ufficiale biglietti vincenti della lotteria Italia 2025</a>
+					(pubblicato: 13/01/2026)
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					13/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/21603-13012026++Determinazione+furto+G%26V.pdf/70498f00-8344-27ab-a2d2-76574fccf9a5?version=1.0&amp;t=1768320046016">[21603 del 13/01/2026] - Annullamento dei biglietti di lotteria istantanea oggetto di furto</a>
+					- pubblicata il 13/01/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					13/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/17670+-+12012026+-+Determinazione+direttoriale+payout.pdf/be50c2cf-bc31-d5ee-265e-0adf9521d339?version=1.0&amp;t=1768223298641">[17670 del 12/01/2026] – Determinazione direttoriale payout</a>
+					(pubblicata il 12 gennaio 2026)
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					12/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/Rettifica+Determina+biglietti+Lotteria+Italia+2025+danneggiati+e+smarriti_da+pubblicare.pdf/0392f4b9-009f-3841-5967-cdae3ded6653?version=1.0&amp;t=1768201828368">[16863 del 09/01/2026] - Rettifica determina biglietti danneggiati e smarriti della Lotteria Italia 2025 (pubblicata il 12 gennaio 2026)</a>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					12/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/864980-23122025+interfaccia+Gioca+Pi%C3%B9+Doppia+Sfida+Super+online-mobile.pdf/0b1719ff-285d-be6c-d3a5-8ac084356b9e?version=1.0&amp;t=1767865461576">[864980 del 23/12/2025] – Approvazione della nuova interfaccia di gioco “Gioca Più Doppia Sfida Super” versione online e mobile, abbinata alla lotteria istantanea con partecipazione a distanza “Gioco Più 10€ - 2”</a>
+					–  pubblicata il 08/01/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					08/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/240768922/Determina+smarriti+e+danneggiati+Italia+2025-+gennaio+2026+per+pubbl.ne.pdf/e1bde55f-d162-fca6-5d30-03e76ceaf2c5?version=1.1&amp;t=1767630862445">[5671 del 05/01/2026] – Annullamento di biglietti danneggiati o smarriti della Lotteria Italia 2025</a>
+					- pubblicata il 05/01/2026
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					05/01/2026
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<p><a href="/portale/-/-863348-del-23/12/2025-modifica-calendario-estrazioni-del-gioco-del-lotto-e-giochi-connessi-anno-2026">[863348 del 23/12/2025] - Modifica calendario estrazioni del gioco del lotto e giochi connessi anno 2026 (pubblicato: 23/12/2025)</a></p>
+</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					23/12/2025
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 border-primary-100">
+<div class="card-body">
+<span class="badge text-bg-primary rounded-pill mb-3 p-2">
+<span class="icon-giochi icon mr-2"></span><span class="category">Novità-Giochi</span>
+</span>
+<h3 class="card-title">
+<a class="d-inline" href="https://www.adm.gov.it/portale/documents/20182/208320700/ADM.ADMUC.REGISTRO+UFFICIALE.840023.17-12-2025-U_copia_timbrata+%281%29.pdf/1d57a3a1-0c89-0dba-7686-4a5d61ed02d6?version=1.3&amp;t=1765985909210">[840023 del 17/12/2025] - Determinazione direttoriale proroga regime transitorio apparecchi da intrattenimento senza vincita in denaro art. 110 comma 7 T.U.L.P.S.</a>
+					- pubblicato: 17/12/2025
+				</h3>
+</div>
+<div class="card-footer bg-white border-0 py-3">
+<span class="text-muted">
+					17/12/2025
+				</span>
+</div>
+<div class="bg-primary p-1 rounded-bottom"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<form action="#" aria-hidden="true" class="hide" id="hrefFm" method="post" name="hrefFm"><span></span><input hidden="" type="submit"/></form> </section>
+<div class="mb-4">
+<div class="flag-ita d-flex">
+<div class="col-4 h-100 bg-success"></div>
+<div class="col-4 h-100 bg-white"></div>
+<div class="col-4 h-100 bg-danger"></div>
+</div>
+</div>
+<div class="sticky-bottom p-4 float-end">
+<a class="btn btn-primary rounded-circle border-white fs-2" href="#wrapper">
+<i class="bi bi-arrow-up-short"></i>
+<span class="visually-hidden">Torna su</span>
+</a>
+</div>
+<footer id="page-footer">
+<h1 class="sr-only">Informazioni sul sito ADM</h1>
+<div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_ portlet-static portlet-static-end portlet-barebone portlet-journal-content" id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER_">
+<span id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER"></span>
+<section class="portlet" id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER">
+<div class="portlet-content">
+<div class="autofit-float autofit-row portlet-header m-0">
+<div class="autofit-col autofit-col-end">
+<div class="autofit-section">
+<div class="visible-interaction">
+</div> </div>
+</div>
+</div>
+<div class="portlet-content-container">
+<div class="portlet-body">
+<div class="" data-fragments-editor-item-id="20109-238933246" data-fragments-editor-item-type="fragments-editor-mapped-item">
+<div class="journal-content-article" data-analytics-asset-id="238933244" data-analytics-asset-title="ADM - Footer" data-analytics-asset-type="web-content">
+<div class="footer-dark bg-primary-700">
+<div class="container pt-4">
+<div class="row heading-container gx-variable align-items-center pb-5 pt-3">
+<div class="col-auto logo-container">
+<img alt="" class="logo" data-fileentryid="238924785" src="/portale/documents/20182/238588148/ADM_orizzontale-bianco.png/9dc25ea2-a5ba-249a-23e9-5c296a8e1473?t=1765374199395"/>
+</div>
+<div class="col-auto">
+<h2 class="m-0">
+<span class="visually-hidden">Informazioni su </span>
+                    Agenzia delle Dogane e dei Monopoli
+                </h2>
+</div>
+<div class="col d-flex social-container justify-content-end">
+<ul class="list-inline d-inline-block">
+<li class="list-inline-item">
+<a class="link-white me-2" href="https://www.facebook.com/Agenzia-Dogane-e-Monopoli-ADM-2306068542999483/" target="_blank" title="Facebook">
+<i class="bi bi-facebook bi-lg"></i>
+<span class="visually-hidden">
+                                    Facebook: apre una nuova finestra
+                                </span>
+</a>
+</li>
+<li class="list-inline-item">
+<a class="link-white me-2" href="https://twitter.com/AdmGov" target="_blank" title="X">
+<i class="bi bi-twitter-x bi-lg"></i>
+<span class="visually-hidden">
+                                    X: apre una nuova finestra
+                                </span>
+</a>
+</li>
+<li class="list-inline-item">
+<a class="link-white me-2" href="https://www.linkedin.com/company/agenzia-dogane-e-monopoli-adm/" target="_blank" title="LinkedIn">
+<i class="bi bi-linkedin bi-lg"></i>
+<span class="visually-hidden">
+                                    LinkedIn: label-apre-una-nuova-finestra
+                                </span>
+</a>
+</li>
+<li class="list-inline-item">
+<a class="link-white me-2" href="https://www.instagram.com/adm_gov/" target="_blank" title="Instagram">
+<i class="bi bi-instagram bi-lg"></i>
+<span class="visually-hidden">
+                                    Instagram: apre una nuova finestra
+                                </span>
+</a>
+</li>
+<li class="list-inline-item">
+<a class="link-white me-2" href="https://www.youtube.com/user/AgenziaDogane" target="_blank" title="YouTube">
+<i class="bi bi-youtube bi-lg"></i>
+<span class="visually-hidden">
+                                    YouTube: apre una nuova finestra
+                                </span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="row columns-container gx-variable pb-3">
+<div class="col-12 col-lg-3 col-md-6 col-sm-12">
+<h3 class="fs-4 fw-bold">
+                            Normativa
+                        </h3>
+<hr/>
+<div class="d-flex flex-column">
+<a class="link-white mb-1" href="/portale/normativa-nazionale-unionale">
+                                            Dogane
+                                        </a>
+<a class="link-white mb-1" href="/portale/energie-alcoli-circolari-determinazioni-note">
+                                            Accise
+                                        </a>
+<a class="link-white mb-1" href="/portale/giochi-normativa">
+                                            Giochi
+                                        </a>
+<a class="link-white mb-1" href="/portale/funzionamento-di-adm">
+                                            Funzionamento ADM
+                                        </a>
+</div>
+</div>
+<div class="col-12 col-lg-3 col-md-6 col-sm-12">
+<h3 class="fs-4 fw-bold">
+                            Trasparenza
+                        </h3>
+<hr/>
+<div class="d-flex flex-column">
+<a class="link-white mb-1" href="/portale/amministrazione-trasparente">
+                                            Amministrazione trasparente
+                                        </a>
+<a class="link-white mb-1" href="/portale/pubblicita-legale">
+                                            Pubblicità legale e Atti di notifica
+                                        </a>
+<a class="link-white mb-1" href="/portale/accessibilita">
+                                            Dichiarazione di accessibilità
+                                        </a>
+<a class="link-white mb-1" href="/portale/agenda">
+                                            Agenda trasparente
+                                        </a>
+<a class="link-white mb-1" href="/portale/segnalazioni-whistleblowing">
+                                            Segnalazioni Whistleblowing
+                                        </a>
+</div>
+</div>
+<div class="col-12 col-lg-3 col-md-6 col-sm-12">
+<h3 class="fs-4 fw-bold">
+                            Pubblicazioni ed eventi
+                        </h3>
+<hr/>
+<div class="d-flex flex-column">
+<a class="link-white mb-1" href="/portale/pubblicazioni">
+                                            Pubblicazioni
+                                        </a>
+<a class="link-white mb-1" href="/portale/eventi-e-convegni">
+                                            Eventi e convegni
+                                        </a>
+<a class="link-white mb-1" href="/portale/disegniamo-la-fortuna">
+                                            Disegniamo la fortuna
+                                        </a>
+</div>
+</div>
+<div class="col-12 col-lg-3 col-md-6 col-sm-12">
+<h3 class="fs-4 fw-bold">
+                            Lavora con noi
+                        </h3>
+<hr/>
+<div class="d-flex flex-column">
+<a class="link-white mb-1" href="/portale/concorsi-pubblici">
+                                            Concorsi
+                                        </a>
+<a class="link-white mb-1" href="/portale/bandi-di-concorso-mobilita">
+                                            Mobilità
+                                        </a>
+<a class="link-white mb-1" href="/portale/avvisi-determinazioni-comunicazioni-elenchi">
+                                            Dirigenti
+                                        </a>
+</div>
+</div>
+</div>
+<hr/>
+<div class="row gx-variable">
+<div class="col-12">
+<p class="fs-6">
+<p>ADM Agenzia delle Dogane e dei Monopoli Piazza Mastai, 12 — 00153 Roma<br/>
+<br/>
+P.I. 06409601009</p>
+</p>
+</div>
+</div>
+</div>
+</div>
+<div class="sub-footer bg-primary">
+<div class="container py-3 py-md-3">
+<div class="row gx-variable">
+<div class="col-12">
+<ul class="list-inline informational-links-container d-inline-block me-3 mb-0">
+<li class="list-inline-item">
+<a class="link-white" href="/portale/privacy-policy">
+                                    Privacy Policy
+                                    </a>
+</li>
+<li class="list-inline-item">
+<a class="link-white" href="/portale/note-legali">
+                                    Note Legali
+                                    </a>
+</li>
+<li class="list-inline-item">
+<a class="link-white" href="javascript:void(0);" id="cookie-pref" onclick="javascript:void(0)" rel="noopener noreferrer">
+                                        Rivedi le tue scelte sui Cookie
+                                    </a>
+</li>
+<li class="list-inline-item">
+<a class="link-white" href="/portale/elenco-siti-tematici">
+                                    Siti tematici e link utili
+                                    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</footer>
+</div>
+<script type="text/javascript">
+// <![CDATA[
+
+	
+		
+
+			
+
+			
+		
+	
+
+	Liferay.BrowserSelectors.run();
+
+// ]]>
+</script>
+<script type="text/javascript">
+	// <![CDATA[
+
+		
+
+		Liferay.currentURL = '\x2fportale\x2fnovita-giochi';
+		Liferay.currentURLEncoded = '\x252Fportale\x252Fnovita-giochi';
+
+	// ]]>
+</script>
+<script type="text/javascript">
+		// <![CDATA[
+			
+				
+
+				
+			
+		// ]]>
+	</script>
+<script type="text/javascript">
+// <![CDATA[
+(function() {var $ = AUI.$;var _ = AUI._;
+	var onDestroyPortlet = function() {
+		Liferay.detach('messagePosted', onMessagePosted);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+
+	var onMessagePosted = function(event) {
+		if (window.Analytics) {
+			Analytics.send('posted', 'Comment', {
+				className: event.className,
+				classPK: event.classPK,
+				commentId: event.commentId,
+				text: event.text
+			});
+		}
+	};
+
+	Liferay.on('messagePosted', onMessagePosted);
+})();(function() {var $ = AUI.$;var _ = AUI._;
+	var pathnameRegexp = /\/documents\/(\d+)\/(\d+)\/(.+?)\/([^&]+)/;
+
+	function handleDownloadClick(event) {
+		if (event.target.nodeName.toLowerCase() === 'a' && window.Analytics) {
+			var anchor = event.target;
+			var match = pathnameRegexp.exec(anchor.pathname);
+
+			var fileEntryId =
+				anchor.dataset.analyticsFileEntryId ||
+				(anchor.parentElement &&
+					anchor.parentElement.dataset.analyticsFileEntryId);
+
+			if (fileEntryId && match) {
+				var getParameterValue = function(parameterName) {
+					var result = null;
+
+					anchor.search
+						.substr(1)
+						.split('&')
+						.forEach(function(item) {
+							var tmp = item.split('=');
+
+							if (tmp[0] === parameterName) {
+								result = decodeURIComponent(tmp[1]);
+							}
+						});
+
+					return result;
+				};
+
+				Analytics.send('documentDownloaded', 'Document', {
+					groupId: match[1],
+					fileEntryId: fileEntryId,
+					preview: !!window._com_liferay_document_library_analytics_isViewFileEntry,
+					title: decodeURIComponent(match[3].replace(/\+/gi, ' ')),
+					version: getParameterValue('version')
+				});
+			}
+		}
+	}
+
+	document.body.addEventListener('click', handleDownloadClick);
+
+	var onDestroyPortlet = function() {
+		document.body.removeEventListener('click', handleDownloadClick);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+})();(function() {var $ = AUI.$;var _ = AUI._;
+	var onVote = function(event) {
+		if (window.Analytics) {
+			Analytics.send('VOTE', 'Ratings', {
+				className: event.className,
+				classPK: event.classPK,
+				ratingType: event.ratingType,
+				score: event.score
+			});
+		}
+	};
+
+	var onDestroyPortlet = function() {
+		Liferay.detach('ratings:vote', onVote);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('ratings:vote', onVote);
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+})();(function() {var $ = AUI.$;var _ = AUI._;
+	var onShare = function(data) {
+		if (window.Analytics) {
+			Analytics.send('shared', 'SocialBookmarks', {
+				className: data.className,
+				classPK: data.classPK,
+				type: data.type,
+				url: data.url
+			});
+		}
+	};
+
+	var onDestroyPortlet = function() {
+		Liferay.detach('socialBookmarks:share', onShare);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('socialBookmarks:share', onShare);
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+})();
+	if (Liferay.Data.ICONS_INLINE_SVG) {
+		svg4everybody(
+			{
+				attributeName: 'data-href',
+				polyfill: true,
+				validate: function (src, svg, use) {
+					return !src || !src.startsWith('#');
+				}
+			}
+		);
+	}
+
+	
+		Liferay.Portlet.register('com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_COOKIEBAR');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_COOKIEBAR_',
+			portletId: 'com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_COOKIEBAR',
+			refreshURL: '\x2fportale\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d5794808\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_COOKIEBAR\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fportale\x252Fnovita-giochi\x26settingsScope\x3dportletInstance',
+			refreshURLData: {}
+		}
+	);
+
+	
+		Liferay.Portlet.register('com_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_INSTANCE_w6rdE4LVanM2');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_INSTANCE_w6rdE4LVanM2_',
+			portletId: 'com_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_INSTANCE_w6rdE4LVanM2',
+			refreshURL: '\x2fportale\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d5794808\x26p_p_id\x3dcom_liferay_site_navigation_breadcrumb_web_portlet_SiteNavigationBreadcrumbPortlet_INSTANCE_w6rdE4LVanM2\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-2\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d2\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fportale\x252Fnovita-giochi',
+			refreshURLData: {}
+		}
+	);
+
+	
+		Liferay.Portlet.register('com_liferay_site_navigation_site_map_web_portlet_SiteNavigationSiteMapPortlet_INSTANCE_PboJ5YZi0m8M');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_site_navigation_site_map_web_portlet_SiteNavigationSiteMapPortlet_INSTANCE_PboJ5YZi0m8M_',
+			portletId: 'com_liferay_site_navigation_site_map_web_portlet_SiteNavigationSiteMapPortlet_INSTANCE_PboJ5YZi0m8M',
+			refreshURL: '\x2fportale\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d5794808\x26p_p_id\x3dcom_liferay_site_navigation_site_map_web_portlet_SiteNavigationSiteMapPortlet_INSTANCE_PboJ5YZi0m8M\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-1\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fportale\x252Fnovita-giochi',
+			refreshURLData: {}
+		}
+	);
+
+	
+		Liferay.Portlet.register('com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER_',
+			portletId: 'com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER',
+			refreshURL: '\x2fportale\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d5794808\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FOOTER\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fportale\x252Fnovita-giochi\x26settingsScope\x3dportletInstance',
+			refreshURLData: {}
+		}
+	);
+
+	
+		Liferay.Portlet.register('NewsDoganeMonopoliPortlet_INSTANCE_Ji8m1G5ozyQW');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 1,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_NewsDoganeMonopoliPortlet_INSTANCE_Ji8m1G5ozyQW_',
+			portletId: 'NewsDoganeMonopoliPortlet_INSTANCE_Ji8m1G5ozyQW',
+			refreshURL: '\x2fportale\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d5794808\x26p_p_id\x3dNewsDoganeMonopoliPortlet_INSTANCE_Ji8m1G5ozyQW\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-2\x26p_p_col_pos\x3d1\x26p_p_col_count\x3d2\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fportale\x252Fnovita-giochi',
+			refreshURLData: {}
+		}
+	);
+
+	
+		Liferay.Portlet.register('com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_admLanguageEntryItEn');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_admLanguageEntryItEn_',
+			portletId: 'com_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_admLanguageEntryItEn',
+			refreshURL: '\x2fportale\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d5794808\x26p_p_id\x3dcom_liferay_site_navigation_language_web_portlet_SiteNavigationLanguagePortlet_INSTANCE_admLanguageEntryItEn\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fportale\x252Fnovita-giochi\x26settingsScope\x3dportletInstance',
+			refreshURLData: {}
+		}
+	);
+
+	
+		Liferay.Portlet.register('com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_',
+			portletId: 'com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet',
+			refreshURL: '\x2fportale\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d5794808\x26p_p_id\x3dcom_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dnull\x26p_p_col_pos\x3dnull\x26p_p_col_count\x3dnull\x26p_p_static\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fportale\x252Fnovita-giochi\x26settingsScope\x3dportletInstance',
+			refreshURLData: {}
+		}
+	);
+Liferay.Loader.require('metal-dom/src/all/dom', function(metalDomSrcAllDom) {
+(function(){
+var dom = metalDomSrcAllDom;
+(function() {var $ = AUI.$;var _ = AUI._;
+	var focusInPortletHandler = dom.delegate(
+		document,
+		'focusin',
+		'.portlet',
+		function(event) {
+			dom.addClasses(dom.closest(event.delegateTarget, '.portlet'), 'open');
+		}
+	);
+
+	var focusOutPortletHandler = dom.delegate(
+		document,
+		'focusout',
+		'.portlet',
+		function(event) {
+			dom.removeClasses(dom.closest(event.delegateTarget, '.portlet'), 'open');
+		}
+	);
+})();})();
+});AUI().use('liferay-menu', 'liferay-notice', 'aui-base', 'liferay-session', 'liferay-poller', function(A) {(function() {var $ = AUI.$;var _ = AUI._;
+	if (A.UA.mobile) {
+		Liferay.Util.addInputCancel();
+	}
+})();(function() {var $ = AUI.$;var _ = AUI._;
+	new Liferay.Menu();
+
+	var liferayNotices = Liferay.Data.notices;
+
+	for (var i = 1; i < liferayNotices.length; i++) {
+		new Liferay.Notice(liferayNotices[i]);
+	}
+
+	
+})();(function() {var $ = AUI.$;var _ = AUI._;
+			Liferay.Session = new Liferay.SessionBase(
+				{
+					autoExtend: true,
+					redirectOnExpire: false,
+					redirectUrl: 'https\x3a\x2f\x2fwww\x2eadm\x2egov\x2eit\x2fportale\x2fweb\x2fguest\x2fhome',
+					sessionLength: 890,
+					warningLength: 0
+				}
+			);
+
+			
+		})();});
+// ]]>
+</script>
+<script src="https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;b=7210&amp;t=1780009354000" type="text/javascript"></script>
+<script type="text/javascript">
+	// <![CDATA[
+		AUI().use(
+			'aui-base',
+			function(A) {
+				var frameElement = window.frameElement;
+
+				if (frameElement && frameElement.getAttribute('id') === 'simulationDeviceIframe') {
+					A.getBody().addClass('lfr-has-simulation-panel');
+				}
+			}
+		);
+	// ]]>
+</script><script type="text/javascript">
+// <![CDATA[
+Liferay.Loader.require('frontend-js-tooltip-support-web@2.0.0/index', function(frontendJsTooltipSupportWeb200Index) {
+(function(){
+var TooltipSupport = frontendJsTooltipSupportWeb200Index;
+(function() {
+try {
+TooltipSupport.default()
+}
+catch (err) {
+console.error(err);
+}
+})();})();
+});
+// ]]>
+</script>
+<script>
+			$("#hrefFm").remove();
+		</script>
+<script src="https://www.adm.gov.it/portale/o/TemaPortaleUnico-theme/js/custom.js?t=1780009354000" type="text/javascript"></script>
+</body>
+</html>

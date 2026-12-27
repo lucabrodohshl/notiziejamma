@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<!-- SEO -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+                    Comune di Vallerano
+            </title>
+<link href="https://mycity.s3.sbg.io.cloud.ovh.net/3267757/ValleranoStemma.png" rel="icon" type="image/png"/>
+<meta content="#2A7494" name="theme-color"/>
+<link href="/manifest.json" rel="manifest"/>
+<link href="" rel="apple-touch-icon"/>
+<script nonce="fZxej1suQSsMV7jnSSG66CiG3alqZt7k">
+        if ("serviceWorker" in navigator) navigator.serviceWorker.register("/service-worker.js");
+    </script>
+<!-- CSRF Token -->
+<meta content="5Rl2k60jvEotXOWyM27MHGTKCIgGj56V6ELp0Xae" name="csrf-token"/>
+<!-- IE -->
+<script crossorigin="anonymous" defer="" integrity="sha384-1VSQy5k+QwdaUkm5HnEi7c51pl417Wh8qB0FK/9YT1nYBm9yJtOGe271k0a1Oi2C" src="//cdnjs.cloudflare.com/polyfill/v2/polyfill.min.js"></script>
+<!-- Layout Scripts -->
+<script defer="" src="/js/manifest.js?id=5f57a76db7bef139dd5f68a2f43efbca"></script>
+<script async="" src="/js/vendor.js?id=51393c43603619bb4dc3428991cdd7b4"></script>
+<script async="" src="/js/frontend/agid4/layout.js?id=c93fe19a33ca9f4eb4c80d02c6953688"></script>
+<!-- Fonts Preload -->
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/lora/Lora-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/lora/Lora-Italic.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/lora/Lora-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/roboto_mono/RobotoMono-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/roboto_mono/RobotoMono-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/roboto_mono/RobotoMono-Thin.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/titillium_web/TitilliumWeb-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/titillium_web/TitilliumWeb-Light.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/titillium_web/TitilliumWeb-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.vallerano.vt.it/fonts/titillium_web/TitilliumWeb-SemiBold.ttf" rel="preload" type="font/ttf"/>
+<!-- Bootstrap Italia -->
+<!--<script src="/js/frontend/agid4/bootstrap-italia.bundle.js?id=2c640d3aff624839d6081a339bc89d57" async></script>-->
+<script async="" nonce="fZxej1suQSsMV7jnSSG66CiG3alqZt7k" src="https://comune.vallerano.vt.it/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<link href="/css/frontend-agid4/bootstrap-italia/ceruleo/bootstrap-italia.min.css" preload="" rel="stylesheet"/>
+<link href="/css/frontend-agid4/themes/ceruleo.css" preload="" rel="stylesheet"/>
+<!-- Fonts & Icons -->
+<link href="https://comune.vallerano.vt.it/fontastic/styles.css" preload="" rel="stylesheet"/>
+<link href="https://comune.vallerano.vt.it/fonts/fabicon/fabicon.css" preload="" rel="stylesheet"/>
+<link href="https://comune.vallerano.vt.it/fonts/fabicon/lightgallery.css" preload="" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.0.10/css/all.css" integrity="sha384-+d0P83n9kaQMCwj8F4RJB66tzIwOKmrdb46+porD/OvrJ+37WqIM7UoBtwHO6Nlg" preload="" rel="stylesheet"/>
+<!-- SPID -->
+<link href="https://comune.vallerano.vt.it/vendor/spid-auth/css/agid-spid-enter.min.1.0.0.css" rel="stylesheet" type="text/css"/>
+<!-- Smart App Banners -->
+<!-- Smart App Banner IOs -->
+<!-- Android -->
+<!-- Cookiebar & Web Analytics -->
+<!-- Translation Plugin -->
+<!-- Stacks -->
+</head>
+<body class="titillium vallerano">
+<div id="app">
+<!-- Cookie Banner -->
+<div class="cookiealert bg-primary d-none pt-2 px-0" id="cookie-bar" style="display: block;">
+<div class="d-flex justify-content-end">
+<span class="declinecookies2 icon icon-cross clickable text-white"></span>
+</div>
+<div class="text-center px-3">
+<p class="mb-3">
+                        Questo sito utilizza cookie tecnici e statistici anonimizzati. La chiusura del banner mediante
+                        selezione dell'apposito comando contraddistinto dalla X o tramite il pulsante "Continua la
+                        navigazione" comporta la continuazione della navigazione in assenza di cookie o altri strumenti
+                        di tracciamento diversi da quelli sopracitati.
+                        <br/><a class="cookiebar-btn" href="https://comune.vallerano.vt.it/informativa-cookie">COOKIE POLICY</a>
+</p>
+<button aria-label="Close" class="btn btn-sm btn-outline-secondary acceptcookies">
+                        Continua la navigazione
+                    </button>
+</div>
+</div>
+<header class="it-header-wrapper it-header-sticky">
+<div class="it-header-slim-wrapper d-print-none">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<a aria-label="Vai al portale Lazio - link esterno - apertura nuova scheda" class="navbar-brand" href="http://www.regione.lazio.it" target="_blank" title="Vai al portale Lazio">Regione
+                                    Lazio</a>
+<div class="it-header-slim-right-zone">
+<a class="btn btn-primary btn-icon btn-full" data-element="personal-area-login" href="/login" title="Accedi">
+<span aria-hidden="true" class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-user">
+</use>
+</svg>
+</span>
+<span class="d-none d-lg-block">Accedi all'area personale</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="https://comune.vallerano.vt.it/home" tabindex="-1" title="Vai alla Homepage">
+<img alt="Comune di Vallerano" class="img-fluid stemma" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/3267757/ValleranoStemma.png"/>
+<div class="it-brand-text">
+<div class="no_toc it-brand-title">Comune di Vallerano</div>
+</div>
+</a>
+</div>
+<div class="it-right-zone d-print-none">
+<search-widget advanced-search-url="https://comune.vallerano.vt.it/ricerca-avanzata" modules="[]" scenario-id="1637" search-url="https://comune.vallerano.vt.it/api/v1/scenarios/1637/search" theme="agid4">
+</search-widget>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper d-print-none" id="header-nav-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<nav aria-label="Navigazione principale" class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav10" aria-expanded="false" aria-label="Mostra/Nascondi la navigazione" class="custom-navbar-toggler" data-bs-target="#nav10" data-bs-toggle="navbarcollapsible" role="navigation" type="button">
+<svg class="icon">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav10">
+<div class="overlay" style="display: none;"></div>
+<div class="close-div">
+<button class="btn close-menu" type="button">
+<span class="visually-hidden text-white">Nascondi la navigazione</span>
+<svg class="icon">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-close-big">
+</use>
+</svg>
+</button>
+</div>
+<div class="menu-wrapper">
+<a aria-label="homepage" class="logo-hamburger" href="https://comune.vallerano.vt.it/home">
+<img alt="Comune di Vallerano" class="img-fluid stemma" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/3267757/ValleranoStemma.png"/>
+<div class="it-brand-text">
+<div class="it-brand-title">Comune di Vallerano</div>
+</div>
+</a>
+<ul class="navbar-nav main_menu" data-element="main-navigation">
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="management" href="https://comune.vallerano.vt.it/amministrazione" role="button" target="" title="Vai alla pagina: Amministrazione">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="news" href="https://comune.vallerano.vt.it/novita" role="button" target="" title="Vai alla pagina: Novità">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="all-services" href="https://comune.vallerano.vt.it/servizi" role="button" target="" title="Vai alla pagina: Servizi">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="live" href="https://comune.vallerano.vt.it/vivere-il-comune" role="button" target="" title="Vai alla pagina: Vivere il comune">
+<span>Vivere il comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav main_menu position-absolute" style="bottom:25px;">
+<li class="mobile-login nav-item d-lg-none ps-4">
+<a class="btn btn-success" href="/login" title="login">Accedi </a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-secondary">
+<li class="nav-item">
+<a class="nav-link" href="https://comune.vallerano.vt.it/argomenti/argomento-dettaglio/1979531" title="Vai alla pagina: Accesso all'informazione">Accesso all'informazione</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://comune.vallerano.vt.it/argomenti/argomento-dettaglio/3049704" title="Vai alla pagina: PNRR">PNRR</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://comune.vallerano.vt.it/argomenti/argomento-dettaglio/1979539" title="Vai alla pagina: Bilancio">Bilancio</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-element="all-topics" href="/argomenti" title="Vai alla pagina: Tutti gli argomenti"><span class="fw-bold">Tutti gli
+                                                                argomenti...</span></a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Top -->
+<!-- Highlights -->
+<!-- Highlights -->
+<!-- Sezione "Esplora Info" -->
+<!-- Sezione "Esplora per Categoria" -->
+<!-- Chiamo drettamente contents perchè voglio i menu e non altri tipi di info -->
+<!-- Review -->
+<!-- Bottom -->
+<div class="d-flex justify-content-center p-contacts bg-grey-card">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" data-element="faq" href="/faq" title="Leggi le domande frequenti">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="/richiesta-assistenza" title="Richiedi assistenza">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" href="tel:+390761751001">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il numero +390761751001</span>
+</a>
+</li>
+<li>
+<a data-element="appointment-booking" href="/agenda-smart" title="Prenota appuntamento">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota appuntamento</span>
+</a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in città</h2>
+<ul class="contact-list p-0">
+<li>
+<a data-element="report-inefficiency" href="/segnalazioni/segnalazione-disservizio/crea" title="Segnala un disservizio">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio </span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<a aria-hidden="true" class="back-to-top shadow" data-attribute="back-to-top" href="#" id="example" title="Vai al inizio">
+<span class="icon icon-arrow-up-light"></span>
+</a>
+<footer class="it-footer" id="footer">
+<div class="it-footer-main">
+<div class="container">
+<div class="row">
+<div class="col-12 footer-items-wrapper logo-wrapper">
+<a class="ue-logo inactiveLink" href="">
+<img alt="logo Unione Europea" height="56" loading="lazy" src="https://italia.github.io/design-comuni-pagine-statiche/assets/images/logo-eu-inverted.svg" width="178"/>
+</a>
+<div class="it-brand-wrapper">
+<a href="https://comune.vallerano.vt.it/home" title="Vai alla Homepage">
+<img alt="Stemma" class="icon" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/3267757/ValleranoStemma.png"/>
+<div class="it-brand-text">
+<h2 class="no_toc">
+                                            Comune di Vallerano
+                                        </h2>
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Amministrazione</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.vallerano.vt.it/organi-di-governo" title="Vai a: Organi di governo">Organi di governo</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/aree-amministrative" title="Vai a: Aree amministrative">Aree amministrative</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/uffici" title="Vai a: Uffici">Uffici</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/enti-e-fondazioni" title="Vai a: Enti e fondazioni">Enti e fondazioni</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/politici" title="Vai a: Politici">Politici</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/personale-amministrativo" title="Vai a: Personale amministrativo">Personale amministrativo</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/documenti-e-dati" title="Vai a: Documenti e dati">Documenti e dati</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6 footer-items-wrapper">
+<h3 class="footer-heading-title">Servizi</h3>
+<div class="row">
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="https://comune.vallerano.vt.it/anagrafe-e-stato-civile" title="Vai a: Anagrafe e stato civile">Anagrafe e stato civile</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/cultura-e-tempo-libero" title="Vai a: Cultura e tempo libero">Cultura e tempo libero</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/vita-lavorativa" title="Vai a: Vita lavorativa">Vita lavorativa</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/imprese-e-commercio" title="Vai a: Imprese e commercio">Imprese e commercio</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/appalti-pubblici" title="Vai a: Appalti pubblici">Appalti pubblici</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/catasto-e-urbanistica" title="Vai a: Catasto e urbanistica">Catasto e urbanistica</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/turismo" title="Vai a: Turismo">Turismo</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/mobilita-e-trasporti" title="Vai a: Mobilità e trasporti">Mobilità e trasporti</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="https://comune.vallerano.vt.it/educazione-e-formazione" title="Vai a: Educazione e formazione">Educazione e formazione</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/giustizia-e-sicurezza-pubblica" title="Vai a: Giustizia e sicurezza pubblica">Giustizia e sicurezza pubblica</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/tributi-finanze-e-contravvenzioni" title="Vai a: Tributi, finanze e contravvenzioni">Tributi, finanze e contravvenzioni</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/ambiente" title="Vai a: Ambiente">Ambiente</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/salute-benessere-e-assistenza" title="Vai a: Salute, benessere e assistenza">Salute, benessere e assistenza</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/autorizzazioni" title="Vai a: Autorizzazioni">Autorizzazioni</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/agricoltura-e-pesca" title="Vai a: Agricoltura e pesca">Agricoltura e pesca</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Novità</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.vallerano.vt.it/novita/1-news" title="Vai a: Notizie">
+                                                Notizie
+                                            </a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/novita/2-comunicato-stampa" title="Vai a: Comunicati">
+                                                Comunicati
+                                            </a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/novita/3-avviso" title="Vai a: Avvisi">
+                                                Avvisi
+                                            </a>
+</li>
+</ul>
+<h3 class="footer-heading-title">Vivere il comune</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.vallerano.vt.it/luoghi" title="Vai a: Luoghi">Luoghi</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/eventi" title="Vai a: Eventi">Eventi</a>
+</li>
+</ul>
+</div>
+<div class="col-md-9 mt-md-4 footer-items-wrapper">
+<h3 class="footer-heading-title">Contatti</h3>
+<div class="row">
+<div class="col-md-4">
+<div class="footer-info">
+<address>
+                                                                                            Comune di Vallerano<br><p>Piazza A. Xerry De Caro, 13 01030 - Vallerano (VT)</p>
+<p> </p>
+<p>Conto Corrente (da utilizzare per Cittadini e Imprese)</p>
+<p>IBAN <strong>IT 65 U 07601 03200 001064115510</strong></p>
+<p> </p>
+<p>Conto Banca D’Italia (da utilizzare tra Enti pubblici)</p>
+<p>IBAN <strong>IT 25 O 01000 04306 TU0000017524</strong></p>
+<p> </p>
+                                                                                                                                        Codice fiscale: 00080930563<br/>
+                                                                                                                                        P.IVA: 00080930563<br/>
+</br></address>
+                                                                                    Tel: +390761751001<br/>
+                                                                                                                            Fax: +390761751771<br/>
+                                                                                                                            Email: <a href="mailto:segreteria@vallerano.net" title="Scrivi a: segreteria@vallerano.net">segreteria@vallerano.net</a><br/>
+                                                                                                                                                                            PEC: <a href="mailto:pec@pec.vallerano.net" title="Scrivi a: pec@pec.vallerano.net">pec@pec.vallerano.net</a><br/>
+</div>
+</div>
+<div class="col-md-4">
+<ul class="footer-list">
+<li>
+<a data-element="faq" href="/faq" title="Leggi le FAQ">Leggi le FAQ</a>
+</li>
+<li>
+<a href="/agenda-smart" title="Prenotazione appuntamento">Prenotazione appuntamento</a>
+</li>
+<li>
+<a data-element="report-inefficiency" href="/segnalazioni/segnalazione-disservizio/crea" title="Segnalazione disservizio">Segnalazione disservizio</a>
+</li>
+<li>
+<a href="/richiesta-assistenza" title="Richiesta d'assistenza">Richiesta d'assistenza</a>
+</li>
+</ul>
+</div>
+<div class="col-md-4">
+<ul class="footer-list">
+<li>
+<a href="http://www.halleyweb.com/c056054/zf/index.php/trasparenza/index/index" target='"_blank"' title="Amministrazione trasparente">Amministrazione
+                                                        trasparente</a>
+</li>
+<!-- -->
+<li>
+<a data-element="privacy-policy-link" href="/privacy" title="Informativa privacy">Informativa privacy</a>
+</li>
+<li>
+<a data-element="legal-notes" href="https://comune.vallerano.vt.it/note-legali" title="Note legali">Note legali</a>
+</li>
+<li>
+<a data-element="accessibility-link" href="https://form.agid.gov.it/view/6af42f10-0c41-11ef-ac53-f7905015fc19" target='"_blank"' title="Dichiarazione di accessibilità">Dichiarazione di
+                                                        accessibilità</a>
+</li>
+<li>
+<a href="https://comune.vallerano.vt.it/piano-miglioramento" title="Piano di miglioramento del sito">Piano di miglioramento del sito e dei servizi
+                                                </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 mt-md-4 footer-items-wrapper">
+</div>
+</div>
+<div class="row">
+<div class="col-12 footer-items-wrapper">
+<div class="footer-bottom d-flex justify-content-between">
+<a href="https://comune.vallerano.vt.it/mappa-del-sito" title="Mappa del sito">Mappa del sito</a>
+<p><span class="fs-5 align-middle">©</span> <a href="https://www.mycity.it/" target="_parent" title="Sito MyCity">MyCity</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script nonce="fZxej1suQSsMV7jnSSG66CiG3alqZt7k">
+        function showS() {
+            var a = document.querySelector("#search-display");
+            a.dispatchEvent(new Event('change'));
+        }
+    </script>
+<script src="https://maps.googleapis.com/maps/api/js?libraries=places&amp;key=AIzaSyCMQe6lO-x3pMPVNe9OqOsZxbytUfKO1JA&amp;loading=async"></script>
+</body>
+</html>

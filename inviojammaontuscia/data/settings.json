@@ -1,0 +1,105 @@
+{
+  "ai": {
+    "google_api_key": "AIzaSyCL8-U8-3_6ZDzTN6W21ChLv56jSiPYPW4",
+    "model": "gemini-2.5-flash",
+    "retry_max_attempts": 5,
+    "retry_min_wait": 20.0,
+    "retry_max_wait": 120.0,
+    "retry_multiplier": 2.0
+  },
+  "jamma": {
+    "email": {
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 465,
+      "sender_email": "jammatv@gmail.com",
+      "sender_password": "ikja mgcj pnxn qmyx",
+      "receiver_email": "news@ontuscia.it",
+      "subject_prefix": "Jamma"
+    },
+    "prompt": "Usa il contenuto per creare un articolo giornalistico in italiano. Scrivi l'articolo come un giornalista professionista, nel titolo non mettere le iniziali di ogni parola in maiuscolo, usa solo le maiuscole dove necessario e dove grammaticamente corretto (per esempio nome di paese, persona etc.). Non inviare articoli in formato HTML. Non usare elenchi e emojii. Non usare sottotitoli. Non usare il doppio asterisco per il bold. Pronto per copia incolla.",
+    "timeout": 60,
+    "keywords": [
+      "Avvisi",
+      "Novità",
+      "Novita",
+      "News",
+      "AVVISI",
+      "news",
+      "ANNOUNCEMENTS",
+      "INTERACTIVE GAMING",
+      "aktuelnosti",
+      "releases",
+      "Releases",
+      "nieuws",
+      "HEADLINES",
+      "nyheder",
+      "NYHEDER",
+      "Nyheder"
+    ],
+    "sites_no_keywords": [
+      "https://www.gamingcommission.be/nl/nieuws/recent-nieuws",
+      "https://www.gamingcommission.gov.gr/index.php/enimerosi/deltia-typou",
+      "https://www.gluecksspiel-behoerde.de/de/news"
+    ]
+  },
+  "ontuscia": {
+    "email": {
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 465,
+      "sender_email": "jammatv@gmail.com",
+      "sender_password": "ikja mgcj pnxn qmyx",
+      "receiver_email": "maurizio@ontuscia.it",
+      "subject_prefix": "Ontuscia"
+    },
+    "prompt": "Crea un articolo giornalistico in italiano. Scrivi l'articolo come un giornalista professionista. Non inviare articoli in formato HTML. Non usare elenchi e emojii. Non usare sottotitoli. Non usare il doppio asterisco per il bold.",
+    "timeout": 60,
+    "keywords": [
+      "Avvisi",
+      "Novità",
+      "Novita",
+      "News",
+      "AVVISI",
+      "news",
+      "Comunicati",
+      "COMUNICATI",
+      "COMUNICATO",
+      "Pubblicata"
+    ]
+  },
+  "giustizia": {
+    "email": {
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 465,
+      "sender_email": "jammatv@gmail.com",
+      "sender_password": "ikja mgcj pnxn qmyx",
+      "receiver_email": "news@ontuscia.it",
+      "subject_prefix": "Giustizia"
+    },
+    "prompt": "Usa il contenuto di questo documento per creare un articolo giornalistico in italiano. Scrivi l'articolo come un giornalista professionista. Non inviare articoli in formato HTML. Non usare elenchi e emojii. Non usare sottotitoli. Non usare il doppio asterisco per il bold.",
+    "timeout": 60,
+    "search_terms": [
+      "BINGO",
+      "Scommesse",
+      "awp",
+      "vlt",
+      "gioco",
+      "azzardo",
+      "lotteria",
+      "lotterie",
+      "intrattenimento",
+      "pvr",
+      "ctd",
+      "preu",
+      "tabaccheria",
+      "sala giochi",
+      "roulette",
+      "Giuoco",
+      "viterbo",
+      "(VT)"
+    ]
+  },
+  "scheduler": {
+    "interval_minutes": 1,
+    "max_duration_hours": 8
+  }
+}

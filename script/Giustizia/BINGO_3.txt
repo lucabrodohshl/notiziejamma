@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consiglio di Stato: Sentenza su Sala Giochi a Bressanone</title>
+<meta name="description" content="Il Consiglio di Stato respinge l'appello della Tourist Hotel & C. S.a.s. riguardo alla gestione di una sala giochi a Bressanone. Analisi e dettagli della sentenza.">
+<meta name="keywords" content="Consiglio di Stato, sentenza, sala giochi, Bressanone, Tourist Hotel, gioco d'azzardo, ludopatia, Provincia Autonoma di Bolzano, verificazione, limiti distanziometrici">
+</head>
+<body>
+
+<h1>Consiglio di Stato: Sentenza su Sala Giochi a Bressanone</h1>
+
+<p>Il Consiglio di Stato, in sede giurisdizionale (Sezione Sesta), ha emesso una sentenza relativa al ricorso numero di registro generale 6622 del 2018, proposto da Tourist Hotel & C. S.a.s., rappresentata dagli avvocati Francesco Cardarelli, Filippo Lattanzi e Andrea Meneghello, contro la Provincia Autonoma di Bolzano e il Comune di Bressanone, difesi rispettivamente dagli avvocati Jutta Segna, Renate Von Guggenberg, Lukas Plancker, Cristina Bernardi, Luca Graziani, Roberto Brocco e Nicola De Nigro. La sentenza riguarda la riforma della decisione del T.R.G.A. – Sezione Autonoma di Bolzano, n. 212/2018.</p>
+
+<p>La vicenda trae origine dal provvedimento della Provincia Autonoma di Bolzano del 12 maggio 2016, che ha dichiarato la decadenza dell'autorizzazione del 28 ottobre 2008, concessa alla Tourist Hotel di Tonon Giovanni & Co. S.a.s. per la gestione della sala giochi “Tourist” a Bressanone, in via Dante 28/B. La società Tourist Hotel S.a.s., succeduta alla precedente, ha impugnato tale atto dinanzi al T.R.G.A., che ha respinto il ricorso con la sentenza n. 212 del 26 giugno 2018.</p>
+
+<p>La Tourist Hotel S.a.s. ha quindi presentato appello, contestando la conformità dell’art. 5bis della Legge Provinciale n. 13 del 1992 con diversi articoli della Costituzione, tra cui gli artt. 3, 41, 117 e 118, lamentando una violazione del principio di non contestazione e una denegata giustizia. L'appellante ha inoltre sollevato dubbi sulla legittimità costituzionale della normativa provinciale per contrasto con la libertà d’impresa e il principio di uguaglianza, sostenendo che le restrizioni imposte violassero l’art. 41 della Costituzione e che vi fosse una disparità di trattamento tra esercizi commerciali con attività prevalenti diverse dalle sale giochi.</p>
+
+<p>Il Comune di Bressanone ha eccepito l’inammissibilità del ricorso di primo grado e dell’appello, mentre la Provincia Autonoma di Bolzano ha contestato nel merito le censure dedotte, chiedendo il rigetto dell’appello.</p>
+
+<p>Durante il processo, l’appellante ha allegato una perizia tecnica che evidenzierebbe un’area preclusa all’esercizio dell’attività di sala giochi pari al 99,27% della superficie totale del Comune di Bressanone. Di conseguenza, è stata chiesta una verificazione per chiarire l’esistenza di aree non ricomprese nel divieto distanziometrico.</p>
+
+<p>Il Consiglio di Stato, con ordinanza cautelare n. 4130 del 3 settembre 2018, aveva inizialmente accolto la richiesta di tutela cautelare, sospendendo l’esecutività della sentenza impugnata. Successivamente, con ordinanza collegiale n. 4897 del 17 maggio 2023, è stata disposta una verificazione ai sensi dell’art. 66 c.p.a. per valutare se l’applicazione del criterio della distanza dai siti sensibili fosse idonea a determinare una cospicua contrazione del mercato delle sale da gioco e un eventuale effetto espulsivo dal territorio del Comune di Bressanone e dei comuni confinanti.</p>
+
+<p>La verificazione, affidata al Direttore pro tempore del Dipartimento di Scienze Economiche e Aziendali dell’Università degli Studi di Padova, ha escluso l’effetto espulsivo dell’art. 5-bis della legge provinciale n. 13/1992 nel territorio di Bressanone. La verificatrice ha accertato che la sala giochi di Tourist Hotel risulta monopolista locale, con un fatturato significativo concentrato su giochi AWP, VLT e Comma 7. Inoltre, è stato rilevato che la sala giochi è situata all’interno di una fascia di rispetto nel Comune di Bressanone. Tuttavia, l'analisi ha evidenziato la presenza di un numero consistente di edifici e di una superficie significativa dove il Piano Urbanistico Comunale (PUC) consente l'attività di sala da gioco, rispettando la distanza prescritta dai siti sensibili.</p>
+
+<p>Il Consiglio di Stato ha quindi respinto l’appello, ritenendo infondata la questione di legittimità costituzionale sollevata. La sentenza evidenzia che rientra nella discrezionalità legislativa stabilire i limiti distanziometrici, con l’unico limite della ragionevolezza, e che la restrizione della libertà di iniziativa economica è giustificata dalla tutela della salute pubblica, in particolare per la prevenzione della ludopatia. La sentenza richiama la pronuncia n. 27 del 2019 della Corte Costituzionale, che ha riconosciuto le finalità socio-sanitarie delle discipline regionali sui limiti di distanza dai luoghi sensibili.</p>
+
+<p>In conclusione, il Consiglio di Stato ha respinto l’appello della Tourist Hotel & C. S.a.s., confermando la legittimità del provvedimento della Provincia Autonoma di Bolzano. Le spese del giudizio, liquidate in € 6.000,00, oltre accessori di legge, sono state poste a carico dell’appellante e a favore del Comune di Bressanone e della Provincia Autonoma di Bolzano. Anche le spese di verificazione saranno a carico dell'appellante e saranno liquidate con provvedimento separato.</p>
+
+</body>
+</html>

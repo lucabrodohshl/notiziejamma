@@ -1,0 +1,8 @@
+<link href="http://www.srij.turismodeportugal.pt/pt/media/noticias" rel="canonical"/>
+<link href="http://www.srij.turismodeportugal.pt/pt/media/noticias" hreflang="pt-pt" rel="alternate"/>
+<link href="http://www.srij.turismodeportugal.pt/en/media/news" hreflang="en" rel="alternate"/>
+<link href="/sites/default/files/css/css_gbDvffnix1Gex7dYFWhhhQH7ZQmNTlb_L4y99GuqQMY.css?delta=0&amp;language=pt-pt&amp;theme=srij&amp;include=eJxtjl0OwyAMgy_EmiMhF9KWDghKQFpvvx916h725M-2ZBkxdkE9CCdMi0rtLogyRR0NecKOh-Phg8g98UtKywk1MP0LfeQFI3fXoFgVbbPv0JVMo7Yx52QbR2eadlqzzMi3YPbxfhEtRhf6nOazMoaGjX74LA_rXKgg1c71_eUJBKBXlQ" media="all" rel="stylesheet"/>
+<input autocomplete="off" data-drupal-selector="form-xseuysytysmhe0ulymb6aju0wnwwfqtoeeptbmfiywi" name="form_build_id" type="hidden" value="form-xSEuySytysMhe0ULyMb6ajU0wNwWFQtOEEPTbMFIyWI">
+<img alt="Loading" height="45" src="http://www.srij.turismodeportugal.pt/themes/custom/srij/images/loading.svg" title="Loading" width="45"/>
+<script src="/sites/default/files/js/js_fBHJzK5QZzBwsbOUmcSiKWmwgUdTaelpCrgU28ZRoMU.js?scope=footer&amp;delta=0&amp;language=pt-pt&amp;theme=srij&amp;include=eJxtyTEOgCAMheELoT0SKQUUKNQADt5eQxgYnPr1_WhtFywP4MTuq5Su3K1JJAX3nXxxwEIO_kbVaohwsBjkLbbxasNCqcFizcHM6KXm2QaX1BxWOmHxiC8fYEFe"></script>
+<script src="/sites/default/files/js/js_sS_jTfQWmMlVDVrNkvL26cyAeUVowxx1tGK4q9yy--k.js?scope=footer&amp;delta=2&amp;language=pt-pt&amp;theme=srij&amp;include=eJxtyTEOgCAMheELoT0SKQUUKNQADt5eQxgYnPr1_WhtFywP4MTuq5Su3K1JJAX3nXxxwEIO_kbVaohwsBjkLbbxasNCqcFizcHM6KXm2QaX1BxWOmHxiC8fYEFe"></script>

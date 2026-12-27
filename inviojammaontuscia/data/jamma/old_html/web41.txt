@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="utf-8"/>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-JJYZLTXW38"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-JJYZLTXW38", {"groups":"default","page_placeholder":"PLACEHOLDER_page_location"});</script>
+<link href="https://www.mbll.ca/news-releases" rel="canonical"/>
+<meta content="Drupal 11 (https://www.drupal.org)" name="Generator"/>
+<meta content="width" name="MobileOptimized"/>
+<meta content="true" name="HandheldFriendly"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/themes/custom/mbll_ca_subtheme/favicon.ico" rel="icon" type="image/vnd.microsoft.icon"/>
+<title>News releases | Manitoba Liquor &amp; Lotteries</title>
+<link href="/sites/mbll-ca/files/css/css_u4ym_Qk4Olq5WYq6gmM0GkTw3kKnH0EPUO58HpFQ2j4.css?delta=0&amp;language=en&amp;theme=mbll_ca_subtheme&amp;include=eJx9z8FqAzEMBNAfcuJL6e8YeT3pmsrW4pF3079vUgI9lO5FMMNjQFJ26QtK4mrDFytgzGZOH7KFPFk7yDTAzTrrjuQrGn7N2wm6Ke7UWjDOkHWXA7SG9xP2oZZFL4u1R4_uPLFsMryhTwbcXWv_jGXMTfT6iqFl1bRI4sz_zf8hz-KyTLq1wOo4Ho8lUQyPtVcPnBvGrXJ9xS86WsxChL3iYPy512ZlKr4B5giWqg" media="all" rel="stylesheet"/>
+<link href="/sites/mbll-ca/files/css/css_RqXO1U__uszfKDGLwsi6XpYDEmK0IFxr59rLbfopJSY.css?delta=1&amp;language=en&amp;theme=mbll_ca_subtheme&amp;include=eJx9z8FqAzEMBNAfcuJL6e8YeT3pmsrW4pF3079vUgI9lO5FMMNjQFJ26QtK4mrDFytgzGZOH7KFPFk7yDTAzTrrjuQrGn7N2wm6Ke7UWjDOkHWXA7SG9xP2oZZFL4u1R4_uPLFsMryhTwbcXWv_jGXMTfT6iqFl1bRI4sz_zf8hz-KyTLq1wOo4Ho8lUQyPtVcPnBvGrXJ9xS86WsxChL3iYPy512ZlKr4B5giWqg" media="all" rel="stylesheet"/>
+</head>
+<body class="path-news-releases">
+<a class="visually-hidden focusable skip-link" href="#main-content">
+      Skip to main content
+    </a>
+<div data-sitewide-alert=""></div>
+<div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+<!-- Top -->
+<section id="section-top-bar">
+<div class="container">
+<div class="row">
+<div class="col-sm-12 col-md-12">
+<div class="region region-top">
+<div class="block block-block-content block-block-content775fc68c-02d5-48fc-af16-adea12e640b1" id="block-submenuproductsites">
+<div><ul><li><a href="http://www.liquormarts.ca" rel="nofollow" target="_blank">Liquor Mart</a></li><li><a href="https://www.playnow.com/mb/" rel="nofollow" target="_blank">PlayNow</a></li><li><a href="http://www.casinosofwinnipeg.com" rel="nofollow" target="_blank">Casinos of Winnipeg</a></li><li><a href="http://www.manitobavlts.ca/" rel="nofollow" target="_blank">Manitoba VLTs</a></li><li><a href="http://www.wclc.com/home.htm" target="_blank">WCLC</a></li><li><a href="https://www.playnow.com/mb/lottery/" rel="nofollow" target="_blank">Lottery Tickets</a></li><li><a href="https://www.drinksense.ca" rel="nofollow">DrinkSense</a></li><li><a href="https://www.informedgambling.ca/" rel="nofollow">Informed Gambling</a></li></ul></div>
+</div>
+<div class="search-block-form block block-search" data-drupal-selector="search-block-form" id="block-mbll-ca-subtheme-search-form-wide" role="search">
+<form accept-charset="UTF-8" action="/search/node" id="search-block-form" method="get">
+<div class="js-form-item form-item js-form-type-search form-item-keys js-form-item-keys form-no-label">
+<label class="visually-hidden" for="edit-keys">Search</label>
+<input class="form-search" data-drupal-selector="edit-keys" id="edit-keys" maxlength="128" name="keys" placeholder="Enter the terms you wish to search for." size="15" title="Enter the terms you wish to search for." type="search" value=""/>
+</div>
+<div class="form-actions js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"><input class="button js-form-submit form-submit" data-drupal-selector="edit-submit" id="edit-submit" type="submit" value="Search"/>
+</div>
+</form>
+</div>
+<div class="language-switcher-language-url block block-language block-language-blocklanguage-interface" id="block-mbll-ca-subtheme-languageswitcher" role="navigation">
+<ul class="links"><li class="fr" data-drupal-link-system-path="news-releases" hreflang="fr"><a class="language-link" data-drupal-link-system-path="news-releases" href="/fr/news-releases" hreflang="fr">Français</a></li></ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--End Top-->
+<!-- Header-->
+<header class="main-header">
+<div class="container">
+<div class="row">
+<div class="col-sm-12 col-md-12">
+<div class="region region-header">
+<div class="site-branding block block-system block-system-branding-block" id="block-mbll-ca-subtheme-site-branding">
+<div class="brand logo">
+<a class="site-branding__logo" href="/" rel="home" title="Home">
+<img alt="Manitoba Liquor and Lotteries Logo" src="/themes/custom/mbll_ca_subtheme/logo.png"/>
+</a>
+</div>
+<div class="brand site-name">
+<div class="site-branding__name">
+<div>
+          Manitoba Liquor &amp; Lotteries
+        </div>
+</div>
+</div>
+</div>
+<div class="block block-superfish block-superfishmain" id="block-mainmenu">
+<ul aria-label="Menu" class="menu sf-menu sf-main sf-horizontal sf-style-none" id="superfish-main" role="menu">
+<li class="sf-depth-1 menuparent sf-first" id="main-menu-link-contente07c6c9c-7509-4c80-87e8-dca69360fa09" role="none">
+<a aria-expanded="false" aria-haspopup="true" class="sf-depth-1 menuparent" href="/content/our-responsibilities" role="menuitem">Our Responsibilities</a>
+<ul role="menu">
+<li class="sf-depth-2 sf-no-children sf-first" id="main-menu-link-content8b5d8f0a-af75-4479-8f88-25ef63fcae65" role="none">
+<a class="sf-depth-2" href="/content/our-responsibilities#approach" role="menuitem">Our Approach</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content0f5a2306-2bbc-47bb-b0d6-df001908687b" role="none">
+<a class="sf-depth-2" href="/content/our-stories" role="menuitem">Our Stories</a>
+</li>
+<li class="sf-depth-2 menuparent" id="main-menu-link-contentfc972f04-7ea5-44f2-af19-e7a3bfe29ab3" role="none">
+<a aria-expanded="false" aria-haspopup="true" class="sf-depth-2 menuparent" href="/content/our-focus-your-safety" role="menuitem">Our Focus is on your Safety</a>
+<ul role="menu">
+<li class="sf-depth-3 sf-no-children sf-first" id="main-menu-link-contentc45616ae-9e88-4d9a-a772-e5ab81f84d78" role="none">
+<a class="sf-depth-3" href="/content/controlled-entrances" role="menuitem">Controlled Entrances</a>
+</li>
+<li class="sf-depth-3 sf-no-children sf-last" id="main-menu-link-content546afca6-8eaf-4248-811d-a0aa2eecebc7" role="none">
+<a class="sf-depth-3" href="/content/manitoba-liquor-lotteries-anti-money-laundering-program" role="menuitem">Anti-Money Laundering Program</a>
+</li>
+</ul>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content7766c708-e6ba-447c-a445-5234ff1be82f" role="none">
+<a class="sf-depth-2" href="/content/economic-impact" role="menuitem">Economic Impact</a>
+</li>
+<li class="sf-depth-2 menuparent" id="main-menu-link-contentb95bc093-5eb7-4f04-9d8a-a9dea3661428" role="none">
+<a aria-expanded="false" aria-haspopup="true" class="sf-depth-2 menuparent" href="/content/customer-well-being" role="menuitem">Customer Well-Being</a>
+<ul role="menu">
+<li class="sf-depth-3 sf-no-children sf-first" id="main-menu-link-content75130639-b725-4bf6-a1b3-f2407e3fb94e" role="none">
+<a class="sf-depth-3" href="/content/finding-help" role="menuitem">Finding Help</a>
+</li>
+<li class="sf-depth-3 sf-no-children" id="main-menu-link-content5d9a23fb-96bd-459d-af5f-c804af16ea8a" role="none">
+<a class="sf-depth-3 sf-external" href="https://www.drinksense.ca/" role="menuitem">DrinkSense</a>
+</li>
+<li class="sf-depth-3 sf-no-children" id="main-menu-link-content51aa62f1-d757-4b61-8f97-4587ca644c5f" role="none">
+<a class="sf-depth-3 sf-external" href="https://www.informedgambling.ca/" role="menuitem">Informed Gambling</a>
+</li>
+<li class="sf-depth-3 sf-no-children" id="main-menu-link-content78780bf8-aee4-4c16-981c-50efc3ae644c" role="none">
+<a class="sf-depth-3" href="/content/cannabis-facts-tips-resources" role="menuitem">Cannabis Facts, Tips &amp; Resources</a>
+</li>
+<li class="sf-depth-3 sf-no-children sf-last" id="main-menu-link-content75acedff-5e8b-4bb8-a583-ebb3420b6b92" role="none">
+<a class="sf-depth-3 sf-external" href="https://www.mbll.ca/content/social-responsibility-funding" role="menuitem">Social Responsibility Funding</a>
+</li>
+</ul>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content9b8bb3c9-23ae-437e-8d19-9ceb26d51064" role="none">
+<a class="sf-depth-2" href="/content/community-support" role="menuitem">Community Support</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content2affbfa1-2832-41d9-8c5d-80bed6430df3" role="none">
+<a class="sf-depth-2" href="/content/environmental-stewardship" role="menuitem">Environmental Stewardship</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content2c9c4faa-d3bf-492b-ac4a-5d2747276344" role="none">
+<a class="sf-depth-2" href="/content/employee-giving" role="menuitem">Employee Giving</a>
+</li>
+</ul>
+</li>
+<li class="sf-depth-1 sf-no-children" id="main-menu-link-contentac931c35-e516-4cbd-a56d-fc675327f5d0" role="none">
+<a class="sf-depth-1" href="/content/our-products" role="menuitem">Our Products</a>
+</li>
+<li class="sf-depth-1 sf-no-children" id="main-menu-link-contentce7ee124-0234-4096-ba46-e42a5bb3c123" role="none">
+<a class="sf-depth-1" href="/content/careers" role="menuitem">Careers</a>
+</li>
+<li class="sf-depth-1 menuparent" id="main-menu-link-contentac4e2f46-0188-4098-82b2-1ee49abd2255" role="none">
+<a aria-expanded="false" aria-haspopup="true" class="sf-depth-1 menuparent" href="/content/about-us" role="menuitem">About Us</a>
+<ul role="menu">
+<li class="sf-depth-2 sf-no-children sf-first" id="main-menu-link-content0e57dcd2-2758-4fa4-8037-9a441eabaf41" role="none">
+<a class="sf-depth-2" href="/content/vision-mission-purpose-goals-values" role="menuitem">Vision, Mission, Purpose, Goals &amp; Values</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content39c23081-425e-48c7-8b29-4cd0d1194d72" role="none">
+<a class="sf-depth-2" href="/content/structure-and-governance" role="menuitem">Structure &amp; Governance</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content6c082306-59e4-4fb0-84a1-506738fa44f8" role="none">
+<a class="sf-depth-2" href="/content/code-conduct-1" role="menuitem">Code of Conduct</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content988fb530-39a4-481b-8ed0-d79e452a5dba" role="none">
+<a class="sf-depth-2" href="/content/accessibility" role="menuitem">Accessibility</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content13f17c3e-02d9-4315-936c-74471c4f0edc" role="none">
+<a class="sf-depth-2" href="/content/history" role="menuitem">History</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content819afe15-ebe3-41f8-9f9f-987b300ddb5f" role="none">
+<a class="sf-depth-2" href="/content/manitoba-liquor-lotteries-land-acknowledgement" role="menuitem">Land Acknowledgement</a>
+</li>
+</ul>
+</li>
+<li class="active-trail sf-depth-1 menuparent" id="main-menu-link-contentd2dc26c4-ff7d-4d18-bfa8-b0532fa30d26" role="none">
+<a aria-expanded="false" aria-haspopup="true" class="sf-depth-1 menuparent" href="/content/media-centre" role="menuitem">Media Centre</a>
+<ul role="menu">
+<li class="active-trail sf-depth-2 sf-no-children sf-first" id="main-menu-link-content2e23b251-bc02-4ea1-a322-5facc646e0fa" role="none">
+<a class="is-active sf-depth-2" href="/news-releases" role="menuitem">News Releases</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-content353133fd-6416-4736-abad-d795ea34f665" role="none">
+<a class="sf-depth-2" href="/content/guidelines-media" role="menuitem">Guidelines</a>
+</li>
+<li class="sf-depth-2 sf-no-children" id="main-menu-link-contentd6e42e28-bb73-4da2-876d-3a5c60bc864f" role="none">
+<a class="sf-depth-2" href="/content/external-links" role="menuitem">External Links</a>
+</li>
+<li class="sf-depth-2 sf-no-children sf-last" id="main-menu-link-content14ba97f9-39e1-4997-9cd9-38c97ff3e33f" role="none">
+<a class="sf-depth-2" href="/content/reports" role="menuitem">Reports</a>
+</li>
+</ul>
+</li>
+<li class="sf-depth-1 sf-no-children" id="main-menu-link-content254e9293-202a-4ea2-8a10-d2f43ca89c81" role="none">
+<a class="sf-depth-1" href="/content/contact-us" role="menuitem">Contact Us</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!--End Header-->
+<a id="main-content"></a>
+<main role="main">
+<!-- Start Top Widget -->
+<!--End Top Widget -->
+<!-- Start Middle Widget -->
+<!--End Top Widget -->
+<!-- Page Title -->
+<section id="section-page-title">
+<div class="container">
+<div class="row">
+<div class="col-xs-12 col-sm-12 col-md-7 col-lg-7">
+<div class="region region-breadcrumb">
+<div class="block block-system block-system-breadcrumb-block" id="block-mbll-ca-subtheme-breadcrumbs">
+<nav aria-labelledby="system-breadcrumb" class="breadcrumb" role="navigation">
+<h2 class="visually-hidden" id="system-breadcrumb">Breadcrumb</h2>
+<ul>
+<li>
+<a href="/">Home</a>
+</li>
+<li>
+<a href="/content/media-centre">Media Centre</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="col-xs-12 col-sm-12 col-md-5 col-lg-5" id="page-title">
+<div id="page-title-inner">
+<div class="region region-page-title">
+<div class="block block-core block-page-title-block" id="block-mbll-ca-subtheme-page-title">
+<h1>News releases</h1>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- End Page Title ---->
+<!--Highlighted-->
+<div class="container">
+<div class="row">
+<div class="col-md-12">
+<div class="region region-highlighted">
+<div class="hidden" data-drupal-messages-fallback=""></div>
+</div>
+</div>
+</div>
+</div>
+<!--End Highlighted-->
+<!--Above Content-->
+<!--End Above Content-->
+<!-- layout -->
+<div id="wrapper">
+<!-- start: Container -->
+<div class="container">
+<!--start:content -->
+<div class="row layout">
+<!--- Start Left SideBar -->
+<!---End Right SideBar -->
+<!--- Start content -->
+<div class="content_layout">
+<div class="col-md-12">
+<div class="region region-content">
+<div class="block block-system block-system-main-block" id="block-mbll-ca-subtheme-content">
+<div class="views-element-container"><div class="view-id-news-releases js-view-dom-id-f26e87db3fdb692ee41f3ebea10df6b966862d734cfe75116a48aab1931ab909">
+<header>
+      Search news releases by keyword or date
+    </header>
+<form accept-charset="UTF-8" action="/news-releases" class="views-exposed-form" data-drupal-selector="views-exposed-form-news-releases-page-1" id="views-exposed-form-news-releases-page-1" method="get">
+<div class="js-form-item form-item js-form-type-textfield form-item-combine js-form-item-combine">
+<label for="edit-combine">Keywords</label>
+<input class="form-text" data-drupal-selector="edit-combine" id="edit-combine" maxlength="128" name="combine" size="30" type="text" value=""/>
+</div>
+<div class="js-form-item form-item js-form-type-date form-item-field-publish-date-value js-form-item-field-publish-date-value">
+<label for="edit-field-publish-date-value">Start date</label>
+<input class="form-date" data-drupal-selector="edit-field-publish-date-value" id="edit-field-publish-date-value" name="field_publish_date_value" size="30" type="date" value=""/>
+</div>
+<div class="js-form-item form-item js-form-type-date form-item-field-publish-date-value-1 js-form-item-field-publish-date-value-1">
+<label for="edit-field-publish-date-value-1">End date</label>
+<input class="form-date" data-drupal-selector="edit-field-publish-date-value-1" id="edit-field-publish-date-value-1" name="field_publish_date_value_1" size="30" type="date" value=""/>
+</div>
+<div class="form-actions js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" id="edit-actions"><input class="btn button js-form-submit form-submit" data-drupal-selector="edit-submit-news-releases" id="edit-submit-news-releases" type="submit" value="Submit"/>
+</div>
+</form>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/liquor-mart-launches-pop-store" hreflang="en">Liquor Mart Launches Pop-Up Store</a></h3></div><div class="views-field views-field-body"><div class="field-content">Today, a unique pop-up Liquor Mart opened just west of the perimeter at Portage Avenue and Festival Drive near the new Costco.</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2025-11-13T21:00:00Z">Thursday, November 13, 2025</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/bodog-blocked-operating-manitoba" hreflang="en">Bodog Blocked From Operating in Manitoba</a></h3></div><div class="views-field views-field-body"><div class="field-content">Court declares offshore gambling site has no lawful authority to offer online gambling products and services, or to advertise to persons located in Manitoba.</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2025-07-07T18:00:00Z">Monday, July 7, 2025</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/blue-bombers-betting-favourites-111th-grey-cup" hreflang="en">Blue Bombers Betting Favourites for 111th Grey Cup</a></h3></div><div class="views-field views-field-body"><div class="field-content">The Winnipeg Blue Bombers are entering Grey Cup week in Vancouver as heavy favourites on PlayNow over the injured Toronto Argonauts.
+</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2024-11-14T18:00:00Z">Thursday, November 14, 2024</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/bingo-1-million-winner-club-regent-casino" hreflang="en">BINGO! – $1 Million Winner at Club Regent Casino</a></h3></div><div class="views-field views-field-body"><div class="field-content">Monica Bouma didn’t know she had just won Canada’s largest Bingo Millions® jackpot at Club Regent Casino, she just knew she got a bingo!</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2024-04-04T20:00:00Z">Thursday, April 4, 2024</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/its-super-bowl-love-story-will-kelce-pop-question-swift" hreflang="en">It’s a (Super Bowl) Love Story: Will Kelce Pop the Question to Swift?</a></h3></div><div class="views-field views-field-body"><div class="field-content">Sunday’s Super Bowl LVIII showdown between the Kansas City Chiefs and San Francisco 49ers will be a classic, but the romance between Chiefs’ star player Travis Kelce and global megastar Taylor Swift is offering PlayNow players an intriguing series of bets.</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2024-02-06T17:00:00Z">Tuesday, February 6, 2024</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/alert-fraudulent-club-regent-casino-app" hreflang="en">ALERT: Fraudulent Club Regent Casino App</a></h3></div><div class="views-field views-field-body"><div class="field-content">Late last week, Manitoba Liquor &amp; Lotteries (MBLL) was made aware of fraudulent posts on Facebook purporting to be an online gaming app for Club Regent Casino. <br/><b>Please be aware that this a scam</b>.</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2024-01-08T18:00:00Z">Monday, January 8, 2024</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/gerry-sul-appointed-president-ceo-manitoba-liquor-lotteries" hreflang="en">Gerry Sul Appointed President &amp; CEO of Manitoba Liquor &amp; Lotteries</a></h3></div><div class="views-field views-field-body"><div class="field-content">The Manitoba Liquor &amp; Lotteries Board of Directors announced today that Gerry Sul has been appointed as the new President &amp; CEO of Manitoba Liquor &amp; Lotteries.</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2023-07-07T17:00:00Z">Friday, July 7, 2023</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/playnow-celebrates-10th-anniversary-manitoba" hreflang="en">PlayNow Celebrates 10th Anniversary in Manitoba</a></h3></div><div class="views-field views-field-body"><div class="field-content">Manitoba’s own legal gambling website PlayNow is celebrating its 10th anniversary and since its launch in January 2013, the site has seen considerable growth and success.  </div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2023-03-20T10:30:00Z">Monday, March 20, 2023</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/manitoba-liquor-lotteries-announces-departure-president-ceo" hreflang="en">Manitoba Liquor &amp; Lotteries Announces Departure of President &amp; CEO</a></h3></div><div class="views-field views-field-body"><div class="field-content">Manitoba Liquor &amp; Lotteries (MBLL) today announced that Manny Atwal, President &amp; CEO, is leaving MBLL early in the new year to pursue an opportunity in the private sector.</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2022-12-21T17:30:00Z">Wednesday, December 21, 2022</time>
+</span></span>
+</div>
+<div class="views-row">
+<div class="views-field views-field-title"><h3 class="field-content"><a href="/content/adverse-weather-leads-early-closures-reduced-hours" hreflang="und">Adverse Weather Leads to Early Closures, Reduced Hours</a></h3></div><div class="views-field views-field-body"><div class="field-content">Due to adverse weather, the Casinos of Winnipeg, Shark Club Gaming Centre, and some Liquor Mart locations will close early on Wednesday, April 13.</div></div><span class="views-field views-field-field-publish-date"><strong class="views-label views-label-field-publish-date">Published Date: </strong><span class="field-content"><time datetime="2022-04-13T17:45:00Z">Wednesday, April 13, 2022</time>
+</span></span>
+</div>
+<nav aria-labelledby="pagination-heading" class="pager" role="navigation">
+<div class="visually-hidden" id="pagination-heading">Pagination</div>
+<ul class="pagination justify-content-center js-pager__items">
+<li class="pager__item is-active">
+<a aria-current="page" class="page-link" href="?page=0" title="Current page">
+<span class="visually-hidden">
+              Current page
+            </span>1</a>
+</li>
+<li class="pager__item">
+<a class="page-link" href="?page=1" title="Go to page 2">
+<span class="visually-hidden">
+              Page
+            </span>2</a>
+</li>
+<li class="pager__item">
+<a class="page-link" href="?page=2" title="Go to page 3">
+<span class="visually-hidden">
+              Page
+            </span>3</a>
+</li>
+<li class="pager__item">
+<a class="page-link" href="?page=3" title="Go to page 4">
+<span class="visually-hidden">
+              Page
+            </span>4</a>
+</li>
+<li class="pager__item">
+<a class="page-link" href="?page=4" title="Go to page 5">
+<span class="visually-hidden">
+              Page
+            </span>5</a>
+</li>
+<li class="pager__item">
+<a class="page-link" href="?page=5" title="Go to page 6">
+<span class="visually-hidden">
+              Page
+            </span>6</a>
+</li>
+<li class="pager__item">
+<a class="page-link" href="?page=6" title="Go to page 7">
+<span class="visually-hidden">
+              Page
+            </span>7</a>
+</li>
+<li class="pager__item">
+<a class="page-link" href="?page=7" title="Go to page 8">
+<span class="visually-hidden">
+              Page
+            </span>8</a>
+</li>
+<li class="pager__item">
+<a class="page-link" href="?page=8" title="Go to page 9">
+<span class="visually-hidden">
+              Page
+            </span>9</a>
+</li>
+<li class="pager-item pager__item--ellipsis">…</li>
+<li class="pager-item pager__item--next">
+<a class="page-link" href="?page=1" rel="next" title="Go to next page">
+<span class="visually-hidden">Next page</span>
+<span aria-hidden="true">››</span>
+</a>
+</li>
+<li class="pager-item pager__item--last">
+<a class="page-link" href="?page=12" title="Go to last page">
+<span class="visually-hidden">Last page</span>
+<span aria-hidden="true">Last »</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!---End content -->
+<!--- Start Right SideBar -->
+<!---End Right SideBar -->
+</div>
+<!--End Content -->
+</div>
+</div>
+<!-- End layout -->
+<!--Start Below Content-->
+<!--End Below Content-->
+<!-- start: bottom -->
+<section class="section-bottom" id="section-bottom">
+<div class="container">
+<div class="row">
+<!-- .region-bottom-header-->
+<div class="region region-bottom-header col-xs-12 col-sm-12 col-md-12 col-lg-12">
+<div class="region region-bottom-header">
+<div class="block block-block-content block-block-content430aac9f-235f-43a4-a6e9-8cded9290350" id="block-custom-block-81">
+<div><h2>Quick Links</h2><p> </p></div>
+</div>
+</div>
+</div>
+<!-- END .region-bottom-header-->
+<!-- .region-bottom-first-->
+<div class="region region-bottom-first col-xs-12 col-sm-6 col-md-3 col-lg-3">
+<div class="region region-bottom-first">
+<div class="block block-block-content block-block-content0fb4571d-6784-46d1-b742-7bcf2adba633" id="block-custom-block-16">
+<h3>Useful Links</h3>
+<div><ul><li><a href="/content/contact-us">Contact Us</a></li><li><a href="https://www.mbll.ca/news-releases">Media | News Releases</a></li><li><a href="/content/privacy-notice">Privacy</a></li><li><a href="/node/4911">Accessibility</a></li><li><a href="https://www.mbll.ca/content/code-conduct-0">Code of Conduct</a></li><li><a href="/content/terms-and-conditions" rel="nofollow">Terms and Conditions</a></li><li><a href="http://www.mbllpartners.ca/">Doing Business With Us</a></li></ul><p> </p></div>
+</div>
+</div>
+</div>
+<!-- END .region-bottom-first-->
+<!-- .region-bottom-second-->
+<div class="region region-bottom-second col-xs-12 col-sm-6 col-md-3 col-lg-3">
+<div class="region region-bottom-second">
+<div class="block block-block-content block-block-content6a03a1e2-34aa-41fd-8387-839f4f0473e0" id="block-mbll-moreusefullinks">
+<div><h3>Regulatory Links</h3><ul><li><a href="https://lgcamb.ca/">Liquor, Gaming and Cannabis Authority of Manitoba</a></li><li><a href="https://web2.gov.mb.ca/laws/statutes/ccsm/l155.php#">The Manitoba Liquor and Lotteries Corporation Act</a></li><li><a href="https://web2.gov.mb.ca/laws/statutes/ccsm/l153.php">The Liquor, Gaming and Cannabis Control Act</a></li></ul><p> </p></div>
+</div>
+</div>
+</div>
+<!-- END .region-bottom-second-->
+<!-- .region-bottom-third-->
+<div class="region region-bottom-third col-xs-12 col-sm-6 col-md-3 col-lg-3">
+<div class="region region-bottom-third">
+<div class="block block-block-content block-block-contenta3bb9f73-c046-4355-b57c-a84982237ba6" id="block-custom-block-46">
+<h3>Our Products</h3>
+<div><ul><li><a href="http://www.liquormarts.ca/" rel="nofollow" target="_blank">Liquor Marts</a></li><li><a href="https://www.casinosofwinnipeg.com/club-regent-casino-home/" rel="nofollow" target="_blank">Club Regent Casino</a></li><li><a href="https://www.casinosofwinnipeg.com/mcphillips-station-casino-home/" rel="nofollow" target="_blank">McPhillips Station Casino</a></li><li><a href="https://www.playnow.com/mb/" rel="nofollow" target="_blank">PlayNow.com</a></li><li><a href="http://www.manitobavlts.ca/" rel="nofollow" target="_blank">Manitoba VLTs</a></li><li><a href="http://www.wclc.com/home.htm" rel="nofollow" target="_blank">Lottery Tickets</a></li></ul></div>
+</div>
+</div>
+</div>
+<!-- END .region-bottom-third-->
+<!-- .region-bottom-fourth-->
+<div class="region region-bottom-fourth col-xs-12 col-sm-6 col-md-3 col-lg-3">
+<div class="region region-bottom-fourth">
+<div class="block block-block-content block-block-contentfbe48281-c3c3-4ddf-b967-e609fc25876f" id="block-custom-block-96">
+<h3>Social Media Links</h3>
+<div><ul><li><a href="https://www.linkedin.com/company/mbliquorlotteries">Manitoba Liquor &amp; Lotteries LinkedIn</a></li><li><a href="https://www.facebook.com/MBLiquorLotteries">Manitoba Liquor &amp; Lotteries Facebook</a></li><li><a href="https://www.instagram.com/mbliquorlotteries/">Manitoba Liquor &amp; Lotteries Instagram</a></li><li><a href="https://www.youtube.com/@mbliquorlotteries">Manitoba Liquor &amp; Lotteries YouTube</a></li><li> </li><li><a href="https://www.facebook.com/casinosofwpg">Casinos of Winnipeg Facebook</a></li><li><a href="https://www.instagram.com/casinosofwpg/">Casinos of Winnipeg Instagram</a></li><li> </li><li><a href="http://facebook.com/liquormartsmb">Manitoba Liquor Mart Facebook</a></li><li><a href="https://www.instagram.com/manitobaliquormarts/">Manitoba Liquor Mart Instagram</a></li><li> </li><li><a href="https://www.facebook.com/playnowmanitoba">PlayNow Manitoba Facebook</a></li><li><a href="https://twitter.com/playnowmanitoba">PlayNow Manitoba Twitter</a></li><li> </li><li><a href="https://www.facebook.com/DrinkSenseMB">DrinkSense Facebook</a></li><li><a href="https://www.instagram.com/drinksensemb/">DrinkSense Instagram</a></li><li><a href="https://www.youtube.com/@DrinkSenseMB ">DrinkSense YouTube</a></li><li> </li><li><a href="https://www.facebook.com/share/1APKjPA3SY/?mibextid=wwXIfr">Informed Gambling Facebook</a></li><li><a href="https://www.instagram.com/informedgamblingmbll?igsh=NTVlcDRta254MGh6">Informed Gambling Instagram</a></li><li><a href="https://youtube.com/@informedgamblingmbll?si=mDf2IoUXAOFCYiav">Informed Gambling YouTube</a></li></ul></div>
+</div>
+</div>
+</div>
+<!-- END .region-bottom-fourth-->
+</div>
+</div>
+</section>
+<!--End bottom -->
+</main>
+<footer>
+<!-- start: Footer -->
+<!--End Footer -->
+<div class="section-footer" id="section-footer">
+<div class="container">
+<div class="row">
+<!-- Copyright -->
+<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+<div class="region region-copyright">
+<div class="block block-block-content block-block-contentc0bf4e4e-e837-4ebd-b576-28f3a81f01ca" id="block-custom-block-36">
+<div><p>Copyright © Manitoba Liquor and Lotteries Corporation</p>
+</div>
+</div>
+<div class="block block-geolocation-google-places-api block-geolocation-google-places-api-attribution-block" id="block-mbll-ca-subtheme-geolocationgoogleplacesapiattributionblock">
+<span id="geolocation-google-places-api-attribution"></span>
+</div>
+</div>
+</div>
+<!-- End Copyright -->
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"news-releases","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx9ktFqwzAMRX_IrSmM_Y5R7NvETLaCJafr388dY4MuzYuRzj0PF2FKG9WIFHSRZlES1FOM0lKWeqLL5e5oR5lETK3R6qauuUI1NOgqVfOGYAsK_py3A-nK-FTOCe1Ikmp0g0rB-4E2s0zEpyhlcFTTA1cLNSuoXR0-jXP98Kn1lfj8s7pZZGYEqsR3y1H9M3BlYg6RgvbpVYF_ygOcYleT4kquWRrVGUGpsH_azwY1p9lwG_cJxGjmhzJYX9GuWRf_O-2xsMiGlquNKrv5OAKzxgbU_fwxjer6Kl1l1BsfxeldDcVPpHBbxk3993sukjrjC6yL9iY","theme":"mbll_ca_subtheme","theme_token":null},"ajaxTrustedUrl":{"\/news-releases":true,"\/search\/node":true},"google_analytics":{"account":"G-JJYZLTXW38","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip"},"data":{"extlink":{"extTarget":false,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":false,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"ext","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"","extInclude":"","extCssExclude":".region-top","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"mailto","telClass":"","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":false,"extIconPlacement":"append","extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","whitelistedDomains":["liquormarts.ca","www.liquormarts.ca","casinosofwinnipeg.com","www.casinosofwinnipeg.com","informedgambling.ca","www.informedgambling.ca"],"extExcludeNoreferrer":""}},"miniorange_saml":{"base_url":"https:\/\/www.mbll.ca"},"sitewideAlert":{"refreshInterval":15000,"automaticRefresh":false},"superfish":{"superfish-main":{"id":"superfish-main","sf":{"animation":{"opacity":"show","height":"show"},"speed":"fast","autoArrows":true,"dropShadows":true},"plugins":{"smallscreen":{"cloneParent":0,"mode":"window_width"},"supposition":true,"supersubs":true}}},"user":{"uid":0,"permissionsHash":"eef026242a204808835f2119bfe2041e9471dedaa63daecd07a3c07fcb00ac87"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0-rc.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=11.2.12"></script>
+<script src="/core/misc/drupal.js?v=11.2.12"></script>
+<script src="/core/misc/drupal.init.js?v=11.2.12"></script>
+<script src="/core/misc/debounce.js?v=11.2.12"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.2.0"></script>
+<script src="/modules/contrib/advanced_shortcodes/js/accordion-a11y.js?tg0i5q"></script>
+<script src="/themes/contrib/business_responsive_theme/includes/flexslider/js/jquery.flexslider-min.js?v=1.x"></script>
+<script src="/core/misc/progress.js?v=11.2.12"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/announce.js?v=11.2.12"></script>
+<script src="/core/misc/message.js?v=11.2.12"></script>
+<script src="/core/misc/ajax.js?v=11.2.12"></script>
+<script src="/themes/contrib/business_responsive_theme/js/custom.js?tg0i5q"></script>
+<script src="/themes/contrib/business_responsive_theme/includes/smartmenus/jquery.smartmenus.min.js?v=1.x"></script>
+<script src="/modules/contrib/extlink/js/extlink.js?v=11.2.12"></script>
+<script src="/modules/contrib/google_analytics/js/google_analytics.js?v=11.2.12"></script>
+<script src="/themes/custom/mbll_ca_subtheme/js/a11y-fix.js?tg0i5q"></script>
+<script src="/modules/custom/miniorange_saml/js/testconfig.js?v=11.2.12"></script>
+<script src="/modules/contrib/sitewide_alert/js/init.js?v=11.2.12"></script>
+<script src="/modules/contrib/superfish/js/superfish.js?v=2.0"></script>
+<script src="/libraries/drupal-superfish/superfish.js?tg0i5q"></script>
+<script src="/libraries/drupal-superfish/jquery.hoverIntent.minified.js?tg0i5q"></script>
+<script src="/libraries/drupal-superfish/sfsmallscreen.js?tg0i5q"></script>
+<script src="/libraries/drupal-superfish/supersubs.js?tg0i5q"></script>
+<script src="/libraries/drupal-superfish/supposition.js?tg0i5q"></script>
+</body>
+</html>

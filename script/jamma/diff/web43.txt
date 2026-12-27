@@ -1,0 +1,17 @@
+<link href="https://www.coljuegos.gov.co/media/css/user.min.css?nxcache=1766992318" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/mod/Publicaciones/css/user.css?nxcache=1766992318" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/info/coljuegos/web/portal/css/user.min.css?nxcache=1766992318" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/mod/Bloques/css/bloqueMegamenu.css?nxcache=1766992318" rel="stylesheet" type="text/css"/>
+<input name="tk" type="hidden" value="ca99e1f2b1252a9cc99c894452cf9444"/>
+<span class="view"><span class="fa fa-eye"></span> 1326</span>
+<span class="view"><span class="fa fa-eye"></span> 4322</span>
+<span class="view"><span class="fa fa-eye"></span> 2668</span>
+<span class="view"><span class="fa fa-eye"></span> 2189</span>
+<span class="view"><span class="fa fa-eye"></span> 2585</span>
+<span class="view"><span class="fa fa-eye"></span> 1499</span>
+<span class="view"><span class="fa fa-eye"></span> 2905</span>
+<span class="view"><span class="fa fa-eye"></span> 2998</span>
+<span class="view"><span class="fa fa-eye"></span> 3533</span>
+<span class="view"><span class="fa fa-eye"></span> 4117</span>
+<span aria-hidden="true" class="fa fa-volume-up fa-2x" data-token="dfab13b29897842dbaba6ac08873f75b" data-url="https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&amp;lTipo=vozme" id="vozme"></span>
+<script src="https://www.coljuegos.gov.co/mod/Publicaciones/js/user.js?nxcache=1766992318"></script>

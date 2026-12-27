@@ -1,0 +1,108 @@
+<style id="cky-style-inline">[data-cky-tag]{visibility:hidden;}</style><input id="my_form_nonce" name="my_form_nonce" type="hidden" value="16d55dd3bd"/><input name="_wp_http_referer" type="hidden" value="/novita/"/><link href="https://comune.montaltodicastro.vt.it/wp-content/uploads/2024/09/cropped-stemma-montalto-32x32.png" rel="icon" sizes="32x32"/>
+                        391 notizie trovate in ordine di pubblicazione
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.montaltodicastro.vt.it/wp-content/uploads/2026/06/Immagine-1.jpg" title="Immagine"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        NOTIZIE                    </span>
+<span class="data">26 GIU 2026</span>
+</div>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/festival-vulci-2026-museo-archeologico-di-vulci-e-castello-dellabbadia/">
+<h3 class="h5 card-title u-grey-light">FESTIVAL VULCI 2026 – Museo archeologico di Vulci e Castello dell’Abbadia</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Al via dal 4 luglio il Festival Vulci 2026. L'evento si terrà nella suggestiva cornice del Museo Archeologico di Vulci e del Castello dell’Abbadia. L'ingresso è gratuito.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<span class="data">25 GIU 26</span>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/convocazione-consiglio-comunale-29-06-2026/">
+<h3 class="h5 card-title u-grey-light">Convocazione Consiglio Comunale – 29/06/2026</h3>
+                        Si comunica la convocazione del Consiglio Comunale per il giorno 29/06/2026 seduta straordinaria                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="allerta" class="rounded-top img-fluid img-responsive" src="https://comune.montaltodicastro.vt.it/wp-content/uploads/2025/09/allerta.png" title="allerta"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        NOTIZIE                    </span>
+<span class="data">24 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/allerta-meteo-24-04-2026/">
+<h3 class="h5 card-title u-grey-light">Allerta Meteo 24/04/2026</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        E' diramata l'allerta meteo, con validità dalla tarda mattinata didomani, venerdì 15 Maggio 2026 e per le successive 24-36 ore.                    </p>
+<span class="data">19 GIU 26</span>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/avviso-selezione-rilevatori-statistici-per-il-censimento-permanente-della-popolazione-2026/">
+<h3 class="h5 card-title u-grey-light">Avviso selezione rilevatori statistici per il censimento permanente della popolazione 2026</h3>
+                        Si comunica l'apertura dei termini per candidarsi alla selezione, per soli titoli e con riserva per i dipendenti comunali, volta a formare la graduatoria dei rilevatori per il Censimento permanente della popolazione 2026.                    </p>
+<img alt="avviso 1" class="rounded-top img-fluid img-responsive" src="https://comune.montaltodicastro.vt.it/wp-content/uploads/2025/09/avviso-1.jpg" title="avviso-1"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">16 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/avviso-pubblico-manifestazione-di-interesse-per-procedura-negoziata-lavori-di-manutenzione-e-pronto-intervento-su-stradale-e-marciapiedi/">
+<h3 class="h5 card-title u-grey-light">Avviso pubblico: Manifestazione di interesse per procedura negoziata lavori di manutenzione e pronto intervento su stradale e marciapiedi</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Pubblicato l’avviso per la manifestazione di interesse, per la sottoscrizione di un contratto triennale di accordo quadro per l’esecuzione dei lavori di manutenzione e pronto intervento su strade e marciapiedi nel territorio Comunale                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="farmacia img" class="rounded-top img-fluid img-responsive" src="https://comune.montaltodicastro.vt.it/wp-content/uploads/2024/08/farmacia-img.jpg" title="farmacia-img"/> </div>
+<span class="data">15 GIU 26</span>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/servizio-di-guardia-medica-turistica-montalto-marina-3/">
+<h3 class="h5 card-title u-grey-light">Servizio di Guardia Medica Turistica – Montalto Marina</h3>
+                        Attivo il Servizio di Guardia Medica Turistica a Montalto Marina Luglio 2026. Per emergenze chiamare il 118.                    </p>
+<span class="data">11 GIU 26</span>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/imu-2026-conferma-aliquote/">
+<h3 class="h5 card-title u-grey-light">IMU 2026 – Conferma aliquote</h3>
+                        Si informa la cittadinanza che, con Deliberazione del Consiglio Comunale n. 60 del 23 dicembre 2025, avente ad oggetto "Aliquote Imposta Municipale Propria (IMU) 2026 – Conferma", sono state confermate per l'anno 2026 le aliquote e le detrazioni IMU.                    </p>
+<img class="rounded-top img-fluid img-responsive" src="https://comune.montaltodicastro.vt.it/wp-content/uploads/2026/05/Gemini_Generated_Image_nbuqd0nbuqd0nbuq.png" title="Gemini_Generated_Image_nbuqd0nbuqd0nbuq"/> </div>
+<span class="data">10 GIU 26</span>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/avviso-iscrizione-servizio-refezione-scolastica-a-s-2026-2027-aviso-scadenza/">
+<h3 class="h5 card-title u-grey-light">Avviso iscrizione servizio refezione scolastica A.S. 2026/2027 – Avviso scadenza</h3>
+                        Iscrizioni alla refezione scolastica (infanzia/primaria) in scadenza il 30 giugno 2026. Domande online h24. Servizio attivo solo per chi si iscrive nei termini ed è in regola con i pagamenti.                    </p>
+<img class="rounded-top img-fluid img-responsive" src="https://comune.montaltodicastro.vt.it/wp-content/uploads/2026/05/Gemini_Generated_Image_cy9h6vcy9h6vcy9h.png" title="Gemini_Generated_Image_cy9h6vcy9h6vcy9h"/> </div>
+                        NOTIZIE                    </span>
+<span class="data">10 GIU 26</span>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/avviso-iscrizioni-servizio-di-trasporto-scolastico-a-s-2026-2027-avviso-di-scadenza/">
+<h3 class="h5 card-title u-grey-light">Avviso iscrizioni servizio di trasporto scolastico – A.S. 2026/2027 – Avviso di scadenza</h3>
+                        Iscrizioni al trasporto scolastico A.S. 2026/27 in scadenza il 30 giugno 2026. Domande online h24. Servizio attivo solo per chi si iscrive entro i termini e in regola con i pagamenti.                    </p>
+<img class="rounded-top img-fluid img-responsive" src="https://comune.montaltodicastro.vt.it/wp-content/uploads/2026/06/Immagine.png" title="Immagine"/> </div>
+<span class="data">10 GIU 26</span>
+<a class="text-decoration-none" href="https://comune.montaltodicastro.vt.it/novita/open-day-cie-aperture-straordinarie-solo-per-i-residenti-titolari-di-carta-didentita-cartacea/">
+<h3 class="h5 card-title u-grey-light">OPEN DAY CIE – Aperture straordinarie solo per i residenti titolari di carta d’identità cartacea</h3>
+                        Apertura straordinaria per richiedere la CIE su appuntamento il  12 e 19 Giugno 2026 dalle 15.00 alle 18.00.                    </p>

@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="/images/favicon.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/images/favicon.png" rel="icon" sizes="16x16" type="image/png"/>
+<meta content="#da532c" name="msapplication-TileColor"/>
+<meta content="#ffffff" name="theme-color"/>
+<title>Latest news | Gambling Regulatory Authority of Ireland</title>
+<meta content="website" property="og:type">
+<meta content="Latest news" property="og:title">
+<meta content="https://www.grai.ie/news" property="og:url">
+<meta content="Gambling Regulatory Authority of Ireland" property="og:site_name">
+<meta content="en_US" property="og:locale">
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Latest news" name="twitter:title"/>
+<link href="https://www.grai.ie" rel="home">
+<link href="https://www.grai.ie/news" rel="canonical">
+<link href="https://www.grai.ie/news" rel="prev"/>
+<link href="https://www.grai.ie/news" rel="next"/>
+<link href="https://www.grai.ie/humans.txt" rel="author" type="text/plain"/>
+<title> Latest news</title>
+<link href="/fonts/figtree.css" rel="stylesheet"/>
+<link as="style" href="https://www.grai.ie/build/assets/app-Cjm5i2Ew.css" rel="preload"><link href="https://www.grai.ie/build/assets/app-Cjm5i2Ew.css" rel="stylesheet"/>
+<!-- Start Google Tag Manager -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-K303BLBF7D"></script>
+<script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-K303BLBF7D');
+    </script>
+<!-- End Google Tag Manager -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+            (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "q7m6blidpz");
+        </script>
+<!-- End Microsoft Clarity -->
+</link></link></link></meta></meta></meta></meta></meta></head>
+<body class="bg-white font-figtree leading-normal text-black relative min-h-screen overscroll-none flex flex-col">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+<iframe height="0" src="https://www.googletagmanager.com/ns.html?id=G-K303BLBF7D" style="display:none;visibility:hidden" width="0">
+</iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="flex-grow flex flex-col" id="public-app">
+<div>
+<cookie-banner class="flex-grow"></cookie-banner>
+</div>
+<div aria-label="skip links">
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-yellow-400 text-black px-4 py-2 rounded-md" href="#main">
+    Skip to main content
+</a>
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-yellow-400 text-black px-4 py-2 rounded-md" href="#navigation">
+    Skip to navigation
+</a>
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-yellow-400 text-black px-4 py-2 rounded-md" href="#footer">
+    Skip to footer
+</a>
+</div>
+<nav aria-label="Main navigation" id="navigation" role="navigation">
+<app-header>
+<template #logo="">
+<app-logo class="lg:pb-4"></app-logo>
+</template>
+<template #left-nav="">
+<public-left-navigation :items='[{"id":"34d46fc2-632c-48dd-8d5e-06ba025fdd14","title":"About GRAI","url":"\/about-grai","children":[{"id":"8f368ac8-73b4-46ea-8263-1ca348fb4670","title":"About GRAI","url":null,"children":[{"id":"3ab71bba-871f-435a-9705-ca5536eab1ef","title":"Who we are","url":"\/about-grai\/who-we-are","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"d2dad8fb-5d1c-46b4-a5d6-ee2675730b68","title":"What we do","url":"\/about-grai\/what-we-do","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"606e7eea-3e44-44ad-b97a-950022b54584","title":"Authority Members","url":"\/about-grai\/authority-members","children":[],"depth":3,"index":2,"count":3,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"1a49edf9-b892-4150-8074-fa8ba5946cdd","title":"Management Team","url":"\/about-grai\/management-team","children":[],"depth":3,"index":3,"count":4,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"809edce0-0c4f-4dc3-b1d7-86a401ac97a4","title":"Legislation &amp; Powers","url":"\/about-grai\/legislation-powers","children":[],"depth":3,"index":4,"count":5,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"2d18807b-f185-4f5a-afbd-6abfdade5eb6","title":"Finance &amp; Payments","url":"\/about-grai\/finance-payments1","children":[],"depth":3,"index":5,"count":6,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"6a803b6b-6ff6-48b8-b231-7c7cb890f31f","title":"Careers","url":"\/about-grai\/careers","children":[],"depth":3,"index":6,"count":7,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"4f167a00-23bb-428a-962e-920494761d19","title":"Contact Us","url":"\/contact-us\/general-enquiries","children":[],"depth":3,"index":7,"count":8,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":0,"count":1,"first":true,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":1,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"277b7c72-eb90-4cfd-ac89-1ff52e2031ba","title":"News &amp; Publications","url":"\/news-publications","children":[{"id":"a625d0b5-631e-43cc-923f-387f071a3024","title":"News","url":null,"children":[{"id":"fce65629-9c7c-4852-9203-b52e1e961d53","title":"Newsletters","url":"\/news-publications\/news-publications-2","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"125b650a-19d1-4bfb-ae61-b4716fede425","title":"Memorandums of Understanding","url":"\/news-publications\/published-fois","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"a43e7024-1227-4c05-b8ff-13c4fadad2b5","title":"Strategy Statement","url":"\/news-publications\/annual-reports-related-docs","children":[],"depth":3,"index":2,"count":3,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"bac0a876-d0d7-4102-a8a1-f6ca67f6f9e0","title":"Consultations","url":"\/news-publications\/published-consultations","children":[],"depth":3,"index":3,"count":4,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"a17f6f64-c8a4-417f-bbf1-cb79299cc256","title":"Latest news","url":"\/news","children":[],"depth":3,"index":4,"count":5,"first":false,"last":false,"is_current":true,"is_parent":false,"is_external":false},{"id":"46fe2b50-4f6b-462a-8783-38f3121935c6","title":"Notice of intent to apply","url":"\/notices-of-intent-to-apply","children":[],"depth":3,"index":5,"count":6,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":true,"is_external":false},{"id":"708fcaa9-edb9-4468-ad49-e9d40d423dc5","title":"Research","url":null,"children":[{"id":"b6e8a8fb-310c-450c-8fd8-b9c8927ea9e7","title":"Research","url":"\/research\/research-2","children":[],"depth":3,"index":0,"count":1,"first":true,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"abadf1b3-7557-4a3e-8c85-06b364072d6f","title":"Guidance","url":"\/advertising-guidance","children":[{"id":"5f5e7f87-a894-4515-8732-24278e31836b","title":"Guidance on Obligations (B2C)","url":"\/guidance-on-relevant-obligations","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"7cea0611-fc1d-4707-8c96-69a1e546ffec","title":"Guidance on Advertising Obligations","url":"\/guidance-on-advertising-obligations","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"5479641a-9798-47bc-b3d6-53048716c326","title":"Licence Application Guidance","url":"\/licensing-regulation\/business-to-consumer-licenses\/licensing-phasing","children":[],"depth":3,"index":2,"count":3,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":2,"count":3,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":1,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":true,"is_external":false},{"id":"a01cba03-eabb-47eb-b1cc-4247442512c1","title":"Gambling Safety","url":"\/gambling-safety","children":[{"id":"c941e8da-bf32-435e-89f9-33f994d2188c","title":"Protecting the Public","url":null,"children":[{"id":"eb05d145-190d-4c66-913e-e4c5a1dce07b","title":"Public","url":"\/gambling-safety\/protecting-the-public\/public","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"5360ac14-ea58-4331-9401-ecdb95eab033","title":"Children","url":"\/gambling-safety\/protecting-the-public\/children","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"92b70bf8-36cf-4179-9dcf-14df584d7c03","title":"Young People","url":"\/gambling-safety\/protecting-the-public\/young-people","children":[],"depth":3,"index":2,"count":3,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"4afe88c7-511e-4c9a-86de-b2b12381da7b","title":"Players Safety","url":"\/gambling-safety\/protecting-the-public\/players-safety","children":[],"depth":3,"index":3,"count":4,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"5ace379b-7c40-4e06-8cd0-dd5b9f38df36","title":"Understand Your Gambling","url":null,"children":[{"id":"b70e677f-d321-4c7a-893c-4892e6ffb3b0","title":"Safeguarding from Gambling Harm","url":"\/gambling-safety\/understand-your-gambling\/safeguarding-from-gambling-harm","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"e1da8649-a85d-406f-a438-c64ec3efecd8","title":"Identifying Gambling Harm","url":"\/gambling-safety\/understand-your-gambling\/identifying-gambling-harm","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"cb885f7a-7bec-49df-9981-a01c6b68a86e","title":"Pinpoint Your Triggers","url":"\/gambling-safety\/understand-your-gambling\/pinpoint-your-triggers","children":[],"depth":3,"index":2,"count":3,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"775e85e9-f443-4845-8d41-eeafae6168cc","title":"Problem Gambling Severity Index","url":"\/gambling-safety\/understand-your-gambling\/problem-gambling-severity-index","children":[],"depth":3,"index":3,"count":4,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"df14d067-f9bd-4818-bb91-41eae6a2d118","title":"Get Help","url":"\/gambling-safety\/understand-your-gambling\/get-help","children":[],"depth":3,"index":4,"count":5,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"381d8844-142d-440f-9d27-4d87bf6a8d80","title":"Protection Tools","url":"\/gambling-safety\/understand-your-gambling\/protection-tools","children":[],"depth":3,"index":5,"count":6,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"91fd2795-6711-40ab-b1bd-ab9cf0f73da0","title":"Parental Advice","url":"\/parental_advice","children":[{"id":"c3cf5057-0ff7-41ff-9812-f7db5c4f53ad","title":"Gambling and Young People","url":"\/gambling-and-young-people","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"8d031d11-cf88-4c74-9638-02809f6798ef","title":"Talking to your Child about Gambling","url":"\/talking-to-your-child-about-gambling","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"766300fa-feb5-4075-8d44-6333308d5147","title":"If you think your Child is Gambling","url":"\/if-you-think-your-child-is-gambling","children":[],"depth":3,"index":2,"count":3,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"d504f46b-8021-49da-8a2a-0ab30d6ef747","title":"Signs of Gambling in Teenagers","url":"\/signs-of-gambling-in-teenagers","children":[],"depth":3,"index":3,"count":4,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":2,"count":3,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":1,"index":2,"count":3,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"24f4f430-88ea-45fb-b3be-35fec1729d3a","title":"Social Impact Fund","url":"\/social-impact-fund","children":[{"id":"6e1d9244-2e70-430d-bbef-7fc56d52ff0e","title":"Social Impact Fund","url":null,"children":[{"id":"d34cab7f-1ac7-48f7-bb66-eeece73564e1","title":"What is it?","url":"\/social-impact-fund\/what-is-it","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"4edc0b25-55b6-41f7-9e41-86cf972320ee","title":"Funding Strategy","url":"\/social-impact-fund\/funding-strategy","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"f10b9b82-fe85-4ca5-a99d-60881fdc10f0","title":"Who can apply?","url":"\/social-impact-fund\/who-can-apply","children":[],"depth":3,"index":2,"count":3,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"60c02bee-14e9-41fa-a9ac-ed5d7a0d371e","title":"Consultation Overview","url":"\/social-impact-fund\/social-impact-fund-call-for-input","children":[],"depth":3,"index":3,"count":4,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":0,"count":1,"first":true,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":1,"index":3,"count":4,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"ed299f31-6a3c-45ee-83a3-3e355c599b46","title":"Licensing","url":"\/licensing-regulation","children":[{"id":"080ba2a7-cecb-4eb5-87fd-5c9632fb6662","title":"Licensing","url":null,"children":[{"id":"c0b72550-d373-4a9b-a1dc-1085c8f3fa4f","title":"Business to Consumer Licenses (B2C)","url":"\/licensing-regulation\/business-to-consumer-licenses","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"49e75610-d9fd-460a-9934-b9c3809c995c","title":"Business to Business Licenses (B2B)","url":"\/licensing-regulation\/b2b","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"8e588ea5-870c-4921-be56-60ed606dbfcb","title":"Charitable\/Philanthropic Licenses","url":"\/licensing-regulation\/charitable-philanthropic","children":[],"depth":3,"index":2,"count":3,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"ba76f41c-86f4-477c-893d-4a9fe0cde50c","title":"Existing Licensees","url":"\/licensing-regulation\/existing-licenses","children":[],"depth":3,"index":3,"count":4,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"9c53e095-9bce-46db-a40a-f780bdaa1704","title":"Exemptions","url":"\/licensing-regulation\/business-to-consumer-licenses\/b-exemptions","children":[],"depth":3,"index":4,"count":5,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"973bb45b-cff1-451c-ae98-66c6e50f02b1","title":"Glossary, Definitions &amp; Scenarios","url":"\/licensing-regulation\/glossary","children":[],"depth":3,"index":5,"count":6,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"ca99c425-1733-4e1c-9b66-8bc33138b0b4","title":"Join the Operators Mailing List","url":"\/licensing-regulation\/licensing","children":[],"depth":3,"index":6,"count":7,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"a8458b17-23e3-4f48-a559-1b4712b495f5","title":"Licensing Applications","url":null,"children":[{"id":"e765dc29-1225-4551-96a8-2fc335fd18d1","title":"Licence Application Guidance","url":"\/licensing-regulation\/business-to-consumer-licenses\/licensing-phasing","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"9ca8aea3-423b-40e5-aef3-9ad7c8b2def9","title":"Application Forms and Templates","url":"\/licensing-regulation\/applications-forms_and_templates","children":[],"depth":3,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"36239f1e-b9f9-4fe6-b1a1-ebd1ed0de0e5","title":"Questions post Webinar","url":"\/licensing-regulation\/questions-post-webinar","children":[],"depth":3,"index":2,"count":3,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":1,"count":2,"first":false,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"f9d1e8ef-1e34-47b7-b59d-ac6577dfb1dd","title":"Monitoring","url":null,"children":[{"id":"caa80607-fc44-4159-a2ec-20a492e55a7e","title":"Enforcement","url":"\/initial-holding-page","children":[],"depth":3,"index":0,"count":1,"first":true,"last":false,"is_current":false,"is_parent":false,"is_external":false},{"id":"de2f517a-fba7-4845-b83f-660dc51ad1b8","title":"Compliance","url":"\/licensing-regulation\/compliance","children":[],"depth":3,"index":1,"count":2,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":2,"index":2,"count":3,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}],"depth":1,"index":4,"count":5,"first":false,"last":true,"is_current":false,"is_parent":false,"is_external":false}]'></public-left-navigation>
+</template>
+<template #right-nav="">
+<public-right-navigation></public-right-navigation>
+</template>
+</app-header>
+</nav>
+<div class="">
+<div class="max-w-7xl mx-auto px-2 lg:px-6">
+<nav aria-label="Breadcrumb" class="flex px-2 py-3">
+<ol class="flex items-center flex-wrap" role="list">
+<!-- Show first breadcrumb on small screens -->
+<li class="sm:hidden">
+<a class="underline hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 mr-2" href="/">
+                                    Home
+
+                                </a>
+                                &gt;
+                            </li>
+<!-- Separator (visible only if there's more than one breadcrumb) -->
+<!-- Show all breadcrumbs on larger screens -->
+<li class="hidden sm:flex">
+<div class="flex items-center">
+<a class="underline hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2" href="/">
+                                    Home
+                                </a>
+</div>
+</li><li class="hidden sm:flex">
+<div class="flex items-center">
+<p class="mx-2"> &gt; </p>
+<a class="underline hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 current" href="/news">
+                                    Latest news
+                                </a>
+</div>
+</li>
+<!-- Show last breadcrumb on small screens -->
+<li class="sm:hidden">
+<a class="underline hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-2" href="/news">
+                                    Latest news
+                                </a>
+</li>
+</ol>
+</nav>
+</div>
+</div>
+<main class="flex-grow" id="main">
+<div class="mx-auto max-w-7xl sm:px-6 lg:px-8 mb-4">
+<h1 class="font-bold text-4xl py-8 px-4 sm:px-0">Latest news</h1>
+<div class="grid grid-cols-1 gap-x-8 gap-y-10 lg:grid-cols-4 px-4 sm:px-0">
+<form action="/news" class="lg:col-span-1" method="get">
+<div class="mb-8">
+<div class="flex justify-between">
+<p class="block text-lg font-semibold">
+                Filters
+            </p>
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2" href="/news">
+    
+        Reset filters
+    
+</a>
+</div>
+<div class="relative mt-2">
+<label class="block text-black sr-only" for="search">
+<span>Type to search for latest news.</span>
+</label>
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center">
+</div>
+<input class="border border-black py-2 shadow-sm focus:border-2 focus:ring focus:ring-yellow-500 w-full pl-1" id="search" name="search" placeholder="Search ..." type="text"/>
+</div>
+<div class="flex flex-col my-6">
+<label class="block text-black" for="sort">
+<span>Sort by:</span>
+</label>
+<select class="mt-2 relative w-full bg-white border border-black shadow-sm pr-10 py-3 text-left cursor-default outline-none focus:border-2 focus:ring focus:ring-yellow-500 disabled:bg-gray-100" id="sort" name="sort" placeholder="" value="date:desc">
+<option value="date:desc">Updated (newest)</option>
+<option value="date:asc">Updated (oldest)</option>
+<option value="title:asc">Title (A-Z)</option>
+<option value="title:desc">Title (Z-A)</option>
+</select>
+</div>
+</div>
+<div class="mb-4">
+<label class="block text-black mb-4">
+<span>Topic:</span>
+</label>
+<div class="grid gap-4">
+<show-more-list :expand="false" :max-items="7">
+<template #default="">
+<div class="flex">
+<input class="rounded text-primary-green p-3 border-black focus:border-2 focus:outline-transparent focus:ring-2 focus:ring-offset-0 focus:ring-yellow-500 checked:checkbox-custom-bg-image" id="interest_governance" name="interests[]" type="checkbox" value="governance"/>
+<label class="block text-black ml-3 min-w-0 flex-1" for="interest_governance">
+<span>Governance</span>
+</label>
+</div>
+<div class="flex">
+<input class="rounded text-primary-green p-3 border-black focus:border-2 focus:outline-transparent focus:ring-2 focus:ring-offset-0 focus:ring-yellow-500 checked:checkbox-custom-bg-image" id="interest_legislation" name="interests[]" type="checkbox" value="legislation"/>
+<label class="block text-black ml-3 min-w-0 flex-1" for="interest_legislation">
+<span>Legislation</span>
+</label>
+</div>
+<div class="flex">
+<input class="rounded text-primary-green p-3 border-black focus:border-2 focus:outline-transparent focus:ring-2 focus:ring-offset-0 focus:ring-yellow-500 checked:checkbox-custom-bg-image" id="interest_licensing" name="interests[]" type="checkbox" value="licensing"/>
+<label class="block text-black ml-3 min-w-0 flex-1" for="interest_licensing">
+<span>Licensing</span>
+</label>
+</div>
+<div class="flex">
+<input class="rounded text-primary-green p-3 border-black focus:border-2 focus:outline-transparent focus:ring-2 focus:ring-offset-0 focus:ring-yellow-500 checked:checkbox-custom-bg-image" id="interest_support-and-advice" name="interests[]" type="checkbox" value="support-and-advice"/>
+<label class="block text-black ml-3 min-w-0 flex-1" for="interest_support-and-advice">
+<span>Support and advice</span>
+</label>
+</div>
+</template>
+</show-more-list>
+</div>
+</div>
+<button class="inline-flex items-center cursor-pointer px-6 py-2 font-bold whitespace-nowrap motion-safe:transition border bg-primary-button border-transparent text-black hover:bg-black hover:text-white focus:outline-none focus:border-black focus:border-2 focus:ring-2 focus:ring-yellow-500 disabled:bg-orange disabled:text-black disabled:opacity-25 w-full justify-center" type="submit">
+    
+        Update results
+    
+</button>
+</form>
+<div class="lg:col-span-3 px-4 sm:px-0">
+<h2 class="font-extrabold text-2xl pb-4">
+                    24 results
+                </h2>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/grai-signs-memorandum-of-understanding-with-alderney-gambling-control-commission">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzLzIwMjYuMDQuMjktYWxkZXJuZXktZ2FtYmxpbmctY29udHJvbC1jb21tLXNpZ25pbmctMi5qcGc/2026.04.29-alderney-gambling-control-comm-signing-2.jpg?fit=crop&amp;s=524314d2d105cd67582eb57a49da2996" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/grai-signs-memorandum-of-understanding-with-alderney-gambling-control-commission">
+                GRAI signs Memorandum of Understanding with Alderney Gambling Control Commission
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">Anne Marie Caulfield, CEO of the Gambling Regulatory Authority of Ireland (GRAI), welcomed the Executive Director of the Alderney Gambling Control Commission, Andrew Gellatly, to the GRAI offices today to sign a Memorandum of Understanding between the two regulatory bodies.The MOU sets out a cooperative framework of cooperation and collaboration between the GRAI and the Channel Islands authorities with the aim of strengthening their working relationship across all aspects of gambling regulation.With the licensing function of the GRAI commenced and under way, MOUs are important to ensure that close collaboration with other Authorities ensures a consistent approach across counterpart jurisdictions. Upon welcoming the agreement, Anne Marie Caulfield, CEO of the GRAI, said: “The working relationship between Ireland and the Channel Islands is one that shares a common foundation of proportionate, innovative and professional regulation of gambling activities in both jurisdictions, and today’s signing of the Memorandum of Understanding signifies our commitment to working side by side with the Alderney Gambling Control Commission to protect the public.As the GRAI begins to issue licenses this coming summer, we look to counterpart regulators like the Alderney Gambling Control Commission to provide guidance and support, and we are grateful to Andrew and his team for their ongoing assistance as we continue to fulfil our public health mandate in protecting the most vulnerable in society, particularly young people.”</p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">29 Apr 26</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/grai-signs-memorandum-of-understanding-with-alderney-gambling-control-commission">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/grai-welcomes-launch-of-thegameplanhubie">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzL3RoZS1nYW1lcGxhbi0yLnBuZw/the-gameplan-2.png?fit=crop&amp;s=68155725fd39e11395b56124032522c8" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/grai-welcomes-launch-of-thegameplanhubie">
+                GRAI welcomes launch of thegameplanhub.ie
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">The Gambling Regulatory Authority of Ireland (GRAI) welcomes the launch of the Gameplan (www.thegameplanhub.ie), a new initiative designed to tackle gambling-related harm in sport.The initiative, which is supported by the Gambling Awareness Trust, offers practical tools for athletes, coaches and clubs to navigate the risks of modern gambling.Speaking of the launch of thegameplanhub.ie, Anne Marie Caulfield Chief Executive of the GRAI said:“The GRAI welcomes this initiative as a timely and necessary contribution to reducing gambling‑related harm within Irish sport. Protecting the integrity of sport and safeguarding the wellbeing of athletes, particularly young people, are central aspects of the GRAI’s mandate.Peer‑driven education, informed by lived experience, is a vital component in helping clubs and sporting organisations identify the warning signs of problem gambling and support members who need help with their gambling. The GRAI commends all partners involved in developing this programme; it is a valuable complement to the wider regulatory framework that will ensure a safer and more accountable gambling environment in Ireland.”</p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">24 Apr 26</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/grai-welcomes-launch-of-thegameplanhubie">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/applications-for-licensing-now-open">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzL29wZW4tZm9yLWxpY2Vuc2luZy16b29tZWQtb3V0LnBuZw/open-for-licensing-zoomed-out.png?fit=crop&amp;s=989f0efb6cc03e600ddf89f3827e3591" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/applications-for-licensing-now-open">
+                Licensing Application System Opens
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">The GRAI is pleased to announce that applications are now open for the following licence types:  Remote Betting LicenceRemote Betting Intermediary LicenceIn-Person Betting LicenceApplicants can now access the Operator Portal to register and begin the application process.For further information see  here </p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">09 Feb 26</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/applications-for-licensing-now-open">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/minister-jim-ocallaghan-signs-commencement-order-paving-the-way-for-grai-to-open-for-remote-and-in-person-licensing-applications">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/minister-jim-ocallaghan-signs-commencement-order-paving-the-way-for-grai-to-open-for-remote-and-in-person-licensing-applications">
+                Minister O'Callaghan signs Commencement Order for Licensing to open
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">Minister Jim O'Callaghan signs Commencement Order paving the way for GRAI to open for remote and in-person licensing applicationsThe Gambling Regulatory Authority of Ireland opens its new licensing regime for online and in-person betting licensesNew regulations require background checks, premises inspections, and notices of intent for all prospective gambling and betting operators4 February 2026 – Minister for Justice, Home Affairs and Migration, Jim O’Callaghan TD has today signed a commencement order which allows for the Gambling Regulatory Authority of Ireland (GRAI) to begin accepting and processing applications for remote and in-person betting licences in line with the Gambling Regulation Act 2024. The order also commences other key elements of the Act, including the enforcement and complaints functions that will underpin the new licensing framework.The Authority has formally agreed to open for the operation of in-person and online betting, with effect from Monday 9th February 2026, marking a milestone for the GRAI’s regulatory and oversight capabilities.Potential licensees will now undergo a centralised application system in which applicants provide information to the GRAI which is thoroughly examined and vetted before a licence is granted. A phased approach for different licence types, including remote, in-person, and remote betting intermediary licences, will be undertaken to ensure an efficient transition.Prospective licensees must meet suitability requirements to ensure that operators are fit and proper to hold the licence concerned, can demonstrate the capacity to provide the gambling activity (including funding any winnings), and that winning will be funded from lawful activities.    This new framework will ensure that operators are promoting responsible gambling practices and that the most vulnerable in society, especially children, are protected from gambling harms.Paul Quinn, Chairperson of the GRAI, said: “I welcome the commencement by Minister O’Callaghan of the GRAI’s licensing function, which will provide the Authority with the statutory and legislative powers to regulate the gambling industry.“Ensuring that operators are transparent and comply with regulatory requirements underpins the entirety of the licensing framework and keeps our public health mandate at its core.“The GRAI’s Strategy Statement 2025 – 2027 outlines the importance of an effective, efficient, and proportionate licensing regime, and this is the foundation of a well-regulated gambling environment in Ireland.”Anne Marie Caulfield, CEO of the GRAI, said: “Today marks a monumental step in the GRAI’s regulatory journey, one that will enable us to fulfil the legislative requirements entrusted to us.“I want to thank the Licensing and ICT teams for their hard work over the past year; their thorough crafting of the new licensing regime will ensure that only reputable operators become licensed in Ireland and, as a result, the public will be safeguarded from gambling harm.“I would also like to thank Minister O’Callaghan and his officials for their support in progressing the necessary orders to allow us to open for licensing.”“The GRAI looks forward to receiving the first applications for licenses as we implement a comprehensive and robust process. I would encourage all operators to engage with the new process as early as possible to ensure that their application can be processed in a timely manner.”Ends.</p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">04 Feb 26</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/minister-jim-ocallaghan-signs-commencement-order-paving-the-way-for-grai-to-open-for-remote-and-in-person-licensing-applications">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/problem-gambling-higher-among-those-exposed-to-gambling-as-children-report">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzL2VzcmkteDIzLnBuZw/esri-x23.png?fit=crop&amp;s=d82c81f0fa5459093248ef49d473afd4" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/problem-gambling-higher-among-those-exposed-to-gambling-as-children-report">
+                Problem gambling higher among those exposed to gambling as children
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">Problem gambling higher among those exposed to gambling as children Problem gambling is much more likely among people exposed to gambling as children, according to research conducted by the ESRI’s Behavioural Research Unit and commissioned by the Gambling Regulatory Authority of Ireland. The study found that rates of problem gambling are significantly higher among people who gambled as children, whose parents gambled, or whose parents had positive attitudes towards gambling.‘Problem gambling’ means that a person’s gambling disrupts and damages their life, with negative impacts on finances, wellbeing and social circles. The research gathered anonymous online responses from a representative sample of more than 1,600 adults. The researchers compared current gambling behaviour with childhood experiences, controlling for social background. The data revealed a strong link. Those who gambled as a child were almost twice as likely to suffer from problem gambling. Having a parent who gambled increased the likelihood of problem gambling by one third, while parental attitudes to gambling had a similarly large effect. People who both gambled as children and had a parent who gambled a lot were four times more likely to suffer from problem gambling.The majority of the sample had engaged in at least some form of gambling when under 18 years old. The most common forms were slot machines, scratch cards, horse or dog betting, gambling amongst friends, bingo and lotteries.Anne Marie Caulfield, CEO of the Gambling Regulatory Authority of Ireland, said, “This research provides clear evidence of the long-term potential harms resulting from childhood exposure to gambling. It reinforces the importance of a well-regulated gambling sector that protects children and those vulnerable to gambling harm. It also points to the need for awareness and education among our young people, their parents, and guardians on gambling related harms."To coincide with the release of this report, the GRAI have published advice for parents on how best to approach the topic of gambling and associated dangers with their children on our website. This advice was developed in collaboration with the HSE Addiction Services and provides a useful tool for parents.”The full report can be found here</p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">27 Jan 26</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/problem-gambling-higher-among-those-exposed-to-gambling-as-children-report">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/grai-launch-2025-2027-strategy-statement">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzL25ldy1waG90by5wbmc/new-photo.png?fit=crop&amp;s=b98380fb16a933a6b1dd5bf8f6f48f33" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/grai-launch-2025-2027-strategy-statement">
+                GRAI launch 2025-2027 Strategy Statement
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">15 October 2025 – The Gambling Regulatory Authority of Ireland (GRAI) today published its Statement of Strategy for 2025 to 2027, setting out its strategic priorities over the next three years as it establishes a robust regulatory and licensing regime for the gambling sector and delivers on its public protection mandate.Established on a statutory basis in March 2025, the Gambling Regulation Act 2024 sets out the framework and legislative basis for the GRAI which will operate as an independent, self-financing regulator under the remit of the Department of Justice, Home Affairs and Migration.Minister Jim O’Callaghan TD, Minister for Justice, Home Affairs and Migration launched the new Strategy alongside Mr Paul Quinn, Chair of the Authority, and Anne Marie Caulfield, CEO of the GRAI.The Statement of Strategy sets out the GRAI’s priorities over the next three years with particular focus on six functional areas with related strategic goals reflecting the GRAI’s legislative mandate:1.      Licensing2.      Monitoring and Compliance3.      Enforcement4.      Consumer Protection and Awareness5.      People, Organisation, and Governance6.      Digital First Each goal is supported by objectives and deliverables which will guide the GRAI’s progress through to 2027.Jim O’Callaghan TD, Minister for Justice, Home Affairs Migration said: “I commend the Gambling Regulatory Authority of Ireland on the publication of its first Statement of Strategy, which is an important milestone for the Authority, the gambling sector in Ireland and for the wider public.“This strategy is not just about regulation; it is about educating the public, protecting those vulnerable to gambling harm, and ensuring that the industry operates to the highest standards of integrity and social responsibility. As Minister for Justice, Home Affairs and Migration I am committed to supporting the Authority in delivering on its mandate.”Paul Quinn, Chairperson of the GRAI, said: “As a newly established independent regulator, we have been entrusted with a vital public mandate: to ensure that gambling in Ireland is conducted in a safe, fair, and transparent manner, with the interests of individuals, families, and the wider community at its heart.“Our work is grounded in the principles of prevention, protection, and evidence-based regulation. This Statement of Strategy sets out the roadmap to delivering a modern, fair, and trusted regulatory regime that reflects the constantly evolving nature of gambling and the expectations of the Irish public.“Establishing the new licensing arrangements, compliance management, and enforcement functions during the term of this Strategy is central to reducing the likelihood of gambling harms and will underpin a well-regulated gambling market in Ireland.”Anne Marie Caulfield, CEO of the GRAI, said: “The Statement of Strategy outlines the vision, mission, and values of the Regulator through to 2027. Each goal within the Strategy outlines a thorough approach to our main functions, from building a robust licensing regime that will ensure operators are consistently adhering to standards to supporting research and educational initiatives that enhance our capabilities as a Regulator”.The GRAI’s Statement of Strategy 2025 – 2027 has been approved by the Minister for Justice, Home Affairs and Migration and we look forward to achieving our strategic goals together.”The full Statement of Strategy can be viewed here: English version / Irish version </p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">15 Oct 25</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/grai-launch-2025-2027-strategy-statement">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/grai-teams-up-with-usi-to-consult-on-the-national-students-survey">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzL3VzaS5wbmc/usi.png?fit=crop&amp;s=5b8b366a5ec23bdca05ff1f89ad154d6" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/grai-teams-up-with-usi-to-consult-on-the-national-students-survey">
+                GRAI teams up with USI to consult on the National Students Survey
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">The GRAI over the past number of months has been assisting and consulting with the Union of Students in Ireland on the 2025 National Student Survey. This is a very important piece of work and the results of the survey will inform policy for the students union and the regulator. Researchers at Aontas na Mac Léinn in Éirinn (formerly Union of Students Ireland -USI) and the School of Biomedical Sciences at Ulster University have developed this online survey to investigate gambling behaviours, drug use, and mental health in third level students on the Island of Ireland. The survey takes approximately 15 minutes to complete and consists of the following sections: a demographics section, a section on gambling behaviour, a section on drug use, and a section on mental health. Ethical approval has been granted by the School of Biomedical Sciences Ethics Filter Committee at Ulster University. This study is completely anonymous. There is an optional prize draw to thank you for your participation. If you would like to be included in that draw, you will be given the option to be taken to a different website at the end of the survey to enter your details to ensure that the information you provide in the survey remains anonymous.You can take part in the survey here </p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">25 Sep 25</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/grai-teams-up-with-usi-to-consult-on-the-national-students-survey">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/report-on-the-conclusion-of-the-national-stakeholder-consultation-regarding-social-impact-fund-needs">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzL3NpZi1uZXdzLTIucG5n/sif-news-2.png?fit=crop&amp;s=700c3a37533f65f90946ec8600442459" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/report-on-the-conclusion-of-the-national-stakeholder-consultation-regarding-social-impact-fund-needs">
+                Report on  the National Stakeholder Consultation regarding Social Impact Fund needs published
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">This report represents the findings of a national stakeholder consultation commissioned by the Gambling Regulatory Authority of Ireland (GRAI) in partnership with Pobal, to inform the strategic direction of the new Social Impact Fund. The fund represents a critical opportunity to deliver a coordinated, system level response to gambling-related harm in Ireland and to address the longstanding gaps in prevention, treatment and recovery supports.This consultation marks the first stage in the development of the fund’s investment strategy. Its purpose was to identify priority areas for action drawing on the lived, professional and organisational experiences of those most directly affected by or working to address gambling harm.A broader public consultation, including input on the structure of the statutory annual contribution from licensed gambling operators will follow. The findings presented here reflect the views and insights of consultation participants and do not represent prevalence data or formal evaluations. Recognising the escalating scale and complexity of gambling-related harm in Ireland, the consultation was designed to provide a grounded, context specific needs analysis. Five tailored stakeholder questionnaires were completed by 162 respondents and five focus group workshops engaged 54 participants across key sectors. These included individuals with lived experience of gambling addiction, affected family members, gambling counsellors, residential and community-based treatment providers, NGOs and academic researchers. This mixed-methods approach generated rich qualitative insights to inform the national strategy. Findings across all groups highlight a strong consensus that while valuable work is underway, the national response to gambling harm remains limited in scale, inconsistently coordinated and marked by service and policy gaps. The absence of a dedicated national framework and unified referral pathways were recurring concerns. Participants viewed the Social Impact Fund as a foundational mechanism to strengthen infrastructure, address service gaps and invest in sustainable responses.Read the full report: here</p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">19 Sep 25</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/report-on-the-conclusion-of-the-national-stakeholder-consultation-regarding-social-impact-fund-needs">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/ptsb-launches-new-in-app-gambling-block">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzL3B0c2IucG5n/ptsb.png?fit=crop&amp;s=10360b4bd01d3fbb21fc98b36cff14a4" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/ptsb-launches-new-in-app-gambling-block">
+                PTSB launches new in-app gambling block
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">The Gambling Regulatory Authority of Ireland is pleased to learn that PTSB, one of Ireland's biggest retail banks has announced that they will now offer a digital voluntary block for customers who wish to stop card transactions involving gambling.On welcoming the announcement of the initiative , CEO of the Gambling Regulatory Authority of Ireland, Anne Marie Caulfield said: ‘’We very much welcome PTSB’s introduction of an in-app gambling block, this represents a proactive and valuable Consumer Protection measure  helping to reduce the risk of gambling -related harms.’’The Gambling Regulator has had engagement with the Irish Banking Culture Board, the Irish Banking and Payments Federation and individual banks over the past number of months to encourage as many financial institutions as possible to offer these blocking facilities as a consumer protection measure for their customers suffering from gambling harm or who wish to take a break from gambling.This means that PTSB now join Bank of Ireland, AIB, EBS and Revolut in offering their customers a gambling blocking facility. The GRAI offers practical advice on ways in which to limit exposure to gambling including bank blocking, gambling blocking software and limiting advertising online, available on our website here.Many Gambling operators also offer exclusion systems for their customers that want to step back from gambling. Following the establishment of the GRAI in March, we are now working on the design and development of the National Gambling Exclusion Register, so that it will be operational as soon as possible following the commencement of our licensing function. The obligation on online operators to interact with the register is set out in the Act. We will also continue to work with stakeholders to build on these initiatives and ensure greater support and guidance is in place for those that need them. For more information on Gambling Safety please click hereFor the full PTSB announcements please click   here </p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">25 Jul 25</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/ptsb-launches-new-in-app-gambling-block">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex border-t py-6 h-[150px] sm:h-[225px]">
+<a class="contents" href="/news/gambling-regulator-publishes-licensing-application-guidance">
+<img class="object-cover rounded-lg w-[180px] mr-8" onerror="this.onerror=null; this.src='/images/fallback-image.png'; this.alt='Fallback Image'; this.style='object-fit: contain; background: #dff2f2; padding: 1rem'; " src="/img/asset/YXNzZXRzL2d1aWRhbmNlLTIuMC5wbmc/guidance-2.0.png?fit=crop&amp;s=f83d8aa7a3c32425e602e3c5d9c4581a" style="object-position: "/>
+</a>
+<div class="flex flex-col w-full min-w-0">
+<div class="w-full">
+<a class="font-semibold text-[14px] sm:text-[22px] text-pretty overflow-hidden text-ellipsis line-clamp-2 text-primary-green-light hover:underline focus:underline focus:text-black focus:bg-yellow" href="/news/gambling-regulator-publishes-licensing-application-guidance">
+                Gambling Regulator publishes licensing application guidance
+            </a>
+</div>
+<div class="hidden sm:flex">
+<p class="line-clamp-3 overflow-hidden text-ellipsis">As we prepare for the commencement of licensing in the coming months the Gambling Regulatory Authority of Ireland has published Licensing Application Guidance to assist operators and future licensees familiarise themselves with the licensing process and the various steps to successfully submit their licence application. Under the Gambling Regulation Act 2024, providers of gambling activities operating in Ireland or providing gambling products / gambling related services to consumers in Ireland will require a gambling licence granted by the GRAI. The initial focus is on opening for certain Business-to-Consumer licence applications. Applications for Business-to Business gambling licences and licences for charitable and philanthropic purposes will be accepted at a later stage. Please refer to the licensing section for details of those who require a licence and the phased opening for gambling licence applications.We intend to accept online applications for both in-person and remote Business-to Consumer Betting licences later this year. In the interim, existing and prospective gambling operators are encouraged to apply for and renew licensing under existing arrangements with the Revenue Commissioners, under the Betting Act 1931 and the Gaming and Lotteries Act 1956. Lottery licence and permit applications will continue to be assessed by the District Courts and An Garda Síochána respectively until new licensing arrangements are in place.You can view the document in full here and familiarise yourself with the approach. The Gambling Regulator will be here to assist with the process and licensing queries can be addressed to: licensing@grai.ie </p>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<p class="hidden sm:flex">10 Jul 25</p>
+<div class="text-left sm:text-right">
+<a class="text-primary-link block cursor-pointer font-bold underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 ml-auto" href="/news/gambling-regulator-publishes-licensing-application-guidance">
+    
+        Read more &gt;
+    
+</a>
+</div>
+</div>
+</div>
+</div>
+<nav class="flex items-center justify-between border-t mb-6 px-4 sm:px-0">
+<div class="-mt-px flex w-0 flex-1">
+<span class="inline-flex items-center border-t-2 border-transparent pr-1 pt-4 font-medium text-gray-500 cursor-not-allowed">
+                
+                Previous
+            </span>
+</div>
+<div class="hidden md:-mt-px md:flex">
+<a aria-current="page" class="inline-flex items-center bg-primary-green text-white mt-4 mx-2 py-2 px-3 underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2" href="https://www.grai.ie/news?page=1">1</a>
+<a class="inline-flex items-center text-black mt-4 mx-2py-2 px-3 underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2" href="https://www.grai.ie/news?page=2">2</a>
+<a class="inline-flex items-center text-black mt-4 mx-2py-2 px-3 underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2" href="https://www.grai.ie/news?page=3">3</a>
+</div>
+<div class="-mt-px flex w-0 flex-1 justify-end">
+<a class="inline-flex items-center text-blue mt-4 pr-1 text-sm underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2" href="https://www.grai.ie/news?page=2">
+                Next
+                
+            </a>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</main>
+<footer class="mt-auto" id="footer" role="contentinfo">
+<div class="mt-16">
+<help-us-improve></help-us-improve>
+</div>
+<div class="w-100 border-t pl-2 sm:pl-0 bg-primary-grey">
+<div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8 relative">
+<div class="flex flex-col lg:justify-between lg:items-center lg:flex-row">
+<div class="items-center md:items-start my-10 justify-between">
+<div class="space-y-1 text-center md:text-left">
+<a class="block cursor-pointer text-black underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 md:inline-flex text-left py-1 md:py-0 mr-4" href="/dataprotection" role="button">
+    
+        Privacy Notice
+    
+</a>
+<a class="block cursor-pointer text-black underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 md:inline-flex text-left py-1 md:py-0 mr-4" href="/accessibility-statement/accessibility" role="button">
+    
+        Accessibility Statement
+    
+</a>
+<a class="block cursor-pointer text-black underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 md:inline-flex text-left py-1 md:py-0 mr-4" href="/cookie-policy" role="button">
+    
+        Cookie Policy
+    
+</a>
+</div>
+<div class="space-y-1 text-center md:text-left">
+<a class="block cursor-pointer text-black underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 md:inline-flex text-left py-1 md:py-0 mr-4" href="https://www.grai.ie/about-grai/careers" role="button">
+    
+        Careers
+    
+</a>
+<a class="block cursor-pointer text-black underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 md:inline-flex text-left py-1 md:py-0 mr-4" href="/terms_conditions" role="button">
+    
+        Operator Portal T&amp;Cs
+    
+</a>
+</div>
+</div>
+<div class="mb-2 md:text-center flex justify-between mr-3 sm:mr-0">
+<div class="mr-10">
+<p class="text-left">Follow us</p>
+<a aria-label="Follow us on LinkedIn (opens in a new tab)" class="inline-block focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-offset-2 mr-6 mt-2" href="https://www.linkedin.com/company/gambling-regulatory-authority-of-ireland/?viewAsMember=true" target="_blank">
+<img alt="linkedin Icon" class="w-8 h-8" src="/images/linkedin_icon.png" srcset="/images/linkedin_icon.png"/>
+</a>
+<a aria-label="Follow us on X (opens in a new tab)" class="inline-block focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-offset-2 mr-6 mt-2" href="https://x.com/GambRegIRL/status/1860643249708286450?mx=2" target="_blank">
+<img alt="X Icon" class="w-8 h-8" src="/images/x_icon.png" srcset="/images/x_icon.png"/>
+</a>
+</div>
+<a class="inline-block focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-offset-2" href="/">
+<img alt="Image of Gambling Regulatory Authority of Ireland" src="/images/logo.png" srcset="/images/logo.png"/>
+</a>
+</div>
+</div>
+</div>
+<div class="bg-primary-grey">
+<div class="mx-auto max-w-7xl sm:px-6 lg:px-8 py-3 flex relative">
+<a class="block font-bold cursor-pointer text-black underline decoration-1 underline-offset-2 hover:decoration-2 focus:outline-none focus:bg-yellow-500 focus:decoration-2 text-sm no-underline" href="/" role="button">
+    
+        © Gambling Regulatory Authority of Ireland 2026
+    
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<link href="https://www.grai.ie/build/assets/public-Bjm-2mcl.js" rel="modulepreload"/><link href="https://www.grai.ie/build/assets/axios-DFRVI9hP.js" rel="modulepreload"/><script src="https://www.grai.ie/build/assets/public-Bjm-2mcl.js" type="module"></script>
+</body>
+</html>

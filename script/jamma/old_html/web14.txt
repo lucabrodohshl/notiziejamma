@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="da">
+<head>
+<meta charset="utf-8"/>
+<noscript><style>form.antibot * :not(.antibot-message) { display: none !important; }</style>
+</noscript><meta content="Drupal 10 (https://www.drupal.org)" name="Generator"/>
+<meta content="width" name="MobileOptimized"/>
+<meta content="true" name="HandheldFriendly"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script data-culture="da" id="CookieConsent" src="https://policy.app.cookieinformation.com/uc.js" type="text/javascript"></script>
+<link href="/themes/custom/spillemyndigheden_theme/favicon.ico" rel="icon" type="image/vnd.microsoft.icon"/>
+<title>Nyheder | Spillemyndigheden</title>
+<link href="/uploads/css/css_MCXsSM_0oeac-1BvIsGjATiKwD3VJ4U2G_uYxuCbx5o.css?delta=0&amp;language=da&amp;theme=spillemyndigheden_theme&amp;include=eJxlyUEOwyAMBdELofhIEYQPWAKMbNMot2_VVaVuZvHmEgVl3Sv2I3PsUsP1Q0ulKsyCLe4d45mZa0PGPL1hgIpM_9y9oIWtEU_2YI85BqVoCC_GbfTtMSTvjnAjFdFxJhE317joT96ZWTvh" media="all" rel="stylesheet"/>
+<link href="/uploads/css/css_060gZKFwgygfnoaMpYUrMJoEX-DNfq-7b22wuMNTjbs.css?delta=1&amp;language=da&amp;theme=spillemyndigheden_theme&amp;include=eJxlyUEOwyAMBdELofhIEYQPWAKMbNMot2_VVaVuZvHmEgVl3Sv2I3PsUsP1Q0ulKsyCLe4d45mZa0PGPL1hgIpM_9y9oIWtEU_2YI85BqVoCC_GbfTtMSTvjnAjFdFxJhE317joT96ZWTvh" media="all" rel="stylesheet"/>
+<script data-category-consent="cookie_cat_statistic" data-consent-src="//assets.adobedtm.com/58ae824d9566/80df8514e1ed/launch-4a2aa959dda3.min.js" src="//"></script>
+</head>
+<body class="path-nyheder has-glyphicons">
+<a class="visually-hidden focusable skip-link" href="#main-content">
+      Gå til hovedindhold
+    </a>
+<div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+<header class="navbar navbar-default container" id="navbar">
+<div class="navbar-header">
+<div class="region region-navigation-top">
+<section class="language-switcher-language-url block block-language block-language-blocklanguage-interface clearfix" id="block-sprogvaelger" role="navigation">
+<h2 class="block-title">Sprogvælger</h2>
+<ul class="links"><li aria-current="page" class="en is-active" data-drupal-link-system-path="nyheder"> <a class="language-link" data-drupal-link-system-path="nyheder" href="/en/news" hreflang="en">EN</a></li><li aria-current="page" class="da is-active" data-drupal-link-system-path="nyheder"> <a aria-current="page" class="language-link is-active" data-drupal-link-system-path="nyheder" href="/nyheder" hreflang="da">DA</a></li><li aria-current="page" class="kl is-active" data-drupal-link-system-path="nyheder"> <a class="language-link" data-drupal-link-system-path="nyheder" href="/kl/nyheder" hreflang="kl">KL</a></li></ul>
+</section>
+</div>
+<div class="region region-navigation">
+<nav aria-labelledby="block-primarymenu-menu" class="dl-menuwrapper hidden-md hidden-lg" id="block-primarymenu">
+<h2 class="visually-hidden" id="block-primarymenu-menu">Primary menu</h2>
+<ul class="menu menu--test-primary-menu nav">
+<li>
+<span>Virksomheder og foreninger</span>
+<ul>
+<li>
+<span class="js-add-link-desc">1. kolonne (spilområder)</span>
+<ul>
+<li>
+<a class="main-menu-lottery" data-drupal-link-system-path="node/269" href="/almennyttigt-lotteri" title="Se, hvordan du ansøger om tilladelse til almennyttigt lotteri">Almennyttigt lotteri</a>
+</li>
+<li>
+<a class="main-menu-onlinecasino" data-drupal-link-system-path="node/22" href="/onlinekasino" title="Ansøgning om tilladelse, og hvad du skal være særligt opmærksom på">Onlinekasino</a>
+</li>
+<li>
+<a class="main-menu-betting" data-drupal-link-system-path="node/283" href="/vaeddemaal" title="Information om tilladelser, tekniske krav, certificering og lovgivning">Væddemål</a>
+</li>
+<li>
+<a class="main-menu-revenue-limited" data-drupal-link-system-path="node/460" href="/indtaegtsbegraensede-tilladelser" title="Indtægtsbegrænsede tilladelser til onlinekasino og væddemål">Indtægtsbegrænsede tilladelser</a>
+</li>
+<li>
+<a class="main-menu-poker" data-drupal-link-system-path="node/25" href="/poker" title="Se, hvad du skal være opmærksom på, når du ansøger om bevilling og har fået en bevilling">Poker</a>
+</li>
+<li>
+<a class="main-menu-slots" data-drupal-link-system-path="node/281" href="/spilleautomater" title="Information om tilladelser, gebyrer og lovgivning">Spilleautomater</a>
+</li>
+<li>
+<a class="main-menu-casino" data-drupal-link-system-path="node/234" href="/kasinoer" title="Kasinoer i Danmark og information om tekniske krav, certificering og  gebyrer">Kasinoer</a>
+</li>
+<li>
+<a class="main-menu-bingo" data-drupal-link-system-path="node/1111" href="/landbaseret-bingo" title="Se, hvordan du søger tilladelse til at udbyde landbaseret bingo.">Landbaseret bingo</a>
+</li>
+<li>
+<a class="main-menu-lottery-mono" data-drupal-link-system-path="node/404" href="/lotteri-monopoler" title="Alt du skal vide som monopolspiludbyder af lotteri">Lotteri - monopoler</a>
+</li>
+<li>
+<a class="main-menu-vendor" data-drupal-link-system-path="node/1056" href="/spilleverandoer" title="Se, hvordan du søger en tilladelse som spilleverandør">Spilleverandør</a>
+</li>
+</ul>
+</li>
+<li>
+<span>2. kolonne</span>
+<ul>
+<li>
+<span>Spillemyndigheden for virksomheder</span>
+<ul>
+<li>
+<a data-drupal-link-system-path="node/388" href="/spillemyndighedens-maerkningsordning">Spillemyndighedens mærkningsordning </a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/687" href="/ansvarligt-spil">Ansvarligt spil </a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/367" href="/sanktioner-og-anmeldelse-af-ulovligt-spil">Sanktioner og anmeldelse af ulovligt spil </a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/368" href="/spiludbydere-med-tilladelse">Spiludbydere med tilladelse</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/390" href="/markedsfoering-af-spil">Markedsføring af spil</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/612" href="/retningslinjer-anvendelse-af-logo-og-brand-spillemyndighedens-services-stopspillet-og-rofus">Anvendelse af logo og brand for StopSpillet og ROFUS</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/453" href="/bekaempelse-af-hvidvask">Bekæmpelse af hvidvask</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/372" href="/ansvar-vedroerende-matchfixing">Matchfixing</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/419" href="/spil-i-groenland">Spil i Grønland</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/385" href="/andre-spil">Andre spil</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/432" href="/klagevejledning">Klagevejledning</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/755" href="/tilsyn-og-reaktioner">Tilsyn og reaktioner</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<span>Borgere og spillere</span>
+<ul>
+<li>
+<span class="behandlingssteder_main_menu js-add-link-desc">1. kolonne (ikoner)</span>
+<ul>
+<li>
+<a class="behandlingssteder_main_menu" data-drupal-link-system-path="gratis-behandling-af-spilafhængighed-ludomani" href="/gratis-behandling-af-spilafh%C3%A6ngighed-ludomani" title="Find behandlingssteder for spilafhængighed">Søg behandling</a>
+</li>
+<li>
+<a class="rofus_main_menu" data-drupal-link-system-path="node/688" href="/spil-ansvarligt" title="Find information om de forskellige muligheder, du kan benytte til at spille ansvarligt">Spil ansvarligt</a>
+</li>
+<li>
+<a class="klage_main_menu" data-drupal-link-system-path="node/383" href="/hvis-du-vil-klage-over-et-spil-som-du-har-deltaget-i" title="Se, hvem du kan klage til, hvis du vil klage over et spil, du har deltaget i">Vil du klage?</a>
+</li>
+</ul>
+</li>
+<li>
+<span>2. kolonne (Hvad kan vi hjælpe med?)</span>
+<ul>
+<li>
+<span>Hvad kan vi hjælpe med?</span>
+<ul>
+<li>
+<a data-drupal-link-system-path="node/392" href="/spillemyndighedens-maerke">Spillemyndighedens mærke</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/382" href="/rofus">ROFUS</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/710" href="/stopspillet-hjaelpelinje-om-spilafhaengighed-ludomani">StopSpillet</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/1023" href="/styrpaaspillet-vidensplatform-om-spilafhaengighed-ludomani">StyrPåSpillet - vidensplatform om spilafhængighed (ludomani)</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/757" href="/mistanke-om-ulovligt-spil-0">Mistanke om ulovligt spil?</a>
+</li>
+<li>
+<a data-drupal-link-system-path="tilladelsesindehavere" href="/tilladelsesindehavere" title="Se en liste over udbydere med tilladelse til onlinespil">Tilladelsesindehavere - onlinespil</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/838" href="/faq-verificering-og-dokumentationskrav">FAQ: Verificering og dokumentationskrav </a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/364" href="/reklamer">Reklamer</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/486" href="/skinbetting-og-lootboxes-gaming-eller-gambling">Skinbetting og lootboxes</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/644" href="/salgsfremmende-foranstaltninger-med-gennemspilskrav">Gennemspilskrav</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/889" href="/faq-om-hvidvask">FAQ om hvidvask</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/800" href="/aningaasanoortarnequnitsiguk-stopspillet-aningaasanoornermut-uerineq-ludomani-pillugu-ikiuisarfik">AningaasanoortarneqUnitsiguk (StopSpillet)</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/807" href="/rofus-0">ROFUS pillugu kalaallisut atuarit</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<span>Presse og publikationer</span>
+<ul>
+<li>
+<a data-drupal-link-system-path="node/230" href="/pressepolitik">Pressepolitik</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/285" href="/spillemyndighedens-udgivelser">Spillemyndighedens udgivelser</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/958" href="/publikationer-om-spilmarkedet">Publikationer om spilmarkedet</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/957" href="/politiske-aftaler">Politiske aftaler</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/513" href="/nyhedsbrev">Nyhedsbrev og pressemeddelelser</a>
+</li>
+</ul>
+</li>
+<li>
+<span>Om Spillemyndigheden</span>
+<ul>
+<li>
+<a data-drupal-link-system-path="node/272" href="/hvem-er-spillemyndigheden">Hvem er Spillemyndigheden?</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/378" href="/lovgrundlag">Lovgrundlag</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/227" href="/ledige-stillinger">Ledige stillinger</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/344" href="/privatlivspolitik">Privatlivspolitik</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/407" href="/cookiepolitik">Cookiepolitik</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/923" href="/privatlivspolitik-rofus">Privatlivspolitik for ROFUS</a>
+</li>
+<li>
+<span>Vores arbejde</span>
+</li>
+<li>
+<a data-drupal-link-system-path="node/357" href="/udstedelse-af-tilladelser-og-lobende-tilsyn">Udstedelse af tilladelser og løbende tilsyn</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/358" href="/ulovligt-spil">Ulovligt spil</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/359" href="/spillemyndigheden-sikrer-ansvarligt-spil">Ansvarligt spil</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/360" href="/markedsfoering">Markedsføring</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/361" href="/hvidvaskbekaempelse">Hvidvaskbekæmpelse</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/362" href="/matchfixing">Matchfixing</a>
+</li>
+<li>
+<span>Vores samarbejder</span>
+</li>
+<li>
+<a data-drupal-link-system-path="node/354" href="/internationale-samarbejder">Internationale samarbejder</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/356" href="/samarbejder-med-andre-myndigheder">Samarbejder med andre myndigheder</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/355" href="/samarbejder-med-organisationer">Samarbejder med organisationer</a>
+</li>
+</ul>
+</li>
+<li>
+<span>Aktuelt</span>
+<ul>
+<li>
+<a aria-current="page" class="is-active" data-drupal-link-system-path="nyheder" href="/nyheder" title="Spillemyndighedens nyhedsarkiv">Nyheder</a>
+</li>
+<li>
+<a href="/statistik/statistik-4-kvartal-2022">Statistik</a>
+</li>
+<li>
+<a data-drupal-link-system-path="informationer" href="/informationer" title="En liste over de informationer Spillemyndigheden har publiceret">Informationer</a>
+</li>
+<li>
+<a data-drupal-link-system-path="afgoerelser" href="/afgoerelser">Domme og afgørelser</a>
+</li>
+</ul>
+</li>
+<li>
+<span>Kontakt</span>
+<ul>
+<li>
+<a data-drupal-link-system-path="node/349" href="/kontakt">Kontakt</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/930" href="/stopmatchfixing-indberet-mistanke-eller-viden-om-matchfixing">Indberet mistanke om matchfixing</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/680" href="/whistleblowerordning">Whistleblowerordning</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/706" href="/whistleblowerordning-om-hvidvask">Whistleblowerordning om hvidvask</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/348" href="/oplaeg-paa-uddannelsesinstitutioner-og-i-foreninger" title="Tilbud om oplæg på uddannelsesinstitutioner og i sportsklubber for unge">Få besøg af Spillemyndigheden</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+<a class="logo navbar-btn pull-left" href="/" rel="home" title="Hjem">
+<img alt="Spillemyndigheden header" src="/themes/custom/spillemyndigheden_theme/logo.svg"/>
+</a>
+<nav class="hidden-xs hidden-sm block block-superfish block-superfishtest-primary-menu clearfix" id="block-testprimarymenu">
+<ul class="menu sf-menu sf-test-primary-menu sf-horizontal sf-style-none" id="superfish-test-primary-menu">
+<li class="sf-depth-1 menuparent" id="test-primary-menu-menu-link-contentb868d6aa-7f4e-4a5d-9ca4-25fb239c074c"><span class="primary-menu-bold sf-depth-1 menuparent nolink">Virksomheder og foreninger</span><ul class="sf-multicolumn"><li class="sf-multicolumn-wrapper"><ol><li class="sf-depth-2 sf-multicolumn-column menuparent" id="test-primary-menu-menu-link-content925f0002-1535-4796-b879-363d18595849"><div class="sf-multicolumn-column"><span class="js-add-link-desc sf-depth-2 menuparent nolink">1. kolonne (spilområder)</span><ol><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-content8f6a369b-264d-406c-9349-0e52bc4328de"><a class="main-menu-lottery sf-depth-3" href="/almennyttigt-lotteri" title="Se, hvordan du ansøger om tilladelse til almennyttigt lotteri">Almennyttigt lotteri</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-content477a007c-4245-4802-8c84-42861d4c9ac4"><a class="main-menu-onlinecasino sf-depth-3" href="/onlinekasino" title="Ansøgning om tilladelse, og hvad du skal være særligt opmærksom på">Onlinekasino</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-content71136117-1591-4a13-bc84-c144678c9b1b"><a class="main-menu-betting sf-depth-3" href="/vaeddemaal" title="Information om tilladelser, tekniske krav, certificering og lovgivning">Væddemål</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-content4e18dcd9-6e7b-46e1-8062-cf5ee14a8fe3"><a class="main-menu-revenue-limited sf-depth-3" href="/indtaegtsbegraensede-tilladelser" title="Indtægtsbegrænsede tilladelser til onlinekasino og væddemål">Indtægtsbegrænsede tilladelser</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-contentcf843f10-e681-4421-8b54-a70e7fb76435"><a class="main-menu-poker sf-depth-3" href="/poker" title="Se, hvad du skal være opmærksom på, når du ansøger om bevilling og har fået en bevilling">Poker</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-content54a09624-8d04-4ef9-a418-791e1b83ca4e"><a class="main-menu-slots sf-depth-3" href="/spilleautomater" title="Information om tilladelser, gebyrer og lovgivning">Spilleautomater</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-contentf74219f2-92b3-40e3-8336-b0d1f70ec5be"><a class="main-menu-casino sf-depth-3" href="/kasinoer" title="Kasinoer i Danmark og information om tekniske krav, certificering og  gebyrer">Kasinoer</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-contentf0a238a5-f4a4-4b07-96c8-b0189ffc380c"><a class="main-menu-bingo sf-depth-3" href="/landbaseret-bingo" title="Se, hvordan du søger tilladelse til at udbyde landbaseret bingo.">Landbaseret bingo</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-content15d0002f-d25f-4ab4-95d6-8f3910634522"><a class="main-menu-lottery-mono sf-depth-3" href="/lotteri-monopoler" title="Alt du skal vide som monopolspiludbyder af lotteri">Lotteri - monopoler</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-contentab8c31da-542c-453a-9845-78543ee73045"><a class="main-menu-vendor sf-depth-3" href="/spilleverandoer" title="Se, hvordan du søger en tilladelse som spilleverandør">Spilleverandør</a></li></ol></div></li><li class="sf-depth-2 sf-multicolumn-column menuparent" id="test-primary-menu-menu-link-contentac99f89d-086b-49fb-ad9f-d3eb5945f6f0"><div class="sf-multicolumn-column"><span class="sf-depth-2 menuparent nolink">2. kolonne</span><ol><li class="sf-depth-3 menuparent" id="test-primary-menu-menu-link-content07263aec-6e9b-4f60-8e73-1c9c1cc730e1"><span class="sf-depth-3 menuparent nolink">Spillemyndigheden for virksomheder</span><ol><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content5c0adc97-d81a-4656-9664-2cf83cf78492"><a class="sf-depth-4" href="/spillemyndighedens-maerkningsordning">Spillemyndighedens mærkningsordning </a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-contentcbe318ea-e537-4009-bf46-e0672250e6fb"><a class="sf-depth-4" href="/ansvarligt-spil">Ansvarligt spil </a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content823b9c7d-5748-4bea-864a-fe07a59a98fc"><a class="sf-depth-4" href="/sanktioner-og-anmeldelse-af-ulovligt-spil">Sanktioner og anmeldelse af ulovligt spil </a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-contentd2d86f84-3564-4640-b566-a98ab3a0d786"><a class="sf-depth-4" href="/spiludbydere-med-tilladelse">Spiludbydere med tilladelse</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content6fa6f87c-eb4e-4251-9926-13339e566605"><a class="sf-depth-4" href="/markedsfoering-af-spil">Markedsføring af spil</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content06b7445c-1403-4ff4-bd12-d408a1433afe"><a class="sf-depth-4" href="/retningslinjer-anvendelse-af-logo-og-brand-spillemyndighedens-services-stopspillet-og-rofus">Anvendelse af logo og brand for StopSpillet og ROFUS</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content517cbb63-d519-42f3-ac0b-b9b637f20262"><a class="sf-depth-4" href="/bekaempelse-af-hvidvask">Bekæmpelse af hvidvask</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content0a6f8bab-7326-4cd7-81aa-d488b79ca565"><a class="sf-depth-4" href="/ansvar-vedroerende-matchfixing">Matchfixing</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content9a455106-7a93-4efb-8e39-583c53999cf2"><a class="sf-depth-4" href="/spil-i-groenland">Spil i Grønland</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content0e9c643e-5aad-4b83-a99e-75b48c465e8e"><a class="sf-depth-4" href="/andre-spil">Andre spil</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content33c1cf20-8c15-4b10-be8b-2aaeec3c6ef8"><a class="sf-depth-4" href="/klagevejledning">Klagevejledning</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content6767bc1f-4f82-4c52-9e19-cad52565e4b8"><a class="sf-depth-4" href="/tilsyn-og-reaktioner">Tilsyn og reaktioner</a></li></ol></li></ol></div></li></ol></li></ul></li><li class="sf-depth-1 menuparent" id="test-primary-menu-menu-link-contentc4af2c98-a160-416c-997d-ca54132ca3f5"><span class="primary-menu-bold sf-depth-1 menuparent nolink">Borgere og spillere</span><ul class="sf-multicolumn"><li class="sf-multicolumn-wrapper"><ol><li class="sf-depth-2 sf-multicolumn-column menuparent" id="test-primary-menu-menu-link-content35368f70-bf55-4431-a477-ca4f700d639a"><div class="sf-multicolumn-column"><span class="behandlingssteder_main_menu js-add-link-desc sf-depth-2 menuparent nolink">1. kolonne (ikoner)</span><ol><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-content34716503-eacf-4d1d-b3ed-acaed71e3ab7"><a class="behandlingssteder_main_menu sf-depth-3" href="/gratis-behandling-af-spilafh%C3%A6ngighed-ludomani" title="Find behandlingssteder for spilafhængighed">Søg behandling</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-content02392372-0fc1-4e28-8a78-2fbc8073e7a7"><a class="rofus_main_menu sf-depth-3" href="/spil-ansvarligt" title="Find information om de forskellige muligheder, du kan benytte til at spille ansvarligt">Spil ansvarligt</a></li><li class="sf-depth-3 sf-no-children" id="test-primary-menu-menu-link-contentf4680149-465e-49cd-94f6-332eb23587d5"><a class="klage_main_menu sf-depth-3" href="/hvis-du-vil-klage-over-et-spil-som-du-har-deltaget-i" title="Se, hvem du kan klage til, hvis du vil klage over et spil, du har deltaget i">Vil du klage?</a></li></ol></div></li><li class="sf-depth-2 sf-multicolumn-column menuparent" id="test-primary-menu-menu-link-content7c84b725-3c7a-4ffc-b597-f52825a6c124"><div class="sf-multicolumn-column"><span class="sf-depth-2 menuparent nolink">2. kolonne (Hvad kan vi hjælpe med?)</span><ol><li class="sf-depth-3 menuparent" id="test-primary-menu-menu-link-content3bd43e84-d104-47fd-885f-fbdd71918feb"><span class="sf-depth-3 menuparent nolink">Hvad kan vi hjælpe med?</span><ol><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content744789c0-0111-488c-9430-56f984fd86d1"><a class="sf-depth-4" href="/spillemyndighedens-maerke">Spillemyndighedens mærke</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-contentc2b467c5-f75e-4568-9b51-e969ff7496c8"><a class="sf-depth-4" href="/rofus">ROFUS</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-contente7b0ddfe-d190-4491-8ec2-3002886a55d5"><a class="sf-depth-4" href="/stopspillet-hjaelpelinje-om-spilafhaengighed-ludomani">StopSpillet</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content82b060cf-cca9-4cb1-89b0-810e5d970df5"><a class="sf-depth-4" href="/styrpaaspillet-vidensplatform-om-spilafhaengighed-ludomani">StyrPåSpillet - vidensplatform om spilafhængighed (ludomani)</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-contentf4c11187-da53-427b-801e-a578817c1407"><a class="sf-depth-4" href="/mistanke-om-ulovligt-spil-0">Mistanke om ulovligt spil?</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-contentaa4b8f0d-6c14-4995-ad9f-f6b21e074776"><a class="sf-depth-4" href="/tilladelsesindehavere" title="Se en liste over udbydere med tilladelse til onlinespil">Tilladelsesindehavere - onlinespil</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content8e3f98c7-c9e8-4009-b74e-5d8472d85fb2"><a class="sf-depth-4" href="/faq-verificering-og-dokumentationskrav">FAQ: Verificering og dokumentationskrav </a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content5863966b-4104-4cdb-8fd3-73d1f4f8e3c3"><a class="sf-depth-4" href="/reklamer">Reklamer</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content86781e7d-32ee-4230-b0ad-d159e632b3ec"><a class="sf-depth-4" href="/skinbetting-og-lootboxes-gaming-eller-gambling">Skinbetting og lootboxes</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-contenta5842b88-187b-45c6-a497-8041930dd8aa"><a class="sf-depth-4" href="/salgsfremmende-foranstaltninger-med-gennemspilskrav">Gennemspilskrav</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content0f25fa37-4302-48db-bbd3-841d1f8d8379"><a class="sf-depth-4" href="/faq-om-hvidvask">FAQ om hvidvask</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-content85ae713c-a679-4850-97d0-ea782070705f"><a class="sf-depth-4" href="/aningaasanoortarnequnitsiguk-stopspillet-aningaasanoornermut-uerineq-ludomani-pillugu-ikiuisarfik">AningaasanoortarneqUnitsiguk (StopSpillet)</a></li><li class="sf-depth-4 sf-no-children" id="test-primary-menu-menu-link-contente10260e9-3c39-4179-9a26-e65f90a6829d"><a class="sf-depth-4" href="/rofus-0">ROFUS pillugu kalaallisut atuarit</a></li></ol></li></ol></div></li></ol></li></ul></li><li class="sf-depth-1 menuparent" id="test-primary-menu-menu-link-content635b36bd-82b1-4c07-8380-03e63214426f"><span class="sf-depth-1 menuparent nolink">Presse og publikationer</span><ul class="sf-multicolumn"><li class="sf-multicolumn-wrapper"><ol><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-contentf890f4c5-c530-4021-a7b1-88fa1a654cee"><a class="sf-depth-2" href="/pressepolitik">Pressepolitik</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-contenta9995bac-83e7-4e4f-ac1d-eb8b4e0787f9"><a class="sf-depth-2" href="/spillemyndighedens-udgivelser">Spillemyndighedens udgivelser</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content54678a8b-42c4-42b0-ac0f-81357a06a999"><a class="sf-depth-2" href="/publikationer-om-spilmarkedet">Publikationer om spilmarkedet</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content2aad5ca4-7243-474d-98c0-a1a260745f04"><a class="sf-depth-2" href="/politiske-aftaler">Politiske aftaler</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content148aef4b-9892-4757-a540-f858df7e9456"><a class="sf-depth-2" href="/nyhedsbrev">Nyhedsbrev og pressemeddelelser</a></li></ol></li></ul></li><li class="sf-depth-1 menuparent" id="test-primary-menu-menu-link-contentc0c629bc-8dca-487f-9714-e292778b3253"><span class="sf-depth-1 menuparent nolink">Om Spillemyndigheden</span><ul class="sf-multicolumn"><li class="sf-multicolumn-wrapper"><ol><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-contented57bcc9-09e9-44e5-b2d1-6db5002ef5d3"><a class="sf-depth-2" href="/hvem-er-spillemyndigheden">Hvem er Spillemyndigheden?</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content6da0b4f0-0736-4de6-bb06-073e011ddd7c"><a class="sf-depth-2" href="/lovgrundlag">Lovgrundlag</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-contentf198f29c-3c67-42b1-ba09-918f3d3c0405"><a class="sf-depth-2" href="/ledige-stillinger">Ledige stillinger</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-contenta1c0e0b5-c056-40d6-8ac2-757c7b115e34"><a class="sf-depth-2" href="/privatlivspolitik">Privatlivspolitik</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content4ae3fa94-cd69-4098-9f9c-c8d8816b123b"><a class="sf-depth-2" href="/cookiepolitik">Cookiepolitik</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content7c3b8337-edbc-46aa-9cd3-a4fde2514f36"><a class="sf-depth-2" href="/privatlivspolitik-rofus">Privatlivspolitik for ROFUS</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content7ed8a3ac-9d80-4527-8595-ae9ce858e759"><span class="sf-depth-2 nolink">Vores arbejde</span></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content5b8c9460-e47e-4a38-b69a-c529e071599b"><a class="sf-depth-2" href="/udstedelse-af-tilladelser-og-lobende-tilsyn">Udstedelse af tilladelser og løbende tilsyn</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content18e14927-5f41-4716-b59c-60fc851c507c"><a class="sf-depth-2" href="/ulovligt-spil">Ulovligt spil</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content4e87d872-d39a-40af-9636-8d75c524b894"><a class="sf-depth-2" href="/spillemyndigheden-sikrer-ansvarligt-spil">Ansvarligt spil</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content50edb23a-5777-4ccd-a6c5-60400b36f1e0"><a class="sf-depth-2" href="/markedsfoering">Markedsføring</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content65ed8d37-1dfa-4eea-aed1-6f41ce06703a"><a class="sf-depth-2" href="/hvidvaskbekaempelse">Hvidvaskbekæmpelse</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content3deeebe6-3407-4c52-ba01-f0e7a825f797"><a class="sf-depth-2" href="/matchfixing">Matchfixing</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content8b80f9f4-6f74-4d5c-9130-7965ff72d4d0"><span class="sf-depth-2 nolink">Vores samarbejder</span></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-contentf4549d39-cc36-4994-9700-eaecf30e8e50"><a class="sf-depth-2" href="/internationale-samarbejder">Internationale samarbejder</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content3f1cbd67-31d0-45e9-8748-118fe3cfe302"><a class="sf-depth-2" href="/samarbejder-med-andre-myndigheder">Samarbejder med andre myndigheder</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-contentf3f917dc-0b2f-45cc-83a9-ee021ffa8280"><a class="sf-depth-2" href="/samarbejder-med-organisationer">Samarbejder med organisationer</a></li></ol></li></ul></li><li class="active-trail sf-depth-1 menuparent" id="test-primary-menu-menu-link-content54daf505-3ecc-41b8-83a8-8cf20dd61c0d"><span class="sf-depth-1 menuparent nolink">Aktuelt</span><ul class="sf-multicolumn"><li class="sf-multicolumn-wrapper"><ol><li class="active-trail sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content9e1f47ba-1af8-4304-a6ac-e7c925612a84"><a class="is-active sf-depth-2" href="/nyheder" title="Spillemyndighedens nyhedsarkiv">Nyheder</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content1d75bc64-d140-4801-9f6c-6f8c33ad2395"><a class="sf-depth-2" href="/statistik/statistik-4-kvartal-2022">Statistik</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content72b82a22-f05f-4501-9a8a-81f130df7473"><a class="sf-depth-2" href="/informationer" title="En liste over de informationer Spillemyndigheden har publiceret">Informationer</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content7de83449-47f3-4744-88f8-f3ced3d3af0d"><a class="sf-depth-2" href="/afgoerelser">Domme og afgørelser</a></li></ol></li></ul></li><li class="sf-depth-1 menuparent" id="test-primary-menu-menu-link-contentb2c89c72-dd1a-45df-91f3-734f1a86fb3e"><span class="sf-depth-1 menuparent nolink" title="Kontaktformular og beskrivelse af hvor vi bor">Kontakt</span><ul class="sf-multicolumn"><li class="sf-multicolumn-wrapper"><ol><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content6f0c4443-923e-4e8e-8d9e-26651fda9b22"><a class="sf-depth-2" href="/kontakt">Kontakt</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-contenta95945e4-78e0-40de-8fdd-3e0c0fbb3569"><a class="sf-depth-2" href="/stopmatchfixing-indberet-mistanke-eller-viden-om-matchfixing">Indberet mistanke om matchfixing</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content205c4b1e-1c43-4410-aab5-b19ec0f74004"><a class="sf-depth-2" href="/whistleblowerordning">Whistleblowerordning</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content64747961-63a9-4016-bcfb-3f56df1c4c1f"><a class="sf-depth-2" href="/whistleblowerordning-om-hvidvask">Whistleblowerordning om hvidvask</a></li><li class="sf-depth-2 sf-no-children" id="test-primary-menu-menu-link-content0a51da2a-36af-4ca6-9833-a3bf97497c32"><a class="sf-depth-2" href="/oplaeg-paa-uddannelsesinstitutioner-og-i-foreninger" title="Tilbud om oplæg på uddannelsesinstitutioner og i sportsklubber for unge">Få besøg af Spillemyndigheden</a></li></ol></li></ul></li>
+</ul>
+</nav><nav aria-labelledby="block-searchmenu-menu" id="block-searchmenu">
+<h2 class="visually-hidden" id="block-searchmenu-menu">Search menu</h2>
+<ul class="menu menu--search-menu nav">
+<li>
+<a href="/search">Search</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</header>
+<div class="main-container container js-quickedit-main-content" role="main">
+<div class="row">
+<section class="col-sm-12">
+<div class="highlighted"> <div class="region region-highlighted">
+<div class="hidden" data-drupal-messages-fallback=""></div>
+</div>
+</div>
+<a id="main-content"></a>
+<div class="col-md-8 col-md-push-2 region region-content">
+<h1 class="page-header">Nyheder</h1>
+<div class="views-element-container form-group"><div class="view view-news view-id-news view-display-id-page_1 js-view-dom-id-ccc9c3480f34346b708e08ed9d3d3d67af003a1361f653b754e995935453cd2e">
+<div class="view-header">
+      Her finder du aktuelle nyheder fra Spillemyndigheden. Nyhederne står kronologisk med de nyeste først, og går tilbage til 2011.<br/>
+<a href="https://www.spillemyndigheden.dk/nyheder/rss.xml" target="_blank">Få nyhederne i dit RSS feed med denne URL.</a>
+</div>
+<div class="view-content">
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/spillemyndigheden-holder-lukket-mellem-jul-og-nytaar" id="title-1228">Spillemyndigheden holder lukket mellem jul og nytår</a></span></div><div class="views-field views-field-field-date"><div class="field-content">12. dec 2025</div></div><div class="views-field views-field-body"><span class="field-content">Spillemyndigheden, StopSpillet og ROFUS holder lukket fra og med den 24. december til og med den 1. januar. 
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1228 title-1228" href="/nyheder/spillemyndigheden-holder-lukket-mellem-jul-og-nytaar" id="link-1228">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/stort-fald-i-vaeddemaalsforbruget-i-oktober" id="title-1229">Stort fald i væddemålsforbruget i oktober</a></span></div><div class="views-field views-field-field-date"><div class="field-content">09. dec 2025</div></div><div class="views-field views-field-body"><span class="field-content">Spillemyndighedens statistik for oktober 2025 viser et fald i det samlede spilforbrug i sammenlignet med samme måned sidste år. Dog oplevede væddemålsmarkedet som det eneste marked et fald.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1229 title-1229" href="/nyheder/stort-fald-i-vaeddemaalsforbruget-i-oktober" id="link-1229">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/opdaterede-fatf-lister-over-hoejrisikolande" id="title-1227">Opdaterede FATF-lister over højrisikolande</a></span></div><div class="views-field views-field-field-date"><div class="field-content">05. dec 2025</div></div><div class="views-field views-field-body"><span class="field-content">Spillemyndigheden gør opmærksom på, at FATF (Financial Action Task Force) har opdateret deres lister over højrisikolande; den grå liste (jurisdiktioner under øget overvågning) og den sorte liste (o</span></div><div><span class="views-more-link"><a aria-labelledby="link-1227 title-1227" href="/nyheder/opdaterede-fatf-lister-over-hoejrisikolande" id="link-1227">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/ny-tilladelsestype-paa-vej-bingo-og-banko-walkie-talkie-og-lokalradio" id="title-1226">Ny tilladelsestype på vej: Bingo og banko via walkie-talkie og lokalradio</a></span></div><div class="views-field views-field-field-date"><div class="field-content">02. dec 2025</div></div><div class="views-field views-field-body"><span class="field-content">Opdatering: Lovforslaget er blevet endeligt vedtaget den 19. december 2025.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1226 title-1226" href="/nyheder/ny-tilladelsestype-paa-vej-bingo-og-banko-walkie-talkie-og-lokalradio" id="link-1226">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/spilmarkedet-i-september-stoerre-fald-i-vaeddemaalsforbruget" id="title-1220">Spilmarkedet i september: Større fald i væddemålsforbruget</a></span></div><div class="views-field views-field-field-date"><div class="field-content">12. nov 2025</div></div><div class="views-field views-field-body"><span class="field-content">Danskernes spilforbrug faldt i september 2025 sammenlignet med samme måned sidste år. Det viser den seneste månedsstatistik fra Spillemyndigheden.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1220 title-1220" href="/nyheder/spilmarkedet-i-september-stoerre-fald-i-vaeddemaalsforbruget" id="link-1220">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/spillemyndigheden-vinder-international-pris-oplaeg-paa-ungdomsuddannelser" id="title-1215">Spillemyndigheden vinder international pris for oplæg på ungdomsuddannelser </a></span></div><div class="views-field views-field-field-date"><div class="field-content">24. okt 2025</div></div><div class="views-field views-field-body"><span class="field-content">For andet år i træk er en indsats fra Spillemyndigheden blevet kåret som verdens bedste af internationale kolleger.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1215 title-1215" href="/nyheder/spillemyndigheden-vinder-international-pris-oplaeg-paa-ungdomsuddannelser" id="link-1215">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/politisk-aftale-skal-bremse-spilafhaengighed-og-beskytte-boern-og-unge" id="title-1216">Politisk aftale skal bremse spilafhængighed og beskytte børn og unge</a></span></div><div class="views-field views-field-field-date"><div class="field-content">24. okt 2025</div></div><div class="views-field views-field-body"><span class="field-content">Den 24. oktober 2025 blev der indgået en politisk aftale på spilområdet.
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1216 title-1216" href="/nyheder/politisk-aftale-skal-bremse-spilafhaengighed-og-beskytte-boern-og-unge" id="link-1216">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/spoerg-spillemyndigheden-paa-reddit" id="title-1214">Spørg Spillemyndigheden på Reddit </a></span></div><div class="views-field views-field-field-date"><div class="field-content">20. okt 2025</div></div><div class="views-field views-field-body"><span class="field-content">I forbindelse med Spillemyndighedens aktuelle kampagne for hjælpelinjen StopSpillet, sidder en rådgiver klar på det sociale medie Reddit to dage i denne uge.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1214 title-1214" href="/nyheder/spoerg-spillemyndigheden-paa-reddit" id="link-1214">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/spilmarkedet-i-august-danskerne-brugte-flere-penge-paa-onlinekasino-vaeddemaal-og-fysiske" id="title-1211">Spilmarkedet i august: Danskerne brugte flere penge på onlinekasino, væddemål og fysiske kasinoer</a></span></div><div class="views-field views-field-field-date"><div class="field-content">15. okt 2025</div></div><div class="views-field views-field-body"><span class="field-content">Danskernes spilforbrug steg i august 2025 sammenlignet med samme måned sidste år. Det viser den seneste månedsstatistik fra Spillemyndigheden. 
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1211 title-1211" href="/nyheder/spilmarkedet-i-august-danskerne-brugte-flere-penge-paa-onlinekasino-vaeddemaal-og-fysiske" id="link-1211">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/ny-kampagne-skal-oege-kendskabet-til-hjaelpelinjen-stopspillet" id="title-1210">Ny kampagne skal øge kendskabet til hjælpelinjen StopSpillet </a></span></div><div class="views-field views-field-field-date"><div class="field-content">02. okt 2025</div></div><div class="views-field views-field-body"><span class="field-content">I oktober og november lancerer Spillemyndigheden en ny kampagne, der skal øge kendskabet til hjælpelinjen StopSpillet.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1210 title-1210" href="/nyheder/ny-kampagne-skal-oege-kendskabet-til-hjaelpelinjen-stopspillet" id="link-1210">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/danskerne-brugte-flere-penge-paa-spil-i-juli" id="title-1208">Danskerne brugte flere penge på spil i juli</a></span></div><div class="views-field views-field-field-date"><div class="field-content">25. sep 2025</div></div><div class="views-field views-field-body"><span class="field-content">Tal fra Spillemyndighedens seneste månedsstatistik viser, at det samlede spilforbrug i juli steg med 12,9 pct. sammenlignet med juli 2024. 
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1208 title-1208" href="/nyheder/danskerne-brugte-flere-penge-paa-spil-i-juli" id="link-1208">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/danskerne-brugte-faerre-penge-paa-spil-i-juni" id="title-1196">Danskerne brugte færre penge på spil i juni</a></span></div><div class="views-field views-field-field-date"><div class="field-content">20. aug 2025</div></div><div class="views-field views-field-body"><span class="field-content">Danskernes spilforbrug faldt i juni 2025 sammenlignet med samme måned sidste år. 
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1196 title-1196" href="/nyheder/danskerne-brugte-faerre-penge-paa-spil-i-juni" id="link-1196">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/invitation-ny-runde-case-baseret-undervisning-om-hvidvask-og-terrorfinansiering-1" id="title-1183">Invitation: Ny runde case-baseret undervisning om hvidvask og terrorfinansiering</a></span></div><div class="views-field views-field-field-date"><div class="field-content">04. aug 2025</div></div><div class="views-field views-field-body"><span class="field-content">Igen i år inviterer en række myndigheder til case-baseret undervisning om hvidvask og terrorfinansiering.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1183 title-1183" href="/nyheder/invitation-ny-runde-case-baseret-undervisning-om-hvidvask-og-terrorfinansiering-1" id="link-1183">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/opdatering-af-spillemyndighedens-vejledninger-om-markedsfoering-af-spil" id="title-1182">Opdatering af Spillemyndighedens vejledninger om markedsføring af spil</a></span></div><div class="views-field views-field-field-date"><div class="field-content">16. jul 2025</div></div><div class="views-field views-field-body"><span class="field-content">Spillemyndighedens vejledning om oplysningspligt ved markedsføring af spil og vejledning om salgsfremmende foranstaltninger er opdateret til henholdsvis version 3.0 og version 5.0. 
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1182 title-1182" href="/nyheder/opdatering-af-spillemyndighedens-vejledninger-om-markedsfoering-af-spil" id="link-1182">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/danskerne-brugte-flere-penge-paa-spil-i-maj" id="title-1181">Danskerne brugte flere penge på spil i maj</a></span></div><div class="views-field views-field-field-date"><div class="field-content">15. jul 2025</div></div><div class="views-field views-field-body"><span class="field-content">Danskernes spilforbrug steg i maj 2025 sammenlignet med samme måned sidste år. Særligt onlinekasino og spilleautomater bidrog til stigningen.
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1181 title-1181" href="/nyheder/danskerne-brugte-flere-penge-paa-spil-i-maj" id="link-1181">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/krav-om-anmeldelse-i-spillemyndighedens-hvidvaskregister" id="title-1178">Krav om anmeldelse i Spillemyndighedens hvidvaskregister</a></span></div><div class="views-field views-field-field-date"><div class="field-content">01. jul 2025</div></div><div class="views-field views-field-body"><span class="field-content">Der er kommet nye krav til personer og virksomheder, der har hjemsted i Danmark, og som udelukkende udbyder spil i andre EU og EØS-lande. 
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1178 title-1178" href="/nyheder/krav-om-anmeldelse-i-spillemyndighedens-hvidvaskregister" id="link-1178">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/se-listen-her-kan-du-deltage-i-et-almennyttigt-lotteri-med-en-spiltilladelse" id="title-1176">Se listen: Her kan du deltage i et almennyttigt lotteri med en spiltilladelse</a></span></div><div class="views-field views-field-field-date"><div class="field-content">26. jun 2025</div></div><div class="views-field views-field-body"><span class="field-content">Nye regler for almennyttigt lotteri, bingo og banko trådte i kraft den 1. januar 2025.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1176 title-1176" href="/nyheder/se-listen-her-kan-du-deltage-i-et-almennyttigt-lotteri-med-en-spiltilladelse" id="link-1176">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/spillemyndigheden-blokerer-178-ulovlige-spilsider" id="title-1174">Spillemyndigheden blokerer 178 ulovlige spilsider</a></span></div><div class="views-field views-field-field-date"><div class="field-content">26. jun 2025</div></div><div class="views-field views-field-body"><span class="field-content">Den 26. juni gav retten på Frederiksberg Spillemyndigheden medhold i at blokere 178 hjemmesider, der udbød ulovligt spil til danskerne.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1174 title-1174" href="/nyheder/spillemyndigheden-blokerer-178-ulovlige-spilsider" id="link-1174">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/hvidvask-fatf-har-opdateret-lister-over-hoejrisikolande" id="title-1175">Hvidvask: FATF har opdateret lister over højrisikolande</a></span></div><div class="views-field views-field-field-date"><div class="field-content">26. jun 2025</div></div><div class="views-field views-field-body"><span class="field-content">Spillemyndigheden gør opmærksom på, at FATF (Financial Action Task Force) har opdateret deres lister over højrisikolande; den grå liste (jurisdiktioner under øget overvågning) og den sorte liste (o</span></div><div><span class="views-more-link"><a aria-labelledby="link-1175 title-1175" href="/nyheder/hvidvask-fatf-har-opdateret-lister-over-hoejrisikolande" id="link-1175">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/60000-har-udelukket-sig-selv-fra-pengespil-i-rofus" id="title-1173">60.000 har udelukket sig selv fra pengespil i ROFUS</a></span></div><div class="views-field views-field-field-date"><div class="field-content">24. jun 2025</div></div><div class="views-field views-field-body"><span class="field-content">Flere danskere vælger at tage ansvar for deres spiladfærd. Den 1.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1173 title-1173" href="/nyheder/60000-har-udelukket-sig-selv-fra-pengespil-i-rofus" id="link-1173">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/danskerne-brugte-flere-penge-paa-spil-i-april" id="title-1171">Danskerne brugte flere penge på spil i april</a></span></div><div class="views-field views-field-field-date"><div class="field-content">17. jun 2025</div></div><div class="views-field views-field-body"><span class="field-content">Danskernes spilforbrug steg i april 2025 sammenlignet med samme måned sidste år. Især onlinekasino og væddemål oplevede en større stigning i forbruget.
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1171 title-1171" href="/nyheder/danskerne-brugte-flere-penge-paa-spil-i-april" id="link-1171">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/hvidvask-kvartalsrapport-1-kvartal-2025-udgivet" id="title-1168">Hvidvask: Kvartalsrapport for 1. kvartal 2025 udgivet</a></span></div><div class="views-field views-field-field-date"><div class="field-content">11. jun 2025</div></div><div class="views-field views-field-body"><span class="field-content">For nylig udgav Hvidvasksekretariatet en rapport for 1. kvartal 2025.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1168 title-1168" href="/nyheder/hvidvask-kvartalsrapport-1-kvartal-2025-udgivet" id="link-1168">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/finanstilsynet-har-opdateret-pep-liste-groenland" id="title-1167">Finanstilsynet har opdateret PEP-liste for Grønland </a></span></div><div class="views-field views-field-field-date"><div class="field-content">03. jun 2025</div></div><div class="views-field views-field-body"><span class="field-content">Finanstilsynet har netop opdateret listen over personer, der i øjeblikket er klassificeret som politisk eksponerede personer (PEP-listen) i Grønland.
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1167 title-1167" href="/nyheder/finanstilsynet-har-opdateret-pep-liste-groenland" id="link-1167">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/spillemyndigheden-udgiver-vejledning-om-forebyggelse-og-bekaempelse-af-aftalt-spil" id="title-1163">Spillemyndigheden udgiver vejledning om forebyggelse og bekæmpelse af aftalt spil</a></span></div><div class="views-field views-field-field-date"><div class="field-content">20. maj 2025</div></div><div class="views-field views-field-body"><span class="field-content">Spillemyndigheden har offentliggjort en vejledning om forebyggelse og bekæmpelse af aftalt spil.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1163 title-1163" href="/nyheder/spillemyndigheden-udgiver-vejledning-om-forebyggelse-og-bekaempelse-af-aftalt-spil" id="link-1163">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/streamer-faar-boede-paa-10000-kr-formidle-spil-ulovligt" id="title-1160">Streamer får bøde på 10.000 kr. for at formidle spil ulovligt</a></span></div><div class="views-field views-field-field-date"><div class="field-content">14. maj 2025</div></div><div class="views-field views-field-body"><span class="field-content">En streamer har accepteret en bøde på 10.000 kr. for via Twitch at formidle til spiludbydere uden tilladelse til at udbyde spil i Danmark.
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1160 title-1160" href="/nyheder/streamer-faar-boede-paa-10000-kr-formidle-spil-ulovligt" id="link-1160">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/maanedsstatistik-se-tal-liberaliseret-landbaseret-bingo" id="title-1159">Månedsstatistik: Se tal for liberaliseret landbaseret bingo</a></span></div><div class="views-field views-field-field-date"><div class="field-content">09. maj 2025</div></div><div class="views-field views-field-body"><span class="field-content">Spillemyndigheden har netop udgivet tal for spilmarkedet i marts i månedsstatistikken.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1159 title-1159" href="/nyheder/maanedsstatistik-se-tal-liberaliseret-landbaseret-bingo" id="link-1159">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/seks-maaneder-med-nye-regler-almennyttigt-lotteri-spillemyndigheden-inviterer-til-aabent" id="title-1158">Seks måneder med nye regler for almennyttigt lotteri: Spillemyndigheden inviterer til åbent hus</a></span></div><div class="views-field views-field-field-date"><div class="field-content">08. maj 2025</div></div><div class="views-field views-field-body"><span class="field-content">Den 1. januar 2025 trådte nye regler for almennyttigt lotteri i kraft. </span></div><div><span class="views-more-link"><a aria-labelledby="link-1158 title-1158" href="/nyheder/seks-maaneder-med-nye-regler-almennyttigt-lotteri-spillemyndigheden-inviterer-til-aabent" id="link-1158">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/spilmarkedet-i-tal-2024-se-statistik-og-noegletal-det-seneste-aar" id="title-1156">”Spilmarkedet i tal 2024”: Se statistik og nøgletal for det seneste år</a></span></div><div class="views-field views-field-field-date"><div class="field-content">29. apr 2025</div></div><div class="views-field views-field-body"><span class="field-content">Spillemyndigheden har netop udgivet den årlige rapport ”Spilmarkedet i tal 2024”, som samler op på året, der er gået på spilmarkedet i Danmark. 
+</span></div><div><span class="views-more-link"><a aria-labelledby="link-1156 title-1156" href="/nyheder/spilmarkedet-i-tal-2024-se-statistik-og-noegletal-det-seneste-aar" id="link-1156">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/aarsgebyrer-spilleautomater" id="title-1155">Årsgebyrer for spilleautomater</a></span></div><div class="views-field views-field-field-date"><div class="field-content">28. apr 2025</div></div><div class="views-field views-field-body"><span class="field-content">Har du en tilladelse til at udbyde spil på spilleautomater,  gør Spillemyndigheden opmærksom på, at du ikke vil få tilbagebetalt det indbetalte årsgebyr, hvis du stopper med at udbyde spil.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1155 title-1155" href="/nyheder/aarsgebyrer-spilleautomater" id="link-1155">Mere</a></span></div></div>
+<div class="views-row"><div class="views-field views-field-title"><span class="field-content"><a href="/nyheder/ny-kampagne-fra-spillemyndigheden-opfordrer-danskerne-til-spille-smart" id="title-1154">Ny kampagne fra Spillemyndigheden opfordrer danskerne til at spille smart</a></span></div><div class="views-field views-field-field-date"><div class="field-content">28. apr 2025</div></div><div class="views-field views-field-body"><span class="field-content">I denne uge er der premiere på en ny kampagnefilm fra Spillemyndigheden.</span></div><div><span class="views-more-link"><a aria-labelledby="link-1154 title-1154" href="/nyheder/ny-kampagne-fra-spillemyndigheden-opfordrer-danskerne-til-spille-smart" id="link-1154">Mere</a></span></div></div>
+</div>
+<nav aria-labelledby="pagination-heading" class="pager-nav text-center">
+<h2 class="visually-hidden" id="pagination-heading">Sideinddeling</h2>
+<ul class="pagination js-pager__items">
+<li class="pager__item is-active active">
+<a aria-current="page" href="?page=0" title="Nuværende side">
+<span class="visually-hidden">
+              Nuværende side
+            </span>1</a>
+</li>
+<li class="pager__item">
+<a href="?page=1" title="Go to page 2">
+<span class="visually-hidden">
+              Side
+            </span>2</a>
+</li>
+<li class="pager__item">
+<a href="?page=2" title="Go to page 3">
+<span class="visually-hidden">
+              Side
+            </span>3</a>
+</li>
+<li class="pager__item">
+<a href="?page=3" title="Go to page 4">
+<span class="visually-hidden">
+              Side
+            </span>4</a>
+</li>
+<li class="pager__item">
+<a href="?page=4" title="Go to page 5">
+<span class="visually-hidden">
+              Side
+            </span>5</a>
+</li>
+<li class="pager__item">
+<a href="?page=5" title="Go to page 6">
+<span class="visually-hidden">
+              Side
+            </span>6</a>
+</li>
+<li class="pager__item">
+<a href="?page=6" title="Go to page 7">
+<span class="visually-hidden">
+              Side
+            </span>7</a>
+</li>
+<li class="pager__item">
+<a href="?page=7" title="Go to page 8">
+<span class="visually-hidden">
+              Side
+            </span>8</a>
+</li>
+<li class="pager__item">
+<a href="?page=8" title="Go to page 9">
+<span class="visually-hidden">
+              Side
+            </span>9</a>
+</li>
+<li class="pager__item pager__item--next">
+<a href="?page=1" rel="next" title="Gå til næste side">
+<span class="visually-hidden">Næste side</span>
+<span aria-hidden="true">››</span>
+</a>
+</li>
+<li class="pager__item pager__item--last">
+<a href="?page=17" rel="last" title="Gå til sidste side">
+<span class="visually-hidden">Sidste side</span>
+<span aria-hidden="true">Last »</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<footer class="footer container">
+<div class="region region-footer">
+<div class="footer_image_div col-sm-3">
+<img alt="Spillemyndigheden footer" class="img-responsive" src="/themes/custom/spillemyndigheden_theme/images/logo_white.svg"/>
+</div>
+<div class="footer_middle_text_div col-sm-6">
+<div class="footer_middle_text">
+<p>Spillemyndigheden - Lerchesgade 35, 6 - 5000 Odense C.<br/>mail@spillemyndigheden.dk | 72 38 79 13<br/>CVR: 34730415 | EAN: 5798000033962</p><p><a href="https://www.was.digst.dk/spillemyndigheden-dk" target="_blank">Tilgængelighedserklæring</a> | <a href="/privatlivspolitik" target="_blank">Privatlivspolitik</a> | <a href="/cookiepolitik" target="_blank">Cookiepolitik</a></p><p> </p>
+</div>
+</div>
+<div class="language_switcher_footer col-sm-3">
+<section class="language-switcher-language-url block block-language block-language-blocklanguage-interface clearfix" id="block-languageswitcher" role="navigation">
+<h2 class="block-title">Language</h2>
+<ul class="links"><li aria-current="page" class="en is-active" data-drupal-link-system-path="nyheder"> <a class="language-link" data-drupal-link-system-path="nyheder" href="/en/news" hreflang="en">EN</a></li><li aria-current="page" class="da is-active" data-drupal-link-system-path="nyheder"> <a aria-current="page" class="language-link is-active" data-drupal-link-system-path="nyheder" href="/nyheder" hreflang="da">DA</a></li><li aria-current="page" class="kl is-active" data-drupal-link-system-path="nyheder"> <a class="language-link" data-drupal-link-system-path="nyheder" href="/kl/nyheder" hreflang="kl">KL</a></li></ul>
+</section>
+</div>
+</div>
+</footer>
+</div>
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"nyheder","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"da"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1j8EOwyAMQ3-Ijk-qYLgjEpCIhFb9-209dIe1F8t6tg-OzKbWg3hh4RXdxZMYczESp0KloO4t0Ssjoc2WUeFD4oiphNGe-ba0cDO9TWugNqntBZ_OEPSFNPvTXbH5cDri5eKbCisZcXO6q6H6GBRuJWzqD31UTqPAbYgL9zr_Hv-RN-fGc6M","theme":"spillemyndigheden_theme","theme_token":null},"ajaxTrustedUrl":[],"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"superfish":{"superfish-test-primary-menu":{"id":"superfish-test-primary-menu","sf":{"pathLevels":"2","delay":"0","animation":{"opacity":"show"},"speed":0,"autoArrows":false,"dropShadows":false,"disableHI":true},"plugins":{"supposition":true,"supersubs":true}}},"user":{"uid":0,"permissionsHash":"a352764693bb33e8640c0a2c9fda402e263b13df4f4249e3016dc7d337bb9220"}}</script>
+<script src="/uploads/js/js_5uyLXBwHqIySWP8rxybOzzA1fxU8V5VFGxWxJU8XO7I.js?scope=footer&amp;delta=0&amp;language=da&amp;theme=spillemyndigheden_theme&amp;include=eJx1jkEOwjAMBD-UKk-KYuISS45txQ6ov0dwKAfKbTS7Ky2ohseslk1NHzgTnCZUOciSGzHjOKTRvWNDKdFxYK5NATeuS279b2lUks3jYPTky3Du5D2fdOXKh3zB5eKdmjoFqaQnwq5zlO_pH_MCWURbkQ"></script>
+</body>
+</html>

@@ -1,0 +1,702 @@
+<!-- INIT -->
+<!DOCTYPE html>
+
+<html lang="it">
+<head id="head">
+<meta content="width=device-width" name="viewport"/>
+<!--descr-->
+<meta content="Siamo il principale operatore nel gioco legale in Italia. Innovazione, sostenibilità e responsabilità al centro del nostro impegno." name="description"/>
+<!--keyws-->
+<!--title-->
+<title>Lottomatica Group - Homepage | Lottomatica Group</title>
+<!-- Google Tag Manager -->
+<script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-N26RHVX');</script>
+<!-- End Google Tag Manager -->
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100;0,400;0,700;1,100;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="/css/owl.carousel.min.css" rel="stylesheet" type="text/css">
+<link href="/css/owl.theme.default.min.css" rel="stylesheet" type="text/css">
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" referrerpolicy="no-referrer" rel="stylesheet">
+<link href="/css/homepage.css" rel="stylesheet" type="text/css">
+<link href="/css/screensaver.css" rel="stylesheet" type="text/css">
+<link href="/Lottomaticagroup.com/media/library_icons/favicon.png" rel="icon"/>
+<link href="/Lottomaticagroup.com/media/library_icons/favicon.png" rel="shortcut icon"/>
+<!--hreflang-->
+<link href="http://lottomaticagroup.com/it-it/home/news" hreflang="it-it" rel="alternate"/>
+<link href="http://lottomaticagroup.com/en-us/home/news" hreflang="en-us" rel="alternate"/>
+<link href="http://lottomaticagroup.com/it-it/home/news" hreflang="x-default" rel="alternate"/>
+<!--canonical-->
+<link href="https://lottomaticagroup.com/it-it/home/news" rel="canonical"/>
+<!--styles-->
+<link href="/_content/Kentico.Content.Web.Rcl/Content/Bundles/Public/systemPageComponents.min.css" rel="stylesheet"/>
+<link href="/css/investorsBanner.css" rel="stylesheet" type="text/css"/>
+<script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="276LP-Y4WS8-LN88C-AR27C-GH3PZ",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"276LP-Y4WS8-LN88C-AR27C-GH3PZ";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="lvcrpgqxguazu2rbdzwq-f-a2e4b8c64-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1915799","ak.ai":parseInt("1285333",10),"ak.ol":"0","ak.cr":51,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"2c30665d","ak.r":52885,"ak.a2":n,"ak.m":"","ak.n":"essl","ak.cport":50881,"ak.gh":"2.20.183.96","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1780555373","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==QA4xeK2qkNegiyP0PCI4fDevUam2jY/QiOqEDeSPWF/AobvlNLFU064kPhc659mRhm9POWsSqqimUr2OF1cXtfOebEux8vYpsPq1MXkAPQmJmTDQ5EvbOgJrtnb1ELKouh9GDcUVHqqitO1a9QPPzKf4Y4bfJLfGQX496+ZAjjnTGgQqX/7ZkjK2jkyX7qTW1+w2CYMmZgJMWX/hf58Yh2Ow9VsS9Zb2g27P2ViOszNjHma0aMwVrEA8L0DWKqCRnxPx7UNOeMCQ0r0EM+ANEzv5IQ8NPZPi4yYyQ4SET8c0JLmsKCiq9kOHriNcAgKP1SNQnXNzhNTnzJMFDUPDqVe5qPtMjUr5UkeftczUA+IOUkXJTER/Hb5leWoWqBboy8viuWtP6EdzUQOg3WLShT120ZdW/mILlXjVG28XUXQ=","ak.pv":"4","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></link></link></link></link></link></head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+<iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-N26RHVX" style="display:none;visibility:hidden" width="0"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- HEADER -->
+<div class="site-header d-flex align-items-center desktop-only">
+<div class="site-logo">
+<a href="/it-it/"><img src="/Lottomaticagroup.com/media/library1_folder/gruppo-logo.png"/></a>
+</div>
+<div class="home-icon">
+<a href="/it-it/">
+<i class="fa-solid fa-house"></i>
+</a>
+</div>
+<div class="page-menu-item with-children">
+<a href="/it-it/home/il-gruppo">
+            IL GRUPPO
+                <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="page-submenu">
+<a href="/it-it/home/il-gruppo/chi-siamo">Chi siamo</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/il-gruppo/attivita">Attività</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/il-gruppo/corporate-dna">Corporate DNA</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/il-gruppo/struttura-del-gruppo">Struttura del Gruppo</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/il-gruppo/sicurezza-e-innovazione">Sicurezza e Innovazione</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+</div>
+</div>
+<div class="page-menu-item with-children">
+<a href="/it-it/home/governance">
+            GOVERNANCE
+                <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="page-submenu">
+<a href="/it-it/home/governance/organi-sociali">Organi sociali</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/governance/assemblea-degli-azionisti">Assemblea degli Azionisti</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/governance/documenti-e-procedure">Documenti e procedure</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/governance/operazioni-straordinarie">Operazioni Straordinarie</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+</div>
+</div>
+<div class="page-menu-item with-children">
+<a href="/it-it/home/investors">
+            INVESTORS
+                <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="page-submenu">
+<a href="/it-it/home/investors/documenti-e-risultati">Documenti e risultati</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/investors/comunicati-stampa-finanziari">Comunicati Stampa</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/investors/obbligazionisti">Obbligazionisti</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/investors/documenti-ipo">Documenti IPO</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/investors/azionariato">Azionariato</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/investors/andamento-del-titolo">Andamento del titolo</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/investors/calendario-finanziario">Calendario finanziario</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/investors/copertura-analisti">Copertura Analisti</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/investors/contatti-ir">Contatti IR</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+</div>
+</div>
+<div class="page-menu-item with-children">
+<a href="/it-it/home/sostenibilita">
+            SOSTENIBILITÀ
+                <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="page-submenu">
+<a href="/it-it/home/sostenibilita/strategia-di-sostenibilita">Strategia di sostenibilità</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/sostenibilita/strategia-di-sostenibilita/sottopagine/certificazioni">Certificazioni e rating</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/sostenibilita/gioco-responsabile">Gioco responsabile</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/sostenibilita/responsabilita">Responsabilità</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/sostenibilita/persone">Persone</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/sostenibilita/comunita-e-ambiente">Comunità e ambiente</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/sostenibilita/bilancio-di-sostenibilita">Bilancio di sostenibilità</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/sostenibilita/esg-risorse-e-policy">ESG risorse e policy</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+</div>
+</div>
+<div class="page-menu-item with-children">
+<a href="/it-it/home/careers">
+            CAREERS
+                <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="page-submenu">
+<a href="/it-it/home/careers/people-strategy">People Strategy</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+<a href="/it-it/home/careers/entra-in-squadra">Entra in squadra</a>
+<div style="height: 1px; background: rgba(225, 225, 225, 1)"></div>
+</div>
+</div>
+<div class="page-menu-item active">
+<a href="/it-it/home/news">
+            NEWS
+        </a>
+<div class="page-submenu">
+</div>
+</div>
+<div class="d-flex flex-grow-1 justify-content-end header-right align-items-center">
+<div class="header-search">
+<form action="/it-it/Ricerca" method="get" style="display: inline-block">
+<input name="s" placeholder="Cerca nel sito..." type="search"/>
+</form>
+<i class="fa-solid fa-magnifying-glass" onclick="openSearch()"></i>
+</div>
+<div class="page-btn">
+<a href="/it-it/Contatti"><i class="fa-solid fa-envelope"></i></a>
+</div>
+<div class="lang-selector with-children">
+<a><p>ITA <i class="fa-solid fa-chevron-down"></i></p></a>
+<div class="page-submenu">
+<a onclick="switchLanguage(this)" style="cursor: pointer"><p></p></a>
+</div>
+</div>
+</div>
+</div>
+<div class="site-header align-items-center mobile-only">
+<div class="sidebar-menu d-flex flex-column justify-content-between">
+<form action="/it-it/Ricerca" method="get">
+<div class="sidebar-search input-group">
+<input name="s" placeholder="Cerca nel sito..." type="search"/>
+<button><i class="fa-solid fa-magnifying-glass"></i></button>
+</div>
+</form>
+<div class="sidebar-item">
+<a href="/it-it/">
+                    Home
+                </a>
+<a href="/it-it/">
+<i class="fa-solid fa-house"></i>
+</a>
+</div>
+<hr/>
+<div class="sidebar-block">
+<div class="sidebar-item">
+<a href="/it-it/home/il-gruppo">
+                Il Gruppo
+            </a>
+<i class="fa-solid fa-chevron-down sidebar-item-arrow" onclick="openSidebarItem($(this))"></i>
+</div>
+<div class="sidebar-item-children">
+<div class="sidebar-item child">
+<a href="/it-it/home/il-gruppo/chi-siamo">
+            Chi siamo
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/il-gruppo/attivita">
+            Attività
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/il-gruppo/corporate-dna">
+            Corporate DNA
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/il-gruppo/struttura-del-gruppo">
+            Struttura del Gruppo
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/il-gruppo/sicurezza-e-innovazione">
+            Sicurezza e Innovazione
+        </a>
+</div>
+</div>
+</div>
+<hr/>
+<div class="sidebar-block">
+<div class="sidebar-item">
+<a href="/it-it/home/governance">
+                Governance
+            </a>
+<i class="fa-solid fa-chevron-down sidebar-item-arrow" onclick="openSidebarItem($(this))"></i>
+</div>
+<div class="sidebar-item-children">
+<div class="sidebar-item child">
+<a href="/it-it/home/governance/organi-sociali">
+            Organi sociali
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/governance/assemblea-degli-azionisti">
+            Assemblea degli Azionisti
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/governance/documenti-e-procedure">
+            Documenti e procedure
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/governance/operazioni-straordinarie">
+            Operazioni Straordinarie
+        </a>
+</div>
+</div>
+</div>
+<hr/>
+<div class="sidebar-block">
+<div class="sidebar-item">
+<a href="/it-it/home/investors">
+                Investors
+            </a>
+<i class="fa-solid fa-chevron-down sidebar-item-arrow" onclick="openSidebarItem($(this))"></i>
+</div>
+<div class="sidebar-item-children">
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/documenti-e-risultati">
+            Documenti e risultati
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/comunicati-stampa-finanziari">
+            Comunicati Stampa
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/obbligazionisti">
+            Obbligazionisti
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/documenti-ipo">
+            Documenti IPO
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/azionariato">
+            Azionariato
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/andamento-del-titolo">
+            Andamento del titolo
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/calendario-finanziario">
+            Calendario finanziario
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/copertura-analisti">
+            Copertura Analisti
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/investors/contatti-ir">
+            Contatti IR
+        </a>
+</div>
+</div>
+</div>
+<hr/>
+<div class="sidebar-block">
+<div class="sidebar-item">
+<a href="/it-it/home/sostenibilita">
+                Sostenibilità
+            </a>
+<i class="fa-solid fa-chevron-down sidebar-item-arrow" onclick="openSidebarItem($(this))"></i>
+</div>
+<div class="sidebar-item-children">
+<div class="sidebar-item child">
+<a href="/it-it/home/sostenibilita/strategia-di-sostenibilita">
+            Strategia di sostenibilità
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/sostenibilita/strategia-di-sostenibilita/sottopagine/certificazioni">
+            Certificazioni e rating
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/sostenibilita/gioco-responsabile">
+            Gioco responsabile
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/sostenibilita/responsabilita">
+            Responsabilità
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/sostenibilita/persone">
+            Persone
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/sostenibilita/comunita-e-ambiente">
+            Comunità e ambiente
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/sostenibilita/bilancio-di-sostenibilita">
+            Bilancio di sostenibilità
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/sostenibilita/esg-risorse-e-policy">
+            ESG risorse e policy
+        </a>
+</div>
+</div>
+</div>
+<hr/>
+<div class="sidebar-block">
+<div class="sidebar-item">
+<a href="/it-it/home/careers">
+                Careers
+            </a>
+<i class="fa-solid fa-chevron-down sidebar-item-arrow" onclick="openSidebarItem($(this))"></i>
+</div>
+<div class="sidebar-item-children">
+<div class="sidebar-item child">
+<a href="/it-it/home/careers/people-strategy">
+            People Strategy
+        </a>
+</div>
+<div class="sidebar-item child">
+<a href="/it-it/home/careers/entra-in-squadra">
+            Entra in squadra
+        </a>
+</div>
+</div>
+</div>
+<hr/>
+<div class="sidebar-block">
+<div class="sidebar-item">
+<a href="/it-it/home/news">
+                News
+            </a>
+</div>
+</div>
+<hr/>
+<div class="sidebar-item last">
+<a href="/it-it/Contatti">
+                    Contatti
+                </a>
+<a href="/it-it/Contatti">
+<i class="fa-solid fa-envelope"></i>
+</a>
+</div>
+<hr/>
+</div>
+<div class="site-logo">
+<a href="/it-it/"><img src="/Lottomaticagroup.com/media/library1_folder/gruppo-logo.png"/></a>
+</div>
+<div class="d-flex flex-grow-1 justify-content-end header-right align-items-center">
+<div class="header-search">
+<i class="fa-solid fa-bars" onclick="$('.sidebar-menu').hasClass('open') ? $('.sidebar-menu').removeClass('open') : $('.sidebar-menu').addClass('open')"></i>
+</div>
+<div class="lang-selector with-children">
+<a><p>ITA <i class="fa-solid fa-chevron-down"></i></p></a>
+<div class="page-submenu">
+<a onclick="switchLanguage(this)" style="cursor: pointer"><p></p></a>
+</div>
+</div>
+</div>
+</div>
+<!-- HEADER -->
+<div class="page-header" style=" background: url(/Lottomaticagroup.com/media/library1_folder/Home_news.jpg)">
+<div class="container px-sm-0 px-4">
+<div class="row d-flex align-items-end">
+<div class="col col-sm-6 text-block">
+<div class="page-icon">
+<img src="/Lottomaticagroup.com/media/library_icons/Home/news.svg"/>
+</div>
+<div class="page-breadcrumb">
+<a href="/it-it/">Home</a> / News
+                </div>
+<div class="page-title">
+<h1>News</h1>
+</div>
+<div class="page-description">
+<p></p>
+</div>
+</div>
+<div class="col-auto col-sm-6">
+<div class="desktop-only">
+<div class="header-data">
+</div>
+</div>
+</div>
+</div>
+<div class="desktop-only">
+<div class="data-text">
+</div>
+</div>
+</div>
+<div class="mobile-only">
+<div class="page-data-carousel owl-carousel owl-theme pt-4 pb-5">
+</div>
+<div class="data-text px-4">
+</div>
+</div>
+</div>
+<div class="page-body">
+<div class="sp-body">
+<div class="container">
+<div class="news-container">
+<div class="news-item d-flex flex-column">
+<div class="news-image" style="background: url(/Lottomaticagroup.com/media/library1_folder/News-Top-Industry-ESG-piccolo.png)"></div>
+<div class="news-body p-3 flex-grow-1 d-flex flex-column justify-content-between">
+<div>
+<a href="/it-it/lottomatica-e-industry-esg-leader-2026-per-morningstar-sustainalytics"><p class="news-title">Lottomatica è Industry ESG Leader 2026 per Morningstar Sustainalytics</p></a>
+<p class="news-date">20 aprile 2026</p>
+</div>
+<div>
+<p class="news-summary">Lottomatica Group è stata riconosciuta da Morningstar Sustainalytics come Industry ESG Leader 2026, una qualifica assegnata su base annuale alle aziende che si collocano tra le migliori nella gestione dei rischi ambientali, sociali e di governance all'interno del proprio settore di riferimento.</p>
+<div class="news-more">
+<a href="/it-it/lottomatica-e-industry-esg-leader-2026-per-morningstar-sustainalytics"><p>Leggi tutto <i class="fa-solid fa-chevron-right"></i></p></a>
+</div>
+</div>
+</div>
+<div class="news-count" style="display: none">97</div>
+<div class="news-curr-page" style="display: none">0</div>
+</div>
+<div class="news-item d-flex flex-column">
+<div class="news-image" style="background: url(/Lottomaticagroup.com/media/library1_folder/teaser-IGE.png)"></div>
+<div class="news-body p-3 flex-grow-1 d-flex flex-column justify-content-between">
+<div>
+<a href="/it-it/lottomatica-a-ige-2026-innovazione,-regole-e-futuro-del-gaming-al-centro-del-confronto"><p class="news-title">Lottomatica a IGE 2026: innovazione, regole e futuro del gaming al centro del confronto</p></a>
+<p class="news-date">16 aprile 2026</p>
+</div>
+<div>
+<p class="news-summary">Lottomatica conferma il proprio ruolo nel settore del gaming partecipando anche quest’anno a IGE 2026 – Italian Gaming Expo &amp; Conference, appuntamento di riferimento per l’industria del gioco in Italia. Si sono da poco concluse le due giornate del 14 e 15 aprile, a Roma, che hanno riunito operatori, istituzioni e stakeholder in un ricco programma di incontri dedicati ai temi che stanno ridefinendo il futuro del settore.</p>
+<div class="news-more">
+<a href="/it-it/lottomatica-a-ige-2026-innovazione,-regole-e-futuro-del-gaming-al-centro-del-confronto"><p>Leggi tutto <i class="fa-solid fa-chevron-right"></i></p></a>
+</div>
+</div>
+</div>
+<div class="news-count" style="display: none">97</div>
+<div class="news-curr-page" style="display: none">0</div>
+</div>
+<div class="news-item d-flex flex-column">
+<div class="news-image" style="background: url(/Lottomaticagroup.com/media/library1_folder/News-Superbrand.png)"></div>
+<div class="news-body p-3 flex-grow-1 d-flex flex-column justify-content-between">
+<div>
+<a href="/it-it/lottomatica-e-superbrand-italia-2025-2026"><p class="news-title">Lottomatica è Superbrand Italia 2025/2026</p></a>
+<p class="news-date">01 aprile 2026</p>
+</div>
+<div>
+<p class="news-summary">Lottomatica ha ottenuto il riconoscimento Superbrands Italia 2025/2026. A conferirlo è Superbrands International, organizzazione indipendente con sede a Londra, attiva da oltre 30 anni in più di 90 Paesi nel campo della valutazione e promozione dei brand più forti al mondo.</p>
+<div class="news-more">
+<a href="/it-it/lottomatica-e-superbrand-italia-2025-2026"><p>Leggi tutto <i class="fa-solid fa-chevron-right"></i></p></a>
+</div>
+</div>
+</div>
+<div class="news-count" style="display: none">97</div>
+<div class="news-curr-page" style="display: none">0</div>
+</div>
+<div class="news-item d-flex flex-column">
+<div class="news-image" style="background: url(/Lottomaticagroup.com/media/library1_folder/new-top-employer-2026.png)"></div>
+<div class="news-body p-3 flex-grow-1 d-flex flex-column justify-content-between">
+<div>
+<a href="/it-it/lottomatica-confermata-top-employer-2026-per-il-terzo-anno-consecutivo"><p class="news-title">Lottomatica confermata Top Employer per il terzo anno consecutivo</p></a>
+<p class="news-date">30 gennaio 2026</p>
+</div>
+<div>
+<p class="news-summary">Lottomatica Group ottiene per il terzo anno consecutivo la certificazione Top Employer Italia 2026, il riconoscimento rilasciato dal Top Employers Institute alle aziende che si distinguono per l’eccellenza nelle politiche di gestione delle persone e nello sviluppo di ambienti di lavoro orientati al benessere, alla crescita e all’inclusione.</p>
+<div class="news-more">
+<a href="/it-it/lottomatica-confermata-top-employer-2026-per-il-terzo-anno-consecutivo"><p>Leggi tutto <i class="fa-solid fa-chevron-right"></i></p></a>
+</div>
+</div>
+</div>
+<div class="news-count" style="display: none">97</div>
+<div class="news-curr-page" style="display: none">0</div>
+</div>
+<div class="news-item d-flex flex-column">
+<div class="news-image" style="background: url(/Lottomaticagroup.com/media/library1_folder/news-cdp.png)"></div>
+<div class="news-body p-3 flex-grow-1 d-flex flex-column justify-content-between">
+<div>
+<a href="/it-it/lottomatica-rinnova-il-rating-b-di-cdp-e-consolida-il-percorso-sulla-sostenibilita-ambientale"><p class="news-title">Lottomatica rinnova il rating B di CDP e consolida il percorso sulla sostenibilità ambientale</p></a>
+<p class="news-date">09 gennaio 2026</p>
+</div>
+<div>
+<p class="news-summary">Lottomatica Group ottiene il rinnovo del rating B assegnato dal Carbon Disclosure Project (CDP), l’organizzazione internazionale no profit che valuta la trasparenza e l’efficacia delle strategie ambientali delle aziende quotate.</p>
+<div class="news-more">
+<a href="/it-it/lottomatica-rinnova-il-rating-b-di-cdp-e-consolida-il-percorso-sulla-sostenibilita-ambientale"><p>Leggi tutto <i class="fa-solid fa-chevron-right"></i></p></a>
+</div>
+</div>
+</div>
+<div class="news-count" style="display: none">97</div>
+<div class="news-curr-page" style="display: none">0</div>
+</div>
+<div class="news-item d-flex flex-column">
+<div class="news-image" style="background: url(/Lottomaticagroup.com/media/library1_folder/Bain-Digital-Revolution-Awards_122.jpg)"></div>
+<div class="news-body p-3 flex-grow-1 d-flex flex-column justify-content-between">
+<div>
+<a href="/it-it/lottomatica-premiata-ai-digital-(r)evolution-awards-2025-di-bain-company"><p class="news-title">Lottomatica premiata ai Digital (R)evolution Awards 2025 di Bain &amp; Company</p></a>
+<p class="news-date">12 dicembre 2025</p>
+</div>
+<div>
+<p class="news-summary">Nell’ambito dei Digital (R)evolution Awards 2025 Lottomatica è stata premiata da Bain &amp; Company per la categoria “Experience Frontier”, dedicata alle aziende capaci di utilizzare l’Intelligenza Artificiale in modo strategico per migliorare la qualità delle interazioni digitali con clienti e utenti.Nell’ambito dei Digital (R)evolution Awards 2025 Lottomatica è stata premiata da Bain &amp; Company per la categoria “Experience Frontier”, dedicata alle aziende capaci di utilizzare l’Intelligenza Artificiale in modo strategico per migliorare la qualità delle interazioni digitali con clienti e utenti.</p>
+<div class="news-more">
+<a href="/it-it/lottomatica-premiata-ai-digital-(r)evolution-awards-2025-di-bain-company"><p>Leggi tutto <i class="fa-solid fa-chevron-right"></i></p></a>
+</div>
+</div>
+</div>
+<div class="news-count" style="display: none">97</div>
+<div class="news-curr-page" style="display: none">0</div>
+</div>
+</div>
+<div class="d-flex gap-2 justify-content-center mt-5 news-nav"></div>
+</div>
+</div>
+</div>
+<!-- FOOTER -->
+<footer id="footer">
+<div class="container-fluid footer-top" style="background: url('/Lottomaticagroup.com/media/library1_folder/Footer/Gruppo-di-maschere-20.png')">
+<div class="container">
+<div class="row">
+<div class="col-12 col-lg-8">
+<div class="row d-flex flex-wrap">
+<div class="col-sm-4 footer-sede">
+<h6>Sede</h6>
+<p class="desktop-only">
+                                    
+
+Lottomatica Group SpA<br/>
+Via degli Aldobrandeschi, 300<br/>
+00163, Roma
+
+                                    <br/><br/>
+                                    
+
+Gruppo IVA 15432831004<br/>
+C. F. 11008400969
+
+                                </p>
+<p class="mobile-only">
+                                    
+
+Lottomatica Group SpA<br/>
+Via degli Aldobrandeschi, 300<br/>
+00163, Roma
+
+                                    <br/>
+                                    Gruppo IVA 15432831004<br/>C.F. 11008400969
+                                </p>
+</div>
+<div class="col-sm-8 footer-contatti">
+<h6>Contatti</h6>
+<p>
+<i class="fa-solid fa-phone"></i> +39 06 89 86 51<br/>
+<i class="fa-solid fa-fax"></i> +39 06 89 86 559<br/>
+<i class="fa-solid fa-envelope"></i> info@lottomatica.com
+<br/>
+<br/>
+<a href="https://www.linkedin.com/company/lottomatica/" target="_blank"><strong>Seguici su <i class="fa-brands fa-linkedin"></i></strong></a>
+</p>
+</div>
+</div>
+</div>
+<hr class="mobile-only"/>
+<div class="col-12 col-lg-4" style="text-align: end;">
+<div class="desktop-only">
+<div class="col-sm-12 link-utili">
+<h6>Link utili</h6>
+<div class="col-4 link-utile"><a href="/it-it/cookie-policies">Cookie Policies</a></div>
+<div class="col-4 link-utile"><a href="/it-it/privacy-policies">Privacy Policies</a></div>
+<div class="col-4 link-utile"><a href="/it-it/condizioni-generali">Condizioni Generali</a></div>
+</div>
+</div>
+<span class="footer-small-text desktop-only mt-3">
+                            Tutti i diritti riservati © 2009 - 2025
+                        </span>
+<div class="mobile-only">
+<div class="col-sm-12 link-utili-block">
+<h6>Link utili</h6>
+<div class="link-utili">
+<div class="col-4 link-utile"><a href="/it-it/cookie-policies">Cookie Policies</a></div>
+<div class="col-4 link-utile"><a href="/it-it/privacy-policies">Privacy Policies</a></div>
+<div class="col-4 link-utile"><a href="/it-it/condizioni-generali">Condizioni Generali</a></div>
+</div>
+</div>
+<p class="footer-small-text">
+                                Tutti i diritti riservati © 2009 - 2025
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="container-fluid footer-bottom">
+<div class="container">
+<div class="row">
+<div class="col-sm-6 footer-logos">
+<img src="/Lottomaticagroup.com/media/library1_folder/footer.png"/>
+</div>
+<div class="col-sm-6 footer-links">
+<a href="https://www.adm.gov.it/portale/probabilita-vincita">Consulta le probabilità di vincita <i class="fa-solid fa-chevron-right"></i></a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<div class="cookie-banner">
+<div class="cookie-body">
+<p>
+                Il sito web di Lottomatica fa uso di cookie tecnici e analitici, necessari al funzionanmento del sito e a garantire la navigazione.<br/>Per maggiori informazioni, ti invitiamo a consultare la <a href="/it-it/cookie-policies">cookie policy</a> del Sito.
+            </p>
+<button onclick="acceptCookiePolicy()" type="button">
+                Ho capito
+            </button>
+</div>
+</div>
+<div id="screensaver">
+<div class="screensaver-content">
+<img alt="Risparmio Energetico" src="/Lottomaticagroup.com/media/library1_folder/screensaver/screensaver-it-it-desktop.png"/>
+</div>
+</div>
+<script crossorigin="anonymous" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js" type="text/javascript"></script>
+<script defer="" src="/js/owl.carousel.min.js"></script>
+<script src="/js/headerScript.js" type="text/javascript"></script>
+<script src="/js/screensaver.js" type="text/javascript"></script>
+<script src="/_content/Kentico.Content.Web.Rcl/Scripts/jquery-3.5.1.js"></script>
+<script src="/_content/Kentico.Content.Web.Rcl/Scripts/jquery.unobtrusive-ajax.js"></script>
+<script src="/_content/Kentico.Content.Web.Rcl/Content/Bundles/Public/systemFormComponents.min.js"></script>
+<script src="/js/page-data-carousel.js"></script>
+<script src="/js/sicurezza-carousel.js"></script>
+<script src="/js/documents-carousel.js"></script>
+<script type="text/javascript">
+        $('.data-text').each(function () {
+            if ($(this).text().trim() == "") {
+                $(this).removeClass();
+                $(this).addClass('data-text');
+                $(this).addClass('m-0');
+            }
+        });
+    </script>
+<script src="/js/news-script.js"></script>
+</body>
+</html>

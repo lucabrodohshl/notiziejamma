@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="it">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<meta content="rI9AvVevkF5uWGo7JOogWn9S4nfiUME8AjFEw1rX" name="csrf-token"/>
+<title>Novità - Comune di Grotte di Castro</title>
+<link href="/bootstrap-italia/dist/css/bootstrap-italia.min.css" rel="stylesheet"/>
+<link href="/css/agid.css?id=8e7e936f4bacc1509d74" rel="stylesheet"/>
+<link href="/css/ionicons/ionicons.min.css" rel="stylesheet"/>
+<link href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news" rel="canonical">
+<style>
+        
+        .background-theme-lighter {
+            background-color: rgba(0,82,158,0.1);
+        }
+    
+        :root {
+            --pui-cstm-primary: hsl(209deg,100%,31%);
+            --pui-cstm-primary-rgb: 0, 82, 158;
+            --pui-cstm-primary-hover: hsl(209deg, 100%, 41%);
+            --pui-cstm-primary-active: hsl(209deg, 100%, 44%);
+            --pui-cstm-primary-text-color: hsl(0deg, 0%, 100%);
+            --pui-cstm-secondary: hsl(209deg, 100%, 31%);
+            --pui-cstm-secondary-rgb: 0, 82, 158;
+            --pui-cstm-secondary-hover: hsl(209deg, 100%, 41%);
+            --pui-cstm-secondary-active: hsl(209deg, 100%, 44%);
+            --pui-cstm-secondary-text-color: hsl(0deg, 0%, 100%);
+        }
+    
+        .button-transparent {
+            box-shadow: inset 0 0 0 2px #00529e;
+            color: #00529e;
+        }
+
+        .text-button-transparent {
+            color: #00529e;
+        }
+
+        .icon-button-transparent {
+            fill: #00529e !important;
+        }
+
+        .button-fill-header {
+            background-color: #00529e;
+        }
+
+        .button-transparent:hover {
+            box-shadow: inset 0 0 0 2px #00498e;
+            color: #00498e;
+        }
+
+        .button-fill-header:hover {
+            background-color: #00498e;
+        }
+
+        .pagination-menu .page-link[aria-current] {
+            color: #00529e !important;
+            border: 1px solid #00529e !important;
+        }
+
+        .pagination-menu .page-link:hover {
+            color: #00498e !important;
+        }
+
+        .pagination-menu .page-link .icon-primary {
+            fill: #00529e !important;
+        }
+    
+        .responsive-table thead th {
+            background-color: #00529e;
+            border: 1px solid #00396e;
+        }
+
+        .responsive-table thead th {
+            background-color: #00529e;
+            border: 1px solid #00396e;
+        }
+
+        @media (min-width: 480px) {
+            .responsive-table tbody th[scope=row] {
+                border-left: 1px solid #00396e;
+                border-bottom: 1px solid #00396e;
+            }
+
+            .responsive-table tbody td {
+                border-left: 1px solid #00396e;
+                border-bottom: 1px solid #00396e;
+                border-right: 1px solid #00396e;
+            }
+
+            .responsive-table tbody td:last-of-type {
+                border-right: 1px solid #00396e;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .responsive-table tbody th[scope=row] {
+                background-color:#00529e;
+            }
+        }
+    #footer-feedback {
+        background-color: #00529e;
+    }#footer-banner {
+        background-color: #00529e;
+    }.link-list-wrapper ul li a.list-item.active {
+        background: #00529e;
+    }.it-header-slim-wrapper {
+            background-color: #00396e;
+        }
+        .it-header-slim-wrapper .it-header-slim-wrapper-content .it-header-slim-right-zone button {
+            background-color: #00396e;
+        }
+        .btn-personal {
+            background-color: #00396e!important;
+            border-color: #00396e!important;
+        }
+        .btn-personal:hover {
+            background-color: #00396e!important;
+            border-color: #00396e!important;
+        }
+        .btn-personal:active {
+            background-color: #00396e!important;
+            border-color: #00396e!important;
+        }
+        .btn-personal:focus {
+            background-color: #00396e!important;
+            border-color: #00396e!important;
+            box-shadow: none !important;
+        }.it-header-slim-wrapper .it-header-slim-wrapper-content .it-header-slim-right-zone button:hover {
+            background-color: #00315e;
+        }.it-header-center-wrapper {
+            background-color: #00529e;
+        }@media (min-width: 992px) {
+            .it-header-navbar-wrapper {
+                background-color: #00529e;
+            }
+        }.page-father-button {
+            background-color: #00529e;
+        }
+    .navbar-alerts-link-active{
+        background-color: #00529e;
+    }
+    .btn-custom {
+        background-color:#00529e;
+    }
+    .btn-custom:focus {
+        box-shadow: inset 0 1px 0 rgb(255 255 255 / 15%), 0 1px 1px rgb(0 0 0 / 8%), 0 0 0 0.2rem rgba(0,82,158,0.5);
+    }
+    .btn-custom:not(:disabled):not(.disabled).active,
+    .btn-custom:not(:disabled):not(.disabled):active,
+    .btn-custom:hover {
+        background-color:#00396e;
+    }
+    .btn-custom:not(:disabled):not(.disabled).active:focus,
+    .btn-custom:not(:disabled):not(.disabled):active:focus {
+        box-shadow: inset 0 3px 5px rgb(0 0 0 / 13%), 0 0 0 0.2rem rgba(0,82,158,0.5);
+    }/*custom  css events*/
+        .events-bar {
+            background-color: #00529e!important;
+        }
+        .event__detail {
+            background-color: #00396e!important;
+        }
+        .event--selected {
+            background-color: #00396e;
+        }
+        .event:active, .event:focus, .event:hover {
+            background-color: #00396e;
+        }
+        .it-calendar-wrapper .it-header-block-title {
+            background-color: #00529e;
+        }
+    
+        .btn-registry {
+            background-color: #00529e;
+        }
+        .btn-registry:hover {
+            background-color: #00498e;
+        }
+        .btn-custom {
+            background-color: #00529e;
+        }
+        .btn-custom:hover {
+            background-color: #00498e;
+        }
+    
+    #progressbar .active {
+        color: #00529e;
+    }
+
+    #progressbar li.active:before,
+    #progressbar li.active:after {
+        background: #00529e;
+    }
+
+    .progress-bar {
+        background-color: #00529e;
+    }
+
+    .funkyradio input:checked ~ label:before,
+    .funkyradio input:checked ~ label:before {
+        background-color: #00529e;
+    }
+
+    .funkyradio input:empty ~ label:before,
+    .funkyradio input:empty ~ label:before {
+        background-color: #00529e;
+    }
+
+    #msform .action-button {
+        background: #00529e;
+    }
+
+    #msform .action-button:hover,
+    #msform .action-button:focus {
+        background-color: #00498e;
+    }
+
+    #msform input:focus,
+    #msform textarea:focus {
+        border: 1px solid #00529e;
+    }
+    
+    #left-menu .pnrr_separator .bg {
+        background-color: #00529e;
+    }
+    .theme-color {
+        background-color: #00529e !important;
+    }
+    .time-events {
+        background-color: #00529e !important;
+    }
+        .btn-primary {
+            border: 2px solid #00529e;
+        }
+        .btn-primary:hover {
+            border: 2px solid #00498e;
+        }
+        .back-to-top {
+            background-color: #00529e;
+        }
+        .it-header-center-wrapper .h2.no_toc {
+            background-color: #00529e;
+        }
+    
+        .link-list-wrapper ul li a span {
+            color: #00529e;
+        }
+    
+   .accordion.accordion-background-active .accordion-header .accordion-button[aria-expanded=true] {
+        background-color: #00529e;
+    }
+    </style>
+<meta content="Sito ufficiale Comune di Grotte di Castro" name="description"/>
+<meta content="Novità" property="og:title">
+<meta content="it_IT" property="og:locale">
+<meta content="" property="og:description">
+<meta content="website" property="og:type"/>
+<meta content="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news" property="og:url"/>
+<meta content="https://grotte-di-castro-api.municipiumapp.it/s3/720x960/s3/3282/sito/stemma.jpg" property="og:image"/>
+<link href="https://grotte-di-castro-api.municipiumapp.it/s3/150x150/s3/3282/sito/stemma.jpg" id="favicon" rel="icon" type="image/png"/>
+<link href="https://grotte-di-castro-api.municipiumapp.it/s3/150x150/s3/3282/sito/stemma.jpg" rel="apple-touch-icon"/>
+<!-- Attenzione a buttare script lato API -->
+<script charset="UTF-8" src="//cdn.cookie-script.com/s/b9d6c70926e25d0003d8835f3bb469ea.js" type="text/javascript"></script>
+<script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"GovernmentOrganization","@id":"https://www.comune.grottedicastro.viterbo.it/index.php#organization","name":"Comune di Grotte di Castro","url":"https://www.comune.grottedicastro.viterbo.it/index.php","telephone":"0763-798002","email":"comunegrottedicastro@tin.it","address":{"@type":"PostalAddress","streetAddress":"Piazza G.Marconi 6","addressLocality":"Grotte di Castro","addressCountry":"IT"}}
+        </script>
+</meta></meta></meta></link></meta></head>
+<body class="">
+<script>
+            window.APP_DATA =
+            {"favicon":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/sito\/favicon.jpg","i1334x750":"\/s3\/1334x750\/s3\/3282\/sito\/favicon.jpg","thumb":"\/s3\/3282\/sito\/favicon.jpg","i720x960":"\/s3\/720x960\/s3\/3282\/sito\/favicon.jpg","site_gallery":"\/s3\/640x480\/s3\/3282\/sito\/favicon.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/sito\/favicon.jpg","i150x150":"\/s3\/150x150\/s3\/3282\/sito\/favicon.jpg","site_banner":"\/s3\/640x320\/s3\/3282\/sito\/favicon.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/sito\/favicon.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/sito\/favicon.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/sito\/favicon.jpg","default":"\/s3\/3282\/sito\/favicon.jpg","i1136x640":"\/s3\/1136x640\/s3\/3282\/sito\/favicon.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/sito\/favicon.jpg","i300x300":"\/s3\/300x300\/s3\/3282\/sito\/favicon.jpg","i320":"\/s3\/320x0\/s3\/3282\/sito\/favicon.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/sito\/favicon.jpg","i640":"\/s3\/640x0\/s3\/3282\/sito\/favicon.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/sito\/favicon.jpg","i1280":"\/s3\/1280x0\/s3\/3282\/sito\/favicon.jpg"},"favicon_inserted":false};
+            window.environment = "production";
+        </script>
+<a class="sr-only" href="#main-content">Salta al contenuto principale</a>
+<div class="loading" id="loading-layer">
+<div class="loading__icon loading__icon--ripple">
+<div></div>
+<div></div>
+</div>
+</div>
+<header class="it-header-wrapper it-header-sticky" data-bs-position-type="fixed" data-bs-sticky-class-name="is-sticky" data-bs-target="#header-nav-wrapper" data-bs-toggle="sticky">
+<div class="it-header-slim-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content pl-0">
+<a class="d-lg-block navbar-brand">
+                                                    Regione Lazio
+                                            </a>
+<div class="it-header-slim-right-zone">
+<a aria-label="Accedi all'area personale" class="btn btn-primary btn-icon btn-full btn-personal" data-element="personal-area-login" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/private">
+<span aria-hidden="true" class="rounded-icon">
+<svg aria-label="Accesso Utente" class="icon icon-primary">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-user"></use>
+</svg>
+</span>
+<span class="d-none d-lg-block">Accedi all'area personale</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="/">
+<span class="municipality__squared">
+<img alt="logo" src="//grotte-di-castro-api.municipiumapp.it/s3/150x150/s3/3282/sito/stemma.jpg"/>
+</span>
+<div class="ml-2 it-brand-text">
+<span class="h2 no_toc">Comune di Grotte di Castro</span>
+</div>
+</a>
+</div>
+<div class="it-right-zone">
+<div class="it-socials d-none d-md-flex">
+<span>Seguici su</span>
+<ul>
+<li class="single-social-phone">
+<a aria-label="Facebook" href="https://www.facebook.com/GrotteDiCastro2023/" target="_blank" title="Facebook">
+<svg aria-label="Facebook" class="icon" role="img"><use href="/bootstrap-italia/dist/svg/sprites.svg#it-facebook"></use></svg>
+</a>
+</li>
+</ul>
+</div>
+<div class="it-search-wrapper">
+<span class="d-none d-md-block">Cerca</span>
+<a aria-label="Cerca" class="search-link rounded-icon" data-bs-target="#searchModal" data-bs-toggle="modal" href="#">
+<svg aria-label="Cerca" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-search"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper" id="header-nav-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<nav class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" class="custom-navbar-toggler" data-bs-target="#nav10" data-bs-toggle="navbarcollapsible" type="button">
+<svg aria-label="Menù" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav10">
+<div class="overlay"></div>
+<div class="menu-wrapper">
+<div class="close-div" style="padding:0px">
+<button class="btn close-menu" title="Chiudi menù" type="button">
+<svg aria-label="Chiudi menù" class="icon icon-close">
+<use xlink:href="/svg/agid.svg#close"></use>
+</svg>
+</button>
+</div>
+<div class="navbar-logo mobile-only">
+<div class="row align-items-center">
+<div class="col-4">
+<span class="municipality__logo pl-3">
+<img alt="logo" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/sito/stemma.jpg"/>
+</span>
+</div>
+<div class="col-6">
+<span class="navbar-municipality">Comune di Grotte di Castro</span>
+</div>
+<div class="col-2">
+</div>
+</div>
+</div>
+<ul class="navbar-nav" data-element="main-navigation" id="main-navigation">
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="management" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/amministrazione" target="">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="news" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news" target="">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="all-services" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/servizi" target="">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="live" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/vivere-il-comune" target="">
+<span>Vivere il Comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-nav-last" id="third-navigation">
+<li class="nav-item">
+<a class="nav-link nav-link-menu nav-link-last" data-element="all-topics" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics" target="">
+<span><b>Tutti gli argomenti</b></span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-nav-auth mobile-only">
+<li class="nav-item">
+<a class="nav-link nav-link-menu mobile-only" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/private">
+<span>Accedi all'area personale</span>
+</a>
+</li>
+</ul>
+<div class="container-social-phone mobile-only">
+<h1 class="h3">Seguici su</h1>
+<ul class="socials-phone">
+<li class="single-social-phone">
+<a aria-label="Facebook" href="https://www.facebook.com/GrotteDiCastro2023/" target="_blank" title="Facebook">
+<svg aria-label="Facebook" class="icon" role="img"><use href="/bootstrap-italia/dist/svg/sprites.svg#it-facebook"></use></svg>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main id="main-content">
+<section class="container-fluid container-municipium-agid px-4 my-4" id="breadcrumb">
+<div class="row">
+<div class="col px-lg-4">
+<nav aria-label="breadcrumb" class="breadcrumb-container">
+<ol class="breadcrumb" data-element="breadcrumb">
+<li class="breadcrumb-item">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it">Home</a>
+<span class="separator">&gt;</span>
+</li>
+<li class="breadcrumb-item">
+                            Novità
+                        </li>
+</ol>
+</nav>
+</div>
+</div>
+</section>
+<section>
+<div class="py-5">
+<div class="container-fluid container-municipium-agid px-4">
+<div class="row">
+<div class="col">
+<h2 class="mb-3" data-element="page-name">
+                        Novità
+                    </h2>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-md-6">
+<p>Le notizie, i comunicati e gli avvisi per restare aggiornati sulle ultime novità, opportunità e cosa succede nel territorio comunale.</p>
+</div>
+</div>
+<div class="row">
+<h2 class="mb-3">
+                        In evidenza
+                    </h2>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Area di sosta lungolago di Grotte di Castro - stagione 2026 -" class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/1000166743.png" title="Area di sosta lungolago di Grotte di Castro - stagione 2026 -"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        11 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/sosta-a-pagamento-lungolago">
+<h1 class="h5 card-title">
+                        Area di sosta lungolago di Grotte di Castro - stagione 2026 -
+                    </h1>
+</a>
+<p class="card-text">
+                                            Avviso sosta a pagamento lungolago
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/46"><span class="chip chip-simple chip-primary"><span class="chip-label">Polizia</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/sosta-a-pagamento-lungolago">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt='"InCastro - Festival del Pensare" II ed. 2026' class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/img_7903.jpeg" title='"InCastro - Festival del Pensare" II ed. 2026'/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        21 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/incastro-festival-del-pensare-ii-ed-2026">
+<h1 class="h5 card-title">
+                        "InCastro - Festival del Pensare" II ed. 2026
+                    </h1>
+</a>
+<p class="card-text">
+                                            Avviso pubblico
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/21"><span class="chip chip-simple chip-primary"><span class="chip-label">Formazione professionale</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/31"><span class="chip chip-simple chip-primary"><span class="chip-label">Integrazione sociale</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/33"><span class="chip chip-simple chip-primary"><span class="chip-label">Istruzione</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/41"><span class="chip chip-simple chip-primary"><span class="chip-label">Patrimonio culturale</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/55"><span class="chip chip-simple chip-primary"><span class="chip-label">Tempo libero</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/incastro-festival-del-pensare-ii-ed-2026">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Necropoli di Pianezze e Centocamere" class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/museo-civita-grotte-di-castro-12-pry5mawuo73971vgzs4518hoaidzmj5dqkfhmsg4ts.jpg" title="Necropoli di Pianezze e Centocamere"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        3 aprile 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/necropoli-di-pianezze-e-centocamere">
+<h1 class="h5 card-title">
+                        Necropoli di Pianezze e Centocamere
+                    </h1>
+</a>
+<p class="card-text">
+                                            Apertura al pubblico delle necropoli di Pianezze e Centocamere
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/41"><span class="chip chip-simple chip-primary"><span class="chip-label">Patrimonio culturale</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/necropoli-di-pianezze-e-centocamere">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="bg-grey-card">
+<div class="container pnrr-search-container">
+<div class="row">
+<div class="col-12">
+<h2 class="mb-4 mt-5 mb-lg-10">Esplora tutte le novità</h2>
+</div>
+<div class="col-12 col-lg-12 pt-lg-50 pb-lg-50">
+<div class="row pnrr_search">
+<input class="pnrr_search_input col-md-10" placeholder="Cerca una parola chiave" type="text"/>
+<button class="btn btn-primary button-fill-header pnrr_search_button col-md-2" id="btn-search-pnrr-items" type="button">Invia</button>
+</div>
+<div class="pnrr-item-list row">
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Area di sosta lungolago di Grotte di Castro - stagione 2026 -" class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/1000166743.png" title="Area di sosta lungolago di Grotte di Castro - stagione 2026 -"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        11 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/sosta-a-pagamento-lungolago">
+<h1 class="h5 card-title">
+                        Area di sosta lungolago di Grotte di Castro - stagione 2026 -
+                    </h1>
+</a>
+<p class="card-text">
+                                            Avviso sosta a pagamento lungolago
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/46"><span class="chip chip-simple chip-primary"><span class="chip-label">Polizia</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/sosta-a-pagamento-lungolago">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Fondo per il sostegno alla locazione" class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/canoni-locazioni.jpg" title="Fondo per il sostegno alla locazione"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        29 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/fondo-per-il-sostegno-alla-locazione">
+<h1 class="h5 card-title">
+                        Fondo per il sostegno alla locazione
+                    </h1>
+</a>
+<p class="card-text">
+                                            Graduatoria beneficiari contributo per il sostegno alla locazione annualità 2025
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/7"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza sociale</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/fondo-per-il-sostegno-alla-locazione">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt='"InCastro - Festival del Pensare" II ed. 2026' class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/img_7903.jpeg" title='"InCastro - Festival del Pensare" II ed. 2026'/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        21 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/incastro-festival-del-pensare-ii-ed-2026">
+<h1 class="h5 card-title">
+                        "InCastro - Festival del Pensare" II ed. 2026
+                    </h1>
+</a>
+<p class="card-text">
+                                            Avviso pubblico
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/21"><span class="chip chip-simple chip-primary"><span class="chip-label">Formazione professionale</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/31"><span class="chip chip-simple chip-primary"><span class="chip-label">Integrazione sociale</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/33"><span class="chip chip-simple chip-primary"><span class="chip-label">Istruzione</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/41"><span class="chip chip-simple chip-primary"><span class="chip-label">Patrimonio culturale</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/55"><span class="chip chip-simple chip-primary"><span class="chip-label">Tempo libero</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/incastro-festival-del-pensare-ii-ed-2026">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Fondo di solidarietà comunale - asili nido" class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/nido.jpeg" title="Fondo di solidarietà comunale - asili nido"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        11 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/fondo-di-solidarieta-comunale-asili-nido">
+<h1 class="h5 card-title">
+                        Fondo di solidarietà comunale - asili nido
+                    </h1>
+</a>
+<p class="card-text">
+                                            Erogazione di rimborsi per spese sostenute pagamento asili nido 
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/7"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza sociale</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/33"><span class="chip chip-simple chip-primary"><span class="chip-label">Istruzione</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/fondo-di-solidarieta-comunale-asili-nido">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Fondo di solidarietà comunale - trasporto alunni con disabilità" class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/scuola_bus_immagine_reference.jpg" title="Fondo di solidarietà comunale - trasporto alunni con disabilità"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        11 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/fondo-di-solidarieta-comunale-trasporto-alunni-con-disabilita">
+<h1 class="h5 card-title">
+                        Fondo di solidarietà comunale - trasporto alunni con disabilità
+                    </h1>
+</a>
+<p class="card-text">
+                                            Erogazione di rimborsi per spese sostenute pagamento trasporto alunni con disabilità
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/7"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza sociale</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/31"><span class="chip chip-simple chip-primary"><span class="chip-label">Integrazione sociale</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/fondo-di-solidarieta-comunale-trasporto-alunni-con-disabilita">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Interventi in favore dei caregiver familiari formalmente riconosciuti" class="img-object-fit-contain" src="//grotte-di-castro-api.municipiumapp.it/s3/3282/media/caregiver.png" title="Interventi in favore dei caregiver familiari formalmente riconosciuti"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="card-pretitle card-pretitle-link">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<svg aria-label="calendar" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-calendar"></use>
+</svg>Avvisi
+                        </a>
+</div>
+<span class="h5 card-pretitle">
+                        4 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/caregiver-familiare">
+<h1 class="h5 card-title">
+                        Interventi in favore dei caregiver familiari formalmente riconosciuti
+                    </h1>
+</a>
+<p class="card-text">
+                                            Avviso pubblico per la presentazione delle istanze per gli interventi in favore dei caregiver formalmente riconosciuti
+                                    </p>
+<div>
+<a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/6"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza agli invalidi</span></span></a> <a class="link-argomenti" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/topics/7"><span class="chip chip-simple chip-primary"><span class="chip-label">Assistenza sociale</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news/caregiver-familiare">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+<div class="row my-4 pagination-menu">
+<nav aria-label="Navigazione centrata" class="pagination-wrapper justify-content-center">
+<ul class="pagination">
+<li class="page-item disabled">
+<a aria-hidden="true" class="page-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news?page=0" tabindex="-1">
+<svg class="icon icon-primary">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-chevron-left"></use>
+</svg>
+<span class="visually-hidden">Pagina precedente</span>
+</a>
+</li>
+<li class="page-item">
+<a aria-current="page" class="page-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news?page=1">
+<span class="d-inline-block d-sm-none">Pagina</span>1
+                                        </a>
+</li>
+<li class="page-item"><a class="page-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news?page=2">2</a></li>
+<li class="page-item"><a class="page-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news?page=3">3</a></li>
+<li class="page-item">
+<div class="page-link">
+<span class="d-inline-block">...</span>
+</div>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news?page=9">
+<span class="d-inline-block d-sm-none">Pagina</span>9
+                                    </a>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news?page=10">
+<span class="d-inline-block d-sm-none">Pagina</span>10
+                                    </a>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/menu/news?page=2">
+<span class="visually-hidden">Pagina successiva</span>
+<svg class="icon icon-primary">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-chevron-right"></use>
+</svg>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col">
+<h3 class="mb-4" data-element="page-name">
+                            Esplora per categoria
+                        </h3>
+</div>
+</div>
+<div class="row">
+<div class="col-12 col-md-4">
+<div class="card-wrapper card-space">
+<div class="card card-bg card-big rounded shadow">
+<div class="card-body">
+<span class="h5 card-pretitle">
+</span>
+<div class="d-flex align-items-center flex-wrap flex-sm-nowrap mt-3">
+<a class="custom-link-reference" data-element="news-category-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=1">
+<p class="card-title h5">
+                        Notizie
+                    </p>
+</a>
+</div>
+<div class="card-text text-sans-serif">
+<p>Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune.</p>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=1">
+<span class="text">
+                            Vai alla Pagina
+                        </span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-4">
+<div class="card-wrapper card-space">
+<div class="card card-bg card-big rounded shadow">
+<div class="card-body">
+<span class="h5 card-pretitle">
+</span>
+<div class="d-flex align-items-center flex-wrap flex-sm-nowrap mt-3">
+<a class="custom-link-reference" data-element="news-category-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=2">
+<p class="card-title h5">
+                        Comunicati
+                    </p>
+</a>
+</div>
+<div class="card-text text-sans-serif">
+<p>Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali.</p>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=2">
+<span class="text">
+                            Vai alla Pagina
+                        </span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-4">
+<div class="card-wrapper card-space">
+<div class="card card-bg card-big rounded shadow">
+<div class="card-body">
+<span class="h5 card-pretitle">
+</span>
+<div class="d-flex align-items-center flex-wrap flex-sm-nowrap mt-3">
+<a class="custom-link-reference" data-element="news-category-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<p class="card-title h5">
+                        Avvisi
+                    </p>
+</a>
+</div>
+<div class="card-text text-sans-serif">
+<p>Bandi di gara, avvisi di concorso e tutte le opportunità per cittadini e imprese.</p>
+</div>
+<a class="read-more" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/news?type=3">
+<span class="text">
+                            Vai alla Pagina
+                        </span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<section id="box-evaluate">
+<div class="theme-color">
+<div class="container">
+<div class="row d-flex justify-content-center border-container theme-color">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-lg-80 pb-lg-80" id="">
+<div class="card shadow card-wrapper card-evaluate" data-element="feedback">
+<div class="cmp-rating__card-first flex flex-direction-column align-items-center">
+<div class="card-header border-0">
+<h2 class="title-evaluate" data-element="feedback-title">Quanto sono chiare le informazioni su questa pagina?</h2>
+</div>
+<input name="type" type="hidden" value="menu.news"/>
+<input name="path" type="hidden" value="it/menu/news"/>
+<input name="lang" type="hidden" value="it"/>
+<input name="typeEvaluateId" type="hidden" value=""/>
+<div class="card-body">
+<fieldset class="rating rating-evaluate">
+<legend style="display:none">Valuta il Servizio</legend>
+<input id="star5a" name="ratingA" type="radio" value="5"/>
+<label class="full rating-star active" data-element="feedback-rate-5" for="star5a">
+<svg aria-label="star5" aria-labelledby="star5a" class="icon icon-sm" id="it-star-full-1" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star4a" name="ratingA" type="radio" value="4"/>
+<label class="full rating-star active" data-element="feedback-rate-4" for="star4a">
+<svg aria-label="star4" aria-labelledby="star4a" class="icon icon-sm" id="it-star-full-2" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star3a" name="ratingA" type="radio" value="3"/>
+<label class="full rating-star active" data-element="feedback-rate-3" for="star3a">
+<svg aria-label="star3" aria-labelledby="star3a" class="icon icon-sm" id="it-star-full-3" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star2a" name="ratingA" type="radio" value="2"/>
+<label class="full rating-star active" data-element="feedback-rate-2" for="star2a">
+<svg aria-label="star2" aria-labelledby="star2a" class="icon icon-sm" id="it-star-full-4" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star1a" name="ratingA" type="radio" value="1"/>
+<label class="full rating-star active" data-element="feedback-rate-1" for="star1a">
+<svg aria-label="star1" aria-labelledby="star1a" class="icon icon-sm" id="it-star-full-5" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+</fieldset>
+</div>
+</div>
+<div class="cmp-rating__card-second d-none" data-step="3">
+<div class="card-header border-0 mb-0">
+<h1 class="title-medium-2-bold mb-0 h4" id="rating-feedback">Grazie, il tuo parere ci aiuterà a migliorare il servizio!</h1>
+</div>
+</div>
+<div class="form-rating">
+<div data-step="1">
+<div class="cmp-steps-rating">
+<fieldset class="fieldset-rating-one d-none" data-element="feedback-rating-positive">
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">Quali sono stati gli aspetti che hai preferito?</legend>
+<h1 class="step step-first h6">1/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-1" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-1">Le indicazioni erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-2" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-2">Le indicazioni erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-3" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-3">Capivo sempre che stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-4" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-4">Non ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-5" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+<fieldset class="fieldset-rating-two d-none" data-element="feedback-rating-negative">
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                                                        Dove hai incontrato le maggiori difficoltà?
+                                                    </legend>
+<h1 class="step step-first h6">1/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-6" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-6">A volte le indicazioni non erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-7" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-7">A volte le indicazioni non erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-8" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-8">A volte non capivo se stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-9" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-9">Ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-10" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-10">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="second-fieldset d-none" data-step="2">
+<div class="cmp-steps-rating">
+<fieldset>
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow mb-3">
+<legend class="d-block d-lg-inline">
+                                                        Vuoi aggiungere altri dettagli?
+                                                    </legend>
+<h1 class="step h6">2/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="form-group evaluate-form-group">
+<label class="" for="formGroupExampleInputWithHelp">Dettaglio</label>
+<input aria-describedby="formGroupExampleInputWithHelpDescription" autocomplete='feedback-input-text"' class="form-control" data-element="feedback-input-text" id="formGroupExampleInputWithHelp" maxlength="200" type="text"/>
+<small class="form-text" id="formGroupExampleInputWithHelpDescription">
+                                                        Inserire massimo 200 caratteri</small>
+<div class="frc-captcha mt-4" data-sitekey="MQEFVR26C37UVFOK"></div>
+<small class="form-text d-none" id="captcha-mandatory">È necessario verificare che tu non sia un robot</small>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow d-none container-button-evaluate">
+<button class="btn btn-outline-primary fw-bold me-4 btn-back" type="button">precedente</button>
+<button class="btn btn-primary fw-bold btn-next" form="rating" type="submit">successivo</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="box-contacts">
+<div class="bg-grey-card pb-5 pt-0">
+<div class="container-fluid container-municipium-agid">
+<div class="row d-flex justify-content-center p-contacts">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body card-body-contacts">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/faq">
+<svg aria-hidden="true" aria-label="Help" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span></a>
+</li>
+<li><a class="list-item" data-element="contacts" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/help">
+<svg aria-hidden="true" aria-label="Mail" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi Assistenza</span></a></li>
+<li>
+<a class="list-item" href="tel:0763-798002">
+<svg aria-hidden="true" aria-label="Phone" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il comune 0763-798002</span></a>
+</li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/book">
+<svg aria-hidden="true" aria-label="Calendar" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota un appuntamento</span></a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in città</h2>
+<ul class="contact-list p-0">
+<li><a class="list-item" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/new-issue">
+<svg aria-hidden="true" aria-label="Marker" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio</span></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="bd-example">
+<a aria-hidden="true" aria-label="Torna su" class="back-to-top back-to-top-show" data-bs-toggle="backtotop" href="#top" id="example" tabindex="-1">
+<svg aria-label="Torna su" class="icon icon-light"><use href="/bootstrap-italia/dist/svg/sprites.svg#it-arrow-up"></use></svg>
+</a>
+</div>
+<footer class="it-footer">
+<div class="it-footer-main">
+<div class="container-fluid container-municipium-agid">
+<div class="footer-part-container">
+<div class="row clearfix align-items-center">
+<div class="col-sm-3">
+<img alt="Eu logo" class="eu_logo" src="/images/footer/logo-eu-inverted.svg"/>
+</div>
+<div class="col-sm-4">
+<div class="it-brand-wrapper">
+<a href="/">
+<span class="municipality__squared">
+<img alt="logo" src="//grotte-di-castro-api.municipiumapp.it/s3/150x150/s3/3282/sito/stemma.jpg"/>
+</span>
+<div class="ml-2 it-brand-text">
+<span class="h2 no_toc">Comune di Grotte di Castro</span>
+</div>
+</a>
+</div>
+</div>
+<div class="col-sm-2"></div>
+<div class="col-sm-3 footer-part-container-custom footer-seguici">
+<h1 class="h4">
+    Seguici su
+</h1>
+<ul class="list-inline text-left social">
+<li class="list-inline-item">
+<a aria-label="Facebook" class="p-2 text-white socials" href="https://www.facebook.com/GrotteDiCastro2023/" target="_blank" title="Facebook">
+<svg aria-label="Social" class="icon icon-sm icon-white align-top" role="img">
+<use xlink:href="/svg/agid.svg#it-facebook"></use></svg>
+<span class="sr-only">Facebook</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="py-4 footer-part-container-custom">
+<section class="lista-sezioni">
+<div class="row">
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>Amministrazione</h1>
+<ul class="footer-list clearfix">
+<li><a href="/it/organizational_unit/903" title="Organi di governo">Organi di Governo</a></li>
+<li><a href="/it/page/aree-amministrative-71" title="Aree amministrative">Aree Amministrative</a></li>
+<li><a href="it/page/uffici-34" title="Uffici">Uffici</a></li>
+<li><a href="/it/page/enti-e-fondazioni-71" title="Enti e fondazioni">Enti e fondazioni</a></li>
+<li><a href="/it/page/politici-71" title="Politici">Politici</a></li>
+<li><a href="/it/page/personale-amministrativo-71" title="Personale amministrativo">Personale Amministrativo</a></li>
+<li><a href="/it/menu/170966" title="Documenti e Dati">Documenti e dati</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>Categorie di Servizio</h1>
+<ul class="footer-list clearfix">
+<li><a href="/it/page/anagrafe-e-stato-civile-72?fromService=1" title="Anagrafe e stato civile">Anagrafe e stato civile</a></li>
+<li><a href="/it/page/cultura-e-tempo-libero-69?fromService=1" title="Cultura e tempo libero">Cultura e tempo libero</a></li>
+<li><a href="/it/page/vita-lavorativa-65?fromService=1" title="Vita lavorativa">Vita lavorativa</a></li>
+<li><a href="/it/page/imprese-e-commercio-66?fromService=1" title="Imprese e commercio">Imprese e Commercio</a></li>
+<li><a href="/it/page/appalti-pubblici-66?fromService=1" title="Appalti pubblici">Appalti pubblici</a></li>
+<li><a href="/it/page/catasto-e-urbanistica-67?fromService=1" title="Catasto e urbanistica">Catasto e urbanistica</a></li>
+<li><a href="/it/page/mobilita-e-trasporti-68?fromService=1" title="Mobilità e trasporti">Mobilità e trasporti</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<div> </div>
+<ul class="footer-list clearfix">
+<li><a href="/it/page/educazione-e-formazione-67?fromService=1" title="Educazione e formazione">Educazione e formazione</a></li>
+<li><a href="/it/page/giustizia-e-sicurezza-pubblica-67?fromService=1" title="Giustizia e sicurezza pubblica">Giustizia e sicurezza pubblica</a></li>
+<li><a href="/it/page/tributi-finanze-e-contravvenzioni-66?fromService=1" title="Tributi, finanze e contravvenzioni">Tributi,finanze e contravvenzioni</a></li>
+<li><a href="/it/page/ambiente-91?fromService=1" title="Ambiente">Ambiente</a></li>
+<li><a href="/it/page/salute-benessere-e-assistenza-67?fromService=1" title="Salute, benessere e assistenza">Salute, benessere e assistenza</a></li>
+<li><a href="/it/page/autorizzazioni-67?fromService=1" title="Autorizzazioni">Autorizzazioni</a></li>
+<li><a href="/it/page/agricoltura-e-pesca-65?fromService=1" title="Agricoltura e pesca">Agricoltura e pesca</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>Novità</h1>
+<ul class="footer-list clearfix">
+<li><a href="/it/news?type=1">Notizie</a></li>
+<li><a href="/it/news?type=2">Comunicati</a></li>
+<li><a href="/it/news?type=3">Avvisi</a></li>
+</ul>
+<h1>Vivere il Comune</h1>
+<ul class="footer-list clearfix">
+<li><a href="/it/point-of-interests">Luoghi</a></li>
+<li><a href="/it/events">Eventi</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>Contatti</h1>
+<p>Piazza G.Marconi 6<br/>01025 Grotte di Castro (VT)<br/>Telefono: 0763-798002<br/>Codice Fiscale: 80012170561<br/>Partita IVA: 00095730560<br/>PEC: <a href="mailto:comunegrottedicastro@legalmail.it">comunegrottedicastro@legalmail.it</a><br/>Email generale uffici comunali<br/><a href="mailto:info@comunegrottedicastro.vt.it">info@comune.grottedicastro.vt.it</a><br/><strong>Codice IPA<br/></strong>c_e210<br/><strong>Codice catastale</strong><br/>E210</p>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<div> </div>
+<ul class="footer-list clearfix">
+<li><a href="/it/book">Prenotazione appuntamento</a></li>
+<li><a data-element="report-inefficiency" href="/it/new-issue">Segnalazione disservizio</a></li>
+<li><a data-element="faq" href="/it/faq" title="Accesso all'informazione">Leggi le FAQ</a></li>
+<li><a href="/it/help">Richiesta di assistenza</a></li>
+</ul>
+</div>
+<br/>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<div> </div>
+<ul class="footer-list clearfix">
+<li><a href="https://grottedicastro.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza" rel="noopener" target="_blank">Amministrazione trasparente</a></li>
+<li><a href="https://grottedicastro.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio" rel="noopener" target="_blank">Albo pretorio</a></li>
+<li><a href="/it/privacy">Informativa privacy</a></li>
+<li><a data-element="legal-notes" href="/it/legal_notices" title="Accesso all'informazione">Note legali</a></li>
+<li><a data-element="accessibility-link" href="https://form.agid.gov.it/view/88cdb290-99f3-11f0-bc51-1b58c13036ee" title="Dichiarazione di accessibilità">Dichiarazione di accessibilità</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-md-3 col-sm-6">
+<h1>IBAN e CC Postali</h1>
+<ul class="footer-list clearfix">
+<li>
+<p><strong>IBAN<br/></strong>IT94V0760103200001064237280<strong><br/>Codice Univoco Fatturazione Elettronica</strong><br/>UFTDA8</p>
+</li>
+<li><strong>Tesoreria gestione Acquedotto Com.</strong><br/>IT75X0760114500001004851869</li>
+<li><strong>Servizio Tesoreria</strong><br/>IT08D0760114500000012526018</li>
+<li><strong>Tesoreria gestione Infrazioni stradali</strong><br/>IT54S0760114500000013055017</li>
+<li><strong>Tesoreria gestione Illuminazione votiva</strong><br/>IT92Q0760114500000058581042</li>
+<li><strong>Tesoreria gestione addizionale IRPEF</strong><br/>IT71A0760114500000086341765</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="it-footer-small-prints clearfix">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-6">
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row flex-wrap-wrap">
+<li class="list-inline-item">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/feeds" title="Feed Rss">
+                    RSS
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/accessibility" title="Accessibilità">
+                    Accessibilità
+                </a>
+</li>
+<li class="list-inline-item">
+<a data-element="privacy-policy-link" href="https://www.comune.grottedicastro.viterbo.it/index.php/it/privacy" title="Privacy">
+                    Privacy
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/cookie" title="Cookie">
+                    Cookie
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.grottedicastro.viterbo.it/index.php/it/sitemap" title="Mappa del sito">
+                    Mappa del sito
+                </a>
+</li>
+</ul>
+</div>
+<div class="col-6">
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row justify-content-flex-end">
+<li class="list-inline-item">
+<div id="footer-copy">
+                                                                        Copyright © 2026 • Comune di Grotte di Castro • Powered by <a href="http://www.municipiumapp.it">Municipium</a> • <a href="https://cloud.municipiumapp.it/admin">Accesso redazione</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<div aria-hidden="false" aria-labelledby="searchModalTitle" class="modal fade" id="searchModal" role="dialog" tabindex="-1">
+<div class="modal-dialog" role="document">
+<div class="modal-content py-4">
+<form action="https://www.comune.grottedicastro.viterbo.it/index.php/it/search" id="ricerca" method="post">
+<input name="_token" type="hidden" value="rI9AvVevkF5uWGo7JOogWn9S4nfiUME8AjFEw1rX"/> <input name="type" type="hidden" value=""/>
+<div class="modal-header-fullsrc">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-11">
+<h1 class="modal-title" id="searchModalTitle">
+<span>Cerca</span>
+</h1>
+</div>
+<div class="col-1">
+<button aria-label="Chiudi" class="close" data-bs-dismiss="modal" type="button">
+<svg aria-label="Chiudi" class="search_icon" style="fill:black">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-close"></use>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="modal-body-search">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-lg-12 col-md-12 col-sm-12">
+<div class="form-group mt-5">
+<label class="active" for="input-search">
+                                        Inserisci i termini di ricerca
+                                    </label>
+<input autocomplete="off" id="input-search" name="search" type="text" value=""/>
+</div>
+<p>
+                                    Seleziona il tipo di contenuti in cui vuoi cercare
+                                </p>
+<div class="search-types">
+<button class="search-type btn btn-default btn-xs btn-outline-primary" data-type="" type="button">
+                                            Tutto
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="administration" type="button">
+                                            Amministrazione
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="news" type="button">
+                                            Notizie
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="servizi" type="button">
+                                            Servizi
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="events" type="button">
+                                            Eventi
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="point_of_interests" type="button">
+                                            Punti di interesse
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="life_events" type="button">
+                                            Eventi della vita
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="site_pages" type="button">
+                                            Pagine
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="garbages" type="button">
+                                            Rifiuti
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="faq" type="button">
+                                            FAQ
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="topics" type="button">
+                                            Argomenti
+                                        </button>
+</div>
+<div class="mt-5">
+<button class="btn btn-primary btn-lg btn-icon" type="submit">
+<svg aria-label="cerca nel sito" class="icon icon-white">
+<use xlink:href="/svg/agid.svg#it-search"></use>
+</svg>
+<span>cerca nel sito</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+<script src="/js/agid-home.js?id=768ce8b4217fb16b2539"></script>
+<script src="/js/all-agid-home.js?id=98c31f6098758e4cdb1e"></script>
+<script src="/js/agid.js?id=b769351908ea0a524f9a"></script>
+<script src="/js/all-agid.js?id=85c2d801798c5e190aa9"></script>
+<script src="/js/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<script src="https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1" type="module"></script>
+<script>
+
+        var items = [{"id":1859555,"slug":"sosta-a-pagamento-lungolago","title":"Area di sosta lungolago di Grotte di Castro - stagione 2026 -","subtitle":"Avviso sosta a pagamento lungolago","excerpt":"\nPer il periodo 15 Giugno &ndash; 6 Settembre 2026 \u00e8 stata istituita la disciplina della sosta a pagamento presso la fascia lacuale che sar\u00e0 vigente t...","url":"https:\/\/grotte-di-castro-api.municipiumapp.maggioli.private\/news\/1859555","published_at":"2026-06-11T13:08:27+00","published_to":"2026-09-06","updated_at":"2026-06-12T11:47:47.534+00:00","locale":"it","start_date":null,"municipality_id":3282,"municipality_name":"Grotte di Castro","address":null,"aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":96,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/media\/1000166743.png","i1334x750":"\/s3\/1334x750\/s3\/3282\/media\/1000166743.png","thumb":"\/s3\/3282\/media\/1000166743.png","i720x960":"\/s3\/720x960\/s3\/3282\/media\/1000166743.png","site_gallery":"\/s3\/640x480\/s3\/3282\/media\/1000166743.png","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/media\/1000166743.png","i150x150":"\/s3\/150x150\/s3\/3282\/media\/1000166743.png","site_banner":"\/s3\/640x320\/s3\/3282\/media\/1000166743.png","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/media\/1000166743.png","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/media\/1000166743.png","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/media\/1000166743.png","default":"\/s3\/3282\/media\/1000166743.png","i1136x640":"\/s3\/1136x640\/s3\/3282\/media\/1000166743.png","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/media\/1000166743.png","i300x300":"\/s3\/300x300\/s3\/3282\/media\/1000166743.png","i320":"\/s3\/320x0\/s3\/3282\/media\/1000166743.png","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/media\/1000166743.png","i640":"\/s3\/640x0\/s3\/3282\/media\/1000166743.png","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/media\/1000166743.png","i1280":"\/s3\/1280x0\/s3\/3282\/media\/1000166743.png"},"has_image":true,"argomenti":[{"name":"Polizia","id":46}],"is_imported":false,"translation":"it","item_type":"N"},{"id":2002097,"slug":"fondo-per-il-sostegno-alla-locazione","title":"Fondo per il sostegno alla locazione","subtitle":"Graduatoria beneficiari contributo per il sostegno alla locazione annualit\u00e0 2025","excerpt":"Con determinazione 359\/2026 della Responsabile dell'Area amministrativa e dei servizi alla persona \u00e8 stata approvata la graduatoria definitiva dei ben...","url":"https:\/\/grotte-di-castro-api.municipiumapp.maggioli.private\/news\/2002097","published_at":"2026-05-29T10:58:14+00","published_to":"2026-06-30","updated_at":"2026-05-29T11:08:25.645+00:00","locale":"it","start_date":null,"municipality_id":3282,"municipality_name":"Grotte di Castro","address":null,"aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":94,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/media\/canoni-locazioni.jpg","i1334x750":"\/s3\/1334x750\/s3\/3282\/media\/canoni-locazioni.jpg","thumb":"\/s3\/3282\/media\/canoni-locazioni.jpg","i720x960":"\/s3\/720x960\/s3\/3282\/media\/canoni-locazioni.jpg","site_gallery":"\/s3\/640x480\/s3\/3282\/media\/canoni-locazioni.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/media\/canoni-locazioni.jpg","i150x150":"\/s3\/150x150\/s3\/3282\/media\/canoni-locazioni.jpg","site_banner":"\/s3\/640x320\/s3\/3282\/media\/canoni-locazioni.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/media\/canoni-locazioni.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/media\/canoni-locazioni.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/media\/canoni-locazioni.jpg","default":"\/s3\/3282\/media\/canoni-locazioni.jpg","i1136x640":"\/s3\/1136x640\/s3\/3282\/media\/canoni-locazioni.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/media\/canoni-locazioni.jpg","i300x300":"\/s3\/300x300\/s3\/3282\/media\/canoni-locazioni.jpg","i320":"\/s3\/320x0\/s3\/3282\/media\/canoni-locazioni.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/media\/canoni-locazioni.jpg","i640":"\/s3\/640x0\/s3\/3282\/media\/canoni-locazioni.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/media\/canoni-locazioni.jpg","i1280":"\/s3\/1280x0\/s3\/3282\/media\/canoni-locazioni.jpg"},"has_image":true,"argomenti":[{"name":"Assistenza sociale","id":7}],"is_imported":false,"translation":"it"},{"id":1996894,"slug":"incastro-festival-del-pensare-ii-ed-2026","title":"\"InCastro - Festival del Pensare\" II ed. 2026","subtitle":"Avviso pubblico","excerpt":"Avviso pubblico finalizzato alla ricerca di sponsor per la manifestazione denominata \"InCastro - Festival del Pensare\" ed. 2026\nConsultare l'avviso e ...","url":"https:\/\/grotte-di-castro-api.municipiumapp.maggioli.private\/news\/1996894","published_at":"2026-05-21T14:35:35+00","published_to":null,"updated_at":"2026-05-21T14:53:38.471+00:00","locale":"it","start_date":null,"municipality_id":3282,"municipality_name":"Grotte di Castro","address":null,"aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":91,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/media\/img_7903.jpeg","i1334x750":"\/s3\/1334x750\/s3\/3282\/media\/img_7903.jpeg","thumb":"\/s3\/3282\/media\/img_7903.jpeg","i720x960":"\/s3\/720x960\/s3\/3282\/media\/img_7903.jpeg","site_gallery":"\/s3\/640x480\/s3\/3282\/media\/img_7903.jpeg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/media\/img_7903.jpeg","i150x150":"\/s3\/150x150\/s3\/3282\/media\/img_7903.jpeg","site_banner":"\/s3\/640x320\/s3\/3282\/media\/img_7903.jpeg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/media\/img_7903.jpeg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/media\/img_7903.jpeg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/media\/img_7903.jpeg","default":"\/s3\/3282\/media\/img_7903.jpeg","i1136x640":"\/s3\/1136x640\/s3\/3282\/media\/img_7903.jpeg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/media\/img_7903.jpeg","i300x300":"\/s3\/300x300\/s3\/3282\/media\/img_7903.jpeg","i320":"\/s3\/320x0\/s3\/3282\/media\/img_7903.jpeg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/media\/img_7903.jpeg","i640":"\/s3\/640x0\/s3\/3282\/media\/img_7903.jpeg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/media\/img_7903.jpeg","i1280":"\/s3\/1280x0\/s3\/3282\/media\/img_7903.jpeg"},"has_image":true,"argomenti":[{"name":"Formazione professionale","id":21},{"id":31,"name":"Integrazione sociale"},{"id":33,"name":"Istruzione"},{"id":41,"name":"Patrimonio culturale"},{"id":55,"name":"Tempo libero"}],"is_imported":false,"translation":"it"},{"id":1812536,"slug":"fondo-di-solidarieta-comunale-asili-nido","title":"Fondo di solidariet\u00e0 comunale - asili nido","subtitle":"Erogazione di rimborsi per spese sostenute pagamento asili nido ","excerpt":"Avviso Pubblico finalizzato all'erogazione di contributi per il rimborso totale o parziale per le spese sostenute per l'anno educativo 2025\/2026 per l...","url":"https:\/\/grotte-di-castro-api.municipiumapp.maggioli.private\/news\/1812536","published_at":"2026-05-11T08:52:34+00","published_to":"2026-08-31","updated_at":"2026-05-11T08:56:23.859+00:00","locale":"it","start_date":null,"municipality_id":3282,"municipality_name":"Grotte di Castro","address":null,"aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":90,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/media\/nido.jpeg","i1334x750":"\/s3\/1334x750\/s3\/3282\/media\/nido.jpeg","thumb":"\/s3\/3282\/media\/nido.jpeg","i720x960":"\/s3\/720x960\/s3\/3282\/media\/nido.jpeg","site_gallery":"\/s3\/640x480\/s3\/3282\/media\/nido.jpeg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/media\/nido.jpeg","i150x150":"\/s3\/150x150\/s3\/3282\/media\/nido.jpeg","site_banner":"\/s3\/640x320\/s3\/3282\/media\/nido.jpeg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/media\/nido.jpeg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/media\/nido.jpeg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/media\/nido.jpeg","default":"\/s3\/3282\/media\/nido.jpeg","i1136x640":"\/s3\/1136x640\/s3\/3282\/media\/nido.jpeg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/media\/nido.jpeg","i300x300":"\/s3\/300x300\/s3\/3282\/media\/nido.jpeg","i320":"\/s3\/320x0\/s3\/3282\/media\/nido.jpeg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/media\/nido.jpeg","i640":"\/s3\/640x0\/s3\/3282\/media\/nido.jpeg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/media\/nido.jpeg","i1280":"\/s3\/1280x0\/s3\/3282\/media\/nido.jpeg"},"has_image":true,"argomenti":[{"name":"Assistenza sociale","id":7},{"id":33,"name":"Istruzione"}],"is_imported":false,"translation":"it"},{"id":1812644,"slug":"fondo-di-solidarieta-comunale-trasporto-alunni-con-disabilita","title":"Fondo di solidariet\u00e0 comunale - trasporto alunni con disabilit\u00e0","subtitle":"Erogazione di rimborsi per spese sostenute pagamento trasporto alunni con disabilit\u00e0","excerpt":"Avviso Pubblico finalizzato all'erogazione di contributi a titolo di rimborso per le spese sostenute nell'anno scolastico 2025\/2026 per il trasporto d...","url":"https:\/\/grotte-di-castro-api.municipiumapp.maggioli.private\/news\/1812644","published_at":"2026-05-11T08:43:31+00","published_to":"2026-08-31","updated_at":"2026-05-11T08:52:17.843+00:00","locale":"it","start_date":null,"municipality_id":3282,"municipality_name":"Grotte di Castro","address":null,"aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":89,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i1334x750":"\/s3\/1334x750\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","thumb":"\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i720x960":"\/s3\/720x960\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","site_gallery":"\/s3\/640x480\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i150x150":"\/s3\/150x150\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","site_banner":"\/s3\/640x320\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","default":"\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i1136x640":"\/s3\/1136x640\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i300x300":"\/s3\/300x300\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i320":"\/s3\/320x0\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i640":"\/s3\/640x0\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg","i1280":"\/s3\/1280x0\/s3\/3282\/media\/scuola_bus_immagine_reference.jpg"},"has_image":true,"argomenti":[{"name":"Assistenza sociale","id":7},{"id":31,"name":"Integrazione sociale"}],"is_imported":false,"translation":"it"},{"id":1815451,"slug":"caregiver-familiare","title":"Interventi in favore dei caregiver familiari formalmente riconosciuti","subtitle":"Avviso pubblico per la presentazione delle istanze per gli interventi in favore dei caregiver formalmente riconosciuti","excerpt":"Il caregiver familiare \u00e8 una figura riconosciuta dalla Legge Regionale 11 aprile 2024, n. 5 che in modo volontario e gratuito, assiste un familiare o ...","url":"https:\/\/grotte-di-castro-api.municipiumapp.maggioli.private\/news\/1815451","published_at":"2026-05-04T09:29:33+00","published_to":null,"updated_at":"2026-05-04T09:35:35.098+00:00","locale":"it","start_date":null,"municipality_id":3282,"municipality_name":"Grotte di Castro","address":null,"aggregator_category_id":null,"latitude":null,"longitude":null,"featured":true,"tipo":3,"priority":88,"image":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/media\/caregiver.png","i1334x750":"\/s3\/1334x750\/s3\/3282\/media\/caregiver.png","thumb":"\/s3\/3282\/media\/caregiver.png","i720x960":"\/s3\/720x960\/s3\/3282\/media\/caregiver.png","site_gallery":"\/s3\/640x480\/s3\/3282\/media\/caregiver.png","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/media\/caregiver.png","i150x150":"\/s3\/150x150\/s3\/3282\/media\/caregiver.png","site_banner":"\/s3\/640x320\/s3\/3282\/media\/caregiver.png","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/media\/caregiver.png","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/media\/caregiver.png","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/media\/caregiver.png","default":"\/s3\/3282\/media\/caregiver.png","i1136x640":"\/s3\/1136x640\/s3\/3282\/media\/caregiver.png","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/media\/caregiver.png","i300x300":"\/s3\/300x300\/s3\/3282\/media\/caregiver.png","i320":"\/s3\/320x0\/s3\/3282\/media\/caregiver.png","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/media\/caregiver.png","i640":"\/s3\/640x0\/s3\/3282\/media\/caregiver.png","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/media\/caregiver.png","i1280":"\/s3\/1280x0\/s3\/3282\/media\/caregiver.png"},"has_image":true,"argomenti":[{"name":"Assistenza agli invalidi","id":6},{"name":"Assistenza sociale","id":7}],"is_imported":false,"translation":"it"}];
+        var itemIndex = 5;
+        var domain = "news";
+        var dataElementName = "news" + "-link";
+        var currentMunicipality = {"enable_eu_logo":false,"issue_url":null,"enable_fvg":false,"concilia_sandbox":false,"zip_code":"01025","enable_enhanced_issues":true,"site_header_logo_type":"default","province":{"name":"Viterbo","initials":"VT","id":26},"draft":false,"second_script":null,"telegram_link":null,"enable_valutazione":false,"url_01s":null,"active":true,"site_box_color":"#00529e","service_index_eidas":"100","virtual_tour_url":null,"service_label":"","enable_ldap":false,"sandbox_client_id":null,"url_prenotazione_site":null,"id_galleries":[300],"survey_login_code":0,"linkedin_link":null,"newsletter_enabled":false,"codice_catastale":null,"rounded_image":"450x450\/s3\/3282\/sito\/rotonda.jpg","service_provider_cieid":"c_e210","latitude":42.4,"civil_defence_news_category_ids":[135426],"skype":null,"recaptcha_secret_key":null,"payment_login_code":2,"enable_issues":true,"email":"comunegrottedicastro@tin.it","first_script":"<script type=\"text\/javascript\" charset=\"UTF-8\" src=\"\/\/cdn.cookie-script.com\/s\/b9d6c70926e25d0003d8835f3bb469ea.js\"><\/script>","issue_description":null,"auth_level_cieid":"https:\/\/www.spid.gov.it\/SpidL2","address":"Piazza G.Marconi 6","languages":["it"],"header_name":null,"enable_cns":true,"site_header_title_type":"default","news_repeating":null,"service_index":"0","url_prenotazioni_web":"https:\/\/municipium-images-production.s3-eu-west-1.amazonaws.com\/s3\/0\/allegati\/material\/index.html","import_sportello":true,"twitter_link":null,"enable_faq":false,"pnrr":true,"new_menu":{"news":"news","civil_defence":{"civil_defence_pois":"civil_defence_pois","civil_defence_levels":"civil_defence_levels","civil_defence_alerts_news":"civil_defence_alerts_news","civil_defence_informations":"civil_defence_informations","civil_defence_are_you_ready":"civil_defence_are_you_ready"},"issue":"issue","surveys":"surveys","garbage":{"recycling_areas":"recycling_areas","calendars":"calendars","garbage_collections":"garbage_collections","garbage_categories":"garbage_categories"},"payment":"payment","poi":"poi","digital_dossier":"digital_dossier","events":"events","prenotazioni":"prenotazioni"},"client_id":null,"block_preferencies":false,"features":{"garbage_calendar":false,"enhanced_issues":true,"issues":true,"translations":false},"hide_content":false,"codice_sap":"101030","concilia_enabled":false,"evaluation_form_link":null,"instagram_link":"","concilia_server_ip":null,"event_homepage_template":1,"client_secret":null,"enable_widget_homepage":false,"slug":"grotte-di-castro","image":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/sito\/comune.jpg","i1334x750":"\/s3\/1334x750\/s3\/3282\/sito\/comune.jpg","thumb":"\/s3\/3282\/sito\/comune.jpg","i720x960":"\/s3\/720x960\/s3\/3282\/sito\/comune.jpg","site_gallery":"\/s3\/640x480\/s3\/3282\/sito\/comune.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/sito\/comune.jpg","i150x150":"\/s3\/150x150\/s3\/3282\/sito\/comune.jpg","site_banner":"\/s3\/640x320\/s3\/3282\/sito\/comune.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/sito\/comune.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/sito\/comune.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/sito\/comune.jpg","default":"\/s3\/3282\/sito\/comune.jpg","i1136x640":"\/s3\/1136x640\/s3\/3282\/sito\/comune.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/sito\/comune.jpg","i300x300":"\/s3\/300x300\/s3\/3282\/sito\/comune.jpg","i320":"\/s3\/320x0\/s3\/3282\/sito\/comune.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/sito\/comune.jpg","i640":"\/s3\/640x0\/s3\/3282\/sito\/comune.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/sito\/comune.jpg","i1280":"\/s3\/1280x0\/s3\/3282\/sito\/comune.jpg"},"kml_url":null,"banner_visible":false,"concilia_customer_code":null,"penality_online_stamp_duty":false,"enable_eu_logo_payments":null,"pagopa_enabled":false,"favicon_inserted":false,"recaptcha_key":null,"name":"Grotte di Castro","subdomain":"grotte-di-castro-api.municipiumapp.it","region":{"name":"Lazio","initials":"LAZ","id":10},"method_search_01s":"vector","enable_emergenza_sordi":false,"enable_estratto_conto":true,"auth_level":"https:\/\/www.spid.gov.it\/SpidL2","description":"Il paese si erge su una rupe tufacea posta sul lato nord occidentale del lago di Bolsena","codice_ipa":"c_e210","fiscal_code":"80012170561","title":null,"gastone_enabled":false,"enable_evaluate":false,"analytics_tracking_code":"","auth_level_gel":null,"pagopa_codice_tipo_debito":null,"issues_login_code":0,"authentication_avviso":false,"deaf_emergency":false,"is_aggregator":false,"frontend_permissions":{"news":"1","point_of_interests":"1","civil_defence":"1","sponsors":"0","surveys":"1","garbage":"1","payment":"1","services":"1","digital_dossier":"1","issues":"1","events":"1"},"paypal_enabled":false,"cookie_policy_active":false,"payment_login_code_avviso":null,"disable_image":false,"flickr_link":null,"enable_username_password":false,"prefix":"763","ldap_reset_password":null,"google_plus_link":null,"authentication_spontaneo":false,"pec":"comunegrottedicastro@legalmail.it","youtube_link":"","subdomain_site":"pagamentipa.comune.grottedicastro.vt.it","id":3282,"fax":"0763-797172","nuovo_bo":true,"enable_spontaneo":true,"vat_code":"00095730560","enable_authentication":true,"surface":"33.42","events_repeating":null,"service_provider":"grottedicastro","jcity_gov_integrations":[{"configurations":{"codiceIpa":"c_e210","ente":"E210","enabled":true,"url":"https:\/\/pagopa.maggioli.cloud\/cfg-ms\/api\/v1\/jcity"},"recipient":"JPPA","type":"P"}],"phone":"0763-798002","iban":" IT94V0760103200001064237280","civil_defence_point_of_interest_category_ids":[],"itinerary_enabled":false,"emergenza_sordi":"<p style=\"text-align: center; font-size: 24px;\"><strong>Progetto Emergenza Sordi Polizia Locale<\/strong><\/p>\n<p style=\"text-align: left; font-size: 16px;\">Su Municipium &egrave; attiva la funzione Emergenza Sordi, segnalazioni per la Polizia Locale, dedicata a cittadini sordi, frutto di un protocollo d'intesa stipulato insieme all'Associazione Emergenza Sordi APS.<\/p>\n<p style=\"text-align: left; font-size: 16px;\">Tramite la funzione segnalazioni &egrave; attivato un canale dedicato alle segnalazioni con carattere di urgenza, che possono essere gestite con priorit&agrave; assoluta dalla Polizia Locale.<\/p>\n<p style=\"text-align: left; font-size: 16px;\">Comuni dove puoi trovare la funzione attiva:<\/p>\n<ul>\n<li style=\"text-align: left; font-size: 16px;\">Monte Compatri (RM)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Pescara (PE)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Pomezia (RM)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Aprilia (LT)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Ladispoli (RM)<\/li>\n<li style=\"text-align: left; font-size: 16px;\">Marino (RM)<\/li>\n<\/ul>\n<p style=\"text-align: left; font-size: 16px;\">Ulteriori informazioni su:<\/p>\n<p style=\"text-align: left; font-size: 16px;\"><a title=\"https:\/\/www.facebook.com\/EmergenzaSordi\/\" href=\"https:\/\/www.facebook.com\/EmergenzaSordi\/\" target=\"_blank\" rel=\"noopener\">https:\/\/www.facebook.com\/EmergenzaSordi\/<\/a><\/p>","is_name_and_surname_mandatory":true,"is_preno_sportello":false,"facebook_link":"https:\/\/www.facebook.com\/GrotteDiCastro2023\/","service_provider_gel":null,"is_child":false,"url_logout_additional":null,"accessibility_code":"561911c0-edae-11ee-931e-cf44e7836588","enable_my_id":false,"header_url":null,"api_key_01s":null,"digital_dossier_services":{},"menu":["news","events","garbage","issue","civil_defence","poi","surveys","payment","prenotazioni"],"enable_avviso":true,"civil_defence_type":"new","issue_statistics":false,"province_id":26,"preno_login_code":null,"private_section":{},"ente_my_id":null,"enable_garbage_calendar":false,"site_template":2,"info_mandatory":true,"number_faq":6,"active_dms":false,"newsletter_macro":false,"help_login_code":null,"site_logo":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/sito\/logo.jpg","i1334x750":"\/s3\/1334x750\/s3\/3282\/sito\/logo.jpg","thumb":"\/s3\/3282\/sito\/logo.jpg","i720x960":"\/s3\/720x960\/s3\/3282\/sito\/logo.jpg","site_gallery":"\/s3\/640x480\/s3\/3282\/sito\/logo.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/sito\/logo.jpg","i150x150":"\/s3\/150x150\/s3\/3282\/sito\/logo.jpg","site_banner":"\/s3\/640x320\/s3\/3282\/sito\/logo.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/sito\/logo.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/sito\/logo.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/sito\/logo.jpg","default":"\/s3\/3282\/sito\/logo.jpg","i1136x640":"\/s3\/1136x640\/s3\/3282\/sito\/logo.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/sito\/logo.jpg","i300x300":"\/s3\/300x300\/s3\/3282\/sito\/logo.jpg","i320":"\/s3\/320x0\/s3\/3282\/sito\/logo.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/sito\/logo.jpg","i640":"\/s3\/640x0\/s3\/3282\/sito\/logo.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/sito\/logo.jpg","i1280":"\/s3\/1280x0\/s3\/3282\/sito\/logo.jpg"},"service_provider_fvg":null,"host":["grottedicastro-sito.municipiumapp.it","pagamentipa.comune.grottedicastro.vt.it","www.comune.grottedicastro.viterbo.it","comune.grottedicastro.viterbo.it"],"id_gallery":300,"logo":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/sito\/stemma.jpg","i1334x750":"\/s3\/1334x750\/s3\/3282\/sito\/stemma.jpg","thumb":"\/s3\/3282\/sito\/stemma.jpg","i720x960":"\/s3\/720x960\/s3\/3282\/sito\/stemma.jpg","site_gallery":"\/s3\/640x480\/s3\/3282\/sito\/stemma.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/sito\/stemma.jpg","i150x150":"\/s3\/150x150\/s3\/3282\/sito\/stemma.jpg","site_banner":"\/s3\/640x320\/s3\/3282\/sito\/stemma.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/sito\/stemma.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/sito\/stemma.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/sito\/stemma.jpg","default":"\/s3\/3282\/sito\/stemma.jpg","i1136x640":"\/s3\/1136x640\/s3\/3282\/sito\/stemma.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/sito\/stemma.jpg","i300x300":"\/s3\/300x300\/s3\/3282\/sito\/stemma.jpg","i320":"\/s3\/320x0\/s3\/3282\/sito\/stemma.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/sito\/stemma.jpg","i640":"\/s3\/640x0\/s3\/3282\/sito\/stemma.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/sito\/stemma.jpg","i1280":"\/s3\/1280x0\/s3\/3282\/sito\/stemma.jpg"},"robots":null,"longitude":11.52,"display_events_calendar":false,"citizens_number":2833,"enable_registration":false,"gdpr_enabled":true,"site_header_title":"Comune di Grotte di Castro","subdomainPrivate":"grotte-di-castro-api.municipiumapp.maggioli.private","background":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/sito\/sfondo.jpg","i1334x750":"\/s3\/1334x750\/s3\/3282\/sito\/sfondo.jpg","thumb":"\/s3\/3282\/sito\/sfondo.jpg","i720x960":"\/s3\/720x960\/s3\/3282\/sito\/sfondo.jpg","site_gallery":"\/s3\/640x480\/s3\/3282\/sito\/sfondo.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/sito\/sfondo.jpg","i150x150":"\/s3\/150x150\/s3\/3282\/sito\/sfondo.jpg","site_banner":"\/s3\/640x320\/s3\/3282\/sito\/sfondo.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/sito\/sfondo.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/sito\/sfondo.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/sito\/sfondo.jpg","default":"\/s3\/3282\/sito\/sfondo.jpg","i1136x640":"\/s3\/1136x640\/s3\/3282\/sito\/sfondo.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/sito\/sfondo.jpg","i300x300":"\/s3\/300x300\/s3\/3282\/sito\/sfondo.jpg","i320":"\/s3\/320x0\/s3\/3282\/sito\/sfondo.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/sito\/sfondo.jpg","i640":"\/s3\/640x0\/s3\/3282\/sito\/sfondo.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/sito\/sfondo.jpg","i1280":"\/s3\/1280x0\/s3\/3282\/sito\/sfondo.jpg"},"istat":56030,"sandbox_client_secret":null,"payment_login_code_spontaneo":null,"custom_menu_services":[],"concilia_server_port":null,"news_id_foreground":1859555,"url_dms":null,"whatsapp_link":null,"domain_principal":"www.comune.grottedicastro.viterbo.it","site_page_homepage":null,"gallery_mosaic":false,"favicon":{"i1440x1920":"\/s3\/1440x1920\/s3\/3282\/sito\/favicon.jpg","i1334x750":"\/s3\/1334x750\/s3\/3282\/sito\/favicon.jpg","thumb":"\/s3\/3282\/sito\/favicon.jpg","i720x960":"\/s3\/720x960\/s3\/3282\/sito\/favicon.jpg","site_gallery":"\/s3\/640x480\/s3\/3282\/sito\/favicon.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/3282\/sito\/favicon.jpg","i150x150":"\/s3\/150x150\/s3\/3282\/sito\/favicon.jpg","site_banner":"\/s3\/640x320\/s3\/3282\/sito\/favicon.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/3282\/sito\/favicon.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/3282\/sito\/favicon.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/3282\/sito\/favicon.jpg","default":"\/s3\/3282\/sito\/favicon.jpg","i1136x640":"\/s3\/1136x640\/s3\/3282\/sito\/favicon.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/3282\/sito\/favicon.jpg","i300x300":"\/s3\/300x300\/s3\/3282\/sito\/favicon.jpg","i320":"\/s3\/320x0\/s3\/3282\/sito\/favicon.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/3282\/sito\/favicon.jpg","i640":"\/s3\/640x0\/s3\/3282\/sito\/favicon.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/3282\/sito\/favicon.jpg","i1280":"\/s3\/1280x0\/s3\/3282\/sito\/favicon.jpg"},"url_sportello":"https:\/\/sportellotelematico.comune.grottedicastro.viterbo.it\/","address_issue_code":0,"enable_export":false,"site_header_color":"#00529e","count_prenotazioni":5,"search_code":0,"top_blocks":0,"search_street":false};
+        var infoUser = null;
+        var path = "it\/menu\/news";
+        var widthItem = 12;
+        var open = "Aperto";
+        var close = "Chiuso";
+        var stringText = "news";
+
+        var filteredItems = [];
+
+        $(document).ready(function() {
+            $(".pnrr_search_input").keypress(function(event) {
+                if (event.which === 13) {
+                    $("#btn-search-pnrr-items").click();
+                }
+            });
+
+            $('#toggleOpen').on('click', function(e) {
+                e.preventDefault();
+                toggleParam('open');
+            });
+
+            $('#toggleClose').on('click', function(e) {
+                e.preventDefault();
+                toggleParam('close');
+            });
+
+        });
+
+        function toggleParam(param) {
+            var url = new URL(window.location.href);
+            var searchParams = url.searchParams;
+
+            if (searchParams.get(param) === '1') {
+                searchParams.delete(param);
+            } else {
+                searchParams.set(param, '1');
+            }
+            window.location.search = searchParams.toString();
+        }
+
+        if (items.length > 0) {
+            // Gestione del caricamento dei risultati al click del pulsante
+            if ($('#btn-load-other-results').length > 0) {
+                $('#btn-load-other-results').click(function () {
+                    i = itemIndex;
+                    itemsRef = filteredItems.length != 0? filteredItems : items;
+                    var resultsAdded = 0;  // Contatore per i risultati caricati
+
+                    // Carica i prossimi 5 risultati
+                    for (i; i <= itemIndex + 4 && i < itemsRef.length; i++) {
+                        var item = itemsRef[i];
+                        var id = item.site_page_id != null ? item.site_page_id : item.id;
+                        var slug = item.site_page_slug != null ? item.site_page_slug : item.slug;
+                        var url = item.url != null ? composeUrlSportello(item.url) : "/it/" + domain + "/" + (slug != null ? slug : id);
+                        // Aggiungi il risultato alla lista
+                        $('.pnrr-item-list').append(createCardHtml(item, url, open, close));
+
+                        resultsAdded++;
+                    }
+
+                    // Aggiorna itemIndex al valore finale di i
+                    itemIndex = i;
+
+                    // Se non ci sono più risultati da caricare, nascondi il pulsante
+                    if (i >= itemsRef.length) {
+                        $('#btn-load-other-results').css("display", "none");
+                    }
+
+                    // Se sono stati caricati meno di 5 risultati, significa che siamo arrivati alla fine
+                    if (resultsAdded < 5 || i >= itemsRef.length) {
+                        $('#btn-load-other-results').css("display", "none");
+                    }
+                });
+            }
+
+            // Gestione della ricerca dei risultati
+            if ($('#btn-search-pnrr-items').length > 0) {
+                $('#btn-search-pnrr-items').click(function () {
+                    let valueToSearch = $('.pnrr_search_input').val().trim().toLowerCase();
+                    let resultsContainer = $('.pnrr-item-list');
+                    resultsContainer.empty(); // Svuota i risultati precedenti
+                    let foundItems = 0; // Contatore per i risultati trovati
+                    let maxResults = 5; // Numero massimo di risultati da mostrare inizialmente
+                    filteredItems = []; // Lista degli item filtrati
+
+                    let i = 0
+                    // Filtra gli item in base alla ricerca
+                    for (i; i < items.length; i++) {
+                        let item = items[i];
+
+                        // Controlla se l'elemento corrisponde alla ricerca
+                        let matchFoundTitle  = item.title.toLowerCase().includes(valueToSearch);
+                        let matchFoundDescr = null;
+                        if(item.short_description != null)
+                            matchFoundDescr = item.short_description.toLowerCase().includes(valueToSearch);
+
+                        if (matchFoundTitle || matchFoundDescr) {
+                            filteredItems.push(item); // Aggiungi l'item ai risultati filtrati
+                            foundItems++;
+                        }
+                    }
+
+                    // Mostra i primi 5 risultati
+                    for (i = 0; i < Math.min(maxResults, filteredItems.length); i++) {
+                        let item = filteredItems[i];
+                        let id = item.site_page_id ? item.site_page_id : item.id;
+                        let slug = item.site_page_slug != null ? item.site_page_slug : item.slug;
+                        let url = item.url ? composeUrlSportello(item.url) : "/it/" + domain + "/" + (slug != null ? slug : id);
+                        resultsContainer.append(createCardHtml(item, url, open, close));
+                    }
+
+                    itemIndex = i;
+
+                    // Mostra il numero totale dei risultati trovati
+                    $("#search-results-size").text(filteredItems.length);
+
+                    // Se ci sono più di 5 risultati, mostra il pulsante per caricare altri risultati
+                    $('#btn-load-other-results').toggle(filteredItems.length > maxResults);
+
+                    // Nascondi il pulsante se la ricerca è vuota e sono stati caricati tutti i risultati
+                    if (valueToSearch === "") {
+                        $("#search-results-size").text(filteredItems.length);
+                    }
+
+                    // Se il dominio è "news", reindirizza alla pagina di ricerca
+                    if (domain === "news") {
+                        window.location.href = "/" + path + "?search=" + valueToSearch;
+                    }
+                });
+            }
+        }
+
+        /**
+         * Crea l'HTML di una card per i risultati
+         */
+        function createCardHtml(item, url, open, close) {
+            var color = 'green';
+            var stringChip = open;
+            item.open = true;
+            if (item.data_fine_domande != null) {
+                const dataFineDomande = new Date(item.data_fine_domande);
+                const oggi = new Date();
+                if (oggi > dataFineDomande) {
+                    item.open = false;
+                    color = 'red';
+                    stringChip = close;
+                }
+            }else if(item.data_scadenza != null){
+                const dataFineDomande = new Date(item.data_scadenza);
+                const oggi = new Date();
+                if (oggi > dataFineDomande) {
+                    item.open = false;
+                    color = 'red';
+                    stringChip = close;
+                }
+            }
+
+            const chipHtml = item.open != null && stringText != null && stringText == 'bandi'? `
+            <a class="custom-card-chip">
+                <div class="chip chip-simple chip-primary chip-normal ${color}">
+                    <span class="chip-label chip-label-pnrr">
+                        ${stringChip}
+                    </span>
+                </div>
+            </a>` : "";
+
+            return `
+                <div class="col-${widthItem}">
+                    <div class="card-wrapper card-space">
+                        <div class="card card-bg card-big rounded shadow">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center flex-wrap flex-sm-nowrap">
+                                    <a href="${url}" class="custom-link-reference" data-element="${dataElementName}">
+                                        <h1 class="card-title h5">${item.title}</h1>
+                                    </a>
+                                </div>
+                                ${chipHtml}
+                                ${item.short_description ? `<p class="card-text text-sans-serif">${item.short_description}</p>` : ""}
+                                <a class="read-more" href="${url}">
+                                    <span class="text">Vai alla Pagina</span>
+                                    <svg class="icon"><use xlink:href="/svg/agid.svg#it-arrow-right"></use></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function composeUrlSportello(url){
+            var urlSportello = currentMunicipality.url_sportello;
+            if(infoUser != null && infoUser.authSystem != null && infoUser.authSystem != ""){
+                var backUrl = "/" + url.replace(urlSportello, '');
+                url = urlSportello;
+                url += "auth-service/sso";
+                url += "?backUrl=" + backUrl;
+                url += "&authSystem=" + infoUser.authSystem;
+                url += "&serviceProvider=" + infoUser.serviceProvider;
+                url += "&authLevel=" + infoUser.authLevel;
+                url += "&idp=" + infoUser.idp;
+                url += "&serviceIndex=" + infoUser.serviceIndex;
+            }else if(infoUser == null && urlSportello != null){
+                var backUrl = "/" + url.replace(urlSportello, '');
+                url = urlSportello;
+                url += "auth-service/sso";
+                url += "?backUrl=" + backUrl;
+                url += "&authSystem=";
+                url += "&serviceProvider=";
+                url += "&authLevel=";
+                url += "&idp=";
+                url += "&serviceIndex=";
+            }
+            return url;
+        }
+    </script>
+</body>
+</html>

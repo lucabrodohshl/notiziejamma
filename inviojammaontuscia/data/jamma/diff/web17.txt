@@ -1,0 +1,84 @@
+<a class="text text-top" href="/news/article/suspected-illegal-gambling-den-arrests">
+<h2 class="gc-card__description govuk-!-margin-top-2 gcweb-heading-l govuk-link news-link-text">Suspected illegal gambling den arrests</h2>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text-feature">Two people have been arrested following a raid on a suspected illegal gambling den in Manchester city centre.</p>
+                29 May 2026</p>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/implementation-extension-for-new-deposit-limit-requirements">
+<strong class="gcweb5-tag">Consumers</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Implementation extension for new deposit limit requirements</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">Operators have been granted more time to prepare for new deposit limit requirements.
+</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                26 May 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/lotteries-council-annual-conference-2026-ian-angus-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Lotteries Council Annual Conference 2026 - Ian Angus speech </p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by Director of Policy Ian Angus at the Lotteries Council Annual Conference on 21 May 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                21 May 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/clarion-payment-providers-summit-ian-angus-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Clarion Payment Providers Summit - Ian Angus speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by Director of Policy Ian Angus at the Clarion Payment Providers Summit on 20 May 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                20 May 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/bingo-association-agm-sarah-gardner-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">The Bingo Association AGM - Sarah Gardner speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by acting chief executive Sarah Gardner at The Bingo Association AGM on 7 May 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                8 May 2026</p>
+</a>
+</li>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/high-court-rejects-legal-challenges-relating-to-the-national-lottery">
+<strong class="gcweb5-tag">National Lottery</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">High Court rejects legal challenges relating to the National Lottery</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">On 17 April 2026, the High Court rejected in full the claims brought by The New Lottery Company Limited (TNLC) and Northern &amp; Shell PLC (N&amp;S) against the Gambling Commission in relation to the award of the Fourth National Lottery Licence.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                17 April 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/consultation-on-update-to-the-destination-of-regulatory-settlements">
+<strong class="gcweb5-tag">Industry</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Consultation on update to the destination of regulatory settlements</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">Regulatory settlements, including those that involve a payment in lieu of a financial penalty, are an important option in the Commission’s regulatory toolkit. </p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                5 February 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/ice-barcelona-2026-tim-miller-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">ICE Barcelona 2026 - Tim Miller Speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by executive director Tim Miller at ICE Barcelona on Monday 19 January 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.
+</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                19 January 2026</p>
+<a class="text text-top" href="https://mailchi.mp/gamblingcommission/ebulletinjune2017-7923980" rel="noopener noreferrer" target="_blank">
+<i class="far fa-clock"></i> 9 days ago</p>
+<p class="gc-card__description gcweb-heading-m gcweb-heading-m-nomargin">e-bulletin 26 May - Gambling Commission newsletter</p>
+<a class="text text-top" href="https://mailchi.mp/gamblingcommission/ebulletinjune2017-7923891" rel="noopener noreferrer" target="_blank">
+<i class="far fa-clock"></i> 24 days ago</p>
+<p class="gc-card__description gcweb-heading-m gcweb-heading-m-nomargin">e-bulletin 11 May - Gambling Commission newsletter</p>
+Release: Release-168

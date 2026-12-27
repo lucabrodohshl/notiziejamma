@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<link href="https://static.opencityitalia.it" rel="preconnect"/><link as="style" href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/stylesheets/cagliari.css" rel="preload"><link as="font" crossorigin="" href="https://static.opencityitalia.it/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="https://static.opencityitalia.it/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="https://static.opencityitalia.it/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="https://static.opencityitalia.it/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="https://static.opencityitalia.it/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="https://static.opencityitalia.it/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="https://static.opencityitalia.it/fonts/FontAwesome/fontawesome-webfont.woff2?v=4.7.0" rel="preload" type="font/woff2"/> <meta charset="utf-8"/> <meta content="IE=edge" http-equiv="X-UA-Compatible"/> <meta content="it" http-equiv="Content-Language"/> <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/> <meta content="width=device-width,initial-scale=1" name="viewport"/> <meta content="#003882" name="theme-color"/>
+<title> Novità / Homepage - Città di Tarquinia</title>
+<meta content="text/html; charset=utf-8" name="Content-Type"> <meta content="it" name="Content-language">
+<meta content="Città di Tarquinia" property="og:site_name"> <meta content="https://www.comune.tarquinia.vt.it/Novita" property="og:url"> <meta content="article" property="og:type"> <meta content="2023-06-13T17:40:49+02:00" property="article:published_time"> <meta content="2025-06-19T08:50:01+02:00" property="article:modified_time"/> <meta content="Città di Tarquinia" property="article:author"/> <meta content="Novità" property="og:title"/> <meta content="Novità" property="twitter:title"/> <meta content="comune.tarquinia@comune.tarquinia.vt.it" property="og:email"/> <meta content="0766 8491" property="og:phone_number"/> <meta content="https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/tarquinia/storage/images/3330-2-ita-IT/Homepage_header_logo.png" property="og:image"/> <meta content="image/png" property="og:image:type"/> <meta content="524" property="og:image:width"/> <meta content="524" property="og:image:height"/> <meta content="it" property="og:locale"/> <meta content="https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/tarquinia/storage/images/3330-2-ita-IT/Homepage_header_logo.png" property="twitter:image"/> <meta content="https://www.comune.tarquinia.vt.it/Novita" property="twitter:url"/>
+<meta content="OpenContent Scarl" name="author"/> <meta content="Città di Tarquinia" name="copyright"/> <meta content="Città di Tarquinia - sito istituzionale" name="description"/>
+<link href="https://www.comune.tarquinia.vt.it/Novita" rel="canonical"> <link href="/" rel="Home" title="Città di Tarquinia pagina iniziale"><link href="/" rel="Index"><link href="/content/advancedsearch" rel="Search" title="Cerca Città di Tarquinia">
+<link href="/favicon" rel="icon" type="image/x-icon"> <link href="https://flyimg.opencityitalia.it/upload/rf_1,o_auto,w_180,h_180/https%3A%2F%2Fwww.comune.tarquinia.vt.it%2Fcontent%2Fdownload%2F225%2F40396%2Ffile%2Fapple-touch-icon.png%3Fv%3D182" rel="apple-touch-icon" sizes="180x180"><meta content="Città di Tarquinia" name="apple-mobile-web-app-title"/><link crossorigin="use-credentials" href="/manifest.json" rel="manifest">
+<link href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/stylesheets/cagliari.css" media="all" rel="stylesheet"/><link href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/stylesheets/cookieconsent.css" media="all" rel="stylesheet"/>
+<link as="script" href="/var/tarquinia/cache/public/javascript/968d931013f65763c385f1bd83842777.js" rel="preload"/> <script charset="utf-8" src="/var/tarquinia/cache/public/javascript/968d931013f65763c385f1bd83842777.js" type="text/javascript"></script> <script type="text/javascript"> //<![CDATA[
+ var CurrentLanguage = "ita-IT";
+ var CurrentUserIsLoggedIn = false;
+ var CurrentUserId = 10;
+ var UiContext = "navigation";
+ var UriPrefix = "/";
+ var PathArray = [72,2];
+ var ModuleResultUri = "/Novita";
+ var LanguageUrlAliasList = [];
+ $.opendataTools.settings('endpoint',{ 'geo': '/opendata/api/geo/search/',
+ 'search': '/opendata/api/content/search/',
+ 'class': '/opendata/api/classes/',
+ 'tags_tree': '/opendata/api/tags_tree/',
+ 'fullcalendar': '/opendata/api/fullcalendar/search/'
+ });
+ $.opendataTools.settings('language', "ita-IT");
+ var MomentDateFormat = "DD/MM/YYYY";
+ var MomentDateTimeFormat = "DD/MM/YYYY HH:mm";
+ moment.locale("it");
+ if ('serviceWorker' in navigator) {if (!navigator.serviceWorker.controller) {navigator.serviceWorker.register('/service-worker.js', {scope: '/'}).then(function (registration) {}, function (err) {console.warn('Failed to register Service Worker:\n', err);});}}
+ window.OC_BASE_URL = 'https://servizi.comune.tarquinia.vt.it/lang';window.OC_PRIVACY_URL = 'https://www.comune.tarquinia.vt.it/Privacy/Informativa-trattamento-dati-Sito-web';window.OC_AUTH_URL = 'https://servizi.comune.tarquinia.vt.it/lang/login';window.OC_SPID_BUTTON = true;window.OC_CHECKOUT_URL = 'https://api.stanzadelcittadino.it/pagopa/checkout'; //]]></script> <!-- Google Tag Manager --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M2H2VQ4H');</script><!-- End Google Tag Manager --> </link></link></link></link></link></link></link></meta></meta></meta></meta></meta></meta></link></head><body><aside class="skiplink"> <a class="visually-hidden-focusable" href="#main-container">Vai al contenuto principale</a> <a class="visually-hidden-focusable" href="#main-navigation">Vai al menù di navigazione principale</a> <a class="visually-hidden-focusable" href="#footer">Vai al footer</a></aside> <header class="it-header-wrapper it-header-sticky" data-bs-position-type="fixed" data-bs-sticky-class-name="is-sticky" data-bs-target="#header-nav-wrapper" data-bs-toggle="sticky" style="z-index: 6"> <div id="toolbar" style="z-index: 2000;position: relative;"></div> <div class="it-header-slim-wrapper"> <div class="container"> <div class="row"> <div class="col-12"> <div class="it-header-slim-wrapper-content"> <a class="d-none d-lg-block navbar-brand" href="http://www.regione.lazio.it/" rel="noopener" target="_blank"> Regione Lazio
+ </a> <div class="nav-mobile"> <nav> <a aria-controls="service-menu" aria-expanded="false" class="it-opener d-lg-none" data-bs-toggle="collapse" href="#service-menu" role="button"> <span>Links</span> <svg aria-label="Expand menu" class="icon"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-expand"></use></svg> </a> <div class="link-list-wrapper collapse" id="service-menu"> <ul class="link-list"> <li class="list-item d-block d-md-none"> <a href="http://www.regione.lazio.it/"> Regione Lazio</a> </li> <li class="list-item text-nowrap">
+<a data-element="9e0586823d2f92401160cbf8d8284ce5" href="https://servizionline.comune.tarquinia.vt.it/cmstarquinia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700"> 
+ Amministrazione Trasparente 
+ </a> </li> <li class="list-item text-nowrap">
+<a data-element="d58b83ff19b6114d58cb38cef03632ad" href="https://servizionline.comune.tarquinia.vt.it/cmstarquinia/portale/albopretorio/albopretorioconsultazione.aspx?P=400"> 
+ Albo pretorio 
+ </a> </li> <li class="list-item text-nowrap">
+<a data-element="management-category-link" href="https://www.comune.tarquinia.vt.it/Amministrazione/Documenti-e-dati"> 
+ Documenti e dati
+ </a> </li> </ul> </div> </nav> </div>
+<div class="it-header-slim-right-zone" role="navigation">
+<a aria-label="Accedi all'area personale" class="btn btn-primary btn-icon btn-full" data-element="personal-area-login" href="/accedi" style="visibility: hidden"> <span class="rounded-icon"> <svg class="icon icon-primary" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-user"></use></svg> </span> <span class="d-none d-lg-block">Accedi all'area personale</span> </a> </div> </div> </div> </div> </div></div><script id="tpl-user-access" type="text/x-jsrender"><div class="it-user-wrapper nav-item dropdown"> <a aria-expanded="false" class="btn btn-primary btn-icon btn-full" data-bs-toggle="dropdown" href="#" data-focus-mouse="false"> <span class="rounded-icon"> <img src="{{:prefix}}/bootstrapitalia/avatar/{{:id}}" class="border rounded-circle icon-white" alt="{{:name}}"> </span> <span class="d-none d-lg-block">{{:name}}</span> <svg class="icon icon-white d-none d-lg-block"> <use xlink:href="{{:spritePath}}#it-expand"></use> </svg> </a> <div class="dropdown-menu"> <div class="row"> <div class="col-12"> <div class="link-list-wrapper"> <ul class="link-list"> <li><a class="dropdown-item list-item" href="{{:prefix}}/user/edit/"><span>Profilo utente</span></a></li> {{if has_access_to_dashboard}}
+ <li><a class="dropdown-item list-item" href="{{:prefix}}/content/dashboard/"><span>Pannello strumenti</span></a></li> {{/if}}
+ <li><span class="divider"></span></li> <li> <a class="list-item left-icon" href="{{:prefix}}/user/logout"> <svg class="icon icon-primary icon-sm left"> <use xlink:href="{{:spritePath}}#it-external-link"> </use> </svg> <span class="fw-bold">Logout</span> </a> </li> </ul> </div> </div> </div> </div></div></script><script id="tpl-user-profile" type="text/x-jsrender"><div class="it-user-wrapper nav-item dropdown"> <a aria-expanded="false" class="btn btn-primary btn-icon btn-full" data-bs-toggle="dropdown" href="#" data-focus-mouse="false"> <span class="rounded-icon d-lg-none"> <svg class="icon icon-primary" role="presentation"> <use xlink:href="{{:spritePath}}#it-user"></use> </svg> </span> <span class="d-none d-lg-block text-uppercase">{{:nome}} {{:cognome}}</span> <svg class="icon icon-white d-none d-lg-block"> <use xlink:href="{{:spritePath}}#it-expand"></use> </svg> </a> <div class="dropdown-menu"> <div class="row"> <div class="col-12"> <div class="link-list-wrapper"> {{if role == 'user'}}
+ <ul class="link-list"> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/user/profile"> <svg class="icon icon-sm icon-primary left "> <use xlink:href="{{:spritePath}}#it-user"></use> </svg> <span class="text-nowrap">Profilo</span> </a> </li> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/user/"> <svg class="icon icon-sm icon-primary left"> <use xlink:href="{{:spritePath}}#it-pa"></use> </svg> <span>Scrivania</span> </a> </li> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/pratiche/"> <svg class="icon icon-sm icon-primary left"> <use xlink:href="{{:spritePath}}#it-files"></use> </svg> <span>Pratiche</span> </a> </li> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/documenti/"> <svg class="icon icon-sm icon-primary left"> <use xlink:href="{{:spritePath}}#it-folder"></use> </svg> <span>Documenti</span> </a> </li> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/user/payments/"> <svg class="icon icon-sm icon-primary left"> <use xlink:href="{{:spritePath}}#it-card"></use> </svg> <span>Pagamenti</span> </a> </li> <li><span class="divider"></span></li> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/logout"> <svg class="icon icon-sm icon-primary left"> <use xlink:href="{{:spritePath}}#it-link"></use> </svg> <span>Logout</span> </a> </li> </ul> {{else}}
+ <ul class="link-list"> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/operatori/profile"> <svg class="icon icon-sm icon-primary left "> <use xlink:href="{{:spritePath}}#it-user"></use> </svg> <span class="text-nowrap">Profilo</span> </a> </li> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/operatori/"> <svg class="icon icon-sm icon-primary left"> <use xlink:href="{{:spritePath}}#it-software"></use> </svg> <span>Dashboard</span> </a> </li> <li><span class="divider"></span></li> <li> <a class="list-item left-icon text-nowrap" href="{{:baseUrl}}/operatori/logout"> <svg class="icon icon-sm icon-primary left"> <use xlink:href="{{:spritePath}}#it-link"></use> </svg> <span>Logout</span> </a> </li> </ul> {{/if}}
+ </div> </div> </div> </div></div></script><script> var baseUrl = "https://servizi.comune.tarquinia.vt.it/lang";
+ var tokenUrl = "https://servizi.comune.tarquinia.vt.it/lang/api/session-auth?with-cookie=1";
+ var profileUrl = "https://servizi.comune.tarquinia.vt.it/lang/api/users";
+ $(document).ready(function () {
+ let userAccessContainer = $('[data-element="personal-area-login"]');
+ if (typeof LanguageUrlAliasList !== 'undefined') {
+ $('[data-switch_locale]').each(function () {
+ var self = $(this);
+ var locale = self.data('switch_locale');
+ $.each(LanguageUrlAliasList, function () {
+ if (this.locale === locale) {
+ self.attr('href', this.uri);
+ }
+ })
+ });
+ }
+ var trimmedPrefix = UriPrefix.replace(/~+$/g, "");
+ if (trimmedPrefix === '/') trimmedPrefix = '';
+ var injectUserInfo = function (data) {
+ if (data.error_text || !data.content) {
+ console.log(data.error_text);
+ userAccessContainer.removeAttr('style');
+ } else {
+ var response = data.content;
+ response.id = CurrentUserId;
+ response.prefix = trimmedPrefix;
+ response.spritePath = "/extension/openpa_bootstrapitalia/design/standard/images/svg/sprite.svg";
+ var renderData = $($.templates('#tpl-user-access').render(response));
+ userAccessContainer.replaceWith(renderData)
+ }
+ };
+ var injectProfileInfo = function (data) {
+ console.log(data);
+ data.prefix = trimmedPrefix;
+ data.spritePath = "/extension/openpa_bootstrapitalia/design/standard/images/svg/sprite.svg";
+ data.baseUrl = baseUrl;
+ var renderData = $($.templates('#tpl-user-profile').render(data));
+ userAccessContainer.replaceWith(renderData)
+ }
+ var getProfile = function (token, cb, context) {
+ function parseJwt(token) {
+ var base64Url = token.split('.')[1];
+ var base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');
+ var jsonPayload = decodeURIComponent(window.atob(base64).split('').map(function (c) {
+ return '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2);
+ }).join(''));
+ return JSON.parse(jsonPayload);
+ }
+ var tokenData = parseJwt(token);
+ jQuery.ajax({
+ url: profileUrl + '/' + tokenData.id,
+ dataType: 'json',
+ headers: {
+ Authorization: 'Bearer ' + token
+ },
+ success: function (data) {
+ if ($.isFunction(cb)) {
+ cb.call(context, data);
+ }
+ },
+ error: function (){
+ userAccessContainer.removeAttr('style');
+ }
+ });
+ }
+ if (CurrentUserIsLoggedIn) {
+ if (userAccessContainer.length === 0){
+ userAccessContainer = $('[data-element="current-user-profile"]');
+ }
+ $.ez('openpaajax::userInfo', null, function (data) {
+ injectUserInfo(data);
+ });
+ } else if (profileUrl) {
+ jQuery.ajax({
+ url: tokenUrl,
+ dataType: 'json',
+ xhrFields: {withCredentials: true},
+ success: function (data) {
+ if (data.token && profileUrl) {
+ getProfile(data.token, injectProfileInfo);
+ }
+ },
+ error: function (){
+ userAccessContainer.removeAttr('style');
+ }
+ });
+ } else {
+ userAccessContainer.removeAttr('style');
+ }
+ });
+ </script>
+<div class="it-nav-wrapper"> <div class="it-header-center-wrapper"> <div class="container"> <div class="row"> <div class="col-12"> <div class="it-header-center-content-wrapper"> <div class="it-brand-wrapper"><a href="/" title="Vai alla homepage"> <img alt="Logo " class="icon" src="https://flyimg.opencityitalia.it/upload/rf_1,o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Ftarquinia%2Fstorage%2Fimages%2F3330-2-ita-IT%2FHomepage_header_logo.png" style="width: auto !important;"/> <div class="it-brand-text"> <div class="it-brand-title">Città di Tarquinia</div> </div></a></div> <div class="it-right-zone"> <div class="it-socials d-none d-lg-flex"> <span>Seguici su</span> <ul> <li> <a href="https://www.facebook.com/cittaditarquinia/" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-facebook"></use></svg> <span class="visually-hidden">Facebook</span> </a> </li> <li> <a href="https://www.instagram.com/citta_di_tarquinia/" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-instagram"></use></svg> <span class="visually-hidden">Instagram</span> </a> </li> <li> <a href="https://www.youtube.com/channel/UCDiujBCe9t2y_psogPSoTAw" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-youtube"></use></svg> <span class="visually-hidden">YouTube</span> </a> </li> </ul></div> <div class="it-search-wrapper"> <span class="d-none d-md-block">Cerca</span> <a class="search-link rounded-icon" data-bs-target="#search-modal" data-bs-toggle="modal" href="/content/search"> <svg class="icon" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-search"></use></svg> <span class="visually-hidden">Cerca</span> </a></div> </div> </div> </div> </div> </div> </div>
+<div class="it-header-navbar-wrapper" id="header-nav-wrapper"> <div class="container"> <div class="row"> <div class="col-12"> <nav aria-label="Menù principale" class="navbar navbar-expand-lg has-megamenu" id="main-navigation"> <button aria-controls="main-menu" aria-expanded="false" aria-label="Attiva/disattiva la navigazione" class="custom-navbar-toggler" data-bs-target="#main-menu" data-bs-toggle="navbarcollapsible" type="button"> <svg class="icon" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-burger"></use></svg> </button> <div class="navbar-collapsable" id="main-menu"> <div class="overlay" style="display: none;"></div> <div class="close-div"> <button class="btn close-menu" type="button"> <span class="visually-hidden">nascondi la navigazione</span> <svg class="icon" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-close-big"></use></svg> </button> </div> <div class="menu-wrapper"> <a class="logo-hamburger" href="/" title="Vai alla homepage"> <img alt="Città di Tarquinia" class="icon" src="https://flyimg.opencityitalia.it/upload/rf_1,o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Ftarquinia%2Fstorage%2Fimages%2F3330-2-ita-IT%2FHomepage_header_logo.png" style="width: auto !important; "/> <div class="it-brand-text"> <div class="it-brand-title">Città di Tarquinia</div> </div></a> <ul class="navbar-nav" data-element="main-navigation"> <li class="nav-item"> <a class="main-nav-link nav-link text-truncate" data-element="management" data-node="69" href="/Amministrazione" id="mainMenu69" title="Vai alla pagina: Amministrazione"> <span>Amministrazione</span> </a> </li> <li class="nav-item"> <a class="main-nav-link nav-link text-truncate" data-element="news" data-node="72" href="/Novita" id="mainMenu72" title="Vai alla pagina: Novità"> <span>Novità</span> </a> </li> <li class="nav-item"> <a class="main-nav-link nav-link text-truncate" data-element="all-services" data-node="73" href="/Servizi" id="mainMenu73" title="Vai alla pagina: Servizi"> <span>Servizi</span> </a> </li> <li class="nav-item"> <a class="main-nav-link nav-link text-truncate" data-element="live" data-node="74" href="/Vivere-il-comune" id="mainMenu74" title="Vai alla pagina: Vivere il comune"> <span>Vivere il comune</span> </a> </li> </ul> <ul aria-label="Menù secondario" class="navbar-nav navbar-secondary"> <li class="nav-item"> <a class="nav-link text-truncate" href="/Argomenti/Speciali/Attuazione-Misure-PNRR"> <span>Attuazione Misure PNRR</span> </a> </li> <li class="nav-item"> <a class="nav-link text-truncate" href="/Argomenti/Innovazione"> <span>Innovazione</span> </a> </li> <li class="nav-item"> <a class="nav-link text-truncate" href="/Argomenti/Politica/Elezioni"> <span>Elezioni</span> </a> </li> <li class="nav-item"> <a class="nav-link text-truncate" data-element="all-topics" href="/Argomenti"> <span class="fw-bold">Tutti gli argomenti...</span> </a> </li> </ul> <div class="it-socials"> <span>Seguici su</span> <ul> <li> <a href="https://www.facebook.com/cittaditarquinia/" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-facebook"></use></svg> <span class="visually-hidden">Facebook</span> </a> </li> <li> <a href="https://www.instagram.com/citta_di_tarquinia/" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-instagram"></use></svg> <span class="visually-hidden">Instagram</span> </a> </li> <li> <a href="https://www.youtube.com/channel/UCDiujBCe9t2y_psogPSoTAw" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-youtube"></use></svg> <span class="visually-hidden">YouTube</span> </a> </li> </ul></div> </div> </div> </nav> </div> </div> </div></div><script>$(document).ready(function() {
+ $('#main-menu a').each(function (e) {
+ var node = $(this).data('node');
+ if (node) {
+ var href = $(this).attr('href');
+ if (UiContext === 'browse') {
+ href = '/content/browse/' + node;
+ }
+ $(this).attr('href', href);
+ var self = $(this);
+ $.each(PathArray, function (i, v) {
+ if (v === node) {
+ self.addClass('active').parents('li').addClass('active');
+ if (i === 0) {
+ self.addClass('active').parents('li').addClass('active');
+ }
+ }
+ });
+ }
+ });
+});</script> </div></header> <main> <div class="container" id="main-container"> <div class="row justify-content-center"> <div class="col-12 col-lg-10"> <div class="cmp-breadcrumbs" role="navigation"> <nav aria-label="breadcrumb" class="breadcrumb-container"> <ol class="breadcrumb p-0" data-element="breadcrumb"> <li class="breadcrumb-item"> <a href="/">Home</a> </li> <li aria-current="page" class="breadcrumb-item active"> <span class="separator">/</span>Novità
+ </li> </ol> </nav> </div> </div> </div></div>
+<div class="container"> <div class="row justify-content-center"> <div class="col-12 col-lg-10"> <div class="cmp-hero"> <section class="it-hero-wrapper bg-white align-items-start"> <div class="it-hero-text-wrapper pt-0 ps-0 pb-4 pb-lg-60"> <h1 class="text-black hero-title" data-element="page-name"> Novità
+ </h1> <div class="hero-text">
+</div> </div> </section> </div> </div> </div></div><div class="container-fluid my-3"> <div class="row">
+</div></div>
+<section class="page-frontpage" id="section-esplora_tutte_le_novita"> <div class="bg-grey-card">
+<div class="py-5 position-relative remote-gui-wrapper"> <div class="container"> <div class="row row-title pb-3"> <div class="col-12"> <h2 class="mb-2 block-title title-xxlarge">Esplora tutte le novità</h2> </div> </div> <div class="row" id="remote-gui-a9231a415956213498ff7403e206d821">
+<section class="col-12 pt-lg-2 pb-lg-2 mb-5 mb-lg-0"> <div class="row g-0"> <div class="form-group mb-2 mb-lg-4 search-form col-10"> <div class="input-group"> <span class="input-group-text h-auto"><svg class="icon icon-sm" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-search"></use></svg></span> <label class="visually-hidden" for="search-input-a9231a415956213498ff7403e206d821">Cerca per parola chiave</label> <input class="form-control" data-search="q" id="search-input-a9231a415956213498ff7403e206d821" name="search-input-a9231a415956213498ff7403e206d821" placeholder="Cerca per parola chiave" type="text"/> <div class="input-group-append"> <button class="btn btn-primary" id="button-3" type="button">Cerca</button> </div> </div> </div> <div class="col"> <ul class="nav d-block nav-pills text-center d-none"> <li class="nav-item pr-1 pe-1 text-center d-inline-block"> <a class="nav-link active rounded view-selector" data-bs-toggle="tab" data-toggle="tab" href="#remote-gui-a9231a415956213498ff7403e206d821-list"> <i aria-hidden="true" class="fa fa-list"></i> <span class="sr-only"> Lista</span> </a> </li> </ul> </div> </div> <div class="items tab-content"> <section class="tab-pane active pt-0 pl-0 ps-0" id="remote-gui-a9231a415956213498ff7403e206d821-list"></section> </div> </section> </div>
+</div></div><script> $(document).ready(function () { moment.locale($.opendataTools.settings('locale'));
+ $.views.helpers($.extend({}, $.opendataTools.helpers, { 'remoteUrl': function (remoteUrl, id) { return remoteUrl + '/openpa/object/' + id;
+ },
+ 'mainImage': function (remoteUrl, id, css) { return '<img alt="" src="' + remoteUrl + '/image/view/' + id + '" class="' + css + '" loading="eager" />';
+ },
+ }));
+ $("#remote-gui-a9231a415956213498ff7403e206d821").remoteContentsGui({ 'queryBuilder': "browser",
+ 'remoteUrl': "",
+ 'localAccessPrefix': "/",
+ 'spinnerTpl': '#tpl-remote-gui-spinner',
+ 'listTpl': '#tpl-remote-gui-list',
+ 'popupTpl': '#tpl-remote-gui-item',
+ 'itemsPerRow': '3',
+ 'limitPagination': 3,
+ 'query': "classes [article] sort [published=>desc]",
+ 'hideIfEmpty': false,
+ 'customTpl': "#tpl-remote-gui-item-inner-a9231a415956213498ff7403e206d821",
+ 'useCustomTpl': false,
+ 'view': 'card',
+ 'locale': 'it',
+ 'i18n': { calendarToday: 'Oggi',
+ calendarMoreEvents: 'vedi tutti',
+ placeholder: 'Seleziona un elemento',
+ noResults: 'Nessun risultato trovato',
+ assistiveHint: 'Quando sono disponibili risultati di completamento automatico, utilizza le frecce su e giù per esaminarli e premi Invio per selezionare. Gli utenti di dispositivi touch possono esplorare toccando o scorrendo con gesti.',
+ selectedOptionDescription: 'Premio Invio o Spazio per rimuovere la selezione',
+ } });
+ });</script><script> $.opendataTools.settings('language', "ita-IT");
+ $.opendataTools.settings('locale', "it");</script><script id="tpl-remote-gui-spinner" type="text/x-jsrender"><div class="col-xs-12 spinner{{if paginationStyle == 'reload'}} text-center py-5{{/if}}"> <i aria-hidden="true" class="fa fa-circle-o-notch fa-spin fa-fw {{if paginationStyle == 'reload'}}fa-3x py-5{{else}}fa-2x{{/if}}"></i> <span class="sr-only">{'Loading...'|i18n('editorialstuff/dashboard')}</span></div></script><script id="tpl-remote-gui-list" type="text/x-jsrender">{{if totalCount == 0}}
+ <div class="row"> <div class="col text-center py-4" role="status"> <i aria-hidden="true" class="fa fa-times"></i> Nessun contenuto
+ </div> </div>{{else paginationStyle === 'append' || view === 'latest_messages_item'}}
+ {{if currentPage == 0 && totalCount > searchHits.length}}
+ <div class="row"> <p class="mb-4 results-count" role="status"><strong>{{:totalCount}}</strong> {{if totalCount > 1}}contenuti trovati{{else}}contenuto trovato{{/if}}</p> </div> {{/if}}
+ {{for searchHits}}
+ {{include tmpl="#tpl-remote-gui-item"/}}
+ {{/for}}
+ {{if nextPageQuery}}<button type="button" data-page="{{>nextPage}}" class="nextPage btn btn-outline-primary pt-15 pb-15 pl-90 pr-90 mb-30 mt-3 mb-lg-50 full-mb text-button" data-element="load-other-cards"> <span class="">Carica altri risultati</span></button>{{else}}<p class="text-paragraph-regular-medium mt-4 mb-0">Nessun altro risultato</p>{{/if}}
+ {{else}}
+ {{if totalCount > searchHits.length}}
+ <div class="row"> <p class="mb-4 results-count" role="status"><strong>{{:totalCount}}</strong> {{if totalCount > 1}}contenuti trovati{{else}}contenuto trovato{{/if}}</p> </div> {{/if}}
+ <div class="row mx-lg-n3{{if !autoColumn && itemsPerRow != 'auto'}} row-cols-1 row-cols-md-2 row-cols-lg-{{:itemsPerRow}}{{/if}}"{{if itemsPerRow == 'auto'}} data-bs-toggle="masonry"{{/if}}> {{if autoColumn}}<div class="card-wrapper card-teaser-wrapper card-teaser-wrapper-equal card-teaser-block-{{:itemsPerRow}}">{{/if}}
+ {{for searchHits ~contentIcon=icon ~itemsPerRow=itemsPerRow ~autoColumn=autoColumn}}
+ {{if !~autoColumn}}<div class="{{if ~itemsPerRow == 'auto'}}col-sm-6 col-lg-4 mb-4 card-wrapper card-teaser-wrapper card-teaser-masonry-wrapper{{else}}px-3 pb-3{{/if}}">{{/if}}
+ {{if ~i18n(extradata, 'view') && !useCustomTpl}}
+ {{:~i18n(extradata, 'view')}}
+ {{else}}
+ <div class="card card-teaser rounded shadow" style="text-decoration:none !important"> {{include tmpl="#tpl-remote-gui-item"/}}
+ </div> {{/if}}
+ {{if !~autoColumn}}</div>{{/if}}
+ {{/for}}
+ {{if autoColumn}}</div>{{/if}}
+ </div> {{if pageCount > 1}}
+ <div class="row mt-lg-4 remote-pagination"> <div class="col"> <nav class="pagination-wrapper justify-content-center" aria-label="Navigazione"> <ul class="pagination"> <li class="page-item {{if !prevPageQuery}}disabled{{/if}}"> <a class="page-link prevPage" {{if prevPageQuery}}data-page="{{>prevPage}}" href="#"{{/if}} > <svg class="icon icon-primary" aria-hidden="true" focusable="false"> <use xlink:href="/extension/openpa_bootstrapitalia/design/standard/images/svg/sprite.svg#it-chevron-left"></use> </svg> <span class="sr-only">Precedente</span> </a> </li> {{for pages ~current=currentPage}}
+ <li class="page-item"> <a
+ href="#"
+ class="page-link page"
+ data-page_number="{{:page}}"
+ data-page="{{:query}}"{{if ~current == query}}
+ data-current
+ aria-current="page"{{/if}}
+ >{{:page}}</a></li> {{/for}}
+ <li class="page-item {{if !nextPageQuery}}disabled{{/if}}"> <a class="page-link nextPage" {{if nextPageQuery}}data-page="{{>nextPage}}" href="#"{{/if}}> <span class="sr-only">Successivo</span> <svg class="icon icon-primary" aria-hidden="true" focusable="false"> <use xlink:href="/extension/openpa_bootstrapitalia/design/standard/images/svg/sprite.svg#it-chevron-right"></use> </svg> </a> </li> </ul> </nav> </div> </div> {{/if}}
+ {{/if}}</script><script id="tpl-remote-gui-item" type="text/x-jsrender"> {{if ~i18n(extradata, 'view') && !useCustomTpl}}
+ {{:~i18n(extradata, 'view')}}
+ {{else}}
+ {{include tmpl=customTpl /}}
+ {{/if}}</script><script id="tpl-remote-gui-item-inner-a9231a415956213498ff7403e206d821" type="text/x-jsrender"> 
+ <div class="d-flex w-100"> <div class="card-body p-0"> <h5 class="card-title"> {{:~i18n(metadata.name)}}
+ </h5> <div style="padding-bottom: 34px;"> {{for fields ~current=data}}
+ {{if ~i18n(~current, #data)}}<div class="card-text">{{:~i18n(~current, #data)}}</div>{{/if}}
+ {{/for}}
+ </div> <a class="read-more" href="{{:~remoteUrl(remoteUrl, metadata.id)}}"> <span class="text">Leggi di più</span> <svg class="icon"><use xlink:href="/extension/openpa_bootstrapitalia/design/standard/images/svg/sprite.svg#it-arrow-right" aria-label="Leggi di più"></use></svg> </a> </div> </div> </script><style> .ec-event-title,
+ .ec-event-time {
+ font-size: 0.8rem;
+ line-height: 1.3em;
+ font-weight: 600 !important;
+ }
+ .ec-popup .ec-events {
+ overflow: visible !important;
+ }
+ .ec-day-grid .ec-day-foot a {
+ text-decoration: underline !important;
+ }
+ .ec-event {
+ padding-left: 8px !important;
+ padding-right: 8px !important;
+ }
+ .ec-popup {
+ min-width: 300px !important;
+ max-height: 500px !important;
+ overflow: auto !important;
+ }</style> </div> </section>
+<section id="esplora-per-categoria"> <div class="container py-5"> <h2 class="title-xxlarge mb-4">Esplora per categoria</h2>
+<div class="row g-4"> <div class="col-md-6 col-lg-4 mb-4"> <div class="cmp-card-simple card-wrapper h-100 pb-0 rounded bg-white border border-light"> <div class="card shadow-sm rounded"> <div class="card-body"> <a class="text-decoration-none" data-element="news-category-link" href="https://www.comune.tarquinia.vt.it/Novita/Notizie#page-content"> <h3 class="card-title title-xlarge"> Notizie
+ </h3> </a> <div class="m-0"> <p class="mt-1"> <p>Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune.</p> </p> </div> </div> </div></div> </div> <div class="col-md-6 col-lg-4 mb-4"> <div class="cmp-card-simple card-wrapper h-100 pb-0 rounded bg-white border border-light"> <div class="card shadow-sm rounded"> <div class="card-body"> <a class="text-decoration-none" data-element="news-category-link" href="https://www.comune.tarquinia.vt.it/Novita/Comunicati#page-content"> <h3 class="card-title title-xlarge"> Comunicati
+ </h3> </a> <div class="m-0"> <p class="mt-1"> <p>Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali.</p> </p> </div> </div> </div></div> </div> <div class="col-md-6 col-lg-4 mb-4"> <div class="cmp-card-simple card-wrapper h-100 pb-0 rounded bg-white border border-light"> <div class="card shadow-sm rounded"> <div class="card-body"> <a class="text-decoration-none" data-element="news-category-link" href="https://www.comune.tarquinia.vt.it/Novita/Avvisi#page-content"> <h3 class="card-title title-xlarge"> Avvisi
+ </h3> </a> <div class="m-0"> <p class="mt-1"> <p>Bandi di gara, avvisi di concorso e tutte le opportunità per cittadini e imprese.</p> </p> </div> </div> </div></div> </div> </div>
+</div> </section>
+</main> <div aria-hidden="true" class="modal fade search-modal" id="search-modal" role="dialog" tabindex="-1"> <div class="modal-dialog modal-lg" role="document"> <div class="modal-content perfect-scrollbar"> <div class="modal-body"> <form action="/content/search" method="get"> <div class="modal-title"> <button aria-label="Chiudi" class="search-link d-md-none" data-bs-target="#search-modal" data-bs-toggle="modal" title="Chiudi" type="button"> <svg class="icon icon-md" focusable="false" role="presentation"> <use href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-arrow-left"></use> </svg> </button> <h2>Cerca</h2> <button aria-label="Chiudi" class="search-link d-none d-md-block" data-bs-target="#search-modal" data-bs-toggle="modal" title="Chiudi" type="button"> <svg class="icon icon-md" focusable="false" role="presentation"> <use href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-close-big"></use> </svg> </button> </div> <div class="form-group autocomplete-wrapper"> <label class="sr-only" for="main-search-input">Cerca in tutto il contenuto</label> <input class="autocomplete ps-5 oc-placeholder" data-bs-autocomplete="[]" id="main-search-input" name="SearchText" placeholder="Cerca nel sito" type="search"/> <span class="autocomplete-icon"> <svg class="icon" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-search"></use></svg> </span> <button class="btn btn-primary" type="submit"> <span class="">Cerca</span> </button> </div>
+</form> </div> </div> </div></div><div class="blueimp-gallery blueimp-gallery-controls" id="blueimp-gallery"> <div class="slides"></div> <h3 class="title"><span class="sr-only">gallery</span></h3> <a aria-label="Precedente" class="prev" href="#" title="Precedente">‹</a> <a aria-label="Successivo" class="next" href="#" title="Successivo">›</a> <a aria-label="Chiudi" class="close" href="#" title="Chiudi">×</a> <a aria-label="play/pause" class="play-pause" href="#" title="play/pause"></a> <ol class="indicator"></ol></div> <script> $(document).on('shown.bs.modal', '.modal', function() {
+ $('#main-search-input').focus();
+ });
+ </script> <div class="bg-primary"> <div class="container"> <div class="row d-flex justify-content-center"> <div class="col-12 col-lg-6 p-lg-0 px-4 satisfy-placeholder" data-load_deferred="1" data-satisfy="a63fe955-bec0-4ba2-95c8-31593a9a5a19"> <div class="cmp-rating mt-lg-80 mb-lg-80 p-0 bg-white" data-element="feedback"></div> </div> </div> </div> </div>
+<script> $(document).ready(function () {
+ var scriptSource = "https://static.opencityitalia.it/widgets/satisfy/version/1.7.0/js/satisfy.js";
+ let isInViewport = function(el) {
+ var elementTop = el.offset().top;
+ var elementBottom = elementTop + el.outerHeight();
+ var viewportTop = $(window).scrollTop();
+ var viewportBottom = viewportTop + $(window).height();
+ return elementBottom > viewportTop && elementTop < viewportBottom;
+ };
+ let satisfyIsLoaded = false;
+ let loadWidget = function(){
+ if (!satisfyIsLoaded) {
+ let needLoadWidget = false;
+ $('[data-satisfy]').each(function () {
+ let deferredLoad = $(this).data('load_deferred') === 1;
+ if (isInViewport($(this)) || !deferredLoad) {
+ //console.log('Start satisfy at entrypoint ' + $(this).data('satisfy'));
+ $(this).html('<app-widget data-entrypoints="' + $(this).data('satisfy') + '"></app-widget>');
+ needLoadWidget = true;
+ }
+ });
+ if (needLoadWidget) {
+ $.getScript(scriptSource, function () {
+ //console.log('Satisfy widget is loaded');
+ });
+ satisfyIsLoaded = true;
+ }
+ }
+ }
+ $(window).on('resize scroll', function () {
+ loadWidget();
+ });
+ loadWidget();
+ });
+ </script> <div class="bg-grey-card shadow-contacts"> <div class="container"> <div class="row d-flex justify-content-center p-contacts"> <div class="col-12 col-lg-6"> <div class="cmp-contacts"> <div class="card w-100"> <div class="card-body"> <h2 class="title-medium-2-semi-bold">Contatta il comune</h2> <ul class="contact-list p-0"> <li> <a class="list-item" data-element="faq" href="https://www.comune.tarquinia.vt.it/Media/Domande-frequenti"> <svg class="icon icon-primary" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-help-circle"></use></svg><span>Leggi le domande frequenti</span> </a> </li> <li> <a class="list-item" data-element="contacts" href="/richiedi_assistenza"> <svg class="icon icon-primary" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-mail"></use></svg><span>Richiedi assistenza</span> </a> </li> <li> <a class="list-item" href="tel:800 311 040"> <svg class="icon icon-primary" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-hearing"></use></svg><span>Chiama il comune 800 311 040</span> </a> </li> <li> <a class="list-item" data-element="appointment-booking" href="/prenota_appuntamento"> <svg class="icon icon-primary" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-calendar"></use></svg><span>Prenota appuntamento</span> </a> </li> </ul> <h2 class="title-medium-2-semi-bold mt-4">Problemi in città</h2> <ul class="contact-list p-0"> <li> <a class="list-item" data-element="report-inefficiency" href="mailto:urp@comune.tarquinia.vt.it"> <svg class="icon icon-primary" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-map-marker-circle"></use></svg><span>Segnala disservizio</span> </a> </li> </ul>
+</div> </div> </div> </div> </div> </div></div><footer class="it-footer" id="footer"> <div class="it-footer-main"> <div class="container"> <div class="row"> <div class="col-12 footer-items-wrapper logo-wrapper"> <img alt="Finanziato dall'Unione Europea" class="ue-logo" height="56" loading="eager" src="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/assets/logo-eu/ita-IT.svg" title="Finanziato dall'Unione Europea" width="178"/> <div class="it-brand-wrapper"><a href="/" title="Vai alla homepage"> <img alt="Logo footer " class="icon" src="https://flyimg.opencityitalia.it/upload/rf_1,o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Ftarquinia%2Fstorage%2Fimages%2F3330-2-ita-IT%2FHomepage_header_logo.png" style="width: auto !important;"/> <div class="it-brand-text"> <h2>Città di Tarquinia</h2> </div></a></div> </div> </div>
+<div class="row"> <div class="col-md-3 footer-items-wrapper"> <h3 class="footer-heading-title"> Amministrazione
+ </h3> <ul class="footer-list"> <li><a href="/Amministrazione/Organi-di-governo" title="Vai alla pagina: Organi di governo">Organi di governo</a></li> <li><a href="/Amministrazione/Aree-amministrative" title="Vai alla pagina: Aree amministrative">Aree amministrative</a></li> <li><a href="/Amministrazione/Uffici" title="Vai alla pagina: Uffici">Uffici</a></li> <li><a href="/Amministrazione/Politici" title="Vai alla pagina: Politici">Politici</a></li> <li><a href="/Amministrazione/Personale-amministrativo" title="Vai alla pagina: Personale amministrativo">Personale amministrativo</a></li> <li><a href="/Amministrazione/Documenti-e-dati" title="Vai alla pagina: Documenti e dati">Documenti e dati</a></li> </ul> </div> <div class="col-md-6 footer-items-wrapper"> <h3 class="footer-heading-title"> Servizi
+ </h3> <div class="row"> <div class="col-md-6"> <ul class="footer-list"> <li><a href="/Servizi/(view)/Agricoltura e pesca" title="Vai alla pagina: Agricoltura e pesca">Agricoltura e pesca</a></li> <li><a href="/Servizi/(view)/Ambiente" title="Vai alla pagina: Ambiente">Ambiente</a></li> <li><a href="/Servizi/(view)/Anagrafe e stato civile" title="Vai alla pagina: Anagrafe e stato civile">Anagrafe e stato civile</a></li> <li><a href="/Servizi/(view)/Appalti pubblici" title="Vai alla pagina: Appalti pubblici">Appalti pubblici</a></li> <li><a href="/Servizi/(view)/Autorizzazioni" title="Vai alla pagina: Autorizzazioni">Autorizzazioni</a></li> <li><a href="/Servizi/(view)/Catasto e urbanistica" title="Vai alla pagina: Catasto e urbanistica">Catasto e urbanistica</a></li> <li><a href="/Servizi/(view)/Cultura e tempo libero" title="Vai alla pagina: Cultura e tempo libero">Cultura e tempo libero</a></li> <li><a href="/Servizi/(view)/Educazione e formazione" title="Vai alla pagina: Educazione e formazione">Educazione e formazione</a></li> </ul> </div> <div class="col-md-6"> <ul class="footer-list"> <li><a href="/Servizi/(view)/Giustizia e sicurezza pubblica" title="Vai alla pagina: Giustizia e sicurezza pubblica">Giustizia e sicurezza pubblica</a></li> <li><a href="/Servizi/(view)/Imprese e commercio" title="Vai alla pagina: Imprese e commercio">Imprese e commercio</a></li> <li><a href="/Servizi/(view)/Mobilità e trasporti" title="Vai alla pagina: Mobilità e trasporti">Mobilità e trasporti</a></li> <li><a href="/Servizi/(view)/Salute, benessere e assistenza" title="Vai alla pagina: Salute, benessere e assistenza">Salute, benessere e assistenza</a></li> <li><a href="/Servizi/(view)/Tributi, finanze e contravvenzioni" title="Vai alla pagina: Tributi, finanze e contravvenzioni">Tributi, finanze e contravvenzioni</a></li> <li><a href="/Servizi/(view)/Turismo" title="Vai alla pagina: Turismo">Turismo</a></li> <li><a href="/Servizi/(view)/Vita lavorativa" title="Vai alla pagina: Vita lavorativa">Vita lavorativa</a></li> </ul> </div> </div> </div> <div class="col-md-3 footer-items-wrapper"> <h3 class="footer-heading-title"> Novità
+ </h3> <ul class="footer-list"> <li><a href="/Novita/Notizie" title="Vai alla pagina: Notizie">Notizie</a></li> <li><a href="/Novita/Comunicati" title="Vai alla pagina: Comunicati">Comunicati</a></li> <li><a href="/Novita/Avvisi" title="Vai alla pagina: Avvisi">Avvisi</a></li> </ul> <h3 class="footer-heading-title"> Vivere il comune
+ </h3> <ul class="footer-list"> <li><a href="/Vivere-il-comune/Luoghi" title="Vai alla pagina: Luoghi">Luoghi</a></li> <li><a href="/Vivere-il-comune/Eventi" title="Vai alla pagina: Eventi">Eventi</a></li> </ul> </div> <div class="col-md-9 mt-md-4 footer-items-wrapper"> <h3 class="footer-heading-title">Contatti</h3> <div class="row"> <div class="col-md-4"> <ul class="contact-list p-0 footer-info"> <li style="display: flex;align-items: center;"> <svg class="icon icon-sm icon-white" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-pa"></use></svg> <small class="ms-2" style="word-wrap: anywhere;user-select: all;">Piazza Giacomo Matteotti, 6 - 01016 Tarquinia (VT)</small> </li> <li> <a class="text-decoration-none" href="tel:07668491" style="display: flex;align-items: center;"> <svg class="icon icon-sm icon-white" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-telephone"></use></svg> <small class="ms-2" style="word-wrap: anywhere;user-select: all;">0766 8491</small> </a> </li> <li> <a class="text-decoration-none" href="mailto:comune.tarquinia@comune.tarquinia.vt.it" style="display: flex;align-items: center;"> <svg class="icon icon-sm icon-white" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-mail"></use></svg> <small class="ms-2" style="word-wrap: anywhere;user-select: all;">comune.tarquinia@comune.tarquinia.vt.it</small> </a> </li> <li> <a class="text-decoration-none" href="mailto:pec@pec.comune.tarquinia.vt.it" style="display: flex;align-items: center;"> <svg class="icon icon-sm icon-warning" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-mail"></use></svg> <small class="ms-2" style="word-wrap: anywhere;user-select: all;">pec@pec.comune.tarquinia.vt.it</small> </a> </li> <li style="display: flex;align-items: center;"> <svg class="icon icon-sm icon-white" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-card"></use></svg> <small class="ms-2" style="word-wrap: anywhere;user-select: all;">P.IVA 00129650560</small> </li> <li style="display: flex;align-items: center;"> <svg class="icon icon-sm icon-white" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-card"></use></svg> <small class="ms-2" style="word-wrap: anywhere;user-select: all;">C.F. 00129650560</small> </li> </ul> </div> <div class="col-md-4"> <ul class="footer-list">
+<li> <a data-element="faq" href="https://www.comune.tarquinia.vt.it/Media/Domande-frequenti">Leggi le domande frequenti</a> </li> <li> <a data-element="appointment-booking" href="/prenota_appuntamento"> Prenotazione appuntamento
+ </a> </li> <li> <a data-element="report-inefficiency" href="mailto:urp@comune.tarquinia.vt.it"> Segnalazione disservizio
+ </a> </li> <li> <a data-element="contacts" href="/richiedi_assistenza"> Richiesta d'assistenza
+ </a> </li> </ul> </div> <div class="col-md-4"> <ul class="footer-list"> <li> <a data-element="privacy-policy-link" href="https://www.comune.tarquinia.vt.it/Privacy"> 
+ Privacy
+ </a></li> <li> <a data-element="legal-notes" href="https://www.comune.tarquinia.vt.it/Note-legali"> 
+ Note legali
+ </a></li> <li> <a data-element="service-link" href="https://www.comune.tarquinia.vt.it/Servizi/Rilevazione-della-qualita-dei-servizi-percepita"> 
+ Rilevazione della qualità dei servizi percepita 
+ </a></li> <li> <a data-element="5ee4f8d088e779825e712d8deb6c663a" href="https://tarquinia.segnalazioni.net/"> 
+ Whistleblowing 
+ </a></li> <li> <a data-element="dataset" href="https://www.comune.tarquinia.vt.it/Amministrazione/Documenti-e-dati/Dataset"> 
+ Dataset
+ </a></li> <li> <a data-element="a7f69f7e3fc08f1997718669407fa2a1" href="https://form.agid.gov.it/c_d024/obiettivi"> 
+ Obiettivi di accessibilità 
+ </a></li> <li> <a data-element="accessibility-link" href="https://form.agid.gov.it/view/a0b85a40-984f-11f0-9b3a-27c6a68cf127"> 
+ Dichiarazione di accessibilità 
+ </a></li> <li> <a href="https://link.opencontent.it/piano-di-miglioramento-delle-performance-sito" title="Piano di miglioramento del sito">Piano di miglioramento del sito</a> </li> </ul> </div> </div> </div> <div class="col-md-3 mt-md-4 footer-items-wrapper"> <h3 class="footer-heading-title">Seguici su</h3> <ul class="list-inline text-start social"> <li class="list-inline-item mb-3"> <a class="p-1 text-white" href="https://www.facebook.com/cittaditarquinia/" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm icon-white align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-facebook"></use></svg> <span class="visually-hidden">Facebook</span> </a> </li> <li class="list-inline-item mb-3"> <a class="p-1 text-white" href="https://www.instagram.com/citta_di_tarquinia/" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm icon-white align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-instagram"></use></svg> <span class="visually-hidden">Instagram</span> </a> </li> <li class="list-inline-item mb-3"> <a class="p-1 text-white" href="https://www.youtube.com/channel/UCDiujBCe9t2y_psogPSoTAw" rel="noopener noreferrer" target="_blank"> <svg class="icon icon-sm icon-white align-top" focusable="false" role="presentation"><use xlink:href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-youtube"></use></svg> <span class="visually-hidden">YouTube</span> </a> </li> </ul> </div> </div>
+<div class="row"> <div class="col-12 footer-items-wrapper"> <div class="footer-bottom"> <a data-cc="show-preferencesModal" href="#" role="button"> Personalizza i cookie
+ </a>
+<a href="/content/view/sitemap/2">Mappa sito</a> <a href="/statistiche">Statistiche del sito</a>
+</div> </div> </div> </div> </div></footer><div class="container text-secondary x-small mt-1 mb-1"> <div class="row"> <div class="col-12 text-end"> <a href="https://developers.italia.it/it/software/opencity-labs-sito-istituzionale-cms-ff4ed2" title="Opencity Italia - Sito web comunale">Sito web</a> e <a href="https://developers.italia.it/it/software/opencontent-stanza-del-cittadino-core-410a6e" title="OpenCity Italia - La Stanza del Cittadino">servizi digitali</a> <a href="https://link.opencitylabs.it/footer-credits?utm_source=tarquinia&amp;utm_medium=footer" title="OpenCity Italia - Servizi pubblici digitali per la tua città">OpenCity Italia</a> distributed by
+ <a href="https://opencityitalia.it" title="OpenCity Labs">OpenCity Labs</a> <svg aria-label="v-3.7.2" class="icon icon-xs" data-bs-html="false" data-bs-toggle="tooltip" id="product-version" title="v-3.7.2"> <use href="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/images/svg/sprites.svg#it-info-circle"></use> </svg> · <a data-login-bottom-button="" href="/user/login">Accesso redattori sito</a>
+<script> $(document).ready(function(){
+ new bootstrap.Tooltip(document.getElementById('product-version'));
+ var trimmedPrefix = UriPrefix.replace(/~+$/g,"");
+ if(trimmedPrefix === '/') trimmedPrefix = '';
+ var login = $('[data-login-bottom-button]');
+ if(CurrentUserIsLoggedIn) {
+ login.attr('href', trimmedPrefix+'/user/logout');
+ login.html('Logout');
+ }else{
+ login.attr('href', trimmedPrefix+'/accesso_redazione?r='+(PathArray[0] || ''));
+ login.html('Accesso redattori sito');
+ }
+ });
+ </script>
+</div> </div></div> <script src="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/javascript/bootstrap-italia.bundle.min.js"></script><script>window.__PUBLIC_PATH__ = "https://static.opencityitalia.it/fonts";bootstrap.loadFonts()</script><script charset="utf-8" src="/var/tarquinia/cache/public/javascript/3d9887639e26a7038c17ea5326b55f61.js" type="text/javascript"></script><link href="/var/tarquinia/cache/public/stylesheets/b56e3bbd6356fef4e1844eee30a61dd1_all.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript"> var _paq = window._paq || [];
+ _paq.push(['trackPageView']);
+ _paq.push(['enableLinkTracking']);
+ (function() { var u="https://ingestion.webanalytics.italia.it/";
+ _paq.push(['setTrackerUrl', u+'matomo.php']);
+ _paq.push(['setSiteId', '8yw3W5yqgQ']);
+ var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+ g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+ })();
+ </script> <!-- End Matomo Code --><script data-domain="opencityitalia.it" defer="" event-domain="https://www.comune.tarquinia.vt.it" event-logged_in="false" event-service="" event-tenant="tarquinia" event-type="frontpage" src="https://plausible.io/js/script.pageview-props.outbound-links.file-downloads.tagged-events.js"></script> <script src="/extension/openpa_bootstrapitalia/design/bootstrapitalia2/javascript/cookieconsent.umd.js"></script><script> var NeedCookieConsent = true;
+ var CookieConsentSettings = {"modalMainTextMoreLink":false,"learnMore":"Leggi la cookie policy","barMainTitle":"Preferenze sui cookie","barMainText":"Questo sito fa uso di cookie tecnici essenziali al corretto funzionamento delle pagine web, di cookie di analisi e misurazione e di cookie di terze parti. Selezionando \"Accetta tutti i cookie\" si acconsente all'utilizzo di tutti i cookie. Selezionando \"Accetta i cookie necessari\" o chiudendo il banner verranno utilizzati solo i cookie tecnici: cos\u00ec facendo alcune funzionalit\u00e0 ed alcuni contenuti potrebbero non essere disponibili. La preferenza pu\u00f2 essere modificata in qualsiasi momento dall'Informativa cookie.","barBtnAcceptAll":"Accetta tutti i cookie","barBtnAcceptNecessary":"Accetta i cookie necessari","barBtnRefuseAll":"Rifiuta tutti i cookie","modalMainText":"I cookie sono piccoli file di testo che i siti web visitati inviano al device dell'utente, dove vengono memorizzati per raccogliere informazioni attraverso il browser, per essere poi ritrasmessi agli stessi siti nelle visite successive. \nSono utilizzati essenzialmente per misurare e migliorare la qualit\u00e0 dei siti attraverso l'analisi del comportamento dei visitatori.","modalMainTitle":"Informazioni e preferenze sui cookie","barLinkSetting":"Personalizza i cookie","modalBtnAcceptAll":"Accetta tutti i cookie e chiudi","modalBtnAcceptNecessary":"Accetta i cookie necessari e chiudi","modalBtnRefuseAll":"Rifiuta tutti i cookie e chiudi","modalBtnSave":"Salva le impostazioni selezionate","modalAffectedSolutions":"Strumenti:","on":"S\u00ec","off":"No","services":"Servizio | Servizi","close":"Chiudi","necessary":{"name":"Cookie tecnici essenziali","badge":"Sempre attivi","description":"Sono necessari al corretto funzionamento del sito. Consentono la navigazione delle pagine e la memorizzazione delle sessioni di un utente (per mantenerle attive durante la navigazione). Senza questi cookie non potrebbero essere erogati i servizi e le funzionalit\u00e0 per cui gli utenti accedono al sito."},"analytics":{"name":"Cookie di analisi e misurazione","description":"I cookie di analisi e misurazione sono utilizzati per raccogliere informazioni sul numero degli utenti e su come questi visitano il sito ed elaborare quindi statistiche generali sul servizio web e sul suo utilizzo. I dati sono raccolti in forma anonima e non consentono l'identificazione dell'utente."},"multimedia":{"name":"Cookie di terze parti","description":"I cookie di terze parti vengono utilizzati per analizzare le caratteristiche della navigazione dell\u2019utente, per fornirgli servizi di visualizzazione di contenuti o di condivisione degli stessi e per creare profili in base al suo comportamento sul sito. Questo sito incorpora contenuti multimediali tramite provider di terze parti (ad esempio YouTube o Facebok) utilizzando le specifiche oEmbed o widget di integrazione. Ciascun provider di contenuti potrebbe rilasciare cookie tecnici, analitici e di profilazione in base alle proprie impostazioni. Se questa impostazione \u00e8 disabilitata i contenuti multimediali non saranno automaticamente incorporati nel sito e sar\u00e0 invece esposto un link per poterli visualizzare direttamente alla fonte."}}
+ var showIframes = function(){
+ bootstrap.cookies?.rememberChoice('multimedia', true)
+ const initializeAllVideos = function (){
+ const videoEls = document.querySelectorAll("[data-video-url]");
+ videoEls.forEach(videoEl => {
+ const video = bootstrap.VideoPlayer.getOrCreateInstance(videoEl);
+ const videoUrl = videoEl.getAttribute("data-video-url");
+ video.setYouTubeVideo(videoUrl);
+ })
+ const overlayEls = document.querySelectorAll(".acceptoverlayable");
+ overlayEls.forEach(overlayEl => {
+ overlayEl.classList.remove("show");
+ overlayEl.querySelector(".acceptoverlay").setAttribute('aria-hidden', true);
+ })
+ }
+ initializeAllVideos();
+ var iframesTags = document.querySelectorAll('iframe[data-coookieconsent="multimedia"]');
+ for (var iframesTag of iframesTags) {
+ iframesTag.setAttribute('src', iframesTag.getAttribute('data-src'));
+ var dimmableParent = iframesTag.closest('.dimmable');
+ if (dimmableParent) {
+ var dimmers = dimmableParent.querySelectorAll('.dimmer.fade');
+ dimmers.forEach(function (dimmer) {
+ dimmer.classList.toggle('hide');
+ dimmer.classList.toggle('show');
+ });
+ }
+ }
+ var customTags = document.querySelectorAll('[data-coookieconsent="custom"]');
+ for (var customTag of customTags) {
+ customTag.setAttribute('src', customTag.getAttribute('data-src'));
+ }
+ }
+ var hideIframes = function(){
+ console.log('hideIframes')
+ bootstrap.cookies?.rememberChoice('multimedia', false)
+ var iframesTags = document.querySelectorAll('iframe[data-coookieconsent="multimedia"]');
+ for (var iframesTag of iframesTags) {
+ iframesTag.setAttribute('src', iframesTag.getAttribute('data-preview'));
+ var dimmableParent = iframesTag.closest('.dimmable');
+ if (dimmableParent) {
+ var dimmers = dimmableParent.querySelectorAll('.dimmer');
+ dimmers.forEach(function (dimmer) {
+ dimmer.classList.toggle('hide');
+ dimmer.classList.toggle('show');
+ });
+ }
+ }
+ var customTags = document.querySelectorAll('[data-coookieconsent="custom"]');
+ for (var customTag of customTags) {
+ customTag.setAttribute('data-src', customTag.getAttribute('src'));
+ }
+ }
+ CookieConsent.run({
+ guiOptions: {
+ consentModal: {
+ layout: 'box wide',
+ position: 'bottom center',
+ equalWeightButtons: true,
+ flipButtons: false
+ },
+ preferencesModal: {
+ layout: 'box',
+ equalWeightButtons: true,
+ flipButtons: false
+ }
+ },
+ categories: {
+ necessary: {
+ readOnly: true // this category cannot be disabled
+ },
+ analytics: {},
+ marketing: {
+ services: {
+ multimedia: {
+ onAccept: () => showIframes(),
+ onReject: () => hideIframes()
+ }
+ }
+ }
+ },
+ language: {
+ default: 'it',
+ translations: {
+ it: {
+ consentModal: {
+ title: CookieConsentSettings.barMainTitle,
+ description: CookieConsentSettings.barMainText,
+ closeIconLabel: CookieConsentSettings.close,
+ acceptAllBtn: CookieConsentSettings.barBtnAcceptAll,
+ acceptNecessaryBtn: CookieConsentSettings.barBtnAcceptNecessary,
+ showPreferencesBtn: CookieConsentSettings.barLinkSetting,
+ footer: CookieConsentSettings.modalMainTextMoreLink 
+ ? `<a href="${CookieConsentSettings.modalMainTextMoreLink}">Cookie Policy</a>`
+ : null
+ },
+ preferencesModal: {
+ title: CookieConsentSettings.modalMainTitle,
+ closeIconLabel: CookieConsentSettings.close,
+ acceptAllBtn: CookieConsentSettings.modalBtnAcceptAll,
+ acceptNecessaryBtn: CookieConsentSettings.modalBtnAcceptNecessary,
+ savePreferencesBtn: CookieConsentSettings.modalBtnSave,
+ serviceCounterLabel: CookieConsentSettings.services,
+ sections: [
+ {
+ description: CookieConsentSettings.modalMainText,
+ },
+ {
+ title: `${CookieConsentSettings.necessary.name} <span class=\"pm__badge\">${CookieConsentSettings.necessary.badge}</span>`,
+ description: `
+ <p>${CookieConsentSettings.necessary.description}</p> <strong style="display:block;margin-top:12px;">${CookieConsentSettings.analytics.name}</strong> <p>${CookieConsentSettings.analytics.description}</p>`,
+ linkedCategory: "necessary"
+ },
+ {
+ title: CookieConsentSettings.multimedia.name,
+ description: CookieConsentSettings.multimedia.description,
+ linkedCategory: "marketing"
+ },
+ ]
+ }
+ }
+ }
+ }
+ });</script> <style> #cc-main {
+ --cc-font-family: 'Titillium Web', sans-serif;
+ --cc-bg: #435a70;
+ --cc-primary-color: white;
+ --cc-secondary-color: white;
+ --cc-rev-color: black;
+ --cc-rev-hover-color: #4b4b4b;
+ --cc-rev-bg: #e5e5e5;
+ --cc-rev-border: #cdcfd0;
+ --cc-btn-border-radius: var(--bs-btn-border-radius, 4px);
+ --cc-btn-primary-bg: transparent;
+ --cc-btn-primary-color: var(--cc-primary-color);
+ --cc-btn-primary-border-color: var(--cc-primary-color);
+ --cc-btn-primary-hover-bg: transparent;
+ --cc-btn-primary-hover-color: hsl(0,0%,90%);
+ --cc-btn-primary-hover-border-color: hsl(0,0%,90%);
+ --cc-btn-secondary-bg: transparent;
+ --cc-btn-secondary-color: var(--cc-primary-color);
+ --cc-btn-secondary-border-color: var(--cc-primary-color);
+ --cc-btn-secondary-hover-bg: transparent;
+ --cc-btn-secondary-hover-color: hsl(0,0%,90%);
+ --cc-btn-secondary-hover-border-color: hsl(0,0%,90%);
+ --cc-cookie-category-block-color: var(--cc-rev-border);
+ --cc-cookie-category-block-bg: var(--cc-primary-color);
+ --cc-cookie-category-block-border: var(--cc-rev-border);
+ --cc-cookie-category-block-hover-bg: var(--cc-primary-color);
+ --cc-cookie-category-block-hover-border: var(--cc-rev-border);
+ --cc-cookie-category-expanded-block-hover-bg: var(--cc-primary-color);
+ --cc-cookie-category-expanded-block-bg: var(--cc-primary-color);
+ --cc-toggle-readonly-bg: #2f3132;
+ --cc-overlay-bg: rgba(0, 0, 0, 0.9)!important;
+ --cc-toggle-on-knob-bg: var(--cc-primary-color);
+ --cc-toggle-readonly-knob-bg: var( --cc-cookie-category-block-bg);
+ --cc-separator-border-color: transparent;
+ --cc-modal-border-radius: 0;
+ --cc-footer-color: var(--cc-primary-color);
+ --cc-footer-border-color: transparent;
+ --cc-footer-bg: var(--cc-bg);
+ --cc-link-color: var(--cc-rev-color);
+ }
+ #cc-main,
+ #cc-main .cm__btn,
+ #cc-main .cm__desc,
+ #cc-main .pm__btn,
+ #cc-main .pm__section-title {
+ font-size: inherit;
+ }
+ #cc-main .cm--box.cm--wide {
+ max-width: 50rem;
+ }
+ #cc-main .pm--box {
+ max-width: 52rem;
+ }
+ #cc-main .cm__btn--close,
+ #cc-main .cm__btn--close:hover,
+ #cc-main .cm__btn--close:active,
+ #cc-main .pm__close-btn,
+ #cc-main .pm__close-btn:hover,
+ #cc-main .pm__close-btn:active {
+ border-color: transparent;
+ }
+ #cc-main .pm__service-title,
+ #cc-main .pm__section--toggle {
+ border-radius: 0;
+ }
+ #cc-main .pm__badge,
+ #cc-main .pm__service-title {
+ color: var(--cc-rev-color);
+ }
+ #cc-main .pm__section,
+ #cc-main .pm__section:not(:first-child):hover {
+ background: none;
+ border-color: var(--cc-cookie-category-block-hover-border)
+ }
+ #cc-main .pm,
+ #cc-main .pm__section-desc-wrapper {
+ background-color: var(--cc-rev-bg);
+ color: var(--cc-rev-color);
+ }
+ #cc-main .pm__section--expandable .pm__section-desc-wrapper {
+ background-color: var(--cc-primary-color);
+ }
+ #cc-main .pm__section--toggle {
+ background: none;
+ }
+ #cc-main .cm,
+ #cc-main .pm {
+ border: 1px solid var(--cc-separator-border-color);
+ }
+ #cc-main .cm:before {
+ content: " ";
+ position: absolute;
+ top: 0;
+ right: 0;
+ left: 0;
+ height: 5px;
+ z-index: 1;
+ background-color: var(--cc-bg);
+ }
+ #cc-main .pm__title {
+ font-size: 1.6rem;
+ }
+ #cc-main .pm__btn {
+ color: var(--cc-rev-color);
+ border-color: var(--cc-rev-color);
+ }
+ #cc-main .pm__btn:hover {
+ color: var(--cc-rev-hover-color);
+ border-color: var(--cc-rev-hover-color);
+ }
+ #cc-main .pm__close-btn {
+ margin-top: -12px;
+ margin-right: -20px;
+ }
+ #cc-main .pm__close-btn svg,
+ #cc-main .pm__close-btn:hover svg {
+ stroke: var(--cc-rev-color)
+ }
+ #cc-main .cc__link:hover {
+ color: var(--cc-link-color)
+ }
+ </style></body></html>

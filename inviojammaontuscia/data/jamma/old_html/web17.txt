@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+
+<html class="govuk-template app-html-class" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>
+News
+</title>
+<meta content="
+News, press releases and updates from the Gambling Commission
+" name="description"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<link href="/public/images/icons/logo-grey.png" rel="shortcut icon" type="image/png"/>
+<link href="/public/stylesheets/cdnapplication.css" rel="stylesheet">
+<link href="/public/stylesheets/application.css" rel="stylesheet"/>
+<link href="/public/images/icons/apple-icon-57x57.png" rel="apple-touch-icon" sizes="57x57"/>
+<link href="/public/images/icons/apple-icon-60x60.png" rel="apple-touch-icon" sizes="60x60"/>
+<link href="/public/images/icons/apple-icon-72x72.png" rel="apple-touch-icon" sizes="72x72"/>
+<link href="/public/images/icons/apple-icon-76x76.png" rel="apple-touch-icon" sizes="76x76"/>
+<link href="/public/images/icons/apple-icon-114x114.png" rel="apple-touch-icon" sizes="114x114"/>
+<link href="/public/images/icons/apple-icon-120x120.png" rel="apple-touch-icon" sizes="120x120"/>
+<link href="/public/images/icons/apple-icon-144x144.png" rel="apple-touch-icon" sizes="144x144"/>
+<link href="/public/images/icons/apple-icon-152x152.png" rel="apple-touch-icon" sizes="152x152"/>
+<link href="/public/images/icons/apple-icon-180x180.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/public/images/icons/android-icon-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/public/images/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/public/images/icons/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="/public/images/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<meta content="#000000" name="msapplication-TileColor"/>
+<meta content="/public/images/icons/ms-icon-144x144.png" name="msapplication-TileImage"/>
+<meta content="#ffffff" name="theme-color"/>
+<meta content="168BE48C414AD0C42F7F75DBCC72F55B" name="msvalidate.01">
+<meta content="hHqqknEBFkmsDe_0vXxbFT2YOJSs_iB1qZGBeLqhpxQ" name="google-site-verification">
+<link href="/public/font-awesome/css/all.css" rel="stylesheet">
+<link href="/public/stylesheets/styles.css?v=3" rel="stylesheet">
+<link href="/public/stylesheets/gcweb5.css" rel="stylesheet">
+<link href="/public/manifest.webmanifest" rel="manifest"/>
+<meta content="Gambling Commission" name="copyright">
+<meta content="no-referrer-when-downgrade" name="referrer">
+<meta content="" property="og:title"/>
+<meta content="" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="Gambling Commission" property="og:site_name"/>
+<meta content="https://images.ctfassets.net/j16ev64qyf6l/6kTN0cJ1PHw7yxWeWi3xfq/5557f63a0db15a7f4f3febcb83577e4a/og-image.png" property="og:image"/>
+<meta content="Gambling Commission Logo" property="og:image:alt"/>
+<!-- Google Tag Manager -->
+<script class="gtm" id="gtm" name="gtm"></script>
+<!-- End Google Tag Manager -->
+<script crossorigin="anonymous" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</meta></meta></link></link></link></meta></meta></link></meta></head>
+<body class="govuk-template__body app-body-class gcweb-area-news">
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+<iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-MXRZ3GN" style="display:none;visibility:hidden" width="0"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="cocc-hidden" data-nosnippet="true" id="cocc-banner">
+<div class="govuk-width-container">
+<div class="govuk-!-padding-top-4" id="cocc-banner-unconfirm">
+<h2 class="gcweb-heading-m">Cookies on the Gambling Commission website</h2>
+<p class="govuk-body">The Gambling Commission website uses cookies to make the site work better for you. <a class="govuk-link" href="/cookies">Some of these cookies are essential to how the site functions and others are optional.</a> Optional cookies help us remember your settings, measure your use of the site and personalise how we communicate with you. Any data collected is anonymised and we do not set optional cookies unless you consent.</p>
+<button class="gcweb-button govuk-!-margin-right-2 govuk-!-margin-bottom-4" data-module="govuk-button" id="cocc-banner-accept">
+				Accept all cookies
+			</button>
+<a class="gcweb-button govuk-!-margin-right-2 govuk-!-margin-bottom-4" data-module="govuk-button" href="/cookie-preference" id="cocc_pref_href">Set cookie preferences</a>
+</div>
+<div class="govuk-!-padding-top-4 cocc-hidden" id="cocc-banner-confirm">
+<p class="govuk-body">You've accepted all cookies. You can <a class="govuk-link" href="/cookie-preference">change your cookie settings</a> at any time.</p>
+<button class="govuk-button govuk-!-margin-bottom-4" data-module="govuk-button" id="cocc-banner-hide">
+				Hide Cookie Message
+			</button>
+</div>
+</div>
+</div>
+<a class="govuk-skip-link" data-nosnippet="true" href="#main-content">Skip to main content</a><nav class="gcweb-topnav">
+<div class="govuk-width-container">
+<div class="flex-nav">
+<ul class="flex-left">
+<li><a class="" href="/public-and-players" id="nav-public-and-players">Public and players</a></li><li><a class="" href="/licensees-and-businesses" id="nav-licensees-and-businesses">Licensees and businesses</a></li><li><a class="" href="/authorities" id="nav-authorities">Licensing authorities</a></li>
+</ul>
+<ul class="flex-right"><li><a aria-label="About us overview" class="" href="/about-us" id="nav-about-us">About us</a></li><li><a aria-label="News overview" class="" href="/news" id="nav-news">News</a></li><li><a aria-label="Contact us overview" class="" href="/contact-us" id="nav-contact-us">Contact us</a></li><li><a aria-label="Services overview" class="" href="/services" id="nav-services">Services</a></li></ul>
+</div>
+</div>
+</nav><header class="gcweb-header">
+<div class="gcweb-width-container gcweb-header__container">
+<div class="gcweb-header__logo">
+<a aria-label="Gambling Commission homepage" class="gcweb-header__link" href="/">
+<img alt="Gambling Commission logo. The logo contains the word 'Gambling' on top of word 'Commission'. This will redirect you to Public and players home." src="https://images.ctfassets.net/j16ev64qyf6l/2ntAXPE2PlYnt3FGJpuVtf/ba119b1b32ddb454e30eb20132ef62a2/Gambling_Commission_logo.png?w=220"/>
+</a>
+</div>
+<div class="gcweb-header__content" id="content-header">
+<div class="gcweb-header__menu">
+<button aria-controls="header-navigation" aria-label="Open menu" class="gcweb-header__menu-toggle" id="toggle-menu">Menu</button>
+</div><div class="gcweb-header__search">
+<button aria-controls="search" aria-label="Search the website" class="gcweb-header__search-toggle" id="toggle-search">
+<svg aria-hidden="true" class="gcweb-icon gcweb-icon__search" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.71 18.29l-4.11-4.1a7 7 0 1 0-1.41 1.41l4.1 4.11a1 1 0 0 0 1.42 0 1 1 0 0 0 0-1.42zM5 10a5 5 0 1 1 5 5 5 5 0 0 1-5-5z">
+</path>
+</svg>
+<span class="gcweb-u-visually-hidden">Search the website</span>
+</button>
+<div class="gcweb-header__search-wrap" id="wrap-search">
+<form action="/search" class="gcweb-header__search-form" id="search" method="get" role="search">
+<div id="search-checking"></div>
+<label class="gcweb-u-visually-hidden" for="search-field">Search the website</label>
+<div class="autocomplete-container">
+<div class="autocomplete__wrapper">
+<input class="autocomplete__input autocomplete__input--default" id="search-field" name="q" placeholder="Search the website" type="text" value=""/>
+<input name="index" type="hidden" value="0">
+</input></div>
+</div>
+<button aria-label="Search the website" class="gcweb-search__submit" type="submit">
+<svg aria-hidden="true" class="gcweb-icon gcweb-icon__search" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.71 18.29l-4.11-4.1a7 7 0 1 0-1.41 1.41l4.1 4.11a1 1 0 0 0 1.42 0 1 1 0 0 0 0-1.42zM5 10a5 5 0 1 1 5 5 5 5 0 0 1-5-5z">
+</path>
+</svg>
+</button>
+<button class="gcweb-search__close" id="close-search">
+<svg aria-hidden="true" class="gcweb-icon gcweb-icon__close" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.41 12l5.3-5.29a1 1 0 1 0-1.42-1.42L12 10.59l-5.29-5.3a1 1 0 0 0-1.42 1.42l5.3 5.29-5.3 5.29a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l5.29-5.3 5.29 5.3a1 1 0 0 0 1.42 0 1 1 0 0 0 0-1.42z">
+</path>
+</svg>
+<span class="gcweb-u-visually-hidden">Close search</span>
+</button>
+</form>
+</div>
+</div></div>
+</div>
+<nav aria-label="Website navigation" class="gcweb-header__navigation" id="header-navigation">
+<div class="gcweb-width-container">
+<ul class="gcweb-header__navigation-list">
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile gcweb-header__navigation-item--divider">
+<div class="gcweb-display-flex">
+<div class="gcweb-display-flex--left">
+                                Content in this section
+                            </div>
+<div class="gcweb-display-flex--right">
+<span class="gcweb-header__navigation-title">
+<button class="gcweb-header__navigation-close" id="close-menu">
+<svg aria-hidden="true" class="gcweb-icon gcweb-icon__close" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.41 12l5.3-5.29a1 1 0 1 0-1.42-1.42L12 10.59l-5.29-5.3a1 1 0 0 0-1.42 1.42l5.3 5.29-5.3 5.29a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l5.29-5.3 5.29 5.3a1 1 0 0 0 1.42 0 1 1 0 0 0 0-1.42z"></path>
+</svg>
+<span class="gcweb-u-visually-hidden">Close menu</span>
+</button>
+</span>
+</div>
+</div>
+</li>
+<li class="gcweb-header__navigation-item">
+<a class="gcweb-header__navigation-link" href="/news/latest" id="nav-section-latest">
+                Latest
+
+            </a>
+</li>
+<li class="gcweb-header__navigation-item">
+<a class="gcweb-header__navigation-link" href="/news/consumers" id="nav-section-consumers">
+                Consumers
+
+            </a>
+</li>
+<li class="gcweb-header__navigation-item">
+<a class="gcweb-header__navigation-link" href="/news/industry" id="nav-section-industry">
+                Industry
+
+            </a>
+</li>
+<li class="gcweb-header__navigation-item">
+<a aria-label="Enforcement news" class="gcweb-header__navigation-link" href="/news/enforcement-action" id="nav-section-enforcement-action">
+            Enforcement
+        </a>
+</li>
+<li class="gcweb-header__navigation-item">
+<a aria-label="News on National Lottery" class="gcweb-header__navigation-link" href="/news/national-lottery" id="nav-section-national-lottery">
+            National Lottery
+        </a>
+</li>
+<li class="gcweb-header__navigation-item">
+<a class="gcweb-header__navigation-link" href="/news/corporate" id="nav-section-corporate">
+                Corporate
+
+            </a>
+</li>
+<li class="gcweb-header__navigation-item">
+<a class="gcweb-header__navigation-link" href="/news/speeches-and-talks" id="nav-section-speeches-and-talks">
+                Speeches
+
+            </a>
+</li>
+<li class="gcweb-header__navigation-item">
+<a class="gcweb-header__navigation-link" href="/news/absg-news" id="nav-section-absg-news">
+                Advisory Board for Safer Gambling (ABSG)
+
+            </a>
+</li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile gcweb-header__navigation-item--divider">
+                        Other parts of the website
+                    </li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile">
+<a class="gcweb-header__navigation-link" href="/public-and-players">
+                            For public and players
+
+                        </a>
+</li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile">
+<a class="gcweb-header__navigation-link" href="/licensees-and-businesses">
+                            For licensees and businesses
+
+                        </a>
+</li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile">
+<a class="gcweb-header__navigation-link" href="/authorities">
+                            For licensing authorities
+                        </a>
+</li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile gcweb-header__navigation-item--divider">
+                        Corporate information
+                    </li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile">
+<a class="gcweb-header__navigation-link" href="/about-us">
+                            About us
+                        </a>
+</li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile">
+<a class="gcweb-header__navigation-link" href="/news">
+                            News
+                        </a>
+</li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile">
+<a class="gcweb-header__navigation-link" href="/contact-us">
+                            Contact us
+                        </a>
+</li>
+<li class="gcweb-header__navigation-item gcweb-header__navigation-item--for-mobile">
+<a class="gcweb-header__navigation-link" href="/services">
+                            Online services
+                        </a>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+<div class="gcweb-precontent-strip">
+<div class="gcweb-width-container"></div>
+</div>
+<main class="app-main-class" id="main-content" tabindex="-1">
+<div class="gcweb-full-width-container gcweb-hero">
+<div class="govuk-width-container">
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-two-thirds">
+<h1 class="gcweb-heading-xl">News</h1>
+</div>
+<div class="govuk-grid-column-two-thirds">
+<p class="gcweb-body-l govuk-!-margin-bottom-4">News, speeches and announcements from the Gambling Commission.
+        </p>
+</div>
+</div>
+</div>
+</div>
+<div class="gcweb-full-width-container gcweb-white-bg">
+<div class="govuk-width-container">
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-two-thirds">
+<ul class="gcweb-flex gcweb-flex--full">
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/suspected-illegal-gambling-den-arrests">
+<div class="newsleft">
+<img alt="" max-width="300px" src="/public/images/default-news.jpg" width="100%"/>
+</div>
+<div class="newsright gcweb-u-padding-left-4">
+<strong class="gcweb5-tag">Featured</strong>
+<h2 class="gc-card__description govuk-!-margin-top-2 gcweb-heading-l govuk-link news-link-text">Suspected illegal gambling den arrests</h2>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text-feature">Two people have been arrested following a raid on a suspected illegal gambling den in Manchester city centre.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                29 May 2026</p>
+</div>
+</a>
+</li>
+</ul>
+<ul class="gcweb-flex gcweb-flex--full">
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/implementation-extension-for-new-deposit-limit-requirements">
+<strong class="gcweb5-tag">Consumers</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Implementation extension for new deposit limit requirements</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">Operators have been granted more time to prepare for new deposit limit requirements.
+</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                26 May 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/lotteries-council-annual-conference-2026-ian-angus-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Lotteries Council Annual Conference 2026 - Ian Angus speech </p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by Director of Policy Ian Angus at the Lotteries Council Annual Conference on 21 May 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                21 May 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/clarion-payment-providers-summit-ian-angus-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Clarion Payment Providers Summit - Ian Angus speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by Director of Policy Ian Angus at the Clarion Payment Providers Summit on 20 May 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                20 May 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/bingo-association-agm-sarah-gardner-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">The Bingo Association AGM - Sarah Gardner speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by acting chief executive Sarah Gardner at The Bingo Association AGM on 7 May 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                8 May 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/institute-of-licensing-gambling-conference-ian-angus-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Institute of Licensing Gambling Conference - Ian Angus speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by Director of Policy Ian Angus at the Institute of Licensing Gambling Conference on 28 April 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                29 April 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/ethical-gambling-forum-tim-miller-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Ethical Gambling Forum - Tim Miller speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by Executive Director Tim Miller at the Ethical Gambling Forum on Tuesday 28 April 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                28 April 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/high-court-rejects-legal-challenges-relating-to-the-national-lottery">
+<strong class="gcweb5-tag">National Lottery</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">High Court rejects legal challenges relating to the National Lottery</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">On 17 April 2026, the High Court rejected in full the claims brought by The New Lottery Company Limited (TNLC) and Northern &amp; Shell PLC (N&amp;S) against the Gambling Commission in relation to the award of the Fourth National Lottery Licence.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                17 April 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/sue-young-joins-the-commission-as-executive-director-of-operations">
+<strong class="gcweb5-tag">Corporate</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Sue Young joins the Commission as Executive Director of Operations</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">The Gambling Commission has appointed Sue Young as its new Executive Director of Operations.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                16 March 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/reminder-for-on-course-bookmakers-at-cheltenham-festival">
+<strong class="gcweb5-tag">Industry</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Reminder for on-course bookmakers at Cheltenham Festival</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">On-course bookmakers at Cheltenham Festival are reminded of their responsibilities in holding an operating licence, particularly in relation to the prevention of money laundering and handling large amounts of cash.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                10 March 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/bgc-agm-2026-tim-miller-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">BGC AGM 2026 - Tim Miller speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by executive director Tim Miller at the Betting and Gaming Council (BGC) Annual General Meeting on Thursday 26 February 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                26 February 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/gambling-commission-chief-executive-announces-departure">
+<strong class="gcweb5-tag">Corporate</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Gambling Commission Chief Executive announces departure</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">The Gambling Commission is today announcing that Andrew Rhodes has decided to leave the Commission on 30 April 2026, to take up a new role, which will be announced in due course.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                9 February 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/consultation-on-update-to-the-destination-of-regulatory-settlements">
+<strong class="gcweb5-tag">Industry</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Consultation on update to the destination of regulatory settlements</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">Regulatory settlements, including those that involve a payment in lieu of a financial penalty, are an important option in the Commission’s regulatory toolkit. </p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                5 February 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/market-impact-data-on-gambling-behaviour-operator-data-to-dec-2025">
+<strong class="gcweb5-tag">Industry</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Market impact data on gambling behaviour - operator data to Dec 2025</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">The Gambling Commission has published further data on the gambling industry in Great Britain. </p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                5 February 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/new-gaming-machine-rules-announced">
+<strong class="gcweb5-tag">Industry</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">New gaming machine rules announced</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">New rules ensuring non-compliant gaming machines are removed from premises quickly and effectively are to be introduced.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                29 January 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/dcms-publishes-consultation-on-gambling-regulation-funding">
+<strong class="gcweb5-tag">Corporate</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">DCMS publishes consultation on gambling regulation funding</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">The Department of Culture, Media and Sport (DCMS) has launched a consultation into the funding of the Gambling Commission.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                28 January 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/kirsty-caldwell-appointed-as-interim-chair-of-industry-forum">
+<strong class="gcweb5-tag">Industry</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Kirsty Caldwell appointed as Interim Chair of Industry Forum</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">The Gambling Commission is pleased to announce the appointment of Kirsty Caldwell as the Interim Chair of the Industry Forum. </p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                22 January 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/ice-barcelona-2026-tim-miller-speech">
+<strong class="gcweb5-tag">Speeches</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">ICE Barcelona 2026 - Tim Miller Speech</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">This speech was delivered by executive director Tim Miller at ICE Barcelona on Monday 19 January 2026.
+
+Please note: This is the speech as drafted and may slightly differ from the delivered version.
+</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                19 January 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/civil-case-against-commission-dismissed">
+<strong class="gcweb5-tag">Corporate</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Civil case against Commission dismissed</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">A civil claim against the Gambling Commission has been dismissed.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                19 January 2026</p>
+</a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="/news/article/financial-key-event-and-consumer-legislation-changes">
+<strong class="gcweb5-tag">Consumers</strong>
+<p aria-level="3" class="gc-card__description gcweb-heading-m govuk-!-margin-top-2" role="heading">Financial key event and consumer legislation changes</p>
+<p class="gc-card__description govuk-!-margin-bottom-2 news-font-text">New rules boosting the Gambling Commission’s knowledge of operators and bringing the Licence Conditions and Codes of Practice in line with revised consumer legislation will be introduced.</p>
+<p class="gc-card__description govuk-!-margin-bottom-2">
+                18 December 2025</p>
+</a>
+</li>
+</ul>
+</div>
+<div class="govuk-grid-column-one-third">
+<aside class="app-related-items">
+<h2 class="gcweb-heading-l">Related content</h2>
+<ul class="govuk-list">
+<li><a class="govuk-link" href="/about-us/statistics-and-research">Statistics and research</a></li>
+<li><a class="govuk-link" href="/public-register/public-statements">Public statements</a></li>
+<li><a class="govuk-link" href="/public-register/">Regulatory actions and public register</a></li>
+<li><a class="govuk-link" href="/contact-us/guide/journalists-and-researchers">Press office</a>
+</li>
+</ul>
+<section id="awj-side--blog">
+<div class="gcweb-panel gcweb-bg--white gcweb-border">
+<h2 class="gcweb-heading-m">Blogs</h2>
+<p class="gcweb-body govuk-!-margin-bottom-0">You can find out more about the work of the Commission through the blogs.</p>
+<p class="gcweb-body"><a class="gcweb-button" href="/blog">View blogs</a></p>
+</div>
+</section>
+<section id="awj-side--blog">
+<div class="gcweb-panel gcweb-bg--white gcweb-border">
+<h2 class="gcweb-heading-m">Podcast</h2>
+<p class="gcweb-body govuk-!-margin-bottom-0">You can take a deeper dive into the work of the Commission through our podcast, 'Inside the Commission'.</p>
+<p class="gcweb-body"><a class="gcweb-button" href="https://www.youtube.com/playlist?list=PLUA7GYSKNhYBnWRtt7OYiTNE28Vq1UvVl" target="_blank">Listen on YouTube (opens in new tab)</a></p>
+<p class="gcweb-body govuk-!-margin-bottom-0">Also available on Spotify and Apple Podcasts.</p>
+</div>
+</section>
+<div class="gcweb-display-flex govuk-!-margin-top-9">
+<div class="gcweb-display-flex--left">
+<h2 class="gcweb-heading-l govuk-!-margin-bottom-0">Consultations</h2>
+</div>
+<div class="gcweb-display-flex--right"><a class="gcweb-more-link" href="/about-us/consultations">More <span class="govuk-visually-hidden"> consultations</span></a>
+</div>
+</div>
+<hr class="govuk-section-break govuk-section-break--m govuk-section-break--visible govuk-!-margin-bottom-3 govuk-!-margin-top-0"/>
+<p class="gcweb-body">There are no open consultations. <a href="/e-bulletin">Sign up to e-bulletin</a> to
+            be notified of when new consultations are published.</p>
+</aside>
+</div>
+</div>
+
+</div>
+</div><div class="gcweb-full-width-container gcweb-alt--grey">
+<div class="govuk-width-container">
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-full">
+<h3 class="gcweb-heading-l">e-bulletin updates</h3>
+</div>
+<div class="govuk-grid-column-one-third">
+<p>Our newsletter, e-bulletin is sent fortnightly and contains news, updates and latest advice from the Gambling
+            Commission and DCMS.</p>
+<p><a class="gcweb-button" href="/e-bulletin">Sign up to e-bulletin</a></p>
+</div>
+<div class="govuk-grid-column-two-thirds">
+<ul class="gcweb-flex">
+<li class="gcweb-card">
+<a class="text text-top" href="https://mailchi.mp/gamblingcommission/ebulletinjune2017-7923980" rel="noopener noreferrer" target="_blank">
+<p class="gc-card__description govuk-!-margin-bottom-2">
+<i class="far fa-clock"></i> 9 days ago</p>
+<p class="gc-card__description gcweb-heading-m gcweb-heading-m-nomargin">e-bulletin 26 May - Gambling Commission newsletter</p>
+                (opens in new tab)
+              </a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="https://mailchi.mp/gamblingcommission/ebulletinjune2017-7923891" rel="noopener noreferrer" target="_blank">
+<p class="gc-card__description govuk-!-margin-bottom-2">
+<i class="far fa-clock"></i> 24 days ago</p>
+<p class="gc-card__description gcweb-heading-m gcweb-heading-m-nomargin">e-bulletin 11 May - Gambling Commission newsletter</p>
+                (opens in new tab)
+              </a>
+</li>
+<li class="gcweb-card">
+<a class="text text-top" href="https://us14.campaign-archive.com/home/?u=98b2fb542d2fef77a0dd47cc7&amp;id=9cd0b44607" rel="noopener noreferrer" target="_blank">
+<p class="gc-card__description govuk-!-margin-bottom-2"></p>
+<p></p>
+<p class="gc-card__description gcweb-heading-m gcweb-heading-m-nomargin">Older e-bulletins</p>
+                (opens in new tab)
+  
+              </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div><script data-active="nav-news" data-navigation-active="nav-section-latest" id="active-nav" src="/public/javascripts/active-nav.js" type="text/javascript"></script>
+</main>
+<div class="gc-beta-banner" data-nosnippet="true" id="feedback-section">
+<div class="govuk-width-container">
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-two-thirds">
+<div class="gcweb-show" id="panel-buttons">
+<strong aria-level="2" class="gcweb-heading-m govuk-!-margin-bottom-2" role="heading">Is this page useful?</strong>
+<button class="gcweb-feedback-button" id="feedback-yes">Yes <span class="govuk-visually-hidden">this
+                            page is helpful</span></button>
+<button class="gcweb-feedback-button" id="feedback-no">No <span class="govuk-visually-hidden">this
+                            page is not helpful</span></button>
+<button class="gcweb-feedback-button" id="feedback-more">Report a problem with this page</button>
+</div>
+<div class="gcweb-hide" id="panel-message" role="alert"><span aria-hidden="true" aria-level="3" class="gcweb-heading-m govuk-!-margin-bottom-0" role="heading">Thank you for your
+                        feedback. If you want to complain about a gambling business or have a general enquiry, use the <a href="/contact-us">contact us</a> page.</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="govuk-width-container">
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-full">
+<div aria-expanded="false" class="gcweb-hide" id="panel-form" role="form">
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-full">
+<div class="govuk-!-padding-top-5"></div>
+</div>
+</div>
+<form action="/forms/feedback" id="feedback-form" method="post">
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-one-half">
+<h2 class="gcweb-heading-l">Feedback</h2>
+<div class="govuk-character-count" data-maxlength="250" data-module="govuk-character-count">
+<div class="govuk-form-group">
+<label class="govuk-label" for="feedback" id="feedback-title">
+                                        Feedback
+                                    </label>
+<div id="feedback-hint">
+<p class="gcweb-body">We are not able to respond to comments but your feedback will help us improve our website.</p>
+</div>
+<textarea aria-describedby="feedback-info feedback-hint" class="govuk-textarea govuk-js-character-count" id="feedback" name="feedback" rows="5"></textarea>
+</div>
+<div aria-live="polite" class="govuk-hint govuk-character-count__message" id="feedback-info">
+                                    You can enter up to 250 characters
+                                </div>
+</div>
+<input name="referrer" type="hidden" value=""/>
+<input id="nocheck" name="nocheck" type="hidden" value=""/>
+</div>
+<div class="govuk-grid-column-one-half">
+<h2 class="gcweb-heading-m">Complaints and queries</h2>
+<p class="gcweb-body">Do not use this form for complaints as we will not reply. 
+                                If you want to complain about a gambling business or need further help please <a href="/contact-us">contact us</a>.</p>
+<h2 class="gcweb-heading-m">User research</h2>
+<p class="gcweb-body">If you want to provide feedback about new services and features, join
+                                our <a href="/user-research">user research programme</a>.</p>
+</div>
+<div class="govuk-grid-column-full">
+<hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible"/>
+<button class="govuk-button" data-module="govuk-button" id="panel-send" type="submit">
+                                Submit feedback
+                            </button>
+<button class="govuk-button govuk-button--secondary" id="panel-close" type="button">Cancel
+                                and close form</button><input id="g-recaptcha-responsex" name="g-recaptcha-responsex" type="hidden"/>
+<input name="actionx" type="hidden" value="validate_captchax"/>
+<p class="govuk-body-s">
+	We use Google reCAPTCHA to protect our website from spam. Google acts as data processor on our behalf, further information is available in
+	<a href="https://cloud.google.com/terms/service-terms" rel="noopener noreferrer" target="_blank">Google Cloud Platform Service Specific Terms (opens in new tab)</a> and Google's
+	<a href="https://cloud.google.com/terms/data-processing-addendum" rel="noopener noreferrer" target="_blank">Cloud Data Processing Addendum (opens in new tab)</a>.
+</p>
+<script data-id="6LfLeaYZAAAAAJEeyoDi13U1mwFHg1CpKf10BUuX" id="grecaptchajs" src="/public/javascripts/grecaptchax.js" type="text/javascript"></script></div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<footer class="gc-footer govuk-!-margin-top-0">
+<div class="govuk-width-container">
+<div class="govuk-footer__meta">
+<div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-one-quarter">
+<h2 class="gcweb-heading-m">Gambling Commission<span class="govuk-visually-hidden">websites</span></h2>
+<ul class="gcweb-list">
+<li>
+<a class="govuk-footer__link" href="/public-and-players" id="nav-footer-public-and-players">Public and players</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="/licensees-and-businesses" id="nav-footer-licensees-and-businesses">Licensees and businesses</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="/authorities" id="nav-footer-authorities">Licensing authorities</a>
+</li>
+<li>
+<a aria-label="About us overview" class="govuk-footer__link" href="/about-us" id="nav-footer-about-us">About us</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="/about-us/who-we-are">Advisory groups</a>
+</li>
+</ul>
+</div>
+<div class="govuk-grid-column-one-quarter">
+<h2 class="gcweb-heading-m">Information</h2>
+<ul class="gcweb-list"><li>
+<a class="govuk-footer__link" href="/news" id="nav-footer-news">News</a>
+</li><li>
+<a class="govuk-footer__link" href="/careers" id="nav-footer-careers">Careers</a>
+</li><li>
+<a class="govuk-footer__link" href="/contact-us" id="nav-footer-contact-us">Contact us</a>
+</li><li>
+<a class="govuk-footer__link" href="/services" id="nav-footer-services">Services</a>
+</li></ul>
+</div>
+<div class="govuk-grid-column-one-quarter">
+<h2 class="gcweb-heading-m">Follow us</h2>
+<span>The following links open in a new tab: </span>
+<ul class="gcweb-list">
+<li>
+<a class="govuk-footer__link" href="https://twitter.com/GamRegGB" rel="noopener noreferrer" target="_blank" title="Link opens in a new tab">X (formerly Twitter)
+										  <span class="govuk-visually-hidden">(opens in new tab)</span></a>
+</li>
+<li>
+<a class="govuk-footer__link" href="https://www.linkedin.com/company/gambling-commission?trk=biz-companies-cym" rel="noopener noreferrer" target="_blank" title="Link opens in a new tab">LinkedIn
+										 <span class="govuk-visually-hidden">(opens in new tab)</span>
+</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="https://www.youtube.com/channel/UCl0HlHox5LBs4bMS5d491AA" rel="noopener noreferrer" target="_blank" title="Link opens in a new tab">YouTube
+										<span class="govuk-visually-hidden">(opens in new tab)</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="govuk-grid-column-one-quarter">
+<h2 class="gcweb-heading-m">Help and support</h2>
+<p class="gcweb-heading-l govuk-!-margin-bottom-0"><strong>Call 0808 8020 133 in England and Scotland or 0808 2819 265 in Wales</strong>
+</p>
+<p class="gcweb-body">24 hours a day, 7 days a week, or visit <a href="https://www.gambleaware.org/get-help-now/" rel="noopener noreferrer" target="_Blank" title="Link opens in a new tab">GambleAware - Get help now (opens in new tab)</a></p>
+<h3 class="gcweb-heading-m">Newsletter</h3>
+<p class="gcweb-body"><a href="/e-bulletin">Sign up to e-bulletin</a></p>
+</div>
+<div class="govuk-grid-column-full"><hr class="govuk-section-break govuk-section-break--m govuk-section-break--visible"/>
+<ul class="gcweb-horizontal-list">
+<li>
+<a class="govuk-footer__link" href="/accessibility">Accessibility statement</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="/privacy-policy" rel="noopener noreferrer">Privacy Policy</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="/cookies">Cookies</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="/terms-of-use">Terms of use</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="/social-media-policy">Social Media Policy</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="/welsh">Welsh</a>
+</li>
+<li>
+<a class="govuk-footer__link" href="https://translate.google.co.uk/translate?hl=&amp;sl=auto&amp;tl=cy&amp;u=www.gamblingcommission.gov.uk" id="language-link">View this page in Welsh or other languages</a>
+</li>
+</ul>
+</div>
+<!-- <div class="govuk-grid-column-one-quarter">
+							<span class="gcweb-header__link gcweb-right">
+	                       <img alt="" src="https://gc-frontend-cdn.herokuapp.com/public/images/logo.png"></span>
+	                    </div> -->
+</div>
+<div class="govuk-grid-row">
+<div aria-hidden="true" class="govuk-grid-column-one-quarter" hidden="">
+Release: Release-168
+						</div>
+</div>
+</div>
+</div>
+</div>
+</footer><!-- Migrate 
+    <script src="https://code.jquery.com/jquery-migrate-3.4.0.min.js" integrity="sha256-mBCu5+bVfYzOqpYyK4jm30ZxAZRomuErKEFJFIyrwvM=" crossorigin="anonymous"></script>-->
+<script src="/public/search/js/search.min.js"></script>
+<script src="/public/javascripts/gov.js"></script>
+<script src="/public/javascripts/all.js"></script>
+<script src="/public/javascripts/timeline.js"></script>
+<div class="back-to-top">
+<div class="gcweb-width-container">
+<a href="#main-content" id="myBtn" title="Go to top">Back to top</a>
+</div>
+</div>
+<script src="/public/javascripts/inline.js" type="text/javascript"></script>
+</body>
+</html>

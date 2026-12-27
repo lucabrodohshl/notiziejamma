@@ -1,0 +1,622 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1, user-scalable=yes" name="viewport"/>
+<link href="https://www.spelinspektionen.se/en/supervision-and-decisions/supervisory-decisions/" rel="canonical"/>
+<meta content="script-src 'nonce-PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=' 'self' https://www.youtube-nocookie.com https://www.youtube.com https://storage.gra.cloud.ovh.net https://ebbot.eu/api https://analytics.spelinspektionen.se; style-src 'unsafe-inline' https://storage.gra.cloud.ovh.net  https://fonts.googleapis.com  'self'; frame-src youtube-nocookie.com www.youtube-nocookie.com https://www.youtube.com https://api.screen9.com https://qcnl.tv/ https://spelinspektionen.varbi.com/ 'self'; default-src 'self'; img-src 'self' https://i.ytimg.com https://qcnl.tv/ https://storage.gra.cloud.ovh.net data:; font-src 'self' https://storage.gra.cloud.ovh.net https://fonts.gstatic.com/ data:; media-src 'self' https://api.screen9.com https://qcnl.tv/ https://storage.gra.cloud.ovh.net; connect-src 'self' https://ebbot.eu wss://ebbot.eu/api/asyngular/ https://storage.gra.cloud.ovh.net https://analytics.spelinspektionen.se;" http-equiv="Content-Security-Policy"/>
+<meta content="Supervisory decisions" name="title" property="title">
+<title> Supervisory decisions</title>
+<meta content="Supervisory decisions" name="og:title" property="og:title"/>
+<meta content="article" name="og:type" property="og:type"/>
+<meta content="https://www.spelinspektionen.se/en/supervision-and-decisions/supervisory-decisions/" name="og:url" property="og:url"/>
+<meta content="https://www.spelinspektionen.se/images/logotyp_SI.png" name="og:image" property="og:image"/>
+<meta content="en" name="og:locale" property="og:locale"/>
+<meta content="sv" name="og:locale:alternate" property="og:locale:alternate"/>
+<meta content="06/10/2025 16:37:58 PM" name="article:published_time" property="article:published_time"/>
+<meta content="6/10/2025 4:37:58 PM" name="article:modified_time" property="article:modified_time"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&amp;icon_names=add,arrow_downward,arrow_forward_ios,arrow_right_alt,arrow_upward,check,chevron_left,chevron_right,close,done,draft,east,emoji_objects,error,expand_more,home,keyboard_arrow_down,keyboard_arrow_up,keyboard_double_arrow_left,keyboard_double_arrow_right,language,menu,notifications,open_in_new,remove,search,swap_vert,thumb_up,warning,west&amp;display=swap" rel="stylesheet"/>
+<link href="/images/logotype.svg" rel="icon" type="image/x-icon">
+<link href="/images/logotype.svg" rel="shortcut icon" type="image/x-icon"/>
+<link href="/dist/main.css?v=WOXEH9CwqBobTc6ma0oQnFv_DYAdtLVqX6A1D4IQPz0" rel="stylesheet" type="text/css"/>
+</link></meta></head>
+<body>
+<div id="sp-content-container">
+<div class="sp-cookiepolicy hidden" id="cookie-policy">
+<div class="sp-cookiepolicy__container sp-container">
+<div class="sp-cookiepolicy__main-content-container sp-container__content" id="content-container">
+<div class="sp-cookiepolicy__content-wrapper">
+<div class="sp-cookiepolicy__heading-container">
+<div class="sp-cookiepolicy__heading">
+<h2> Information om cookies</h2>
+</div>
+</div>
+<div class="sp-cookiepolicy__text-container">
+<div class="sp-cookiepolicy__text">
+<div class="sp-editor">
+<p>Vi använder cookies på vår webbplats. Klicka på godkänn alla cookies eller inställningar för att läsa mer om hur du kan hantera dem.</p>
+<p><a href="/om-oss/om-webbplatsen/">Läs mer om cookies och vår behandling av personuppgifter.</a></p> </div>
+</div>
+</div>
+</div>
+<div class="sp-cookiepolicy__buttons-wrapper">
+<div class="sp-cookiepolicy__buttons-container">
+<div class="sp-cookiepolicy__buttons">
+<button aria-haspopup="true" class="sp-button sp-button--white sp-button--large sp-cookiepolicy__button" id="open-cookie-settings">Settings</button>
+<button class="sp-button sp-button--white sp-button--large sp-cookiepolicy__button" data-target="#cookie-policy-wrapper" id="accept-cookie-policy">Accept all</button>
+</div>
+</div>
+</div>
+</div>
+<div class="sp-cookiepolicy__options-container sp-container__content hidden" id="options-container">
+<div class="sp-cookiepolicy__content-wrapper">
+<div class="sp-cookiepolicy__heading-container">
+<div class="sp-cookiepolicy__heading">
+<h2>Hantera cookies</h2>
+</div>
+</div>
+<ul class="sp-cookiepolicy__text-container">
+<li>
+<div class="sp-cookiepolicy__settings-header">Nödvändiga cookies</div>
+<div class="sp-cookiepolicy__settings-block">
+<label class="sp-cookiepolicy__settings-label" for="cookie_necessary">
+<input checked="" class="sp-cookiepolicy__settings-input" disabled="" id="cookie_necessary" type="checkbox"/>
+<span>  Så kallade sessioncookies, används för webbplatsens funktioner och försvinner då du stänger din webbläsare. Även informationsrutan om cookies skapar en cookie som läggs på din dator.</span>
+</label>
+</div>
+</li>
+<li>
+<div class="sp-cookiepolicy__settings-header">Digital assistent</div>
+<div class="sp-cookiepolicy__settings-block">
+<label class="sp-cookiepolicy__settings-label" for="cookie_functional">
+<input class="sp-cookiepolicy__settings-input" id="cookie_functional" name="cookie-option" type="checkbox"/>
+<span>Godkänner du inte denna cookie kommer du inte kunna se eller använda vår digitala assistent.</span>
+</label>
+</div>
+</li>
+<li>
+<div class="sp-cookiepolicy__settings-header">Statistik</div>
+<div class="sp-cookiepolicy__settings-block">
+<label class="sp-cookiepolicy__settings-label" for="cookie_analytic">
+<input class="sp-cookiepolicy__settings-input" id="cookie_analytic" name="cookie-option" type="checkbox"/>
+<span>Vi behöver förstå hur vår webbplats används. Godkänner du inte dessa cookies blir det svårare för oss att veta vad vi kan förbättra för dig och andra användare.</span>
+</label>
+</div>
+</li>
+</ul>
+</div>
+<div class="sp-cookiepolicy__buttons-wrapper">
+<div class="sp-cookiepolicy__buttons-container">
+<button class="sp-button sp-button--white sp-button--large" id="cookie-settings-close">Return</button>
+<button class="sp-button sp-button--white sp-button--large sp-cookiepolicy__button" data-target="#cookie-policy-wrapper" id="cookie-settings-save">Accept selection</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sp-section">
+<div class="sp-container sp-header-container">
+<div class="sp-container__content">
+<header class="sp-header">
+<div>
+<a class="sp-link--visible-on-focus" href="#page-content" tabindex="0">Go to page contents</a>
+<a aria-label="To startpage" href="/en/">
+<img alt="Swedish Gambling Authority - Logo" class="sp-header__logo-link" src="/images/logotype.svg"/>
+</a>
+</div>
+<div class="sp-header__wrapper">
+<div class="sp-header__row sp-header__row--top">
+<nav aria-label="Secondary navigation">
+<ul class="sp-header__top-nav">
+<li class="sp-header__top-nav-item">
+<a class="sp-header__top-nav-item-link" href="/en/contact-us/">
+<div class="sp-header__top-nav-item-link-text">About us</div>
+</a>
+</li>
+<li class="sp-header__top-nav-item">
+<a class="sp-header__top-nav-item-link" href="/en/contact-us/statistics/">
+<div class="sp-header__top-nav-item-link-text">Statistics</div>
+</a>
+</li>
+</ul>
+</nav>
+<div class="sp-header__tools">
+<div class="sp-header__language">
+<button aria-controls="sp-language-selector" aria-expanded="false" class="sp-link sp-link--inverted sp-header__language-btn" data-toggler="" data-toggler-close-on-click-outside="" tabindex="0">
+<span class="sp-icon--medium">language</span>
+<span class="sp-link__text">
+<span class="hide-for-all show-for-medium">Language: English</span>
+<span class="hide-for-medium">en</span>
+</span>
+<span class="sp-icon--medium">
+                                        expand_more
+                                    </span>
+</button>
+<div class="sp-toggle__content sp-header__language-selector" id="sp-language-selector">
+<div>
+                                        Translate to:
+                                    </div>
+<ul>
+<li class="sp-header__language-item sp-header__language-item--selected">
+<span class="sp-icon sp-header__language-icon">
+                                                        done
+                                                    </span>
+<span>English</span>
+</li>
+<li class="sp-header__language-item">
+<a class="sp-link" href="/vara-beslut/beslutslista/" lang="sv">
+<span class="sp-header__language-icon">
+</span>
+<span class="sp-link__text">
+                                                                Svenska
+                                                            </span>
+</a>
+</li>
+<li class="sp-header__language-other">
+<a class="sp-link sp-header__language-item-link" href="/om-oss/minoritetssprak/">
+<span class="sp-icon">
+                                                    east
+                                                </span>
+<span class="sp-link__text">
+                                                    Show information in other languages
+                                                </span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="hide-for-all show-for-large">
+<a class="sp-button--cta" href="/en/contact-us/kontakta-oss/">
+<span aria-hidden="true" class="sp-icon sp-icon--black">
+                                        emoji_objects
+                                    </span>
+<span class="sp-button__text">Contact us</span>
+</a>
+</div>
+<div class="sp-header__mobile">
+<button aria-controls="mobile-search-overlay" aria-expanded="false" aria-label="Search the website" class="sp-button sp-button--medium sp-button--icon-only" data-toggler="" data-toggler-close-on-click-outside="" role="search">
+<span aria-hidden="true" class="sp-icon">
+                                        search
+                                    </span>
+</button>
+<div class="sp-toggle__content sp-header__mobile-search" id="mobile-search-overlay">
+<form action="/en/sokresultat/" class="sp-header__search" method="get" role="search">
+<input autocomplete="off" data-stop-propagation="" id="mobile-search-input" name="query" placeholder="Search the website" type="text"/>
+<label class="visually-hidden" for="mobile-search-input">Search the website</label>
+<button class="sp-button--medium" type="submit">
+<span aria-hidden="true" class="sp-icon">
+                                                search
+                                            </span>
+<span>Sök</span>
+</button>
+</form>
+</div>
+<button aria-controls="sp-main-navigation" aria-expanded="false" class="sp-button sp-button--medium sp-button--icon-only" data-toggler="">
+<span class="sp-icon">
+                                        menu
+                                    </span>
+</button>
+</div>
+</div>
+</div>
+<div class="sp-header__row">
+<nav aria-label="Main navigation" class="sp-nav" id="sp-main-navigation">
+<div class="sp-nav__header">
+<span class="sp-typo-heading--s">Navigate</span>
+<button aria-controls="sp-main-navigation" aria-expanded="true" class="sp-button sp-button--medium sp-button--icon-only" data-toggler="">
+<span class="sp-icon">
+                                        close
+                                    </span>
+</button>
+</div>
+<ul>
+<li aria-label="Undermeny" class="sp-nav__item sp-nav__item--selected sp-nav__item--mobile-only">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--0">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            home
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-7-text">Home</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--1">
+<button aria-controls="sp-submenu-11" aria-expanded="false" aria-label="Expandera visning av underliggande sidor i trädet" aria-labelledby="sp-submenu-11-text" class="sp-nav__item-btn sp-icon sp-nav__item-icon" data-toggle-submenu="">
+<span aria-hidden="true" class="click-through">add</span>
+</button>
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/licence-and-permit/">
+<div class="sp-nav__item-link-text" id="sp-submenu-11-text">Apply Licence or Permit</div>
+</a>
+</div>
+<div class="sp-nav__submenu" data-submenu="" id="sp-submenu-11">
+<ul>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/licence-and-permit/about-applicaton/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-517-text">About application</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/licence-and-permit/Apply-licens-or-permit/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-12-text">Apply, licence or permit</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/licence-and-permit/amend-supplement--renew/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-132-text">Change, Supplement &amp; Renew</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/licence-and-permit/application-fees/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-74-text">Application fees</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/licence-and-permit/licence-and-permit-directory/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-1539-text">Licence and permit directory</div>
+</a>
+</div>
+</li>
+</ul> </div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--1">
+<button aria-controls="sp-submenu-9" aria-expanded="false" aria-label="Expandera visning av underliggande sidor i trädet" aria-labelledby="sp-submenu-9-text" class="sp-nav__item-btn sp-icon sp-nav__item-icon" data-toggle-submenu="">
+<span aria-hidden="true" class="click-through">add</span>
+</button>
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/">
+<div class="sp-nav__item-link-text" id="sp-submenu-9-text">Rules and Regulation</div>
+</a>
+</div>
+<div class="sp-nav__submenu" data-submenu="" id="sp-submenu-9">
+<ul>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/applicable-laws-and-regulations/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-686-text">Translated laws</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/sga-regulations-english/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-7332-text">SGA regulations (English)</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/the-sgas-regulations/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-623-text">All SGA Regulations (Swe)</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/guidance--other-information/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-2275-text">Guidance &amp; other information</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/money-laundering/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-1257-text">Money Laundering</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/match-fixing/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-1227-text">Match fixing</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/eng-spelansvar-omsorgsplikt/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-1344-text">Responsible Gambling</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/rules-and-regulation/illegal-gambling/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-1362-text">Illegal Gambling</div>
+</a>
+</div>
+</li>
+</ul> </div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item sp-nav__item--selected">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--1">
+<button aria-controls="sp-submenu-20" aria-expanded="true" aria-label="Kollapsa visning av underliggande sidor i trädet" aria-labelledby="sp-submenu-20-text" class="sp-nav__item-btn sp-icon sp-nav__item-icon" data-toggle-submenu="">
+<span aria-hidden="true" class="click-through">remove</span>
+</button>
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/supervision-and-decisions/">
+<div class="sp-nav__item-link-text" id="sp-submenu-20-text">Supervision and Decisions</div>
+</a>
+</div>
+<div class="sp-nav__submenu open-sesame" data-submenu="" id="sp-submenu-20">
+<ul>
+<li aria-label="Undermeny" class="sp-nav__item sp-nav__item--selected">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2 sp-nav__item-wrapper--active">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/supervision-and-decisions/supervisory-decisions/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-604-text">Supervisory decisions</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/supervision-and-decisions/supervision-and-sanction-fee-payment/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-1611-text">Supervision &amp; Sanction fees</div>
+</a>
+</div>
+</li>
+</ul> </div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item sp-nav__item--mobile-only">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--1">
+<button aria-controls="sp-submenu-24" aria-expanded="false" aria-label="Expandera visning av underliggande sidor i trädet" aria-labelledby="sp-submenu-24-text" class="sp-nav__item-btn sp-icon sp-nav__item-icon" data-toggle-submenu="">
+<span aria-hidden="true" class="click-through">add</span>
+</button>
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/contact-us/">
+<div class="sp-nav__item-link-text" id="sp-submenu-24-text">About us</div>
+</a>
+</div>
+<div class="sp-nav__submenu" data-submenu="" id="sp-submenu-24">
+<ul>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/contact-us/kontakta-oss/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-461-text">Contact</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/contact-us/organisation/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-165-text">Organisation</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/contact-us/reports--consultation-responses/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-549-text">Reports &amp; consultation responses</div>
+</a>
+</div>
+</li>
+<li aria-label="Undermeny" class="sp-nav__item">
+<div class="sp-nav__item-wrapper sp-nav__item-wrapper--2">
+<a class="sp-nav__item-link sp-typo-link--m" href="/en/contact-us/statistics/">
+<span aria-hidden="true" class="sp-icon sp-nav__item-icon">
+                            east
+                        </span>
+<div class="sp-nav__item-link-text" id="sp-submenu-570-text">Statistics</div>
+</a>
+</div>
+</li>
+</ul> </div>
+</li>
+</ul> </nav>
+<form action="/en/sokresultat/" class="sp-header__search hide-for-all show-for-large" method="get" role="search">
+<input autocomplete="off" id="searchbar" name="query" placeholder="Search the website" type="text"/>
+<label class="visually-hidden" for="searchbar">Search the website</label>
+<button aria-label="Sök" class="sp-button--medium sp-button--icon-only" type="submit">
+<span aria-hidden="true" class="sp-icon">
+                                    search
+                                </span>
+</button>
+</form>
+<div class="hide-for-all show-for-lg-only">
+<button aria-controls="tablet-search-overlay" aria-expanded="false" aria-label="Open search" class="sp-button--medium sp-button--icon-only" data-toggler="" data-toggler-close-on-click-outside="">
+<span aria-hidden="true" class="sp-icon">
+                                    search
+                                </span>
+</button>
+<div class="sp-toggle__content sp-header__mobile-search" id="tablet-search-overlay">
+<form action="/en/sokresultat/" class="sp-header__search" method="get" role="search">
+<input autocomplete="off" data-stop-propagation="" id="tablet-search-input" name="query" placeholder="Search the website" type="text"/>
+<label class="visually-hidden" for="tablet-search-input">Search the website</label>
+<button class="sp-button--medium" type="submit">
+<span aria-hidden="true" class="sp-icon">
+                                            search
+                                        </span>
+<span>Sök</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</header>
+</div>
+</div>
+</div>
+<main>
+<div class="sp-sub-header__wrapper sp-sub-header__wrapper--supervisionlistpage sp-sub-header__wrapper--no-image">
+<div class="sp-container">
+<div class="sp-container__content">
+<nav aria-label="Breadcrumbs" class="sp-breadcrumbs mb-s">
+<ul class="sp-breadcrumbs__list">
+<li class="sp-breadcrumbs__item">
+<a class="sp-breadcrumbs__item-link" href="/en/">
+                        Home
+                    </a>
+<span class="sp-icon sp-breadcrumbs__item-icon">
+                        arrow_forward_ios
+                    </span>
+</li>
+<li class="sp-breadcrumbs__item">
+<a class="sp-breadcrumbs__item-link" href="/en/supervision-and-decisions/">
+                        Supervision and Decisions
+                    </a>
+<span class="sp-icon sp-breadcrumbs__item-icon">
+                        arrow_forward_ios
+                    </span>
+</li>
+<li class="sp-breadcrumbs__item sp-breadcrumbs__item--bold">
+                Supervisory decisions
+            </li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="sp-grid__container">
+<div class="sp-grid sp-sub-header">
+<div class="sp-sub-header__heading">
+<h1 class="sp-sub-header__heading-1">Supervisory decisions</h1>
+</div>
+<div class="sp-sub-header__content">
+</div>
+</div>
+</div>
+</div>
+<div id="page-content">
+<div class="sp-grid__container">
+<div class="sp-grid sp-grid-right sp-grid-right__wrapper">
+<div class="sp-grid-right__content">
+<div data-component="supervision-list" data-customcategoryname="Kategori" data-pagesize="10" data-query=""></div>
+</div>
+<div class="sp-grid-right__sidebar">
+<nav aria-label="Undermeny" class="sp-subnav">
+<ul class="sp-subnav__list">
+<li class="sp-subnav__item">
+<div class="sp-subnav__item-wrapper sp-subnav__item-wrapper">
+<a class="sp-subnav__item-link sp-subnav__item-link--top sp-typo-link--m" href="/en/supervision-and-decisions/">
+<div class="sp-button--small sp-button--icon-only sp-subnav__item-link-btn">
+<span aria-hidden="true" class="sp-icon sp-subnav__item-link-icon">west</span>
+</div>
+<div class="sp-subnav__item-link-text sp-subnav__item-link-text--top">Supervision and Decisions</div>
+</a>
+</div>
+<ul>
+<li aria-current="true" class="sp-subnav__item">
+<div class="sp-subnav__item-wrapper sp-subnav__item-wrapper--0 sp-subnav__item--active">
+<a class="sp-subnav__item-link" href="/en/supervision-and-decisions/supervisory-decisions/">
+<span aria-hidden="true" class="sp-icon sp-subnav__item-link-icon">
+                        east
+                    </span>
+<div class="sp-subnav__item-link-text" id="sp-sidebar-item-label-604">Supervisory decisions</div>
+</a>
+</div>
+</li>
+<li aria-current="false" class="sp-subnav__item">
+<div class="sp-subnav__item-wrapper sp-subnav__item-wrapper--0">
+<a class="sp-subnav__item-link" href="/en/supervision-and-decisions/supervision-and-sanction-fee-payment/">
+<span aria-hidden="true" class="sp-icon sp-subnav__item-link-icon">
+                        east
+                    </span>
+<div class="sp-subnav__item-link-text" id="sp-sidebar-item-label-1611">Supervision &amp; Sanction fees</div>
+</a>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="sp-section">
+<div class="sp-container">
+<div class="sp-container__content">
+<footer class="sp-footer">
+<div class="sp-footer__sections"></div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+<script async="" defer="" nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=" src="/dist/main.bundle.js?v=RYfcYxJcXyR6iE3pu_3YeCCSWRSEcAoqUo_tByxMIxc"></script>
+<script defer="defer" nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=" src="/Util/Find/epi-util/find.js"></script>
+<script nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=">
+document.addEventListener('DOMContentLoaded',function(){if(typeof FindApi === 'function'){var api = new FindApi();api.setApplicationUrl('/');api.setServiceApiBaseUrl('/find_v2/');api.processEventFromCurrentUri();api.bindWindowEvents();api.bindAClickEvent();api.sendBufferedEvents();}})
+</script>
+<script defer="" nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=">
+            window.Ebbot = {
+                botId: 'ebpbef1do24sq23hg6m3t233aqjpq9',
+                ovh: true,
+            };
+        </script>
+<script defer="" nonce="PPy+3BrqUpCaEgQzr+/UEize94ez/KdQVOgcOFKWdP4=">
+            if (document.cookie.indexOf("cookiePolicyAccepted") != -1 && document.cookie.indexOf("functionalCookies") != -1) {
+                !function (t) {
+                    var e = "init-js-widget"; if (!t.getElementById(e)) {
+                        var i = t.createElement("script");
+                        i.id = e, i.src = "https://storage.gra.cloud.ovh.net/v1/AUTH_fc1ba5ae6eb64e10a8c0b2499d0e8ca9/production/ebbot-web/init.js?t=" + Math.random(), t.querySelector("body").appendChild(i)
+                    }
+                }(document);
+            }
+        </script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<script nonce="6KG4WN3lwIVy1LfdPvUeX2lFAHEk4mZo">
+<meta content="p9oSWHIZ2SfR4yPKYauRD0jrOKxbLk9ZM2aTFuaM" name="csrf-token"/>
+<script async="" src="/js/frontend/agid4/layout.js?id=d291dae4549c61050249e7ddf768e6b5"></script>
+<script async="" nonce="6KG4WN3lwIVy1LfdPvUeX2lFAHEk4mZo" src="https://www.comune.ronciglione.vt.it/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<div class="img-evidenza h-100">
+<img alt="ISCRIZIONI ON LINE SERVIZIO REFEZIONE SCOLASTICA A.S. 2026/2027" class="img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5166118/8E610D99-4109-4E01-BE6E-13403CC2B30F-thumb.jpg" style="min-height:100%; object-fit:cover"/>
+</div>
+<span class="data fw-normal">25 giu 2026</span>
+<a class="text-decoration-none" href="https://comune.ronciglione.vt.it/notizie/3606477/iscrizioni-on-line-servizio-refezione-scolastica" title="Vai alla pagina: ISCRIZIONI ON LINE SERVIZIO REFEZIONE SCOLASTICA A.S. 2026/2027">
+                                            ISCRIZIONI ON LINE SERVIZIO REFEZIONE SCOLASTICA A.S. 2026/2027
+                                    Le iscrizioni al servizio refezione scolastica potranno essere effettuate dal 26/06/2026 al 31/07/2026
+<span class="data fw-normal">19 giu 2026</span>
+<a class="text-decoration-none" href="https://comune.ronciglione.vt.it/notizie/3602604/contributo-economico-sostegno-acquisto" title="Vai alla pagina: CONTRIBUTO ECONOMICO A SOSTEGNO ACQUISTO ABBONAMENTI TRASPORTO ALUNNI SCUOLA DELL'OBBLIGO A.S. 2025/2026">
+                                            CONTRIBUTO ECONOMICO A SOSTEGNO ACQUISTO ABBONAMENTI TRASPORTO ALUNNI SCUOLA DELL'OBBLIGO A.S. 2025/2026
+                                    IN ALLEGATO AVVISO E MODULISTICA
+<img alt="Avviso pubblico per la ricerca di sponsor per il “Palio delle Corse a Vuoto” – 24 e 25 luglio 2026" class="img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5145269/720468101_1944540509679931_5958140947705130040_n.jpg" style="min-height:100%; object-fit:cover"/>
+<span class="data fw-normal">15 giu 2026</span>
+<a class="text-decoration-none" href="https://comune.ronciglione.vt.it/notizie/3599406/avviso-pubblico-ricerca-sponsor-palio-corse-vuoto" title="Vai alla pagina: Avviso pubblico per la ricerca di sponsor per il “Palio delle Corse a Vuoto” – 24 e 25 luglio 2026">
+                                            Avviso pubblico per la ricerca di sponsor per il “Palio delle Corse a Vuoto” – 24 e 25 luglio 2026
+                                    Domande entro le ore 12 del 30 giugno 2026
+<a class="chip-label" href="/argomenti/argomento-dettaglio/1726530">
+                                                    Patrimonio culturale
+                                                </a>
+</div>
+<div class="chip chip-simple">
+<a class="chip-label" href="/argomenti/argomento-dettaglio/1726542">
+                                                    Sport
+                                                </a>
+</div>
+<div class="chip chip-simple">
+<a class="chip-label" href="/argomenti/argomento-dettaglio/1726548">
+                                                    Turismo
+<img alt="Avviso pubblico per l'accesso ai meccanismi di tutela  a sostegno dei consumi di gas e energia elettrica da parte delle fasce deboli: pubblicata la graduatoria provvisoria" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5164777/conversions/Copia-di-comune-di-ronciglione_locazione-thumb.jpg">
+<span class="data fw-normal">25 giu 2026</span>
+<a class="text-decoration-none d-flex align-items-center" href="https://comune.ronciglione.vt.it/notizie/3606071/avviso-pubblico-accesso-meccanismi-tutela" title="Leggi di più">
+                                    Avviso pubblico per l'accesso ai meccanismi di tutela  a sostegno dei consumi di gas e energia elettrica da parte delle fasce deboli: pubblicata la graduatoria provvisoria
+                                Si avvisano i cittadini che è stata pubblicata la graduatoria provvisoria
+<a class="read-more" href="https://comune.ronciglione.vt.it/notizie/3606071/avviso-pubblico-accesso-meccanismi-tutela" title="Leggi di più">
+<img alt="Apertura sportello Talete giovedì 25 giugno presso il Comune di Ronciglione" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5163197/conversions/bandiera_azzurra_1-(3)-thumb.jpg">
+<span class="data fw-normal">24 giu 2026</span>
+<a class="text-decoration-none d-flex align-items-center" href="https://comune.ronciglione.vt.it/notizie/3605579/apertura-sportello-talete-giovedi-25-giugno" title="Leggi di più">
+                                    Apertura sportello Talete giovedì 25 giugno presso il Comune di Ronciglione
+<a class="read-more" href="https://comune.ronciglione.vt.it/notizie/3605579/apertura-sportello-talete-giovedi-25-giugno" title="Leggi di più">
+<img alt="Prevenzione rischio incendi boschivi: ordinanza per il periodo di massima pericolosità 2026" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5161022/conversions/ordinanza-sindaco-thumb.jpg">
+<span class="data fw-normal">23 giu 2026</span>
+<a class="text-decoration-none d-flex align-items-center" href="https://comune.ronciglione.vt.it/notizie/3604832/prevenzione-rischio-incendi-boschivi-ordinanza" title="Leggi di più">
+                                    Prevenzione rischio incendi boschivi: ordinanza per il periodo di massima pericolosità 2026
+<a class="read-more" href="https://comune.ronciglione.vt.it/notizie/3604832/prevenzione-rischio-incendi-boschivi-ordinanza" title="Leggi di più">
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="title-xsmall-semi-bold fw-semibold">Eventi</span>
+<span class="data fw-normal">30 mag 2026</span>
+</div>
+<a class="text-decoration-none d-flex align-items-center" href="https://comune.ronciglione.vt.it/eventi/3578656/vii-edizione-fiera-farnesiana-eccellenze-tuscia" title="Leggi di più">
+<div class="d-flex">
+<h3 class="text-break">
+                                            VII EDIZIONE DELLA FIERA FARNESIANA - ECCELLENZE DELLA TUSCIA NEL CUORE DEL LAZIO
+                                        </h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary">
+</p>
+<a class="read-more" href="https://comune.ronciglione.vt.it/eventi/3578656/vii-edizione-fiera-farnesiana-eccellenze-tuscia" title="Leggi di più">
+<span class="text">Leggi di più</span>
+<svg class="icon">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="CARNEVALE STORICO RONCIGLIONESE 2025" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/4445360/conversions/ussari-thumb.jpg"/>
+</figure>
+<!-- Dates -->
+<div class="card-calendar d-flex flex-column justify-content-center">
+<span class="card-date">
+                                                                                                    16-04
+                                                                                            </span>
+<span class="card-day">
+                                                                                                    Feb-Mar
+                                                                                            </span>
+</div>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="title-xsmall-semi-bold fw-semibold">Eventi</span>
+</div>
+<a class="text-decoration-none d-flex align-items-center" href="https://comune.ronciglione.vt.it/eventi/3324137/carnevale-storico-ronciglionese-2025" title="Leggi di più">
+<div class="d-flex">
+<h3 class="text-break">
+                                            CARNEVALE STORICO RONCIGLIONESE 2025
+                                        </h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary">
+                                    Tra maschere, coriandoli e stelle filanti, Ronciglione si prepara a celebrare il suo Carnevale !!Dal 16 febbraio al 4 marzo 2025 Ronciglione si vestirà a festa in un tripudio di colori, musica e t (...)
+                                </p>
+<a class="read-more" href="https://comune.ronciglione.vt.it/eventi/3324137/carnevale-storico-ronciglionese-2025" title="Leggi di più">
+<span class="text">Leggi di più</span>
+<svg class="icon">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+<script nonce="6KG4WN3lwIVy1LfdPvUeX2lFAHEk4mZo">

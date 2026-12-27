@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<title>Noticias</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport">
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="Portal Coljuegos" name="author"/>
+<meta content="website" property="og:type">
+<meta content="summary_large_image" name="twitter:card">
+<meta content="index,follow" name="Robots"/>
+<meta content="www.coljuegos.gov.co" name="status"/>
+<link href="https://www.coljuegos.gov.co/info/coljuegos/web/portal/img/favicon.png" rel="shortcut icon"/>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-41678362-1', 'coljuegos.gov.co');
+  ga('send', 'pageview');
+
+</script><link href="https://www.coljuegos.gov.co/media/plugins/bootstrap/4.3.1/css/bootstrap.min.css" media="screen" rel="stylesheet">
+<link href="https://www.coljuegos.gov.co/media/plugins/fontawesome/4.6.3/css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/media/plugins/jqueryui/1.12.1/jquery-ui.min.css" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/media/plugins/calendar/jquery-timepicker/1.4.4/jquery-ui-timepicker-addon.min.css" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/media/css/user.min.css?nxcache=1780555362" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/mod/Publicaciones/css/user.css?nxcache=1780555362" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/info/coljuegos/web/portal/css/user.min.css?nxcache=1780555362" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/mod/Bloques/css/bloqueMegamenu.css?nxcache=1780555362" rel="stylesheet" type="text/css"/>
+<script src="https://www.coljuegos.gov.co/media/plugins/jquery/3.4.1/jquery.min.js"></script>
+<script src="https://www.coljuegos.gov.co/media/plugins/jqueryValidate/1.12.0/dist/jquery.validate.min.js"></script>
+</link></meta></meta></meta></head>
+<body class="dModPublicaciones">
+<script>
+    $("body").addClass("dInterno")
+</script>
+<header>
+<div class="tabla1 tablaBloque2" style=".">
+<div class="contenido1">
+<div class="header-gov">
+<div class="container">
+<div class="row">
+<!-- logo -->
+<div class="col-xs-8 col-sm-4 logo-gov">
+<div class="bloqueZona1 tipoDisplay">
+<a href="https://www.gov.co/home/" title="Gobierno de Colombia">
+<img alt="Gobierno de Colombia" class="img-fluid" id="bloqueImg5" src="https://www.coljuegos.gov.co/info/coljuegos/media/bloque5.png"/>
+</a>
+</div>
+</div>
+<!-- end logo -->
+<!-- toolbar -->
+<div class="col-xs-4 col-sm-8 toolbar-gov-co">
+</div>
+<!-- end toolbar -->
+</div>
+</div>
+</div>
+</div>
+</div><div class="nxBlock nxBlock7 nxBlockDesign1 nxBlockLayout header_entidad container">
+<div class="defaultLayout blockContent">
+<div class="layout7">
+<div class="row">
+<div class="item col-lg-12 col-md-12 col-sm-1 col-2 d-lg-none d-xl-block d-md-none d-lg-block sr-only">
+<div class="bloqueZona1 tipoDisplay"><div class="tabla1 tablaBloque8" style=".">
+<div class="contenido1">
+<h1>Coljuegos</h1>
+</div>
+</div></div>
+</div>
+<div class="item col-lg-12 col-md-12 col-sm-1 col-2 d-lg-none d-xl-block d-md-none d-lg-block btn-responsive">
+<div class="bloqueZona1 tipoDisplay"><div class="tabla1 tablaBloque30020195" style=".">
+<div class="contenido1">
+<button id="btnMenu">
+<span class="fa fa-bars"><span class="sr-only">Menú</span></span>
+</button>
+</div>
+</div></div>
+</div>
+<div class="item col-lg-5 col-md-4 col-sm-3 col-5 logo_entidad">
+<div class="bloqueZona1 tipoDisplay">
+<a class="logo_horizontal" href="/index.php" title="Coljuegos">
+<img alt="Coljuegos" class="img-fluid" id="bloqueImg11" src="https://www.coljuegos.gov.co/info/coljuegos/media/bloque11.png"/>
+</a>
+</div>
+</div>
+<div class="item float-right col-lg-4 col-md-4 col-sm-4 col-12 buscar_entidad">
+<div class="bloqueZona1 tipoDisplay"><div class="tabla1 tablaBloque9" style=".">
+<div class="contenido1">
+<ul class="list-unstyled text-right toolbar_login_buscar">
+<li class="bloqueSesion">
+</li>
+<li class="bloque_buscar">
+<form action="/buscar/" class="form-horizontal" method="get">
+<fieldset>
+<label class="sr-only" for="search-box">Buscar...</label>
+<input class="form-control search-mod search-box" id="search-box" name="q" placeholder="Buscar..." type="search" value=""/>
+<button class="btn_search" type="submit">
+<span class="fa fa-search"></span><span class="sr-only">Buscar</span>
+</button>
+<input name="tk" type="hidden" value="93829984fccbf665e8461263e51b13af"/>
+</fieldset>
+</form>
+</li>
+<li class="sello">
+</li>
+</ul>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="tabla1 tablaBloque13 u-menu" style=".">
+<div class="contenido1">
+<div class="bloqueZona1 tipoDisplay">
+<!--        <div class="row-offcanvas row-offcanvas-right">-->
+<nav class="navbar navbar-expand-md navbar-light nxBlock nxBlockMegamenu nxBlockDesign1 nxBlockMegamenu14 nav-menu nav-links container">
+<!--            <div class="col-12">-->
+<div class="navbar-header">
+<button aria-controls="divNxBlockMegamenu14" aria-expanded="false" aria-label="Desplegar navegación" class="navbar-toggler hidden-lg-up" data-target="#divNxBlockMegamenu14" data-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+<!--                    <span class="sr-only">--><!--</span>-->
+<!--                    <span class="icon-bar"></span>-->
+<!--                    <span class="icon-bar"></span>-->
+<!--                    <span class="icon-bar"></span>-->
+</button>
+</div>
+<!--            </div>-->
+<div class="collapse navbar-collapse navbar-ex1-collapse divNxBlockMegamenu14 row" id="divNxBlockMegamenu14">
+<ul class="nav navbar-nav navbar-right megamenu">
+<li id="boton14-1">
+<a href="http://www.coljuegos.gov.co/index.php" title="Inicio">Inicio</a> </li>
+<li class="dropdown dropdown-accordion items_columna_1" data-accordion="#accordion" id="boton14-2">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" title="Coljuegos">
+                                    Coljuegos                                </a>
+<div class="dropdown-menu">
+<div class="row megamenuContenedorGeneral">
+<div class="row megamenuContenedorPrincipal col-md-12">
+<div class="bloqueZona1 tipoDisplay"><div class="nxBlock nxBlock30020181 nxBlockDesign1 nxBlockEnlaces typeList col-md-12 menu-sena coljuegos">
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces30020181">
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306298/nuestra-entidad/" title="Enlace a Nuestra Entidad">
+<strong>Nuestra Entidad</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306299/contratacion/" title="Enlace a Contratación">
+<strong>Contratación</strong> </a>
+<a class="section" href="http://www.coljuegos.gov.co/documentos/200269/transferencias---resoluciones/" title="Enlace a Transferencias">
+<strong>Transferencias</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306300/covid-19/" title="Enlace a Covid 19">
+<strong>Covid 19</strong> </a>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</li>
+<li class="dropdown dropdown-accordion items_columna_1" data-accordion="#accordion" id="boton14-3">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" title="Juegos de suerte y azar">
+                                    Juegos de suerte y azar                                </a>
+<div class="dropdown-menu">
+<div class="row megamenuContenedorGeneral">
+<div class="row megamenuContenedorPrincipal col-md-12">
+<div class="bloqueZona1 tipoDisplay"><div class="nxBlock nxBlock30020182 nxBlockDesign1 nxBlockEnlaces typeList col-md-12 menu-sena juegos">
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces30020182">
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306301/juegos-localizados/" title="Enlace a Juegos Localizados">
+<strong>Juegos Localizados</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306304/juegos-promocionales/" title="Enlace a Juegos Promocionales">
+<strong>Juegos Promocionales</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306305/juegos-novedosos/" title="Enlace a Juegos Novedosos">
+<strong>Juegos Novedosos</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/300707/rifas_/" title="Enlace a Rifas">
+<strong>Rifas</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306308/perfil-del-apostador-colombiano/" title="Enlace a Perfil del Apostador Colombiano">
+<strong>Perfil del Apostador Colombiano</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/301529/laboratorios_acreditados/" title="Enlace a Laboratorios Acreditados">
+<strong>Laboratorios Acreditados</strong> </a>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</li>
+<li class="dropdown dropdown-accordion items_columna_1 item-max-width" data-accordion="#accordion" id="boton14-4">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" title="Atención y servicio a la ciudadanía">
+                                    Atención y servicio a la ciudadanía                                </a>
+<div class="dropdown-menu">
+<div class="row megamenuContenedorGeneral">
+<div class="row megamenuContenedorPrincipal col-md-12">
+<div class="bloqueZona1 tipoDisplay"><div class="nxBlock nxBlock30020183 nxBlockDesign1 nxBlockEnlaces typeList col-md-12 menu-sena atencion">
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces30020183">
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306362/seccion-pqrsd/" title="Enlace a PQRSD">
+<strong>PQRSD</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306312/canales-de-atencion/" title="Enlace a Canales de Atención">
+<strong>Canales de Atención</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306313/tramites-y-otros-procedimientos-administrativos/" title="Enlace a Trámites y Otros Procedimientos Administrativos">
+<strong>Trámites y Otros Procedimientos Administrativos</strong> </a>
+<a class="section" href="http://atencionvirtual.coljuegos.gov.co" title="Enlace a Atención Virtual Jurídica">
+<strong>Atención Virtual Jurídica</strong> </a>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</li>
+<li class="link-main" id="boton14-5">
+<a href="https://www.coljuegos.gov.co/publicaciones/306315/transparencia-y-acceso-a-informacion-publica/" title="Transparencia">Transparencia</a> </li>
+<li class="items_columna_1" id="boton14-6">
+<a href="https://www.coljuegos.gov.co/publicaciones/306314/participa/" title="Participa">Participa</a> </li>
+<li class="dropdown dropdown-accordion items_columna_1 item-max-width" data-accordion="#accordion" id="boton14-7">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" title="Sala de prensa">
+                                    Sala de prensa                                </a>
+<div class="dropdown-menu">
+<div class="row megamenuContenedorGeneral">
+<div class="row megamenuContenedorPrincipal col-md-12">
+<div class="bloqueZona1 tipoDisplay"><div class="nxBlock nxBlock30020185 nxBlockDesign1 nxBlockEnlaces typeList col-md-12 sala menu-sena">
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces30020185">
+<a class="section" href="http://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014" title="Enlace a Boletín de Prensa">
+<strong>Boletín de Prensa</strong> </a>
+<a class="section" href="http://www.coljuegos.gov.co/publicaciones/noticias/?tema=300007" title="Enlace a Actualidad">
+<strong>Actualidad</strong> </a>
+<a class="section" href="http://www.coljuegos.gov.co/publicaciones/marcas_coljuegos_pub" title="Enlace a Marcas Coljuegos">
+<strong>Marcas Coljuegos</strong> </a>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</li>
+</ul>
+</div>
+<script>
+                $(document).ready(function () {
+                    var estadoMenu = 0;
+                    $(".dropdown").click(function () {
+                        if ($(window).width() < 769 && estadoMenu == 0) {
+                            estadoMenu = 1;
+                            $(".collapseMenu").each(function () {
+//                                $(this).addClass('fa fa-chevron-right');
+                                var listado = $(this).data('object');
+                                $("#" + listado).addClass('collapse');
+                                $(this).attr("href", "#" + listado);
+                            });
+                            $(".megamenuPublicacionesEnlace").each(function () {
+                                var valorHref = $(this).data("href");
+                                $(this).prop("href", valorHref);
+                            });
+                            $('html, body').animate({
+                                scrollTop: $("#" + $(this).attr("id")).offset().top
+                            });
+                        }
+                        else if ($(window).width() < 769) {
+                            $('html, body').animate({
+                                scrollTop: $("#" + $(this).attr("id")).offset().top
+                            });
+                        }
+                        else if ($(window).width() > 769 && estadoMenu == 1) {
+                            estadoMenu = 0;
+                            $(".megamenuPublicacionesEnlace").each(function () {
+                                var valorHref = $(this).data("href");
+                                $(this).attr("href", "#");
+                            });
+                            $(".collapseMenu").each(function () {
+                                $(this).removeClass('fa fa-chevron-right');
+                                var listado = $(this).data('object');
+                                $("#" + listado).removeClass('collapse');
+                                $(this).attr("href", $(this).data("url"));
+                            });
+
+                        }
+                    });
+
+                    $('.dropdown-accordion').on('show.bs.dropdown', function (event) {
+                        var accordion = $(this).find($(this).data('accordion'));
+                        accordion.find('.panel-collapse.in').collapse('hide');
+                    }).on('click', 'a[data-toggle="collapse"]', function (event) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                        $($(this).data('parent')).find('.panel-collapse.in').collapse('hide');
+                        $($(this).attr('href')).collapse('show');
+                    });
+
+                                        /* $(".dropdown-toggle").hover(function(){
+                     if($(window).width() > 769){
+                     $(this).click();
+                     }
+                     });*/
+                    if ($(window).width() > 769) {
+                        $('ul.nav li.dropdown').hover(function () {
+                            $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(500);
+                        }, function () {
+                            $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(500);
+                        });
+                    }
+                                    }); // ready
+
+            </script>
+</nav>
+<!--        </div>-->
+</div>
+</div>
+</div><div class="tabla1 tablaBloque16" style=".">
+<div class="contenido1">
+<div class="block block--gov-accessibility">
+<div class="block-options navbar-expanded">
+<a class="contrast-ref" href="#" id="btnAccesibilidad__contraste" title="Alto Contraste">
+<span class="govco-icon govco-icon-contrast-n"></span>
+<p> Contraste </p>
+</a>
+<a class="min-fontsize" href="#" id="btnAccesibilidad__minFontSize" title="Reducir tamaño de letra">
+<span class="govco-icon govco-icon-less-size-n"></span>
+<p class="align-middle"> Reducir letra </p>
+</a>
+<a class="max-fontsize" id="btnAccesibilidad__maxFontSize" title="Aumentar tamaño de letra">
+<span class="govco-icon govco-icon-more-size-n"></span>
+<p class="align-middle"> Aumentar letra </p>
+</a>
+<a href="https://centroderelevo.gov.co/632/w3-channel.html" target="_blank">
+<span class="govco-icon govco-icon-relief-n"></span>
+<p class="align-middle"> Centro de relevo </p>
+</a>
+<a onclick="cambiarIdioma('en');">
+<span class="govco-icon govco-icon-language-en-n"></span>
+<p class="align-middle"> Traducir a ingles </p>
+<input hidden="" id="language" value="en">
+<div id="google_translate_element" style="display:none"></div>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" type="text/javascript"></script>
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: "es"}, 'google_translate_element');
+}
+
+ function cambiarIdioma(language){
+
+  var selectField = document.querySelector("#google_translate_element select");
+  for(var i=0; i < selectField.children.length; i++){
+    var option = selectField.children[i];
+    // find desired langauge and change the former language of the hidden selection-field 
+    if(option.value==language){
+       selectField.selectedIndex = i;
+       // trigger change event afterwards to make google-lib translate this side
+       selectField.dispatchEvent(new Event('change'));
+       break;
+    }
+  }
+}
+
+function restaurarIdioma(){
+cambiarIdioma('es');
+location.reload();
+}
+
+  </script>
+</input></a>
+<a onclick="restaurarIdioma();">
+<span class="govco-icon govco-icon-language-es-n"></span>
+<p class="align-middle"> Traducir a español </p>
+</a>
+</div>
+</div>
+</div>
+</div><div class="nxBlock nxBlock30 nxBlockDesign1 nxBlockConfigTools">
+<div class="defaultConfigTools blockContent">
+<div class="collapse" id="">
+<div class="container">
+<div class="row">
+<div class="col-sm-6 col-md-6 contentTools">
+<div class="contentBtnConfigTools">
+<button class="btn btn-secondary btnConfigTools" data-type="configTools" data-typedes="default" type="button">Configuración por defecto</button>
+<button class="btn btn-secondary btnConfigTools" data-type="configTools" data-typedes="highContrast" type="button">Alto contraste</button>
+<button class="btn btn-secondary btnConfigTools" data-type="configTools" data-typedes="textOnly" type="button">Solo texto</button>
+</div>
+<div class="contentIconConfigFont">
+<a class="btnConfigTools" data-type="configFont" data-typedes="lg" href="#" title="Habilitar tamaño de fuente menor">
+<span class="sr-only">Tamaño de fuente menor</span>
+<span aria-hidden="true" class="fa fa-font fa-lg"></span>
+</a>
+<a class="btnConfigTools" data-type="configFont" data-typedes="2x" href="#" title="Habilitar tamaño de fuente predeterminado">
+<span class="sr-only">Tamaño de fuente predeterminado</span>
+<span aria-hidden="true" class="fa fa-font fa-2x"></span>
+</a>
+<a class="btnConfigTools" data-type="configFont" data-typedes="3x" href="#" title="Habilitar tamaño de fuente menor">
+<span class="sr-only">Tama&amp;ntildeo de fuente mayor</span>
+<span aria-hidden="true" class="fa fa-font fa-3x"></span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+        function switchConfigTools(typeDesc) {
+            var body = $("body");
+            body.removeClass("configDefaultTools configHighContrastTools configTextOnlyTools");
+            $('[data-type="configTools"]').removeClass("active");
+
+            switch (typeDesc) {
+                case 'default':
+                    $('[data-typedes="default"]').addClass("active");
+                    body.addClass("configDefaultTools");
+                    break;
+                case 'highContrast':
+                    $('[data-typedes="highContrast"]').addClass("active");
+                    body.addClass("configHighContrastTools");
+                    break;
+                case 'textOnly':
+                    $('[data-typedes="textOnly"]').addClass("active");
+                    body.addClass("configTextOnlyTools");
+                    break;
+            }
+        }
+
+        function switchConfigFont(typeDesc) {
+            var body = $("body");
+            body.removeClass("faFontLg faFont2x faFont3x");
+            $('[data-type="configFont"]').removeClass("active");
+
+            switch (typeDesc) {
+                case 'lg':
+                    $('[data-typedes="lg"]').addClass("active");
+                    body.addClass("faFontLg");
+                    break;
+                case '2x':
+                    $('[data-typedes="2x"]').addClass("active");
+                    body.addClass("faFont2x");
+                    break;
+                case '3x':
+                    $('[data-typedes="3x"]').addClass("active");
+                    body.addClass("faFont3x");
+                    break;
+            }
+        }
+
+        $(".btnConfigTools").click(function (e) {
+            e.preventDefault();
+            var type = $(this).data("type");
+            var typeDesc = $(this).data("typedes");
+            console.log(type + " " + typeDesc);
+            document.cookie = type + "=" + typeDesc + "; path=/";
+
+            if (type === "configTools") {
+                switchConfigTools(typeDesc);
+            }
+
+            if (type === "configFont") {
+                switchConfigFont(typeDesc);
+            }
+
+        });
+
+        function readCookie(name) {
+            var nameEQ = name + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+
+        $(document).ready(function () {
+            var cookieConfigTools = readCookie('configTools');
+            var cookieConfigFont = readCookie('configFont');
+
+            if (readCookie('configTools')) {
+                switchConfigTools(cookieConfigTools);
+            }
+
+            if (readCookie('configFont')) {
+                switchConfigFont(cookieConfigFont);
+            }
+        });
+    </script>
+</div>
+</div>
+<div class="tabla1 tablaBloque30020192" style=".">
+<div class="contenido1">
+<section class="mainmenu" id="navMenu">
+<div class="bloqueZona1 tipoDisplay">
+<!--        <div class="row-offcanvas row-offcanvas-right">-->
+<nav class="navbar navbar-expand-md navbar-light nxBlock nxBlockMegamenu nxBlockDesign1 nxBlockMegamenu30020194 nav-menu nav-links menu-mobile">
+<h2>
+<span class="nxBlockTitle">Menu de navegación</span>
+</h2>
+<!--            <div class="col-12">-->
+<div class="navbar-header">
+<button aria-controls="divNxBlockMegamenu30020194" aria-expanded="false" aria-label="Desplegar navegación" class="navbar-toggler hidden-lg-up" data-target="#divNxBlockMegamenu30020194" data-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+<!--                    <span class="sr-only">--><!--</span>-->
+<!--                    <span class="icon-bar"></span>-->
+<!--                    <span class="icon-bar"></span>-->
+<!--                    <span class="icon-bar"></span>-->
+</button>
+</div>
+<!--            </div>-->
+<div class="collapse navbar-collapse navbar-ex1-collapse divNxBlockMegamenu30020194 row" id="divNxBlockMegamenu30020194">
+<ul class="nav navbar-nav navbar-right megamenu">
+<li id="boton30020194-1">
+<a href="http://www.coljuegos.gov.co/index.php" title="Inicio">Inicio</a> </li>
+<li class="dropdown dropdown-accordion items_columna_1" data-accordion="#accordion" id="boton30020194-2">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" title="Coljuegos">
+                                    Coljuegos                                </a>
+<div class="dropdown-menu">
+<div class="row megamenuContenedorGeneral">
+<div class="row megamenuContenedorPrincipal col-md-12">
+<div class="bloqueZona1 tipoDisplay"><div class="nxBlock nxBlock30020181 nxBlockDesign1 nxBlockEnlaces typeList col-md-12 menu-sena coljuegos">
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces30020181">
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306298/nuestra-entidad/" title="Enlace a Nuestra Entidad">
+<strong>Nuestra Entidad</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306299/contratacion/" title="Enlace a Contratación">
+<strong>Contratación</strong> </a>
+<a class="section" href="http://www.coljuegos.gov.co/documentos/200269/transferencias---resoluciones/" title="Enlace a Transferencias">
+<strong>Transferencias</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306300/covid-19/" title="Enlace a Covid 19">
+<strong>Covid 19</strong> </a>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</li>
+<li class="dropdown dropdown-accordion items_columna_1" data-accordion="#accordion" id="boton30020194-3">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" title="Juegos de suerte y azar">
+                                    Juegos de suerte y azar                                </a>
+<div class="dropdown-menu">
+<div class="row megamenuContenedorGeneral">
+<div class="row megamenuContenedorPrincipal col-md-12">
+<div class="bloqueZona1 tipoDisplay"><div class="nxBlock nxBlock30020182 nxBlockDesign1 nxBlockEnlaces typeList col-md-12 menu-sena juegos">
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces30020182">
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306301/juegos-localizados/" title="Enlace a Juegos Localizados">
+<strong>Juegos Localizados</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306304/juegos-promocionales/" title="Enlace a Juegos Promocionales">
+<strong>Juegos Promocionales</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306305/juegos-novedosos/" title="Enlace a Juegos Novedosos">
+<strong>Juegos Novedosos</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/300707/rifas_/" title="Enlace a Rifas">
+<strong>Rifas</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306308/perfil-del-apostador-colombiano/" title="Enlace a Perfil del Apostador Colombiano">
+<strong>Perfil del Apostador Colombiano</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/301529/laboratorios_acreditados/" title="Enlace a Laboratorios Acreditados">
+<strong>Laboratorios Acreditados</strong> </a>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</li>
+<li class="dropdown dropdown-accordion items_columna_1 item-max-width" data-accordion="#accordion" id="boton30020194-4">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" title="Atención y servicio a la ciudadanía">
+                                    Atención y servicio a la ciudadanía                                </a>
+<div class="dropdown-menu">
+<div class="row megamenuContenedorGeneral">
+<div class="row megamenuContenedorPrincipal col-md-12">
+<div class="bloqueZona1 tipoDisplay"><div class="nxBlock nxBlock30020183 nxBlockDesign1 nxBlockEnlaces typeList col-md-12 menu-sena atencion">
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces30020183">
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306362/seccion-pqrsd/" title="Enlace a PQRSD">
+<strong>PQRSD</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306312/canales-de-atencion/" title="Enlace a Canales de Atención">
+<strong>Canales de Atención</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306313/tramites-y-otros-procedimientos-administrativos/" title="Enlace a Trámites y Otros Procedimientos Administrativos">
+<strong>Trámites y Otros Procedimientos Administrativos</strong> </a>
+<a class="section" href="http://atencionvirtual.coljuegos.gov.co" title="Enlace a Atención Virtual Jurídica">
+<strong>Atención Virtual Jurídica</strong> </a>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</li>
+<li class="items_columna_1" id="boton30020194-5">
+<a href="https://www.coljuegos.gov.co/publicaciones/306315/transparencia-y-acceso-a-informacion-publica/" title="Transparencia">Transparencia</a> </li>
+<li class="items_columna_1" id="boton30020194-6">
+<a href="https://www.coljuegos.gov.co/publicaciones/306314/participa/" title="Participa">Participa</a> </li>
+<li class="dropdown dropdown-accordion items_columna_1 item-max-width" data-accordion="#accordion" id="boton30020194-7">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" title="Sala de prensa">
+                                    Sala de prensa                                </a>
+<div class="dropdown-menu">
+<div class="row megamenuContenedorGeneral">
+<div class="row megamenuContenedorPrincipal col-md-12">
+<div class="bloqueZona1 tipoDisplay"><div class="nxBlock nxBlock30020185 nxBlockDesign1 nxBlockEnlaces typeList col-md-12 sala menu-sena">
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces30020185">
+<a class="section" href="http://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014" title="Enlace a Boletín de Prensa">
+<strong>Boletín de Prensa</strong> </a>
+<a class="section" href="http://www.coljuegos.gov.co/publicaciones/noticias/?tema=300007" title="Enlace a Actualidad">
+<strong>Actualidad</strong> </a>
+<a class="section" href="http://www.coljuegos.gov.co/publicaciones/marcas_coljuegos_pub" title="Enlace a Marcas Coljuegos">
+<strong>Marcas Coljuegos</strong> </a>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</li>
+<li class="dropdown dropdown-accordion closeMenu" data-accordion="#accordion" id="boton30020194-8">
+<a aria-expanded="false" class="dropdown-toggler" data-toggle="dropdown" href="#" id="closeMenu" title="Cerrar">
+                                    Cerrar                                </a>
+</li>
+</ul>
+</div>
+<script>
+                $(document).ready(function () {
+                    var estadoMenu = 0;
+                    $(".dropdown").click(function () {
+                        if ($(window).width() < 769 && estadoMenu == 0) {
+                            estadoMenu = 1;
+                            $(".collapseMenu").each(function () {
+//                                $(this).addClass('fa fa-chevron-right');
+                                var listado = $(this).data('object');
+                                $("#" + listado).addClass('collapse');
+                                $(this).attr("href", "#" + listado);
+                            });
+                            $(".megamenuPublicacionesEnlace").each(function () {
+                                var valorHref = $(this).data("href");
+                                $(this).prop("href", valorHref);
+                            });
+                            $('html, body').animate({
+                                scrollTop: $("#" + $(this).attr("id")).offset().top
+                            });
+                        }
+                        else if ($(window).width() < 769) {
+                            $('html, body').animate({
+                                scrollTop: $("#" + $(this).attr("id")).offset().top
+                            });
+                        }
+                        else if ($(window).width() > 769 && estadoMenu == 1) {
+                            estadoMenu = 0;
+                            $(".megamenuPublicacionesEnlace").each(function () {
+                                var valorHref = $(this).data("href");
+                                $(this).attr("href", "#");
+                            });
+                            $(".collapseMenu").each(function () {
+                                $(this).removeClass('fa fa-chevron-right');
+                                var listado = $(this).data('object');
+                                $("#" + listado).removeClass('collapse');
+                                $(this).attr("href", $(this).data("url"));
+                            });
+
+                        }
+                    });
+
+                    $('.dropdown-accordion').on('show.bs.dropdown', function (event) {
+                        var accordion = $(this).find($(this).data('accordion'));
+                        accordion.find('.panel-collapse.in').collapse('hide');
+                    }).on('click', 'a[data-toggle="collapse"]', function (event) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                        $($(this).data('parent')).find('.panel-collapse.in').collapse('hide');
+                        $($(this).attr('href')).collapse('show');
+                    });
+
+                                    }); // ready
+
+            </script>
+</nav>
+<!--        </div>-->
+</div>
+</section></div>
+</div>
+
+</header>
+<!-- main content -->
+<section class="container cInterno" id="main-content">
+<section class="row">
+<section class="col-xs-12 col-md-9 main-content-info">
+<div id="infoPrincipal">
+<ul class="modPath breadcrumb">
+<li class="modPath-home breadcrumb-item">
+<a href="https://www.coljuegos.gov.co/">
+<span class="fa fa-home"></span>
+<span class="text">Inicio</span>
+</a>
+</li>
+<li class="breadcrumb-item">Noticias</li>
+</ul>
+<h1>Noticias</h1>
+<div class="modMenuContainer row"></div>
+<div class="modContent">
+<div class="clearfix">
+<div class="row">
+<div class="form-group">
+<label class="control-label col-md-3" for="tema">Seleccione Tema</label>
+<div class="col-md-9">
+<select class="form-control" id="tema" name="tema">
+<option value="0">Todos los temas</option>
+<option value="300007">
+                                Noticias automaticas
+                            </option>
+<option value="300009">
+                                Documentos
+                            </option>
+<option value="300010">
+                                Noticias automaticas CNJSA
+                            </option>
+<option value="300012">
+                                Mensajes Institucionales
+                            </option>
+<option selected="" value="300014">
+                                Boletines de prensa
+                            </option>
+<option value="300015">
+                                Boletines Juega bien
+                            </option>
+<option value="300016">
+                                Boletines de Prensa CNJSA
+                            </option>
+<option value="300017">
+                                Contenido de interés CNJSA
+                            </option>
+</select>
+</div>
+</div>
+</div>
+<div class="column">
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="MrYoker, el nuevo operador en línea autorizado por Coljuegos" class="img-responsive" src="\info\coljuegos\media\pubInt\thumbs\thpubInt_400X400_307328.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307328/mryoker-el-nuevo-operador-en-linea-autorizado-por-coljuegos/">
+                            MrYoker, el nuevo operador en línea autorizado por Coljuegos
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            A través del contrato de concesión C2261 de 2026, Coljuegos autorizó la entrada en operación del portal www.mryoker.co
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 1875</span>
+<span class="date"><span class="fa fa-clock-o"></span>26 May.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Coljuegos y Fiscalía realizaron operativo contra torneos ilegales de póker en Barranquilla" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307325.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307325/coljuegos-y-fiscalia-realizaron-operativo-contra-torneos-ilegales-de-poker-en-barranquilla/">
+                            Coljuegos y Fiscalía realizaron operativo contra torneos ilegales de póker en Barranquilla
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            “Queremos ser enfáticos: el póker no es un deporte, es un juego de suerte y azar contemplado en la Ley 643 de 2001, específicamente en el artículo 34. Según nuestro ordenamiento jurídico, ningún acto administrativo puede estar por encima de la ley”, dijo Hincapié.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 2960</span>
+<span class="date"><span class="fa fa-clock-o"></span>12 May.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Durante el Gobierno del Cambio, Coljuegos ha transferido $4 billones a la salud" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307319.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307319/durante-el-gobierno-del-cambio-coljuegos-ha-transferido-4-billones-a-la-salud/">
+                            Durante el Gobierno del Cambio, Coljuegos ha transferido $4 billones a la salud
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            Desde 2022 y hasta la fecha, $4.01 billones han sido enviados al régimen subsidiado.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 1133</span>
+<span class="date"><span class="fa fa-clock-o"></span>07 May.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Alcaldes de Risaralda participaron en mesa territorial sobre legalidad en los juegos de suerte y azar" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307312.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307312/alcaldes-de-risaralda-participaron-en-mesa-territorial-sobre-legalidad-en-los-juegos-de-suerte-y-azar/">
+                            Alcaldes de Risaralda participaron en mesa territorial sobre legalidad en los juegos de suerte y azar
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            Nueva mesa territorial en la ciudad de Pereira para socializar con los alcaldes de Risaralda la normatividad vigente y el papel de la Nación y territorios en la lucha contra apuestas no autorizadas.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 2184</span>
+<span class="date"><span class="fa fa-clock-o"></span>24 Apr.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Coljuegos no ha autorizado rifas o juegos promocionales a candidatos presidenciales" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307309.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307309/coljuegos-no-ha-autorizado-rifas-o-juegos-promocionales-a-candidatos-presidenciales/">
+                            Coljuegos no ha autorizado rifas o juegos promocionales a candidatos presidenciales
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            Ninguna campaña política o candidato a la Presidencia de la República ha solicitado ante Coljuegos ni cuenta con autorización para la realización de rifas o promocionales con fines de financiación.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 3490</span>
+<span class="date"><span class="fa fa-clock-o"></span>17 Apr.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Coljuegos y Superfinanciera buscan facilitar el acceso de operadores de juegos de suerte y azar al sistema bancario" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307308.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307308/coljuegos-y-superfinanciera-buscan-facilitar-el-acceso-de-operadores-de-juegos-de-suerte-y-azar-al-sistema-bancario/">
+                            Coljuegos y Superfinanciera buscan facilitar el acceso de operadores de juegos de suerte y azar al sistema bancario
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            para analizar alternativas que permitan a los operadores de juegos de suerte y azar autorizados superar las barreras de acceso al sistema financiero.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 1066</span>
+<span class="date"><span class="fa fa-clock-o"></span>16 Apr.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Bogotá acogerá la próxima Cumbre Iberoamericana del Juego" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307303.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307303/bogota-acogera-la-proxima-cumbre-iberoamericana-del-juego/">
+                            Bogotá acogerá la próxima Cumbre Iberoamericana del Juego
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            Los días 5 y 6 de mayo de 2026, la 10ma edición, reunirá a todos los reguladores del continente con el propósito de intercambiar experiencias en torno a la dinamización y control de la industrial.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 1209</span>
+<span class="date"><span class="fa fa-clock-o"></span>14 Apr.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Keno llega al mercado: descubra cómo ganar hasta $2.400 millones en premios" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307296.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307296/keno-llega-al-mercado-descubra-como-ganar-hasta-2400-millones-en-premios/">
+                            Keno llega al mercado: descubra cómo ganar hasta $2.400 millones en premios
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            El premio mayor que, inicialmente, podrá ganar un jugador será de hasta $2.400 millones.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 4518</span>
+<span class="date"><span class="fa fa-clock-o"></span>01 Apr.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Continúan operativos en Barranquilla contra el juego ilegal: más de 80 máquinas tragamonedas incautadas" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307294.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307294/continuan-operativos-en-barranquilla-contra-el-juego-ilegal-mas-de-80-maquinas-tragamonedas-incautadas/">
+                            Continúan operativos en Barranquilla contra el juego ilegal: más de 80 máquinas tragamonedas incautadas
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            En la última semana, Coljuegos incautó 376 elementos de juego ilegal en Barranquilla.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 1097</span>
+<span class="date"><span class="fa fa-clock-o"></span>30 Mar.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Desmantelan ensambladora ilegal de tragamonedas e incautan 293 elementos de juego en Barranquilla" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307292.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307292/desmantelan-ensambladora-ilegal-de-tragamonedas-e-incautan-293-elementos-de-juego-en-barranquilla/">
+                            Desmantelan ensambladora ilegal de tragamonedas e incautan 293 elementos de juego en Barranquilla
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            -Coljuegos ha realizado operativos en más de 20 departamentos del país. 
+-En las acciones de control participaron más de 50 soldados, funcionarios de Coljuegos y del CTI.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 1091</span>
+<span class="date"><span class="fa fa-clock-o"></span>26 Mar.-26</span>
+</div>
+</div>
+</div>
+<div id="genPaginate"><div class="col-sm-10 offset-sm-2 d-flex justify-content-center"><nav><ul class="pagination"><li class="page-item active"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=1">1</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=2">2</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=3">3</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=4">4</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=5">5</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=6">6</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=7">7</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=8">8</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=9">9</a></li><li class="d-none d-sm-block"><a class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=10">10</a></li><li class="page-item"><a aria-label="Previous" class="page-link" href="https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300014&amp;genPag=2"><span aria-hidden="true">›</span><span class="sr-only">página siguiente</span></a></li></ul></nav></div></div>
+</div>
+<div class="footer-share-options">
+<div class="col-lg-7 col-md-6 col-2 share-options bottom-redes">
+<ul class="nav nav-pills">
+<li class="share-print nav-item" role="presentation">
+<a class="nav-link" href="javascript:window.print(); void 0;" title="Imprimir">
+<span aria-hidden="true" class="fa fa-print fa-2x"></span>
+<span class="sr-only">Imprimir</span>
+</a>
+</li>
+<li class="share-print nav-item" role="presentation">
+<a class="nav-link" href="javascript: void 0;" onclick="get_class('es','ml');" target="_blank" title="Leer contenido">
+<span aria-hidden="true" class="fa fa-volume-up fa-2x" data-token="df44e86d4173d5623cff49b56db5caba" data-url="https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&amp;lTipo=vozme" id="vozme"></span>
+<span class="sr-only">Leer contenido</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="col-xs-12 col-md-3 main-content-sidebar">
+</section>
+</section>
+</section>
+<!-- end main content -->
+<footer>
+<div class="tabla1 tablaBloque20 footer footer-govco" style=".">
+<div class="contenido1">
+<div class="container">
+<div class="bloqueZona3 tipoDisplay"><div class="nxBlock nxBlock21 nxBlockDesign1 nxBlockLayout">
+<div class="defaultLayout blockContent">
+<div class="layout21">
+<div class="row">
+<div class="item col-lg-12 col-md-12 col-sm-12 col-12 footer_logo">
+<div class="bloqueZona3 tipoDisplay">
+<a href="index.php" title="Coljuegos">
+<img alt="Coljuegos" class="img-fluid logo_se_footer" id="bloqueImg19" src="https://www.coljuegos.gov.co/info/coljuegos/media/bloque19.png"/>
+</a>
+</div>
+</div>
+<div class="item col-lg-5 col-md-5 col-sm-5 col-12 footer_sede_principal">
+<div class="bloqueZona3 tipoDisplay"><div class="tabla1 tablaBloque53" style=".">
+<div class="contenido1">
+<p>Empresa Industrial y Comercial del Estado Administradora del Monopolio Rentístico de los Juegos de Suerte y Azar</p>
+<p>Cra 11 No. 93A - 85 Bogotá D.C, Colombia</p>
+<p>PBX Administrativo: + 57 (601) 742 33 68</p>
+<p><strong>Atención al cliente:</strong></p>
+<p>Línea Gratuita Nacional 01 8000 18 28 88</p>
+<p>Bogotá: + 57 (601) 742 0698</p>
+<p>Email: <a href="mailto:contactenos@coljuegos.gov.co">contactenos@coljuegos.gov.co</a></p>
+<p>Línea de recepción de denuncias 01 8000 18 04 17</p>
+<p>Email: <a href="mailto:denunciealilegal@coljuegos.gov.co">denunciealilegal@coljuegos.gov.co</a></p>
+<p><strong>Transparencia: </strong></p>
+<p>soytransparente@coljuegos.gov.co</p>
+<p><strong>Notificaciones judiciales:</strong></p>
+<p><a href="mailto:noti?cacionesjudiciales@coljuegos.gov.co">notificacionesjudiciales@coljuegos.gov.co</a></p>
+<p>Todos los Derechos Reservados © 2021</p>
+<p> </p>
+</div>
+</div></div>
+</div>
+<div class="item col-lg-7 col-md-7 col-sm-7 col-12">
+<div class="bloqueZona3 tipoDisplay"><div class="nxBlock nxBlock54 nxBlockDesign1 nxBlockLayout">
+<div class="defaultLayout blockContent">
+<div class="layout54">
+<div class="row">
+<div class="item col-lg-6 col-md-6 col-sm-6 col-12 enlaces_footer text-left">
+<div class="bloqueZona3 tipoDisplay"><div class="nxBlock nxBlock55 nxBlockDesign2 nxBlockEnlaces typeList">
+<h2>
+<span class="nxBlockTitle">Políticas</span>
+</h2>
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces55">
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306370/terminos-y-condiciones/" title="Enlace a Términos y Condiciones">
+<strong>Términos y Condiciones</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/306333/politicas-de-cookies/" title="Enlace a Políticas de Cookies">
+<strong>Políticas de Cookies</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/301695/polampatildeampshytica_de_protecciampatildeampsupn_de_datos/" title="Enlace a Política de Tratamiento de Datos Personales">
+<strong>Política de Tratamiento de Datos Personales</strong> </a>
+<a class="section" href="#" title="Enlace a ">
+<strong></strong> </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="item col-lg-6 col-md-6 col-sm-6 col-12 enlaces_footer text-left">
+<div class="bloqueZona3 tipoDisplay"><div class="nxBlock nxBlock56 nxBlockDesign2 nxBlockEnlaces typeList">
+<h2>
+<span class="nxBlockTitle">Otros</span>
+</h2>
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces56">
+<a class="section" href="http://www.coljuegos.gov.co/admin" title="Enlace a Administradores Coljuegos">
+<strong>Administradores Coljuegos</strong> </a>
+<a class="section" href="https://ninos.coljuegos.gov.co/" title="Enlace a Coljuegos Kids">
+<strong>Coljuegos Kids</strong> </a>
+<a class="section no-link" href="#" title="Enlace a Horarios de oficinas:">
+<strong>Horarios de oficinas:</strong> </a>
+<a class="section no-link" href="#" title="Enlace a Lunes a viernes de 8:00 a.m. a 5:00 p.m.">
+<strong>Lunes a viernes de 8:00 a.m. a 5:00 p.m.</strong> </a>
+<a class="section" href="http://www.coljuegos.gov.co/publicaciones/vacantes_pub" title="Enlace a Trabaje con nosotros">
+<strong>Trabaje con nosotros</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/300478/mapa_del_sitio/" title="Enlace a Mapa del Sitio">
+<strong>Mapa del Sitio</strong> </a>
+<a class="section" href="https://azdigital.coljuegos.gov.co/AZDigital/Login/Login.php" title="Enlace a Gestor Documental">
+<strong>Gestor Documental</strong> </a>
+<a class="section" href="https://www.coljuegos.gov.co/publicaciones/307097/sabes-como-visualizar-anexos-en-pdf-dentro-del-gestor-documental/" title="Enlace a Visualizar anexos del gestor documental">
+<strong>Visualizar anexos del gestor documental</strong> </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="item col-lg-12 col-md-12 col-sm-12 col-12 social_links">
+<div class="bloqueZona3 tipoDisplay"><div class="nxBlock nxBlock57 nxBlockDesign1 nxBlockEnlaces typeList">
+<h2>
+<span class="nxBlockTitle">Síguenos</span>
+</h2>
+<div class="blockContent defaultEnlaces">
+<div class="constructEnlaces57">
+<a class="section fa fa-facebook" href="https://www.facebook.com/coljuegos" target="_blank" title="Enlace a Facebook">
+<strong>Facebook</strong> </a>
+<a class="section fa fa-instagram" href="http://instagram.com/coljuegosco/" target="_blank" title="Enlace a Instagram">
+<strong>Instagram</strong> </a>
+<a class="section fa fa-twitter" href="http://twitter.com/ColjuegosCo" target="_blank" title="Enlace a Twitter">
+<strong>Twitter</strong> </a>
+<a class="section fa fa-youtube" href="https://www.youtube.com/channel/UCE2YsYyGtzAuZOpVFALAW4Q" target="_blank" title="Enlace a Youtube">
+<strong>Youtube</strong> </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="item col-lg-12 col-md-12 col-sm-12 col-12">
+<div class="bloqueZona3 tipoDisplay">
+<img alt="Gobierno de Colombia" class="img-fluid logoGovCo" id="bloqueImg58" src="https://www.coljuegos.gov.co/info/coljuegos/media/bloque58.png"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="tabla1 tablaBloque59" style=".">
+<div class="contenido1">
+<div class="scroll-to-top show-scrollTop">
+<button class="scroll-to-topButton" id="btnTopPage">
+<span class="govco-icon govco-icon-shortu-arrow-n btn-svg-up-hover">
+</span>
+<span class="label-button-star-up"> Volver a arriba </span>
+</button>
+</div>
+<script>
+    $(document).ready(function(){
+        $('.scroll-to-topButton').click(function(){
+            $('body, html').animate({
+                scrollTop: '0px'
+            }, 300)
+        });
+        $(window).scroll(function(){
+            if($(this).scrollTop() > 0){
+                $('.scroll-to-topButton').slideDown(300);
+            }else{
+                $('.scroll-to-topButton').slideUp(300)
+            }
+        })
+    })
+</script>
+</div>
+</div>
+<section class="powered text-right">
+<a class="white-logo" href="http://nexura.com" target="blank">Powered by Nexura</a>
+</section>
+</footer>
+<script src="/info/coljuegos/web/portal/js/jquery_cookie.js"></script>
+<script src="/info/coljuegos/web/portal/js/functions.min.js"></script> <script>
+                $(document).ready(function () {
+
+                    jQuery.validator.addMethod("email2", function (value, element) {
+                        // allow any non-whitespace characters as the host part
+                        return this.optional(element) || /^[_a-zA-Z0-9-]+(\.[_a-zA-Z0-9-]+)*@[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)*(\.[a-zA-Z]{2,3})$/.test(value);
+                    });
+
+                });
+            </script>
+<script src="https://www.coljuegos.gov.co/media/plugins/bootstrap/4.3.1/js/bootstrap.bundle.min.js"></script>
+<script src="https://www.coljuegos.gov.co/media/plugins/default/js/global.min.js"></script>
+<script src="https://www.coljuegos.gov.co/media/plugins/vozme/vozme.js"></script>
+<script src="https://www.coljuegos.gov.co/media/plugins/jqueryui/1.12.1/jquery-ui.min.js"></script>
+<script src="https://www.coljuegos.gov.co/media/plugins/jqueryValidate/1.12.0/src/localization/messages_es.js"></script>
+<script src="https://www.coljuegos.gov.co/media/plugins/calendar/jquery-timepicker/1.4.4/jquery-ui-timepicker-addon.min.js"></script>
+<script src="https://www.coljuegos.gov.co/mod/Publicaciones/js/user.js?nxcache=1780555362"></script>
+</body>
+</html>

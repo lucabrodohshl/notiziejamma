@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<!-- SEO -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+                        Novità
+ | Comune di Nepi
+            </title>
+<link href="https://mycity.s3.sbg.io.cloud.ovh.net/4132564/Stemma-Nepi-512.png" rel="icon" type="image/png"/>
+<meta content="#3257A0" name="theme-color"/>
+<link href="/manifest.json" rel="manifest"/>
+<link href="https://mycity.s3.sbg.io.cloud.ovh.net/3751447/maskable_icon_x192-(33).png" rel="apple-touch-icon"/>
+<script nonce="mTrrjW4SNJBksbJVfQoHh7OtGodbOiEd">
+        if ("serviceWorker" in navigator) navigator.serviceWorker.register("/service-worker.js");
+    </script>
+<!-- CSRF Token -->
+<meta content="Iw2Qyh8DAk68j8asbmvwbxvYQaS0JqySTNAbaLNw" name="csrf-token"/>
+<!-- IE -->
+<script crossorigin="anonymous" defer="" integrity="sha384-1VSQy5k+QwdaUkm5HnEi7c51pl417Wh8qB0FK/9YT1nYBm9yJtOGe271k0a1Oi2C" src="//cdnjs.cloudflare.com/polyfill/v2/polyfill.min.js"></script>
+<!-- Layout Scripts -->
+<script defer="" src="/js/manifest.js?id=5f57a76db7bef139dd5f68a2f43efbca"></script>
+<script async="" src="/js/vendor.js?id=51393c43603619bb4dc3428991cdd7b4"></script>
+<script async="" src="/js/frontend/agid4/layout.js?id=d291dae4549c61050249e7ddf768e6b5"></script>
+<!-- Fonts Preload -->
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/lora/Lora-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/lora/Lora-Italic.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/lora/Lora-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/roboto_mono/RobotoMono-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/roboto_mono/RobotoMono-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/roboto_mono/RobotoMono-Thin.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/titillium_web/TitilliumWeb-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/titillium_web/TitilliumWeb-Light.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/titillium_web/TitilliumWeb-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://www.comune.nepi.vt.it/fonts/titillium_web/TitilliumWeb-SemiBold.ttf" rel="preload" type="font/ttf"/>
+<!-- Bootstrap Italia -->
+<!--<script src="/js/frontend/agid4/bootstrap-italia.bundle.js?id=2c640d3aff624839d6081a339bc89d57" async></script>-->
+<script async="" nonce="mTrrjW4SNJBksbJVfQoHh7OtGodbOiEd" src="https://www.comune.nepi.vt.it/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<link as="style" href="/css/frontend-agid4/bootstrap-italia/prussia/bootstrap-italia.min.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="/css/frontend-agid4/bootstrap-italia/prussia/bootstrap-italia.min.css" rel="stylesheet"/></noscript>
+<link as="style" href="/css/frontend-agid4/themes/prussia.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="/css/frontend-agid4/themes/prussia.css" rel="stylesheet"/></noscript>
+<!-- Fonts & Icons -->
+<link as="style" href="https://www.comune.nepi.vt.it/fontastic/styles.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://www.comune.nepi.vt.it/fontastic/styles.css" rel="stylesheet"/></noscript>
+<link as="style" href="https://www.comune.nepi.vt.it/fonts/fabicon/fabicon.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://www.comune.nepi.vt.it/fonts/fabicon/fabicon.css" rel="stylesheet"/></noscript>
+<link as="style" href="https://www.comune.nepi.vt.it/fonts/fabicon/lightgallery.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://www.comune.nepi.vt.it/fonts/fabicon/lightgallery.css" rel="stylesheet"/></noscript>
+<link as="style" crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.0.10/css/all.css" integrity="sha384-+d0P83n9kaQMCwj8F4RJB66tzIwOKmrdb46+porD/OvrJ+37WqIM7UoBtwHO6Nlg" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript>
+<link crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.0.10/css/all.css" integrity="sha384-+d0P83n9kaQMCwj8F4RJB66tzIwOKmrdb46+porD/OvrJ+37WqIM7UoBtwHO6Nlg" rel="stylesheet"/>
+</noscript>
+<!-- SPID -->
+<link href="https://www.comune.nepi.vt.it/vendor/spid-auth/css/agid-spid-enter.min.1.0.0.css" rel="stylesheet" type="text/css"/>
+<!-- Smart App Banners -->
+<!-- Smart App Banner IOs -->
+<meta content="app-id=6747033713, app-argument=mynepi://" name="apple-itunes-app"/>
+<!-- Android -->
+<!-- Cookiebar & Web Analytics -->
+<!-- Translation Plugin -->
+<!-- Stacks -->
+</head>
+<body class="titillium nepi">
+<div id="app">
+<!-- Cookie Banner -->
+<div class="cookiealert bg-primary d-none pt-2 px-0" id="cookie-bar" style="display: block;">
+<div class="d-flex justify-content-end">
+<span class="declinecookies2 icon icon-cross clickable text-white"></span>
+</div>
+<div class="text-center px-3">
+<p class="mb-3">
+                        Questo sito utilizza cookie tecnici e statistici anonimizzati. La chiusura del banner mediante
+                        selezione dell'apposito comando contraddistinto dalla X o tramite il pulsante "Continua la
+                        navigazione" comporta la continuazione della navigazione in assenza di cookie o altri strumenti
+                        di tracciamento diversi da quelli sopracitati.
+                        <br/><a class="cookiebar-btn" href="https://www.comune.nepi.vt.it/informativa-cookie">COOKIE POLICY</a>
+</p>
+<button aria-label="Close" class="btn btn-sm btn-outline-secondary acceptcookies">
+                        Continua la navigazione
+                    </button>
+</div>
+</div>
+<header class="it-header-wrapper it-header-sticky">
+<div class="it-header-slim-wrapper d-print-none">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<a aria-label="Vai al portale Lazio - link esterno - apertura nuova scheda" class="navbar-brand" href="http://www.regione.lazio.it" target="_blank" title="Vai al portale Lazio">Regione
+                                    Lazio</a>
+<div class="it-header-slim-right-zone">
+<a class="btn btn-primary btn-icon btn-full" data-element="personal-area-login" href="/login" title="Accedi">
+<span aria-hidden="true" class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-user">
+</use>
+</svg>
+</span>
+<span class="d-none d-lg-block">Accedi all'area personale</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="https://www.comune.nepi.vt.it/home" tabindex="-1" title="Vai alla Homepage">
+<img alt="Comune di Nepi" class="img-fluid stemma" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/4132571/Stemma-Nepi-512-no-sfondo-ok.png"/>
+<div class="it-brand-text">
+<div class="no_toc it-brand-title">Comune di Nepi</div>
+</div>
+</a>
+</div>
+<div class="it-right-zone d-print-none">
+<div class="it-socials d-none d-lg-flex">
+<span>Seguici su</span>
+<ul>
+<li>
+<div>
+<a aria-label="Facebook" class="" href="https://www.facebook.com/ComunediNepi" target="_blank" title="Facebook">
+<svg class="icon icon-sm icon-white align-top">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-facebook">
+</use>
+</svg>
+<span class="visually-hidden">Facebook</span>
+</a>
+</div>
+</li>
+</ul>
+</div>
+<search-widget advanced-search-url="https://www.comune.nepi.vt.it/ricerca-avanzata" modules="[]" scenario-id="1785" search-url="https://www.comune.nepi.vt.it/api/v1/scenarios/1785/search" theme="agid4">
+</search-widget>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper d-print-none" id="header-nav-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<nav aria-label="Navigazione principale" class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav10" aria-expanded="false" aria-label="Mostra/Nascondi la navigazione" class="custom-navbar-toggler" data-bs-target="#nav10" data-bs-toggle="navbarcollapsible" type="button">
+<svg class="icon">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav10">
+<div class="overlay" style="display: none;"></div>
+<div class="close-div">
+<button class="btn close-menu" type="button">
+<span class="visually-hidden text-white">Nascondi la navigazione</span>
+<svg class="icon">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-close-big">
+</use>
+</svg>
+</button>
+</div>
+<div class="menu-wrapper d-flex flex-column">
+<a aria-label="homepage" class="logo-hamburger border-bottom" href="https://www.comune.nepi.vt.it/home">
+<img alt="Comune di Nepi" class="img-fluid stemma" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/4132571/Stemma-Nepi-512-no-sfondo-ok.png"/>
+<div class="it-brand-text">
+<div class="it-brand-title">Comune di Nepi</div>
+</div>
+</a>
+<div class="menu-wrapper-nav">
+<ul class="navbar-nav main_menu" data-element="main-navigation">
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="management" href="https://comune.nepi.vt.it/amministrazione" role="button" title="Vai alla pagina: Amministrazione">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="news" href="https://comune.nepi.vt.it/novita" role="button" title="Vai alla pagina: Novità">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="all-services" href="https://comune.nepi.vt.it/servizi" role="button" title="Vai alla pagina: Servizi">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="live" href="https://comune.nepi.vt.it/vivere-il-comune" role="button" title="Vai alla pagina: Vivere il comune">
+<span>Vivere il comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-secondary">
+<li class="nav-item">
+<a class="nav-link" href="https://comune.nepi.vt.it/argomenti/argomento-dettaglio/2547968" title="Vai alla pagina: Commercio ambulante">Commercio ambulante</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://comune.nepi.vt.it/argomenti/argomento-dettaglio/2547969" title="Vai alla pagina: Comunicazione istituzionale">Comunicazione istituzionale</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://comune.nepi.vt.it/argomenti/argomento-dettaglio/2547970" title="Vai alla pagina: Comunicazione politica">Comunicazione politica</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-element="all-topics" href="/argomenti" title="Vai alla pagina: Tutti gli argomenti"><span class="fw-bold">Tutti gli
+                                                                    argomenti...</span></a>
+</li>
+</ul>
+<div class="it-socials">
+<span>Seguici su</span>
+<ul>
+<li>
+<a class="nav-link" href="https://www.facebook.com/ComunediNepi" target="_blank" title="Facebook">
+<span class="icon icon-sm icon-white align-top icon-fb ciaone"></span>
+</a>
+</li>
+</ul>
+</div>
+<ul class="navbar-nav main_menu d-lg-none">
+</ul>
+</div>
+<div class="mobile-login nav-item d-lg-none px-4 py-2 border-top">
+<a class="btn btn-success" href="/login" title="login">Accedi </a>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Top -->
+<div class="container" id="breadcrumbs-container">
+<div class="row justify-content-center">
+<div class="col-12 col-lg-10">
+<div class="cmp-breadcrumbs" role="navigation">
+<nav class="breadcrumb-container">
+<ol class="breadcrumb p-0" data-element="breadcrumb">
+<li class="breadcrumb-item">
+<a href="https://www.comune.nepi.vt.it/home" title="Vai alla pagina: Home Page">Home Page</a><span class="separator">/</span>
+</li>
+<li class="breadcrumb-item">
+<span>Novità</span>
+</li>
+</ol>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<div class="container" id="main-container">
+<div class="row justify-content-center">
+<div class="col-12 col-lg-10">
+<div class="cmp-heading pb-3 pb-lg-4">
+<div class="row">
+<div class="col-lg-8">
+<div class="categoryicon-top d-flex" style="">
+<h1 class="title-xxxlarge d-flex" data-element="page-name">Novità</h1>
+</div>
+<!-- Nome alternativo luogo -->
+<p class="subtitle-small mb-2">Tutte le novità comunali per i cittadini per restare aggiornati.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Highlights -->
+<!-- Highlights -->
+<!-- 2 Varianti: 1) sfondo bianco con ombra superiore (es: pagina Novità); 2) sfondo grigio (es: pagina amministrazione) -->
+<section class="pb-5">
+<div class="container mb-4" style="box-shadow: rgb(0, 0, 0, 0.4) 0px 16px 23px -20px; height: 45px; margin-top: -25px;"></div>
+<div class="container pt-5">
+<h2 class="title-xxlarge mb-4">In evidenza</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Carovana della prevenzione 4 luglio 2026 - Visite ed esami diagnostici per la prevenzione dei tumori del seno" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5170332/conversions/loc-CarovanaNepi-4-luglio-01-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            29 giu 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.nepi.vt.it/notizie/3607501/carovana-prevenzione-4-luglio-2026-visite-ed" title="Leggi di più: Carovana della prevenzione 4 luglio 2026 - Visite ed esami diagnostici per la prevenzione dei tumori del seno">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Carovana della prevenzione 4 luglio 2026 - Visite ed esami diagnostici per la prevenzione dei tumori del seno</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        4 luglio 2026 dalle ore 09:00 alle ore 15:00 presso Centro Anziani di Nepi
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Avviso contributi economici alle famiglie per sostenere il trasporto scolastico con mezzo proprio di studenti con disabilità frequentanti le Scuole Secondarie di Secondo Grado o Percorsi Triennali di IeFP" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5167317/conversions/avviso-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            26 giu 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.nepi.vt.it/notizie/3606792/avviso-contributi-economici-famiglie-sostenere" title="Leggi di più: Avviso contributi economici alle famiglie per sostenere il trasporto scolastico con mezzo proprio di studenti con disabilità frequentanti le Scuole Secondarie di Secondo Grado o Percorsi Triennali di IeFP">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Avviso contributi economici alle famiglie per sostenere il trasporto scolastico con mezzo proprio di studenti con disabilità frequentanti le Scuole Secondarie di Secondo Grado o Percorsi Triennali di IeFP</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        A.S. 2025/2026 - Pubblicazione Avviso Definitivo
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Fondo per il sostegno alla locazione - annualità 2025 - Graduatoria provvisoria" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5154048/conversions/casa-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            19 giu 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.nepi.vt.it/notizie/3601796/fondo-sostegno-locazione-annualita-2025" title="Leggi di più: Fondo per il sostegno alla locazione - annualità 2025 - Graduatoria provvisoria">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Fondo per il sostegno alla locazione - annualità 2025 - Graduatoria provvisoria</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        contributo locazione 2025
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Intervento di disinfestazione adulticida" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5153612/conversions/avviso-importante-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            18 giu 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.nepi.vt.it/notizie/3601746/intervento-straordinario-disinfestazione" title="Leggi di più: Intervento di disinfestazione adulticida">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Intervento di disinfestazione adulticida</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Martedì 30 giugno 2026 dalle ore 00:00 fino alle ore 05:30
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="ASL Viterbo - Avviso pubblico interventi a sostegno dei cittadini sottoposti a terapia oncologica per l’acquisto della parrucca (Deliberazione Direttore Generale N. 1238 del 12/06/2026)" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5151819/conversions/volontariato-3-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            18 giu 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.nepi.vt.it/notizie/3601124/avviso-acquisto-parrucca-pazienti-oncologici" title="Leggi di più: ASL Viterbo - Avviso pubblico interventi a sostegno dei cittadini sottoposti a terapia oncologica per l’acquisto della parrucca (Deliberazione Direttore Generale N. 1238 del 12/06/2026)">
+<div class="d-flex align-items-center">
+<h3 class="text-break">ASL Viterbo - Avviso pubblico interventi a sostegno dei cittadini sottoposti a terapia oncologica per l’acquisto della parrucca (Deliberazione Direttore Generale N. 1238 del 12/06/2026)</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Approvazione secondo avviso 2026 - presentazione domande entro il 30 giugno 2026
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Ordinanza di limitazione dei consumi dell'acqua e divieti fino al 30 settembre 2026" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5110765/conversions/ordinanza-sindaco-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            26 mag 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.nepi.vt.it/notizie/3587813/divieto-utilizzo-acqua-fontanella-pubblica-f-p" title="Leggi di più: Ordinanza di limitazione dei consumi dell'acqua e divieti fino al 30 settembre 2026">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Ordinanza di limitazione dei consumi dell'acqua e divieti fino al 30 settembre 2026</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Ordinanza Sindacale n. 60/2026
+                    </p>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</section>
+<!-- Sezione "Esplora Info" -->
+<section>
+<div class="bg-grey-card">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<h2 class="title-xxlarge text-secondary mb-4 mt-5 mb-lg-10">Esplora tutte le
+                                Novità</h2>
+</div>
+<div class="col-12 pt-3 pb-lg-50">
+<explore-info :contents='[{"id":3607501,"scenario_id":1785,"infoable_type":"App\\Models\\Cms2\\CmsNewsInfoable","infoable_id":155100,"title":"Carovana della prevenzione 4 luglio 2026 - Visite ed esami diagnostici per la prevenzione dei tumori del seno","permalink":"carovana-prevenzione-4-luglio-2026-visite-ed","version_number":"","app_visibility":false,"site_visibility":true,"turist_visibility":true,"drafting_status":null,"publish_date":"2026-06-29T07:43:41.000000Z","unpublish_date":null,"cloned_from":null,"abstract":"4 luglio 2026 dalle ore 09:00 alle ore 15:00 presso Centro Anziani di Nepi","body":null,"created_by":148740,"updated_by":148740,"deleted_by":null,"created_at":"2026-06-29T07:43:41.000000Z","updated_at":"2026-06-29T07:45:28.000000Z","deleted_at":null,"parent_id":2547937,"order":0,"icon":null,"highlighed_app":null,"unhighlighed_app":null,"highlighed_site":null,"unhighlighed_site":null,"highlighed_turist":null,"unhighlighed_turist":null,"evidence_site":1,"uncompleted":0,"imported_by":null,"order_highlighed_site":0,"order_highlighed_app":0,"order_highlighed_turist":0,"pinned":0,"scenario":null,"image_thumb_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5170332\/conversions\/loc-CarovanaNepi-4-luglio-01-thumb.jpg","image_thumb_only_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5170332\/loc-CarovanaNepi-4-luglio-01.jpg","image_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5170332\/loc-CarovanaNepi-4-luglio-01.jpg","info_alias":"cms-news","info_alias_translation":"Notizia","info_icon_class":"cms-notizie","share_url":"https:\/\/comune.nepi.vt.it\/notizie\/3607501\/carovana-prevenzione-4-luglio-2026-visite-ed","abstract_ellipsized":"4 luglio 2026 dalle ore 09:00 alle ore 15:00 presso Centro Anziani di Nepi","formatted_date":"29\/06\/2026","parent":{"id":2547937,"title":"Novit\u00e0","image_thumb_url":null,"image_thumb_only_url":null,"image_url":null,"info_alias":"infos","info_alias_translation":"infos.infos","info_icon_class":"cms-info","share_url":null,"scenario":null},"infoable":{"news_type":"3","number_press_release":null,"expiration_date":null,"read_time_minutes":null}},{"id":3606792,"scenario_id":1785,"infoable_type":"App\\Models\\Cms2\\CmsNewsInfoable","infoable_id":154825,"title":"Avviso contributi economici alle famiglie per sostenere il trasporto scolastico con mezzo proprio di studenti con disabilit\u00e0 frequentanti le Scuole Secondarie di Secondo Grado o Percorsi Triennali di IeFP","permalink":"avviso-contributi-economici-famiglie-sostenere","version_number":"","app_visibility":false,"site_visibility":true,"turist_visibility":true,"drafting_status":null,"publish_date":"2026-06-26T08:35:00.000000Z","unpublish_date":"2026-07-31T08:40:00.000000Z","cloned_from":null,"abstract":"A.S. 2025\/2026 - Pubblicazione Avviso Definitivo","body":null,"created_by":9355,"updated_by":9355,"deleted_by":null,"created_at":"2026-06-26T08:39:22.000000Z","updated_at":"2026-06-26T08:54:37.000000Z","deleted_at":null,"parent_id":2547937,"order":0,"icon":null,"highlighed_app":"2026-06-26T08:30:00.000000Z","unhighlighed_app":"2026-07-31T08:35:00.000000Z","highlighed_site":"2026-06-26T08:30:00.000000Z","unhighlighed_site":"2026-07-31T08:30:00.000000Z","highlighed_turist":"2026-06-26T08:30:00.000000Z","unhighlighed_turist":"2026-07-31T08:30:00.000000Z","evidence_site":1,"uncompleted":0,"imported_by":null,"order_highlighed_site":0,"order_highlighed_app":0,"order_highlighed_turist":0,"pinned":0,"scenario":null,"image_thumb_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5167317\/conversions\/avviso-thumb.jpg","image_thumb_only_url":null,"image_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5167317\/avviso.jpg","info_alias":"cms-news","info_alias_translation":"Notizia","info_icon_class":"cms-notizie","share_url":"https:\/\/comune.nepi.vt.it\/notizie\/3606792\/avviso-contributi-economici-famiglie-sostenere","abstract_ellipsized":"A.S. 2025\/2026 - Pubblicazione Avviso Definitivo","formatted_date":"26\/06\/2026","parent":{"id":2547937,"title":"Novit\u00e0","image_thumb_url":null,"image_thumb_only_url":null,"image_url":null,"info_alias":"infos","info_alias_translation":"infos.infos","info_icon_class":"cms-info","share_url":null,"scenario":null},"infoable":{"news_type":"1","number_press_release":null,"expiration_date":null,"read_time_minutes":null}},{"id":3605462,"scenario_id":1785,"infoable_type":"App\\Models\\Cms2\\CmsNewsInfoable","infoable_id":154432,"title":"Avviso di pubblicazione graduatoria provvisoria asilo nido comunale a.e. 2026\/2027","permalink":"avviso-pubblicazione-graduatoria-provvisoria","version_number":"","app_visibility":false,"site_visibility":true,"turist_visibility":true,"drafting_status":null,"publish_date":"2026-06-24T08:31:27.000000Z","unpublish_date":null,"cloned_from":null,"abstract":"approvata con determinazione n. 486 del 24\/06\/2026","body":null,"created_by":148740,"updated_by":148740,"deleted_by":null,"created_at":"2026-06-24T08:31:27.000000Z","updated_at":"2026-06-24T08:41:02.000000Z","deleted_at":null,"parent_id":2547937,"order":1,"icon":null,"highlighed_app":null,"unhighlighed_app":null,"highlighed_site":null,"unhighlighed_site":null,"highlighed_turist":null,"unhighlighed_turist":null,"evidence_site":0,"uncompleted":0,"imported_by":null,"order_highlighed_site":0,"order_highlighed_app":0,"order_highlighed_turist":0,"pinned":0,"scenario":null,"image_thumb_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5162693\/conversions\/gioco-nido-thumb.jpg","image_thumb_only_url":null,"image_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5162693\/gioco-nido.jpg","info_alias":"cms-news","info_alias_translation":"Notizia","info_icon_class":"cms-notizie","share_url":"https:\/\/comune.nepi.vt.it\/notizie\/3605462\/avviso-pubblicazione-graduatoria-provvisoria","abstract_ellipsized":"approvata con determinazione n. 486 del 24\/06\/2026","formatted_date":"24\/06\/2026","parent":{"id":2547937,"title":"Novit\u00e0","image_thumb_url":null,"image_thumb_only_url":null,"image_url":null,"info_alias":"infos","info_alias_translation":"infos.infos","info_icon_class":"cms-info","share_url":null,"scenario":null},"infoable":{"news_type":"3","number_press_release":null,"expiration_date":null,"read_time_minutes":null}},{"id":3601796,"scenario_id":1785,"infoable_type":"App\\Models\\Cms2\\CmsNewsInfoable","infoable_id":153551,"title":"Fondo per il sostegno alla locazione - annualit\u00e0 2025 - Graduatoria provvisoria","permalink":"fondo-sostegno-locazione-annualita-2025","version_number":"","app_visibility":false,"site_visibility":true,"turist_visibility":true,"drafting_status":null,"publish_date":"2026-06-19T06:50:00.000000Z","unpublish_date":"2026-07-03T21:55:00.000000Z","cloned_from":null,"abstract":"contributo locazione 2025","body":null,"created_by":9356,"updated_by":9356,"deleted_by":null,"created_at":"2026-06-19T06:37:31.000000Z","updated_at":"2026-06-19T06:53:07.000000Z","deleted_at":null,"parent_id":2547937,"order":3,"icon":null,"highlighed_app":"2026-06-19T06:50:00.000000Z","unhighlighed_app":"2026-07-03T21:55:00.000000Z","highlighed_site":"2026-06-19T06:50:00.000000Z","unhighlighed_site":"2026-07-03T21:55:00.000000Z","highlighed_turist":"2026-06-19T06:50:00.000000Z","unhighlighed_turist":"2026-07-03T21:55:00.000000Z","evidence_site":1,"uncompleted":0,"imported_by":null,"order_highlighed_site":0,"order_highlighed_app":0,"order_highlighed_turist":0,"pinned":0,"scenario":null,"image_thumb_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5154048\/conversions\/casa-thumb.jpg","image_thumb_only_url":null,"image_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5154048\/casa.jpg","info_alias":"cms-news","info_alias_translation":"Notizia","info_icon_class":"cms-notizie","share_url":"https:\/\/comune.nepi.vt.it\/notizie\/3601796\/fondo-sostegno-locazione-annualita-2025","abstract_ellipsized":"contributo locazione 2025","formatted_date":"19\/06\/2026","parent":{"id":2547937,"title":"Novit\u00e0","image_thumb_url":null,"image_thumb_only_url":null,"image_url":null,"info_alias":"infos","info_alias_translation":"infos.infos","info_icon_class":"cms-info","share_url":null,"scenario":null},"infoable":{"news_type":"1","number_press_release":null,"expiration_date":null,"read_time_minutes":null}},{"id":3601746,"scenario_id":1785,"infoable_type":"App\\Models\\Cms2\\CmsNewsInfoable","infoable_id":153532,"title":"Intervento di disinfestazione adulticida","permalink":"intervento-straordinario-disinfestazione","version_number":"","app_visibility":false,"site_visibility":true,"turist_visibility":true,"drafting_status":null,"publish_date":"2026-06-18T15:30:00.000000Z","unpublish_date":"2026-07-01T15:45:00.000000Z","cloned_from":null,"abstract":"Marted\u00ec 30 giugno 2026 dalle ore 00:00 fino alle ore 05:30","body":null,"created_by":9355,"updated_by":9355,"deleted_by":null,"created_at":"2026-06-18T15:42:11.000000Z","updated_at":"2026-06-18T15:48:10.000000Z","deleted_at":null,"parent_id":2547937,"order":4,"icon":null,"highlighed_app":"2026-06-18T15:35:00.000000Z","unhighlighed_app":"2026-07-01T15:30:00.000000Z","highlighed_site":"2026-06-18T15:45:00.000000Z","unhighlighed_site":"2026-07-01T15:30:00.000000Z","highlighed_turist":"2026-06-18T15:30:00.000000Z","unhighlighed_turist":"2026-07-01T15:35:00.000000Z","evidence_site":1,"uncompleted":0,"imported_by":null,"order_highlighed_site":0,"order_highlighed_app":0,"order_highlighed_turist":0,"pinned":0,"scenario":null,"image_thumb_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5153612\/conversions\/avviso-importante-thumb.jpg","image_thumb_only_url":null,"image_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5153612\/avviso-importante.jpg","info_alias":"cms-news","info_alias_translation":"Notizia","info_icon_class":"cms-notizie","share_url":"https:\/\/comune.nepi.vt.it\/notizie\/3601746\/intervento-straordinario-disinfestazione","abstract_ellipsized":"Marted\u00ec 30 giugno 2026 dalle ore 00:00 fino alle ore 05:30","formatted_date":"18\/06\/2026","parent":{"id":2547937,"title":"Novit\u00e0","image_thumb_url":null,"image_thumb_only_url":null,"image_url":null,"info_alias":"infos","info_alias_translation":"infos.infos","info_icon_class":"cms-info","share_url":null,"scenario":null},"infoable":{"news_type":"3","number_press_release":null,"expiration_date":null,"read_time_minutes":null}},{"id":3601124,"scenario_id":1785,"infoable_type":"App\\Models\\Cms2\\CmsNewsInfoable","infoable_id":153345,"title":"ASL Viterbo - Avviso pubblico interventi a sostegno dei cittadini sottoposti a terapia oncologica per l\u2019acquisto della parrucca (Deliberazione Direttore Generale N. 1238 del 12\/06\/2026)","permalink":"avviso-acquisto-parrucca-pazienti-oncologici","version_number":"0","app_visibility":false,"site_visibility":true,"turist_visibility":true,"drafting_status":null,"publish_date":"2026-06-18T06:30:00.000000Z","unpublish_date":"2026-07-01T06:20:00.000000Z","cloned_from":null,"abstract":"Approvazione secondo avviso 2026 - presentazione domande entro il 30 giugno 2026","body":null,"created_by":9355,"updated_by":9355,"deleted_by":null,"created_at":"2026-06-18T06:31:52.000000Z","updated_at":"2026-06-18T06:45:16.000000Z","deleted_at":null,"parent_id":2547937,"order":5,"icon":null,"highlighed_app":"2026-06-18T06:30:00.000000Z","unhighlighed_app":"2026-07-01T06:20:00.000000Z","highlighed_site":"2026-06-18T06:30:00.000000Z","unhighlighed_site":"2026-07-01T06:20:00.000000Z","highlighed_turist":"2026-06-18T06:20:00.000000Z","unhighlighed_turist":"2026-07-01T06:20:00.000000Z","evidence_site":1,"uncompleted":0,"imported_by":null,"order_highlighed_site":0,"order_highlighed_app":0,"order_highlighed_turist":0,"pinned":0,"scenario":null,"image_thumb_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5151819\/conversions\/volontariato-3-thumb.jpg","image_thumb_only_url":null,"image_url":"https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5151819\/volontariato-3.jpg","info_alias":"cms-news","info_alias_translation":"Notizia","info_icon_class":"cms-notizie","share_url":"https:\/\/comune.nepi.vt.it\/notizie\/3601124\/avviso-acquisto-parrucca-pazienti-oncologici","abstract_ellipsized":"Approvazione secondo avviso 2026 - presentazione domande entro il 30 giugno 2026","formatted_date":"18\/06\/2026","parent":{"id":2547937,"title":"Novit\u00e0","image_thumb_url":null,"image_thumb_only_url":null,"image_url":null,"info_alias":"infos","info_alias_translation":"infos.infos","info_icon_class":"cms-info","share_url":null,"scenario":null},"infoable":{"news_type":"3","number_press_release":null,"expiration_date":null,"read_time_minutes":null}}]' load-url="https://www.comune.nepi.vt.it/menu/2547937/carica" menu-name="novità" menu-type="0" sort-name="cronologico" total="164"></explore-info>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione "Esplora per Categoria" -->
+<!-- Chiamo drettamente contents perchè voglio i menu e non altri tipi di info -->
+<!-- Sezione "Esplora per Categoria" -->
+<div class="py-5">
+<div class="container">
+<h2 class="title-xxlarge mb-4 text-secondary">Esplora per Tipo</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="https://www.comune.nepi.vt.it/novita/1-news" title="Notizie">
+<h3 class="card-title t-primary title-xlarge">
+                                            Notizie
+                                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                                        Gli ultimi aggiornamenti riguardanti gli avvenimenti e la vita culturale.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="https://www.comune.nepi.vt.it/novita/3-avviso" title="Avvisi">
+<h3 class="card-title t-primary title-xlarge">
+                                            Avvisi
+                                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                                        Bandi di gara, avvisi di concorso e tutte le opportunità per cittadini e imprese.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Review -->
+<div class="bg-primary pt-3 pb-3">
+<div class="container mt-4 d-md-flex align-items-center">
+<div class="d-md-flex align-items-center mb-3 mb-md-0">
+<div class="d-flex align-items-center mb-3 mb-md-0">
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: gold;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+</div>
+<span class="ms-md-3 text-white fw-bold" style="font-size: 1.25rem;">1.0</span>
+<span class="ms-3 text-white" style="font-size: 1.25rem;">3 utenti hanno valutato questa pagina</span>
+</div>
+<a class="ms-auto text-white fw-bold" href="https://www.comune.nepi.vt.it/valutazioni">Vedi tutte le valutazioni</a>
+</div>
+<div class="container">
+<div class="row d-flex justify-content-center bg-primary">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-5 pb-lg-80" id="rating-card">
+<review-section model-id="2547937" model-type="App\Models\Menu" post-url="https://www.comune.nepi.vt.it/api/internals/frontend/scenarios/1785/review/store" review-type="page">
+</review-section>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom -->
+<div class="d-flex justify-content-center p-contacts bg-grey-card">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" data-element="faq" href="/faq" title="Leggi le domande frequenti">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="/richiesta-assistenza" title="Richiedi assistenza">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" href="tel:+39076155811">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il numero +39076155811</span>
+</a>
+</li>
+<li>
+<a data-element="appointment-booking" href="/agenda-smart" title="Prenota appuntamento">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota appuntamento</span>
+</a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in città</h2>
+<ul class="contact-list p-0">
+<li>
+<a data-element="report-inefficiency" href="/segnalazioni/segnalazione-disservizio/crea" title="Segnala un disservizio">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio </span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<a aria-hidden="true" class="back-to-top shadow" data-attribute="back-to-top" href="#" id="example" title="Vai al inizio">
+<span class="icon icon-arrow-up-light"></span>
+</a>
+<footer class="it-footer" id="footer">
+<div class="it-footer-main">
+<div class="container">
+<div class="row">
+<div class="col-12 footer-items-wrapper logo-wrapper">
+<a class="ue-logo inactiveLink">
+<img alt="logo Unione Europea" height="56" loading="lazy" src="https://italia.github.io/design-comuni-pagine-statiche/assets/images/logo-eu-inverted.svg" width="178"/>
+</a>
+<div class="it-brand-wrapper">
+<a href="https://www.comune.nepi.vt.it/home" title="Vai alla Homepage">
+<img alt="Stemma" class="icon" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/4132571/Stemma-Nepi-512-no-sfondo-ok.png"/>
+<div class="it-brand-text">
+<h2 class="no_toc">
+                                            Comune di Nepi
+                                        </h2>
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Amministrazione</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.nepi.vt.it/organi-di-governo" title="Vai a: Organi di governo">Organi di governo</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/aree-amministrative" title="Vai a: Aree amministrative">Aree amministrative</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/uffici" title="Vai a: Uffici">Uffici</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/enti-e-fondazioni" title="Vai a: Enti e fondazioni">Enti e fondazioni</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/politici" title="Vai a: Politici">Politici</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/personale-amministrativo" title="Vai a: Personale amministrativo">Personale amministrativo</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/documenti-e-dati" title="Vai a: Documenti e dati">Documenti e dati</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6 footer-items-wrapper">
+<h3 class="footer-heading-title">Servizi</h3>
+<div class="row">
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="https://comune.nepi.vt.it/anagrafe-e-stato-civile" title="Vai a: Anagrafe e stato civile">Anagrafe e stato civile</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/cultura-e-tempo-libero" title="Vai a: Cultura e tempo libero">Cultura e tempo libero</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/vita-lavorativa" title="Vai a: Vita lavorativa">Vita lavorativa</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/imprese-e-commercio" title="Vai a: Imprese e commercio">Imprese e commercio</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/appalti-pubblici" title="Vai a: Appalti pubblici">Appalti pubblici</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/catasto-e-urbanistica" title="Vai a: Catasto e urbanistica">Catasto e urbanistica</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/turismo" title="Vai a: Turismo">Turismo</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/mobilita-e-trasporti" title="Vai a: Mobilità e trasporti">Mobilità e trasporti</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="https://comune.nepi.vt.it/educazione-e-formazione" title="Vai a: Educazione e formazione">Educazione e formazione</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/giustizia-e-sicurezza-pubblica" title="Vai a: Giustizia e sicurezza pubblica">Giustizia e sicurezza pubblica</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/tributi-finanze-e-contravvenzioni" title="Vai a: Tributi, finanze e contravvenzioni">Tributi, finanze e contravvenzioni</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/ambiente" title="Vai a: Ambiente">Ambiente</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/salute-benessere-e-assistenza" title="Vai a: Salute, benessere e assistenza">Salute, benessere e assistenza</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/autorizzazioni" title="Vai a: Autorizzazioni">Autorizzazioni</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/agricoltura-e-pesca" title="Vai a: Agricoltura e pesca">Agricoltura e pesca</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Novità</h3>
+<ul class="footer-list">
+<li>
+<a href="https://www.comune.nepi.vt.it/novita/1-news" title="Vai a: Notizie">
+                                                Notizie
+                                            </a>
+</li>
+<li>
+<a href="https://www.comune.nepi.vt.it/novita/2-comunicato-stampa" title="Vai a: Comunicati">
+                                                Comunicati
+                                            </a>
+</li>
+<li>
+<a href="https://www.comune.nepi.vt.it/novita/3-avviso" title="Vai a: Avvisi">
+                                                Avvisi
+                                            </a>
+</li>
+</ul>
+<h3 class="footer-heading-title">Vivere il comune</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.nepi.vt.it/luoghi" title="Vai a: Luoghi">Luoghi</a>
+</li>
+<li>
+<a href="https://comune.nepi.vt.it/eventi" title="Vai a: Eventi">Eventi</a>
+</li>
+</ul>
+</div>
+<div class="col-md-9 mt-md-4 footer-items-wrapper">
+<h3 class="footer-heading-title">Contatti</h3>
+<div class="row">
+<div class="col-md-4">
+<div class="footer-info">
+<address>
+                                                                                            Comune di Nepi<br><p>Piazza del Comune, 20 - 01036 Nepi (VT)</p>
+                                                                                                                                        Codice fiscale: 00088940564<br/>
+                                                                                                                                        P.IVA: 00088940564<br/>
+</br></address>
+                                                                                    Tel: +39076155811<br/>
+                                                                                                                            Fax: +390761557960<br/>
+                                                                                                                            Email: <a href="mailto:segreteria@comune.nepi.vt.it" title="Scrivi a: segreteria@comune.nepi.vt.it">segreteria@comune.nepi.vt.it</a><br/>
+                                                                                                                                                                            PEC: <a href="mailto:comune.nepi.vt@legalmailpa.it" title="Scrivi a: comune.nepi.vt@legalmailpa.it">comune.nepi.vt@legalmailpa.it</a><br/>
+</div>
+</div>
+<div class="col-md-4">
+<ul class="footer-list">
+<li>
+<a data-element="faq" href="/faq" title="Leggi le FAQ">Leggi le FAQ</a>
+</li>
+<li>
+<a href="/agenda-smart" title="Prenotazione appuntamento">Prenotazione appuntamento</a>
+</li>
+<li>
+<a data-element="report-inefficiency" href="/segnalazioni/segnalazione-disservizio/crea" title="Segnalazione disservizio">Segnalazione disservizio</a>
+</li>
+<li>
+<a href="/richiesta-assistenza" title="Richiesta d'assistenza">Richiesta d'assistenza</a>
+</li>
+</ul>
+</div>
+<div class="col-md-4">
+<ul class="footer-list">
+<li>
+<a href="https://nepi.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza" target='"_blank"' title="Amministrazione trasparente">Amministrazione
+                                                        trasparente</a>
+</li>
+<!-- -->
+<li>
+<a data-element="privacy-policy-link" href="/privacy" title="Informativa privacy">Informativa privacy</a>
+</li>
+<li>
+<a data-element="legal-notes" href="https://www.comune.nepi.vt.it/note-legali" title="Note legali">Note legali</a>
+</li>
+<li>
+<a data-element="accessibility-link" href="https://form.agid.gov.it/c_f868/Comune_di_Nepi/dichiarazione" target='"_blank"' title="Dichiarazione di accessibilità">Dichiarazione di
+                                                        accessibilità</a>
+</li>
+<li>
+<a href="https://www.comune.nepi.vt.it/piano-miglioramento" title="Piano di miglioramento del sito">Piano di miglioramento del sito e dei servizi
+                                                </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 mt-md-4 footer-items-wrapper">
+<h3 class="footer-heading-title">Seguici su</h3>
+<ul class="list-inline text-start social">
+<li class="list-inline-item">
+<div>
+<a aria-label="Facebook" class="p-2 text-white" href="https://www.facebook.com/ComunediNepi" target="_blank" title="Facebook">
+<svg class="icon icon-sm icon-white align-top">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-facebook">
+</use>
+</svg>
+<span class="visually-hidden">Facebook</span>
+</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="row">
+<div class="col-12 footer-items-wrapper">
+<div class="footer-bottom d-flex justify-content-between">
+<a href="https://www.comune.nepi.vt.it/mappa-del-sito" title="Mappa del sito">Mappa del sito</a>
+<p><span class="fs-5 align-middle">©</span> <a href="https://www.mycity.it/" target="_parent" title="Sito MyCity">MyCity</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script nonce="mTrrjW4SNJBksbJVfQoHh7OtGodbOiEd">
+        function showS() {
+            var a = document.querySelector("#search-display");
+            a.dispatchEvent(new Event('change'));
+        }
+    </script>
+<script src="https://maps.googleapis.com/maps/api/js?libraries=places&amp;key=AIzaSyCMQe6lO-x3pMPVNe9OqOsZxbytUfKO1JA&amp;loading=async"></script>
+</body>
+</html>

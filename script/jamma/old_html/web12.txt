@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head prefix="og: http://ogp.me/ns# dcterms: http://purl.org/dc/terms/ overheid: http://standaarden.overheid.nl/owms/">
+<meta charset="utf-8"/>
+<meta content="initial-scale=1" name="viewport"/>
+<link href="https://kansspelautoriteit.nl/nieuws/?pager_page=1" rel="next"/>
+<title>Nieuws - Kansspelautoriteit</title>
+<link href="https://kansspelautoriteit.nl/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://kansspelautoriteit.nl/favicon.png" rel="icon"/><!--[if IE]>
+            <link rel="shortcut icon" href="https://kansspelautoriteit.nl/favicon.ico" />
+          <![endif]-->
+<meta content="#ffffff" name="msapplication-TileColor"/>
+<meta content="/publish/varianten/16/favicons/256x256_shortcut-icon-ksa.png" name="msapplication-TileImage"/>
+<link href="https://kansspelautoriteit.nl/nieuws/" rel="canonical"/><!--
+      ****************************************************************************************
+      Deze website draait op het IPROX-platform van InfoProjects bv.
+      IPROX is een state-of-the-art Content Management Systeem voor omvangrijke webomgevingen.
+      Voor meer informatie, zie: http://www.infoprojects.nl en http://www.iprox.nl.
+      ****************************************************************************************
+    -->
+<meta content="IPROX.NET 4" name="generator"/>
+<link href="mailto:noreply@kansspelautoriteit.nl" rel="author"/>
+<meta content="JtnnnV02L0VsQM9Kv7eI9RJz9ENns9NBzfyK9IN8thQ" name="google-site-verification"/>
+<meta content="Nieuwsoverzicht" name="description"/><!--OWMS-Kern-->
+<meta content="https://kansspelautoriteit.nl/nieuws/" datatype="dcterms:URI" property="dcterms:identifier"/>
+<meta content="Nieuws" property="dcterms:title"/>
+<meta content="overzichtspagina" datatype="overheid:informatietype" property="dcterms:type"/>
+<meta content="nl" datatype="dcterms:RFC4646" property="dcterms:language"/>
+<meta content="2020-10-19" datatype="dcterms:W3CDTF" property="dcterms:modified"/>
+<meta content="start=2012-03-09;" datatype="dcterms:Period" property="dcterms:available"/><!--OWMS-Mantel-->
+<meta content="Nieuwsoverzicht" property="dcterms:description"/>
+<meta content="nl_NL" property="og:locale"/>
+<meta content="Nieuws" property="og:title"/>
+<meta content="article" property="og:type"/>
+<meta content="Kansspelautoriteit" property="og:site_name"/>
+<meta content="https://kansspelautoriteit.nl/nieuws/" property="og:url"/>
+<meta content="Nieuwsoverzicht" property="og:description"/>
+<link href="https://kansspelautoriteit.nl/nieuws/?rss=true" rel="alternate" title="Nieuws" type="application/rss+xml"/>
+<link href="/views/css/e585e4caed1dba3903fa4a7cbc1993b6.css" media="all" rel="stylesheet"/>
+<link class="id normalize" href="/views/css/809df3872a0c108dee2a23b60c6f6f9a.css" media="all" rel="stylesheet"/>
+<link class="id kansspelautoriteit-16dot1261" href="/views/css/f58a791f4f71a98abf6ec8d7487bac9a.css" media="all" rel="stylesheet"/>
+<link class="id kansspelautoriteit-16dot1261" href="/views/css/62c8daf1f6e1ede6d8726849da1aff3c.css" media="screen" rel="stylesheet"/>
+<link href="/views/css/bf7ed85a081a3e8984578b0485ec11f7.css" media="screen" rel="stylesheet"/>
+<link href="/views/css/1b9adc93898846023c136b1f842d7372.css" media="print" rel="stylesheet"/>
+<link href="/aspx/read.aspx?AppIdt=globalcss&amp;ItmIdts=0,5770,12266,12265,5771,15689,15683,15685,15682,15680,15679,15681,15678,15674,15673,6328,9680,10968,6233,5800,5810&amp;VldIdts=0,5811,6233,6604,6017,10939,10968,5813,10893,9887,9882,9973,6259,10397,5769,5770&amp;VarIdt=16" rel="stylesheet"/>
+<script src="/views/js/202174b17b0643ab09f96464fb87b5cf.js"></script>
+<script><!--
+window.piwikProTagmanagerId="984ec3ed-3457-4c49-89f1-92af36670811";window.piwikProTagmanagerAddress="https://kansspelautoriteit.containers.piwik.pro/";
+//--></script>
+<script src="/views/js/888619b3463251beb8b389aa8492638f.js"></script>
+<script><!--
+
+//--><!--
+          window.cookiesConsent = window.cookiesConsent<=0?window.cookiesConsent+1:window.cookiesConsent;if (window.cookiesAllowed !== null) { window.cookiesAllowed = window.cookiesAllowed } else { window.cookiesAllowed = window.cookiesConsent>=0;}
+          //--></script>
+<script src="/views/js/53b73d83c6b247023a5e3229f13fdd9e.js"></script>
+<script><!--
+var requiredFields=requiredFields||[],requiredLabels=requiredLabels||[];
+//--></script><!--Google analytics 4-->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-KDE5TH27V5"></script><!--End Google analytics 4-->
+<body class="vew-kansspelautoriteit var-kansspelautoriteit ipx-baseline rol-body main-has-layout-regular header-has-layout-header footer-has-layout-footer left-aligned-list-images lazy-loading-images" data-breakpoints='[{"className":"large","minSize":1023,"maxSize":99999},{"className":"medium","minSize":719,"maxSize":1023},{"className":"small","minSize":0,"maxSize":719}]' data-elt-breakpoints='[{ "sizes":[444, 888], "classNames":["elt-small", "elt-medium", "elt-large"], "selector": ".grid-blok" }]'><!--Google analytics 4 (noscript)-->
+<script><!--
+if(window.cookiesAllowed){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-KDE5TH27V5")}
+//--></script><!--End Google analytics 4 (noscript)-->
+<div class="canvas index" data-ipx-pagetype='{"alias":"index"}' id="canvas">
+<header data-ipx-pagetype='{"alias":"header"}'><!--googleoff: all-->
+<div class="skiplink-wrapper skiplink-forward"><a class="skiplink visuallyhidden focusable" href="#content-start" id="content-start_back">Ga naar de inhoud</a></div>
+<div class="header rol-sectie-header grid-wrapper wrapper_12">
+<div class="grid-container container_12 grid-header" data-layout='{"columns":12,"block-columns":1,"gutter":0,"padding":10,"grid-column-width":80,"DimSiz":960,"MinSiz":80,"MaxSiz":960}'>
+<div class="grid-zone grid_12 z-logo z-rol-logo is-fullwidth-zone" data-layout='{"columns":12,"DimSiz":960}' id="zone_12265_logo">
+<div class="grid-row single-elt-row has-fullwidth-elt is-fullwidth-row rol-rij-logo rol-rij-logo">
+<div class="grid-blok grid_12 rol-logo type-logo full-width" data-layout='{"id":108074,"columns":12,"DimSiz":960,"padding":10}' id="Block_108074">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_108074">
+<div class="iprox-content no-icons image"><a href="https://kansspelautoriteit.nl/"><img alt="Logo Kansspelautoriteit" class="logo-svg" src="/publish/pages/10841/ksa-logo_bigger-01.svg"/></a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-row single-elt-row rol-rij-secundaire-navigatie rol-rij-blok">
+<div class="grid-blok grid_6 prefix_6 rol-secundaire-navigatie type-secundaire-navigatie" data-layout='{"id":108077,"columns":6,"DimSiz":480,"prefix":6,"padding":10}' id="Block_108077">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_108077">
+<nav aria-labelledby="nav-title-108077" class="horizontaal-rechts sec-nav-mobile-insert-in-primnav" id="secnav-108077">
+<div class="grid-title elt-hidden-small elt-hidden-medium elt-hidden-large">
+<div class="heading-elt heading-elt-nav"><a class="secundaire-navigatie" data-nosmoothanchor="true" href="#opensecnav" id="nav-title-108077">Direct naar</a></div>
+</div>
+<div class="grid-inside menu-container">
+<ul id="opensecnav">
+<li><span class="menu-text"><a href="https://kansspelautoriteit.nl/over-ons/">Over ons</a></span>
+<li><span class="menu-text"><a href="https://kansspelautoriteit.nl/contact/">Contact</a></span>
+<li><span class="menu-text"><a href="https://koaportaal.nl/">Inlog Koa</a></span>
+<li><span class="menu-text" lang="en"><a href="https://kansspelautoriteit.nl/english/">English</a></span>
+</li></li></li></li></ul>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="zone-clear-logo"></div>
+<div class="grid-zone grid_12 z-navigatie z-rol-navigatie is-fullwidth-zone has-bgcolor has-dark-bgcolor expand-to-page" data-layout='{"columns":12,"DimSiz":960}' id="zone_12265_navigatie">
+<div class="grid-blok grid_9 rol-primaire-navigatie type-primaire-navigatie" data-layout='{"id":108072,"columns":9,"DimSiz":720,"padding":10}' id="Block_108072">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_108072">
+<nav aria-label="Hoofdrubrieken" class="bl-navbar bl-navbar-static navexpand-small navexpand-medium" data-nav-expanding="small medium" id="nav-108072">
+<div class="grid-title elt-visible-small elt-visible-medium elt-hidden-large">
+<div class="heading-elt heading-elt-nav"><button aria-controls="openprimnav" class="ipx-btn-link primaire-navigatie" id="nav-title-108072" type="button">Hoofdrubrieken</button></div>
+</div>
+<div class="grid-inside menu-container">
+<ul aria-labelledby="nav-title-108072" class="nav-eenvoudig-uitvalmenu" id="openprimnav">
+<li class="bl-navitem"><span class="menu-text"><a class="primaire-navigatie-item" href="https://kansspelautoriteit.nl/voor-zakelijke-aanbieders/" id="navitem-50120">Voor zakelijke aanbieders</a></span>
+<li class="bl-navitem"><span class="menu-text"><a class="primaire-navigatie-item" href="https://kansspelautoriteit.nl/zelf-kansspel-organiseren/" id="navitem-50119">Zelf kansspel organiseren</a></span>
+<li class="bl-navitem"><span class="menu-text"><a class="primaire-navigatie-item" href="https://kansspelautoriteit.nl/aanpak-misstanden/" id="navitem-50121">Aanpak misstanden</a></span>
+<li class="bl-navitem"><span class="menu-text"><a class="primaire-navigatie-item" href="https://kansspelautoriteit.nl/veilig-spelen/" id="navitem-50118">Voor spelers</a></span>
+<li class="bl-navitem sec-nav-item"><span class="menu-text"><a class="primaire-navigatie-item" href="https://kansspelautoriteit.nl/over-ons/" id="navitem-50244">Over ons</a></span>
+<li class="bl-navitem sec-nav-item"><span class="menu-text"><a class="primaire-navigatie-item" href="https://kansspelautoriteit.nl/contact/" id="navitem-50243">Contact</a></span>
+<li class="bl-navitem sec-nav-item"><span class="menu-text"><a class="primaire-navigatie-item" href="https://koaportaal.nl/" id="navitem-50265">Inlog Koa</a></span>
+<li class="bl-navitem sec-nav-item"><span class="menu-text" lang="en"><a class="primaire-navigatie-item" href="https://kansspelautoriteit.nl/english/" id="navitem-50245">English</a></span>
+</li></li></li></li></li></li></li></li></ul>
+</div>
+</nav>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_3 rol-servicebalk type-servicebalk full-width" data-layout='{"id":108079,"columns":3,"DimSiz":240,"padding":10}' id="Block_108079">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_108079">
+<div class="grid-inside">
+<div class="zoekveld">
+<form action="https://kansspelautoriteit.nl/uitgebreid-zoeken/" class="inline-form" id="zoeken-form-108079" method="get" name="zoeken-form-108079" novalidate=""><label class="visuallyhidden" for="zoeken-108079">Zoeken</label><input id="zoeken-108079" name="zoeken_term" placeholder="Zoeken" type="text"/><button class="zoek ipx-btn ipx-btn-neutral" type="submit"><span class="visuallyhidden">Zoeken</span></button></form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="zone-clear-navigatie"></div>
+<div class="grid-zone grid_12 z-sitepad z-rol-sitepad is-fullwidth-zone has-bgcolor has-bright-bgcolor expand-to-page" data-layout='{"columns":12,"DimSiz":960}' id="zone_12265_sitepad">
+<div class="grid-row single-elt-row has-fullwidth-elt is-fullwidth-row rol-rij-servicebalk rol-rij-blok">
+<div class="grid-blok grid_12 rol-servicebalk type-servicebalk full-width" data-layout='{"id":108081,"columns":12,"DimSiz":960,"padding":10}' id="Block_108081">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_108081">
+<div class="grid-inside">
+<nav aria-label="Broodkruimelnavigatie" class="bread-crumb elt-hidden-none">
+<div class="bread-crumb-wrapper">
+<ol class="kruimelpad" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+<li aria-current="page" class="item laatste" itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem"><a href="https://kansspelautoriteit.nl/" itemprop="item"><span itemprop="name">Home</span></a>
+<meta content="1" itemprop="position"/>
+</li></ol>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="zone-clear-sitepad"></div>
+</div>
+<div class="layout-clear clear"></div>
+</div><!--googleon: all-->
+</header>
+<main data-ipx-pagetype='{"alias":"index"}' data-pagetitle="Nieuws">
+<div id="content-start" tabindex="-1"></div>
+<div class="main rol-sectie-main grid-wrapper wrapper_12" id="content">
+<div class="grid-container container_12 grid-regular" data-layout='{"columns":12,"block-columns":1,"gutter":0,"padding":10,"grid-column-width":80,"DimSiz":960,"MinSiz":80,"MaxSiz":960}'>
+<div class="grid-zone grid_12 z-title z-rol-title is-fullwidth-zone has-bgcolor has-bright-bgcolor expand-to-page" data-layout='{"columns":12,"DimSiz":960}' id="zone_5770_title">
+<div class="grid-blok grid_12 rol-paginatitel type-titel has-titlebgcolor has-bright-titlebgcolor has-bgcolor has-bright-bgcolor" data-layout='{"columns":12,"DimSiz":960}'>
+<div class="grid-element">
+<div class="grid-edge">
+<h1 class="grid-title">Nieuws<span class="submode"></span></h1>
+</div>
+</div>
+</div><br class="end-of-zone"/>
+</div>
+<div class="zone-clear-title"></div>
+<div class="grid-zone grid_8 z-content z-rol-content" data-layout='{"columns":8,"DimSiz":640}' id="zone_5770_content">
+<div class="grid-blok grid_8 rol-formulier type-formulier" data-layout='{"columns":8,"DimSiz":640,"padding":10}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_47810">
+<div class="grid-inside">
+<h2 class="tekstbrowser">Zoeken in de index</h2>
+<form action="https://kansspelautoriteit.nl/nieuws/" class="formulier" id="index_5770" method="get" novalidate="">
+<div class="verborgen"><input name="zoeken" type="hidden" value="true"/></div>
+<fieldset id="fields_5770">
+<legend>Zoeken binnen de index</legend>
+<div class="rij mode_input text">
+<div class="label"><label for="zoeken_term">Vrij zoeken</label></div>
+<div class="invoer"><input class="input" id="zoeken_term" name="zoeken_term" type="text" value=""/></div>
+</div>
+<fieldset class="rij mode_input monthyear">
+<legend class="label"><span class="setlabel">Periode</span></legend>
+<div class="invoer">
+<div class="zoeken-daterange-monthyear">
+<div class="zoeken-daterange-year"><label for="zoeken_daterange_y">Periode jaar</label><select class="select" id="zoeken_daterange_y" name="zoeken_daterange_y">
+<option value="">Alle jaren
+                                    <option value="2012">2012
+                                    <option value="2013">2013
+                                    <option value="2014">2014
+                                    <option value="2015">2015
+                                    <option value="2016">2016
+                                    <option value="2017">2017
+                                    <option value="2018">2018
+                                    <option value="2019">2019
+                                    <option value="2020">2020
+                                    <option value="2021">2021
+                                    <option value="2022">2022
+                                    <option value="2023">2023
+                                    <option value="2024">2024
+                                    <option value="2025">2025
+                                  </option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></select>
+</div>
+<div class="zoeken-daterange-month"><label for="zoeken_daterange_m">Periode maand</label><select class="select" disabled="" id="zoeken_daterange_m" name="zoeken_daterange_m">
+<option value="">Alle maanden
+                                    <option value="01">januari
+                                    <option value="02">februari
+                                    <option value="03">maart
+                                    <option value="04">april
+                                    <option value="05">mei
+                                    <option value="06">juni
+                                    <option value="07">juli
+                                    <option value="08">augustus
+                                    <option value="09">september
+                                    <option value="10">oktober
+                                    <option value="11">november
+                                    <option value="12">december
+                                  </option></option></option></option></option></option></option></option></option></option></option></option></option></select>
+</div>
+</div>
+</div>
+</fieldset>
+</fieldset>
+<div class="knoppen knoppen-zoeken"><button class="zoeken ipx-btn ipx-btn-secondary" id="submit_index_formulier" type="submit"><span>zoeken</span></button></div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-pager type-pager pager-above" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge">
+<div class="grid-inside">
+<div class="pager pager_boven">
+<ul class="pager-list">
+<li><span aria-current="page" class="pager_step huidige"><span class="selected-item"><span class="visuallyhidden">pagina </span>1</span></span>
+<li><a class="pager_step pagina" data-page="1" href="https://kansspelautoriteit.nl/nieuws/?pager_page=1"><span class="visuallyhidden">pagina </span>2</a>
+<li><span aria-hidden="true" class="pager_step puntjes">...</span>
+<li><a class="pager_step pagina" data-page="82" href="https://kansspelautoriteit.nl/nieuws/?pager_page=82"><span class="visuallyhidden">pagina </span>83</a>
+<li><a class="pager_nav volgende" data-page="volgende" href="https://kansspelautoriteit.nl/nieuws/?pager_page=1">Volgende<span class="visuallyhidden"> pagina</span></a>
+</li></li></li></li></li></ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-resultaten type-lijst" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge">
+<div class="grid-nesting" id="results">
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15689" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15689">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/wwft-aanwijzing-toto-online/">Wwft-aanwijzing voor TOTO Online</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15689" id="item_15689">
+<div class="iprox-content iprox-date date">24 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) geeft TOTO Online B.V. (hierna TOTO Online) een aanwijzing voor het overtreden van de Wet ter voorkoming van witwassen en financieren van terrorisme, de Wwft. TOTO Online biedt in Nederland online kansspelen aan onder de merknamen TOTO en Winnitt.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15683" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15683">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/kansspelautoriteit-optimaliseert/">Kansspelautoriteit optimaliseert organisatiestructuur</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15683" id="item_15683">
+<div class="iprox-content iprox-date date">22 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>Per 1 januari 2026 krijgt de Kansspelautoriteit (Ksa) een vernieuwde Raad van Bestuur (RvB). De Ksa stapt over naar een bestuursmodel met één fulltime voorzitter en twee parttime bestuursleden. Daarnaast worden de verschillende afdelingen ondergebracht in drie directies. Deze wijziging sluit aan bij de gewijzigde strategie van de Ksa, met meer aandacht voor spelersbescherming, digitalisering en datagedreven toezicht en maakt van de Ksa een moderne, wendbare organisatie die toezicht houdt op een snel veranderende kansspelmarkt.</p>
+<p>Voorzitter Michel Groothuizen blijft in functie. De procedure voor de werving en benoeming van de twee nieuwe bestuursleden is in een vergevorderd stadium; hierover wordt later meer bekendgemaakt.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15685" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15685">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/ksa-beboet-leovegas-nakomen-zorgplicht/">Ksa beboet LeoVegas voor niet nakomen zorgplicht</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15685" id="item_15685">
+<div class="iprox-content iprox-date date">22 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) legt LeoVegas een boete op omdat het bedrijf spelers onvoldoende beschermt. Kansspelbedrijven hebben een zorgplicht en moeten spelers zoveel mogelijk beschermen tegen onmatig spelen en een kansspelverslaving. LeoVegas heeft zich wat de Ksa betreft tijdens de periode van oktober 2023 tot en met mei 2024 onvoldoende aan die zorgplicht gehouden en krijgt daarvoor een boete van €500.000.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15682" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15682">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/ksa-geeft-vbet-waarschuwing/">Ksa geeft Vbet waarschuwing voor tekortkomingen Wwft</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15682" id="item_15682">
+<div class="iprox-content iprox-date date">22 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) geeft SCGO Limited, in Nederland actief onder de naam Vbet, een waarschuwing voor tekortkomingen op het gebied van de Wet ter voorkoming van witwassen en financieren van terrorisme, de Wwft.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15680" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15680">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/kansspelautoriteit-zet-integriteit/">Kansspelautoriteit zet in op integriteit sportweddenschappen met nieuwe leidraad</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15680" id="item_15680">
+<div class="iprox-content iprox-date date">18 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>In de leidraad “<em>Inzet op integriteit’’ </em>geeft de Kansspelautoriteit (Ksa) aanbieders handvatten om te voldoen aan de verplichtingen uit de Wet op de Kansspelen (Wok) op het gebied van sportweddenschappen. Hiermee poogt de Ksa de integriteit van het aanbod van sportweddenschappen te verbeteren om zo risico’s op matchfixing te verkleinen.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15679" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15679">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/gesprekken-loterijen-mogelijk/">Gesprekken met loterijen over mogelijk misleidende wervingspraktijken bij aangaan abonnementen</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15679" id="item_15679">
+<div class="iprox-content iprox-date date">17 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) heeft gesprekken gevoerd met meerdere aanbieders van loterijen over de manieren waarop ze consumenten benaderen bij het afsluiten van abonnementen. Deze gesprekken komen voort uit een groot aantal meldingen van consumenten waarin ze aangeven dat ze de wervingspraktijken als misleidend ervaren.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15681" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15681">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/verandering-medebeleidsbepalers/">Verandering in medebeleidsbepalers na integriteitsbeoordeling</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15681" id="item_15681">
+<div class="iprox-content iprox-date date">16 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) heeft in de afgelopen periode meerdere voorgenomen besluiten kenbaar gemaakt naar aanleiding van integriteitsbeoordelingen. In drie gevallen liet de Ksa weten dat er een bindende aanwijzing zou volgen wanneer een nieuwe (mede)beleidsbepaler actief zou blijven. Na deze kennisgeving zijn alle drie de (mede)beleidsbepalers vertrokken.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15678" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15678">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/boete-joi-gaming-overtreding/">Boete voor JOI Gaming voor overtreding rolmodellenverbod op JACK’S Racing Day</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15678" id="item_15678">
+<div class="iprox-content iprox-date date">15 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) legt JOI Gaming Limited een boete van €400.000 op voor het gebruik van rolmodellen bij het maken van reclame voor JACK’S Racing Day. Het inzetten van rolmodellen in gokreclames voor bijvoorbeeld casino’s, sportweddenschappen of online kansspelen is verboden om kwetsbare doelgroepen zoals jongvolwassenen te beschermen.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15674" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15674">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/datakwaliteit-aanbieders-verbeterd/">Datakwaliteit aanbieders verbeterd door periodieke controles</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15674" id="item_15674">
+<div class="iprox-content iprox-date date">10 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>Om ervoor te zorgen dat het toezicht van de Ksa effectief is, is het van groot belang dat de data in de CDB actueel en betrouwbaar is. De Ksa voert daarom periodiek kwaliteitscontroles uit bij vergunninghouders. Bij de laatste controle in juli dit jaar werden diverse tekortkomingen geconstateerd. Lees meer over de uitgevoerde kwaliteitscontroles.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15673" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15673">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/ksa-gesprek-aanbieders-zorgplicht/">Ksa in gesprek met aanbieders over zorgplicht en uitvoering in de praktijk</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15673" id="item_15673">
+<div class="iprox-content iprox-date date">9 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>Op donderdag 4 december heeft de Kansspelautoriteit (Ksa) een rondetafelgesprek gehouden met aanbieders van online kansspelen. Het gesprek vond plaats naar aanleiding van drie recente onderzoeken die de Ksa uitvoerde in het kader van de zorgplicht. De focus lag op het verbeteren van de spelersbescherming en het uitvoeren van de zorgplicht, waarbij de Ksa de uitkomsten van de onderzoeken deelde en samen met de aanbieders drie belangrijke onderwerpen besprak.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-pager type-pager pager-below" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge">
+<div class="grid-inside">
+<div class="pager pager_onder">
+<ul class="pager-list">
+<li><span aria-current="page" class="pager_step huidige"><span class="selected-item"><span class="visuallyhidden">pagina </span>1</span></span>
+<li><a class="pager_step pagina" data-page="1" href="https://kansspelautoriteit.nl/nieuws/?pager_page=1"><span class="visuallyhidden">pagina </span>2</a>
+<li><span aria-hidden="true" class="pager_step puntjes">...</span>
+<li><a class="pager_step pagina" data-page="82" href="https://kansspelautoriteit.nl/nieuws/?pager_page=82"><span class="visuallyhidden">pagina </span>83</a>
+<li><a class="pager_nav volgende" data-page="volgende" href="https://kansspelautoriteit.nl/nieuws/?pager_page=1">Volgende<span class="visuallyhidden"> pagina</span></a>
+</li></li></li></li></li></ul>
+</div>
+</div>
+</div>
+</div>
+</div><br class="end-of-zone"/>
+</div>
+<div class="zone-clear-content"></div>
+<div class="grid-zone grid_4 z-aside z-rol-aside" data-layout='{"columns":4,"DimSiz":320}' id="zone_5770_aside">
+<div class="grid-row single-elt-row has-fullwidth-elt rol-rij-neutraal">
+<div class="grid-blok grid_4 rol-neutraal type-tekst" data-layout='{"id":55501,"columns":4,"DimSiz":320,"padding":10}' id="Block_55501">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_55501">
+<div class="grid-title">
+<h2>Ontvang elke maand het belangrijkste kansspelnieuws</h2>
+</div>
+<div class="grid-inside description-inside">
+<div class="iprox-content iprox-rich-content description">
+<p>Schrijf u in voor de <a class="externLink" href="https://www.kansspelautoriteit.nl/nieuwsbrieven/nieuwsbrief/">nieuwsbrief Kansspelautoriteit</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="zone-clear-aside"></div>
+</div>
+<div class="layout-clear clear"></div>
+</div>
+</main>
+<footer data-ipx-pagetype='{"alias":"footer"}'><!--googleoff: all-->
+<div class="footer rol-sectie-footer grid-wrapper wrapper_12">
+<div class="grid-container container_12 grid-footer" data-layout='{"columns":12,"block-columns":1,"gutter":0,"padding":10,"grid-column-width":80,"DimSiz":960,"MinSiz":80,"MaxSiz":960}'>
+<div class="grid-zone grid_12 z-afzender z-rol-afzender is-fullwidth-zone" data-layout='{"columns":12,"DimSiz":960}' id="zone_12266_afzender">
+<div class="grid-row single-elt-row has-fullwidth-elt is-fullwidth-row rol-rij-neutraal">
+<div class="grid-blok grid_12 rol-neutraal type-tekst" data-layout='{"id":106759,"columns":12,"DimSiz":960,"padding":10}' id="Block_106759">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_106759">
+<div class="grid-inside description-inside">
+<div class="iprox-content iprox-rich-content description">
+<p><strong>Kansspelautoriteit </strong><em>Veilig spelen</em></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="zone-clear-afzender"></div>
+<div class="grid-zone grid_12 z-content z-rol-content is-fullwidth-zone" data-layout='{"columns":12,"DimSiz":960}' id="zone_12266_content">
+<div class="grid-blok grid_3 rol-neutraal type-lijst" data-layout='{"id":106696,"columns":3,"DimSiz":240,"padding":10}' id="Block_106696">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_106696">
+<div class="grid-title">
+<h2>Meer info</h2>
+</div>
+<div class="grid-inside">
+<ul class="iprox-content list">
+<li class="entry ipx-pt-landingspagina" data-ipx-id="6328"><span class="li-content"><a class="siteLink" href="https://kansspelautoriteit.nl/gemeenten-kansspelen/">Voor gemeenten</a></span>
+<li class="entry ipx-pt-artikel" data-ipx-id="9680"><span class="li-content"><a class="siteLink" href="https://kansspelautoriteit.nl/toegankelijkheid/">Toegankelijkheid</a></span>
+<li class="entry ipx-pt-landingspagina" data-ipx-id="10968"><span class="li-content"><a class="siteLink" href="https://kansspelautoriteit.nl/over-ons/privacyverklaring/">Privacyverklaring</a></span>
+<li class="entry ipx-pt-artikel" data-ipx-id="6233"><span class="li-content"><a class="siteLink" href="https://kansspelautoriteit.nl/informatie-cookies/">Cookies</a></span>
+<li class="entry ipx-pt-artikel" data-ipx-id="5800"><span class="li-content"><a class="siteLink" href="https://kansspelautoriteit.nl/disclaimer/">Disclaimer</a></span>
+<li class="entry ipx-pt-sitemap" data-ipx-id="5810"><span class="li-content"><a class="siteLink" href="https://kansspelautoriteit.nl/sitemap/">Sitemap</a></span>
+<li class="entry"><span class="li-content"><a class="externLink" href="https://kansspelautoriteit.nl/nieuws/?rss=true">RSS</a></span>
+</li></li></li></li></li></li></li></ul>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_3 rol-volg-ons type-volg-ons" data-layout='{"id":106764,"columns":3,"DimSiz":240,"padding":10}' id="Block_106764">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_106764">
+<div class="grid-title">
+<h2>Volg ons</h2>
+</div>
+<div class="grid-inside">
+<div class="social-buttons">
+<div class="social-button social-button-has-aka social-button-facebook"><a href="https://www.facebook.com/kansspelautoriteit/"><span class="social-button-text">Facebook</span></a></div>
+<div class="social-button social-button-has-aka social-button-linkedin"><a href="https://www.linkedin.com/company/de-kansspelautoriteit"><span class="social-button-text">LinkedIn</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_6 rol-neutraal type-tekst" data-layout='{"id":106708,"columns":6,"DimSiz":480,"padding":10}' id="Block_106708">
+<div class="grid-element">
+<div class="grid-edge" data-id="PagCls_106708">
+<div class="grid-title">
+<h2>Contact met ons opnemen?</h2>
+</div>
+<div class="grid-inside description-inside">
+<div class="iprox-content iprox-rich-content description">
+<p>Maak gebruik van ons <a class="siteLink ptlandingspagina" href="https://kansspelautoriteit.nl/contact/probleem-melden/">contactformulier</a> of bel de informatielijn op werkdagen tussen 9.00 - 13.00 uur via <a href="tel:0703021300">070 302 13 00</a>, keuze 1.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="zone-clear-content"></div>
+</div>
+<div class="layout-clear clear"></div>
+</div><!--googleon: all-->
+</footer>
+</div>
+<script><!--
+var itmIdt="5770",envIdt="2",varIdt="16";
+//--></script>
+<script src="/views/js/c3e85c4d43f32abee8c8aa121729f222.js"></script>
+<script src="/aspx/read.aspx?AppIdt=reference-lists&amp;SitIdt=24"></script>
+<script src="/views/js/ac5c56060a7d5e43a1b5566c86a23c9c.js"></script>
+<script class="strict" src="/views/js/e910431609b81b40f42013ba683026f0.js"></script>
+<script src="/views/js/20319ac9547c859583200a2da165924d.js"></script>
+<script class="id kansspelautoriteit" src="/views/js/bc85a6817a6bb9d73bd0f7f9af05cab3.js"></script>
+<script src="/views/js/39bf423d2ba5e677f590a7ae6eda5208.js"></script>
+<script><!--
+window.cookiesAllowed&&document.write(unescape("%3Cscript src='/views/pagetypes/googleanalytics/js/gua.js' type='text/javascript'%3E%3C/script%3E"));
+//--></script><!--Start Piwik pro tag manager-->
+<script src="/views/js/c9da210932dec87a71780327b5483318.js"></script><!--End Piwik pro tag manager--><!--Siteimprove analytics disabled: no id defined--></body></head></html>

@@ -1,0 +1,316 @@
+		token: "1b1c5d81da",
+                        309 notizie trovate in ordine di pubblicazione
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2021/01/avviso_manifestazione_interesse.png" title="avviso_manifestazione_interesse"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">25 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/cessione-gratuita-di-piante-di-ulivo-avviso-di-manifestazione-di-interesse-per-i-cittadini/">
+<h3 class="h5 card-title u-grey-light">Cessione gratuita di piante di ulivo: avviso di manifestazione di interesse per i cittadini</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Il Comune di Soriano nel Cimino promuove un'iniziativa di cittadinanza attiva ed economia circolare verde.                     </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Allerta Gialla Protezione Civile" class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2025/05/allerta-gialla-protezione-civile.jpg" title="allerta-gialla-protezione-civile"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        COMUNICATI                    </span>
+<span class="data">24 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/avviso-allerta-meteo-dalla-protezione-civile-del-24-giugno-2026/">
+<h3 class="h5 card-title u-grey-light">Avviso Allerta meteo dalla Protezione Civile del 24 Giugno 2026</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        E' stata emessa un'allerta meteo gialla con con validità dal pomeriggio di oggi, Mercoledì 24/06/2026 con validità dal pomeriggio di oggi, mercoledì 24/06/2026 e per le successive 3-6 ore
+                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Allerta Gialla Protezione Civile" class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2025/05/allerta-gialla-protezione-civile.jpg" title="allerta-gialla-protezione-civile"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        COMUNICATI                    </span>
+<span class="data">22 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/avviso-allerta-meteo-dalla-protezione-civile-del-22-giugno-2026/">
+<h3 class="h5 card-title u-grey-light">Avviso Allerta meteo dalla Protezione Civile del 22 Giugno 2026</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        E' stata emessa un'allerta meteo gialla con con validità dal pomeriggio di oggi, lunedì 22/06/2026 per le successive 3-6 ore e dal pomeriggio di domani, martedì 23/06/2026 per le successive 3-6 ore.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2026/06/centri-estivi-2026-soriano.jpg" title="centri estivi 2026 soriano"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">17 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/avviso-centri-estivi-2026-erogazione-contributo-alle-famiglie/">
+<h3 class="h5 card-title u-grey-light">Avviso centri estivi 2026: erogazione contributo alle famiglie</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        L'amministrazione Comunale vuole incentivare la frequenza ai centri estivi presenti sul territorio, erogando un contributo di massimo 100€ per ogni minore frequentante.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2022/02/parrucche.jpg" title="parrucche"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">16 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/contributi-parrucche-2026-approvato-il-secondo-avviso-pubblico-della-asl-viterbo/">
+<h3 class="h5 card-title u-grey-light">Contributi parrucche 2026: approvato il secondo avviso pubblico della ASL Viterbo</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Il Direttore Generale della ASL di Viterbo, con deliberazione n. 1238 del 12/06/2026, ha ufficialmente approvato il secondo avviso dell'anno per l'erogazione di contributi economici destinati all'acquisto di parrucche.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2026/06/Fitofarmaci_soriano.webp" title="Fitofarmaci_soriano"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        COMUNICATI                    </span>
+<span class="data">16 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/uso-sostenibile-dei-prodotti-fitosanitari-una-guida-e-un-appello-alla-cittadinanza-per-la-tutela-della-salute-e-dellambiente/">
+<h3 class="h5 card-title u-grey-light">Uso sostenibile dei prodotti fitosanitari: una guida e un appello alla cittadinanza per la tutela della salute e dell’ambiente</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Uso sostenibile prodotti fitosanitari: regole, divieti e obblighi in vigore per il periodo estivo. Leggi la guida per tutelare la salute e l'ambiente e il regolamento allegato.                     </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2026/06/scuolabus-soriano.png" title="scuolabus soriano"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        COMUNICATI                    </span>
+<span class="data">12 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/trasporto-scolastico-2026-2027-apertura-iscrizioni/">
+<h3 class="h5 card-title u-grey-light">Trasporto Scolastico 2026/2027: Apertura Iscrizioni</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Si informa la cittadinanza che sono ufficialmente aperte le iscrizioni al servizio di trasporto scolastico per l’anno scolastico 2026/2027. Il servizio è rivolto agli alunni di tutte le scuole di ogni ordine e grado del Comune di Soriano nel Cimino.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2022/05/imu.jpg" title="imu"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">11 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/imu-2026-scadenza-acconto-il-16-giugno/">
+<h3 class="h5 card-title u-grey-light">IMU 2026: Scadenza Acconto il 16 Giugno</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Si informa la cittadinanza che il 16 giugno 2026 scade il termine per il versamento della prima rata (acconto) dell'Imposta Municipale Propria (IMU) per l'anno in corso.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2021/01/ordinanza_sindaco_640x480-1.jpg" title="Ordinanza del Sindaco"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        COMUNICATI                    </span>
+<span class="data">08 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/avviso-di-mancata-erogazione-acqua-e-chiusura-scuola-dellinfanzia-domenico-patrizi-per-il-giorno-9-giugno-2026/">
+<h3 class="h5 card-title u-grey-light">Avviso di mancata erogazione acqua e chiusura Scuola dell’infanzia “Domenico Patrizi” per il giorno 9 Giugno 2026</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Si informa la cittadinanza che con Ordinanza Sindacale  n. 105 del 08/06/2026, è disposta la sospensione delle attività didattiche della Scuola dell'Infanzia "Domenico Patrizi" (sita in Via S. David) per martedì 9 giugno 2026.                     </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2026/06/Logo_Poste_Italiane.svg-scaled.png" title="Poste Italiane"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        COMUNICATI                    </span>
+<span class="data">08 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/richiesta-e-rinnovo-passaporto-direttamente-allufficio-postale-di-soriano-nel-cimino/">
+<h3 class="h5 card-title u-grey-light">Richiesta e rinnovo passaporto direttamente all’Ufficio Postale di Soriano nel Cimino</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Si informa la cittadinanza che, a seguito della comunicazione ufficiale da parte di Poste Italiane SpA, presso l’Ufficio Postale di Piazza della Repubblica 8 è attivo il nuovo servizio per la richiesta e il rinnovo del passaporto elettronico.                     </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2026/06/CENTRI-ESTIVI-2026-SORIANO-NEL-CIMINO.jpg" title="CENTRI ESTIVI 2026 SORIANO NEL CIMINO"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">06 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/avviso-pubblico-centri-estivi-2026-rivolto-agli-organizzatori/">
+<h3 class="h5 card-title u-grey-light">Avviso Pubblico Centri Estivi 2026 rivolto agli organizzatori</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Avviso rivolto agli organizzatori nel territorio del Comune di Soriano nel Cimino per l'imminente apertura dei centri estivi.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Opendayciesoriano" class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2026/02/opendayciesoriano.jpg" title="opendayciesoriano"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">05 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/4-luglio-2026-open-day-per-il-rilascio-di-carta-di-identita-elettronica-riservato-ai-soli-residenti/">
+<h3 class="h5 card-title u-grey-light">4 Luglio 2026 – Open Day per il rilascio di Carta di identità elettronica riservato ai soli residenti</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Si informa che, in base al Regolamento UE 2019/1157, tutte le carte d’identità cartacee cesseranno di essere valide il 4 agosto 2026 salvo proroghe, anche se la scadenza indicata sul documento è successiva.                     </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<img class="rounded-top img-fluid img-responsive" src="https://comune.sorianonelcimino.vt.it/wp-content/uploads/2026/06/arera.png" title="arera"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">03 MAR 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.sorianonelcimino.vt.it/novita/bonus-sociale-rifiuti-tari-info-e-modalita-di-riconoscimento-automatico-delle-agevolazioni/">
+<h3 class="h5 card-title u-grey-light">Bonus Sociale Rifiuti (TARI): info e modalità di riconoscimento automatico delle agevolazioni</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Il Comune di Soriano nel Cimino informa la cittadinanza che è attivo il Bonus Sociale Rifiuti per le famiglie in condizioni di disagio economico.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">

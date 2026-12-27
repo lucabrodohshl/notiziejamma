@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<base href="https://comune.civitelladagliano.vt.it/"/>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="user-scalable=no, initial-scale=1.0, maximum-scale=1.0" name="viewport"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<title>Civitella d'Agliano</title>
+<meta content="" name="keywords"/>
+<meta content="" name="description"/>
+<meta content="We-COM S.r.l" name="author"/>
+<meta content="Civitella d'Agliano" name="title"/>
+<meta content="Global" name="distribution"/>
+<!-- Latest compiled and minified CSS -->
+<link crossorigin="anonymous" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" rel="stylesheet"/>
+<!-- Latest compiled and minified JavaScript -->
+<script crossorigin="anonymous" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+</head>
+<body>
+<div class="container">
+<div class="jumbotron">
+<a href="https://comune.civitelladagliano.vt.it/"><h1>Civitella d'Agliano</h1></a>
+<h1 class="big">#404</h1>
+<h2 class="big">Pagina non trovata</h2>
+<p class="lead">La pagina che stai cercando non è attualmente disponibile per la visualizzazione.</p>
+<p>
+        È possibile che la pagina sia stata spostata o rinominata. È possibile utilizzare il pulsante <a href="javascript:history.go(-1)"><strong>indietro</strong></a> del browser per tornare alla pagina precedente, andare alla home page, oppure è possibile sfogliare o cercare le informazioni che stai cercando.
+        </p>
+<p><a class="btn btn-lg btn-success" href="https://comune.civitelladagliano.vt.it/" role="button">Torna alla Home</a></p>
+</div>
+</div>
+</body>
+</html>

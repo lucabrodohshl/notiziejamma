@@ -1,0 +1,55 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="_BmE_xm6SGDamh6JGTS7Yo0M1sXD-ym0-Z9mFOfOFSQ" name="google-site-verification"/>
+<meta content="zaJSli+klW1cpgMr1HvTDjwbtPRNYN15Iq5Q3rgQaT4=" name="verify-v1"/>
+<meta content="0; url=https://www.pagcor.ph/index.php" http-equiv="refresh"/>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<title>PAGCOR Official website</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="The official website of the Philippine Amusement and Gaming Corporation – www.pagcor.ph - is the main source of online information about the agency." name="description">
+<meta content="casino filipino,pagcor casinos,casino filipino website, casino filipino manila,manila casinos,pagcor,pagcor website,pagcor philippines,www.pagcor.ph,pagcor.ph,philippine amusement and gaming corporation,pagcor city,pagcor philippines government,wanders pagcor,pagcor website government" name="keywords"/>
+<link href="https://www.pagcor.ph/images/favicon.ico" rel="shortcut icon" type="image/x-icon"/>
+<style type="text/css">
+<!--
+body {
+	font: 100% Verdana, Arial, Helvetica, sans-serif;
+	background: #fff;
+	margin-top: 30px; /* it's good practice to zero the margin and padding of the body element to account for differing browser defaults */
+	padding: 0;
+	text-align: center; /* this centers the container in IE 5* browsers. The text is then set to the left aligned default in the #container selector */
+	color: #000000;
+}
+.oneColLiqCtr #container {
+	width: 50%;  /* this will create a container 80% of the browser width */
+	background: #FFFFFF;
+	margin: 0 auto; /* the auto margins (in conjunction with a width) center the page */
+	
+}
+
+-->
+</style></meta></head>
+<!-- <body class="oneColLiqCtr">
+
+<div id="container">
+  
+    <br/>
+    <img src="http://www.pagcor.ph/images/img-pagcor-logo-thumb.png" border="0" /><br/><br/>
+    <img src="http://www.pagcor.ph/images/img-notice-new-coast-hotel.jpg" width="100%" border="0" />
+    </p> -->
+<!-- end #container </div>-->
+<!--<div id="container">
+  
+    <br/><br/>
+    <img src="http://www.pagcor.ph/images/img-pagcor-logo-thumb.png" border="0" />
+    <h1>For best viewing use:</h1>
+    <img src="http://www.pagcor.ph/images/img-logo-ff.jpg" border="0" width="50%"/>
+    <h1>Firefox  Chrome Safari</h1>
+    <p>The page will redirect in .......<img src="http://www.pagcor.ph/images/preloader.gif" width="30" /></p>
+	
+</div>-->
+
+</html>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"a1e8eb0aa61c46619be11204b45db285","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a064f34a1ef7edbf',t:'MTc4MDU1NTI3MA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>

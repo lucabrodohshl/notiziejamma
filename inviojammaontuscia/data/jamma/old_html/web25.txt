@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>WLA Association News</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="telephone=no" name="format-detection"/>
+<link href="/vendor/cubeportfolio/css/cubeportfolio.min.css" rel="stylesheet" type="text/css"/>
+<link href="/vendor/slick-carousel/slick/slick.css" rel="stylesheet" type="text/css"/>
+<script data-blockingmode="auto" data-cbid="e73d2180-4e16-4d01-a5e9-42c98475ab19" id="Cookiebot" src="https://consent.cookiebot.com/uc.js" type="text/javascript"></script>
+<script src="/vendor/jquery/dist/jquery.min.js"></script>
+<script src="/vendor/jquery-migrate/dist/jquery-migrate.min.js"></script>
+<script src="/vendor/popper.js/dist/umd/popper.min.js"></script>
+<script src="/vendor/bootstrap/bootstrap.min.js"></script>
+<link href="/vendor/mosaic/jquery.mosaic.css" rel="stylesheet" type="text/css"/>
+<script src="/vendor/mosaic/jquery.mosaic.js" type="text/javascript"></script>
+<link href="/vendor/lightbox/css/lightbox.css" rel="stylesheet" type="text/css"/>
+<script src="/vendor/lightbox/js/lightbox.js" type="text/javascript"></script>
+<script src="/vendor/hs-megamenu/src/hs.megamenu.js"></script>
+<script src="/vendor/slick-carousel/slick/slick.min.js"></script>
+<script src="/vendor/cubeportfolio/js/jquery.cubeportfolio.min.js"></script>
+<script src="/vendor/theme/hs.core.js"></script>
+<script src="/vendor/theme/components/hs.header.js"></script>
+<script src="/vendor/theme/theme.min.js"></script>
+<script src="/vendor/theme/components/hs.unfold.js"></script>
+<script src="/vendor/theme/helpers/hs.focus-state.js"></script>
+<script src="/vendor/theme/components/hs.show-animation.js"></script>
+<link href="/assets/styles/app/main.min.css?v=202605221" rel="stylesheet" type="text/css"/>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+              new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+          })(window,document,'script','dataLayer','GTM-NG2DS8F');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-NG2DS8F" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="header">
+<div class="header__shadow">
+<div class="container-xxl">
+<header class="u-header u-header--modern u-header--bordered js-sticky-block u-header--sticky-top header--white px-2 px-lg-0 d-print-none" id="header">
+<div class="u-header__section container-xxl">
+<div id="logoAndNav">
+<nav class="js-mega-menu navbar navbar-expand-lg u-header__navbar">
+<a aria-label="WLA" class="navbar-brand u-header__navbar-brand yoo__no-border m-0 p-0" href="/">
+<img class="header__logo" src="https://world-lotteries.org/volumes/content-images/Asset-1.svg"/>
+</a>
+<div class="collapse navbar-collapse u-header__navbar-collapse py-0" id="navBar">
+<ul class="navbar-nav u-header__navbar-nav list-unstyled">
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-duration="1s" data-animation-in="slideIn" data-animation-out="slideOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/about-us" id="PagesMegaMenu">
+                                    About Us
+                                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/about-us/introducing-the-wla">
+<span class="u-header__sub-menu-title">The World Lottery Association</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/introducing-the-wla/what-we-do">
+<span>What we do </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/introducing-the-wla/code-of-conduct">
+<span>WLA Code of Conduct </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/introducing-the-wla/by-laws">
+<span>WLA By-laws </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/about-us/committees">
+<span class="u-header__sub-menu-title">Committees</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/committees/executive-committee">
+<span>Executive Committee </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/committees/supporting-committees">
+<span>Supporting Committees </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/about-us/awards">
+<span class="u-header__sub-menu-title">Awards</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/awards/guy-simonis-lifetime-achievement-award">
+<span>Guy Simonis Lifetime Achievement Award </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/awards/jean-jorgensen-merit-award">
+<span>Jean Jorgensen Merit Award </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/awards/wla-advertising-awards">
+<span>WLA Advertising Awards </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/awards/responsible-gaming-awards">
+<span>Responsible Gaming Awards </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/about-us/contact">
+<span class="u-header__sub-menu-title">Contact form</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-duration="1s" data-animation-in="slideIn" data-animation-out="slideOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/events-education" id="PagesMegaMenu">
+                                    Events
+                                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/events-education/events-calendar">
+<span class="u-header__sub-menu-title">Calendar</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/events-education/academy">
+<span class="u-header__sub-menu-title">Academy</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/events-education/academy/seminars">
+<span>Seminars </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/events-education/academy/scholarships">
+<span>Scholarships </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://publications.world-lotteries.org/world-lottery-summit" target="_blank">
+<span class="u-header__sub-menu-title">World Lottery Summit</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-duration="1s" data-animation-in="slideIn" data-animation-out="slideOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/stakeholders" id="PagesMegaMenu">
+                                    Stakeholders
+                                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/stakeholders/membership">
+<span class="u-header__sub-menu-title">Membership</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/how-to-join">
+<span>How to join </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/benefits-of-membership">
+<span>Benefits </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/lottery-members">
+<span>Regular Members </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/associate-members">
+<span>Associate Members </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/honorary-members">
+<span>Honorary Members </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/stakeholders/contributors">
+<span class="u-header__sub-menu-title">Contributors</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/contributors/platinum-contributors">
+<span>Platinum Contributors </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/contributors/gold-contributors">
+<span>Gold Contributors </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/stakeholders/partners">
+<span class="u-header__sub-menu-title">Partners</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/partners/regional-associations">
+<span>Regional Associations </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/partners/ulis">
+<span>ULIS </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-duration="1s" data-animation-in="slideIn" data-animation-out="slideOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/services" id="PagesMegaMenu">
+                                    Services
+                                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/services/industry-standards">
+<span class="u-header__sub-menu-title">Industry Standards</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/industry-standards/responsible-gaming">
+<span>Responsible Gaming </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://publications.world-lotteries.org/responsible-gaming" target="_blank">
+<span>Responsible Gaming updates</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/industry-standards/security-and-risk-management-2">
+<span>Security &amp; Risk Management </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://publications.world-lotteries.org/security-and-risk-management" target="_blank">
+<span>Security &amp; Risk Management updates</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/services/combatting-illegal-operators">
+<span class="u-header__sub-menu-title">Combatting illegal operators</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://publications.world-lotteries.org/combating-illegal-lotteries-and-betting-committee" target="_blank">
+<span>Combating Illegal Lotteries and Betting Committee (CILBC)</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/combatting-illegal-operators/scam-protection">
+<span>Scam Protection </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/services/sports-integrity">
+<span class="u-header__sub-menu-title">Sports Integrity</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://publications.world-lotteries.org/betting-integrity-for-sport-and-horse-racing-committee" target="_blank">
+<span>Betting Integrity on Sports &amp; Horse Racing Committee</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-duration="1s" data-animation-in="slideIn" data-animation-out="slideOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/news-publications" id="PagesMegaMenu">
+                                    News &amp; Publications
+                                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/news-publications/publications-and-key-updates">
+<span class="u-header__sub-menu-title">Publications and Key Updates</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://publications.world-lotteries.org/" target="_blank">
+<span>Publications</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/insights/news/association-news" target="_blank">
+<span>Key Updates</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/news-publications/data-compendium">
+<span class="u-header__sub-menu-title">Compendium</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/news-publications/data-compendium/compendium-reports">
+<span>Data Compendium Reports <span class="blitz-inject" data-blitz-id="1" data-blitz-params="entryId=69659" data-blitz-property="" data-blitz-uri="/_dynamic_include_282240641" id="blitz-inject-1"><i class="fas fa-lock"></i></span></span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/news-publications/data-compendium/regular-member-entries">
+<span>Regular Member Entries <span class="blitz-inject" data-blitz-id="2" data-blitz-params="entryId=224605" data-blitz-property="" data-blitz-uri="/_dynamic_include_2811581888" id="blitz-inject-2"><i class="fas fa-lock"></i></span></span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/news-publications/data-compendium/charts-and-tables">
+<span>Charts and Tables </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/news-publications/download-center">
+<span class="u-header__sub-menu-title">Downloads</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-duration="1s" data-animation-in="slideIn" data-animation-out="slideOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/good-causes" id="PagesMegaMenu">
+                                    Good Causes
+                                    
+                                </a>
+</li>
+</ul>
+</div>
+<div class="nav__member-hamburger">
+<a aria-controls="sidebarContent" aria-expanded="false" aria-haspopup="true" class="nav__member-show" data-unfold-animation-in="fadeInRight" data-unfold-animation-out="fadeOutRight" data-unfold-duration="500" data-unfold-event="click" data-unfold-hide-on-scroll="false" data-unfold-target="#sidebarContent" data-unfold-type="css-animation" role="button">
+<span class="blitz-inject" data-blitz-id="3" data-blitz-params="" data-blitz-property="" data-blitz-uri="/_dynamic_include_3273861036" id="blitz-inject-3"><img alt="Login" src="/assets/images/login.svg"/></span>
+</a>
+</div>
+<aside class="special-navigation">
+<div class="text-right">
+<a aria-controls="sidebarContent" aria-expanded="false" aria-haspopup="true" class="special-navigation__close" data-unfold-animation-in="fadeInRight" data-unfold-animation-out="fadeOutRight" data-unfold-duration="500" data-unfold-event="click" data-unfold-hide-on-scroll="false" data-unfold-target="#sidebarContent" data-unfold-type="css-animation" role="button">
+<img src="/assets/images/open.svg"/>
+</a>
+</div>
+<nav class="js-mega-menu navbar navbar--mobile navbar-expand-lg u-header__navbar d-lg-none">
+<div class="navbar-collapse u-header__navbar-collapse py-0" id="navBar">
+<ul class="navbar-nav u-header__navbar-nav list-unstyled">
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-in="fadeInUp" data-animation-out="fadeOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/about-us" id="PagesMegaMenu">
+                            About Us
+                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="nav-link u-header__sub-menu-nav-link px-0 yoo__no-border" href="https://world-lotteries.org/about-us">
+<span class="u-header__sub-menu-title yoo__no-border">About Us</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/about-us/introducing-the-wla">
+<span class="u-header__sub-menu-title">The World Lottery Association</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/introducing-the-wla/what-we-do">
+<span>What we do </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/introducing-the-wla/code-of-conduct">
+<span>WLA Code of Conduct </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/introducing-the-wla/by-laws">
+<span>WLA By-laws </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/about-us/committees">
+<span class="u-header__sub-menu-title">Committees</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/committees/executive-committee">
+<span>Executive Committee </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/committees/supporting-committees">
+<span>Supporting Committees </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/about-us/awards">
+<span class="u-header__sub-menu-title">Awards</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/awards/guy-simonis-lifetime-achievement-award">
+<span>Guy Simonis Lifetime Achievement Award </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/awards/jean-jorgensen-merit-award">
+<span>Jean Jorgensen Merit Award </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/awards/wla-advertising-awards">
+<span>WLA Advertising Awards </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/about-us/awards/responsible-gaming-awards">
+<span>Responsible Gaming Awards </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/about-us/contact">
+<span class="u-header__sub-menu-title">Contact form</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-in="fadeInUp" data-animation-out="fadeOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/events-education" id="PagesMegaMenu">
+                            Events
+                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="nav-link u-header__sub-menu-nav-link px-0 yoo__no-border" href="https://world-lotteries.org/events-education">
+<span class="u-header__sub-menu-title yoo__no-border">Events</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/events-education/events-calendar">
+<span class="u-header__sub-menu-title">Calendar</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/events-education/academy">
+<span class="u-header__sub-menu-title">Academy</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/events-education/academy/seminars">
+<span>Seminars </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/events-education/academy/scholarships">
+<span>Scholarships </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/events-education/world-lottery-summit">
+<span class="u-header__sub-menu-title">World Lottery Summit</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-in="fadeInUp" data-animation-out="fadeOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/stakeholders" id="PagesMegaMenu">
+                            Stakeholders
+                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="nav-link u-header__sub-menu-nav-link px-0 yoo__no-border" href="https://world-lotteries.org/stakeholders">
+<span class="u-header__sub-menu-title yoo__no-border">Stakeholders</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/stakeholders/membership">
+<span class="u-header__sub-menu-title">Membership</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/how-to-join">
+<span>How to join </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/benefits-of-membership">
+<span>Benefits </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/lottery-members">
+<span>Regular Members </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/associate-members">
+<span>Associate Members </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/membership/honorary-members">
+<span>Honorary Members </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/stakeholders/contributors">
+<span class="u-header__sub-menu-title">Contributors</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/contributors/platinum-contributors">
+<span>Platinum Contributors </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/contributors/gold-contributors">
+<span>Gold Contributors </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/stakeholders/partners">
+<span class="u-header__sub-menu-title">Partners</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/partners/regional-associations">
+<span>Regional Associations </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/stakeholders/partners/ulis">
+<span>ULIS </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-in="fadeInUp" data-animation-out="fadeOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/services" id="PagesMegaMenu">
+                            Services
+                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="nav-link u-header__sub-menu-nav-link px-0 yoo__no-border" href="https://world-lotteries.org/services">
+<span class="u-header__sub-menu-title yoo__no-border">Services</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/services/industry-standards">
+<span class="u-header__sub-menu-title">Industry Standards</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/industry-standards/responsible-gaming">
+<span>Responsible Gaming </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/industry-standards/responsible-gaming-updates">
+<span>Responsible Gaming updates </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/industry-standards/security-and-risk-management-2">
+<span>Security &amp; Risk Management </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/industry-standards/security-risk-management-updates">
+<span>Security &amp; Risk Management updates </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/services/combatting-illegal-operators">
+<span class="u-header__sub-menu-title">Combatting illegal operators</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/combatting-illegal-operators/combating-illegal-lotteries-and-betting-committee-cilbc">
+<span>Combating Illegal Lotteries and Betting Committee (CILBC) </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/combatting-illegal-operators/scam-protection">
+<span>Scam Protection </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/services/sports-integrity">
+<span class="u-header__sub-menu-title">Sports Integrity</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/services/sports-integrity/betting-integrity-on-sports-horse-racing-committee">
+<span>Betting Integrity on Sports &amp; Horse Racing Committee </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-in="fadeInUp" data-animation-out="fadeOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/news-publications" id="PagesMegaMenu">
+                            News &amp; Publications
+                                                            <i class="fa fa-angle-down u-header__nav-link-icon"></i>
+</a>
+<div aria-labelledby="PagesMegaMenu" class="hs-mega-menu w-100 u-header__sub-menu">
+<div class="hs-mega-menu__container">
+<div class="u-header__mega-menu-wrapper-v1">
+<ul class="row list-unstyled u-header__mega-menu-list">
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="nav-link u-header__sub-menu-nav-link px-0 yoo__no-border" href="https://world-lotteries.org/news-publications">
+<span class="u-header__sub-menu-title yoo__no-border">News &amp; Publications</span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/news-publications/publications-and-key-updates">
+<span class="u-header__sub-menu-title">Publications and Key Updates</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/news-publications/publications-and-key-updates/publications">
+<span>Publications </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/news-publications/publications-and-key-updates/key-updates">
+<span>Key Updates </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/news-publications/data-compendium">
+<span class="u-header__sub-menu-title">Compendium</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/news-publications/data-compendium/compendium-reports">
+<span>Data Compendium Reports <span class="blitz-inject" data-blitz-id="4" data-blitz-params="entryId=69659" data-blitz-property="" data-blitz-uri="/_dynamic_include_282240641" id="blitz-inject-4"><i class="fas fa-lock"></i></span></span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/news-publications/data-compendium/regular-member-entries">
+<span>Regular Member Entries <span class="blitz-inject" data-blitz-id="5" data-blitz-params="entryId=224605" data-blitz-property="" data-blitz-uri="/_dynamic_include_2811581888" id="blitz-inject-5"><i class="fas fa-lock"></i></span></span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+<li>
+<a class="nav-link u-header__sub-menu-nav-link px-0" href="https://world-lotteries.org/news-publications/data-compendium/charts-and-tables">
+<span>Charts and Tables </span>
+<i class="fas fa-angle-right"></i>
+</a>
+</li>
+</ul>
+</li>
+<li class="col-sm-6 col-lg-3 u-header__mega-menu-col mb-3 mb-lg-0">
+<a class="u-header__sub-menu-title-link" href="https://world-lotteries.org/news-publications/download-center">
+<span class="u-header__sub-menu-title">Downloads</span>
+</a>
+<ul class="list-unstyled nav__third-level">
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item hs-has-mega-menu u-header__nav-item" data-animation-in="fadeInUp" data-animation-out="fadeOut" data-event="hover" data-position="right">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link u-header__nav-link" href="https://world-lotteries.org/good-causes" id="PagesMegaMenu">
+                            Good Causes
+                            
+                        </a>
+</li>
+</ul>
+</div>
+</nav>
+<div class="divider d-md-none"></div>
+<div class="row mt-4 px-5">
+<div class="col-12">
+</div>
+<div class="col-12">
+<div class="input-group">
+<input class="form-control py-2 border-right-0 border special-navigation__search-input" placeholder="Search" type="search"/>
+<div class="input-group-append">
+<div class="input-group-text" id="btnGroupAddon2">
+<a class="special-navigation__search-button" role="button">
+<i class="fa fa-search"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<span class="blitz-inject" data-blitz-id="6" data-blitz-params="redirectUrl=https%3A//world-lotteries.org/insights/news/association-news" data-blitz-property="" data-blitz-uri="/_dynamic_include_4138138494" id="blitz-inject-6"></span>
+</aside>
+</nav>
+</div>
+</div>
+</header>
+</div>
+</div>
+<div class="container-xxl">
+<div class="breadcrumb__container mb-5">
+<nav aria-label="breadcrumb" class="my-2">
+<ol class="breadcrumb bg-transparent pl-0">
+<li class="breadcrumb-item">
+<a class="" href="https://world-lotteries.org/">Home</a>
+</li>
+<li class="breadcrumb-item">
+<a class="" href="https://world-lotteries.org/insights">Insights</a>
+</li>
+<li class="breadcrumb-item">
+<a class="" href="https://world-lotteries.org/insights/news">News</a>
+</li>
+<li class="breadcrumb-item">
+                                            Association News
+                                    </li>
+</ol>
+</nav>
+</div>
+</div>
+</div>
+<div class="container-xxl">
+<div class="breadcrumb__container py-4">
+<div class="mt-0 mb-0">
+<div class="row">
+<div class="col-6">
+<a class="back-to-overview__button" href="https://world-lotteries.org/insights/news"><span class="fas fa-angle-left"></span> Back to overview</a>
+</div>
+<div class="col-6">
+<div class="social-container">
+<a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https://world-lotteries.org/insights/news/association-news?token=9UkqZKDnedwnmUvcj7wZhBaEmkvuFFKC" target="_blank">
+<span class="fab fa-linkedin"></span>
+</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://world-lotteries.org/insights/news/association-news?token=9UkqZKDnedwnmUvcj7wZhBaEmkvuFFKC" target="_blank">
+<span class="fab fa-facebook-square"></span>
+</a>
+<a href="https://twitter.com/intent/tweet?url=https://world-lotteries.org/insights/news/association-news?token=9UkqZKDnedwnmUvcj7wZhBaEmkvuFFKC" target="_blank">
+<span class="fab fa-square-x-twitter"></span>
+</a>
+<a href="/cdn-cgi/l/email-protection#bd82cec8dfd7d8dec980e9d5d4ce9ddccfc9d4ded1d89dcadcce9dced8d3c99dc9d29dc4d2c89ddbcfd2d09dcacaca93cad2cfd1d990d1d2c9c9d8cfd4d8ce93d2cfda9bdcd0cd86dfd2d9c480f5d8d1d1d2919d988df9988dfc9df49ddbd2c8d3d99dc9d5d89ddbd2d1d1d2cad4d3da9ddccfc9d4ded1d89dc9d5dcc99dd0d4dad5c99dd4d3c9d8cfd8cec99dc4d2c89dd5c9c9cdce879292cad2cfd1d990d1d2c9c9d8cfd4d8ce93d2cfda92d4d3ced4dad5c9ce92d3d8cace92dcceced2ded4dcc9d4d2d390d3d8cace82c9d2d6d8d38084e8d6cce7f6f9d3d8d9cad3d0e8cbded78acae7d5ffdcf8d0d6cbc8fbfbf6fe93" target="_blank">
+<span class="fas fa-envelope"></span>
+</a>
+</div>
+</div>
+</div>
+<div class="divider"></div>
+<div class="row">
+<div class="col-lg-10">
+<h1 class="h1">Association News</h1>
+</div>
+<div class="col-12 col-md-6">
+<div class="content-header__lead lead">News from and about the WLA and its various partners and stakeholders, including the Global Lottery Monitoring System and the regional lottery and sports betting associations.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<main id="content">
+<div class="container-xxl space-3-bottom--lg">
+<div class="row">
+<div class="container mb-6">
+<div class="card-deck d-block d-lg-flex">
+</div>
+</div>
+<div class="col-lg-9 mb-9 mb-lg-0">
+<div class="underline mr-6 d-inline-block">All</div><a class="mr-4 link relative" href="?category=illegal-betting">Illegal betting</a><a class="mr-4 link relative" href="?category=responsible-gaming">Responsible Gaming</a><a class="mr-4 link relative" href="?category=sports-betting-and-integrity">Sports betting and integrity</a><a class="mr-4 link relative" href="?category=wla">WLA</a>
+<div class="text-center my-4 pt-1 border-2 border-bottom border-top border-blue-10 overflow-auto"><div class="d-inline-flex"><div class="col col--ie text-center"><a class="link" href="?year=2025">2025</a></div><div class="col col--ie">/</div><div class="col col--ie text-center"><div class="underline">2026</div></div></div></div>
+<div class="row">
+<div class="col-md-6 mb-3 d-md-flex">
+<article class="card flex-fill"><a class="text-decoration-none" href="https://world-lotteries.org/insights/news/association-news/sports-betting-experts-discuss-global-market-trends-and-challenges-during-istanbul-seminar"><div class="card-body p-4"><small class="d-block text-muted mb-2">22. May 2026</small><img src="https://world-lotteries.org/volumes/content-images/Logos/WLA_RGB_2021.jpg" width="40%"/><div class="h5">
+                    Sports betting experts discuss global market trends and challenges during Istanbul seminar
+                                    </div><p>The WLA and European Lotteries Sports Betting Seminar, held on 20-21 May in Istanbul, Turkey, explored key topics, including: anti money laundering (AML) compliance, prediction markets, AI in sports betting, combating illegal operators and key trends from the 2025 Global Sports Betting Outlook.
+
+Moderated by Luca Esposito, WLA Executive Director, and Mélissa Jacquérioz, EL Senior Sustainability and Membership Officer, the event attracted over 90 participants from 25 countries, of which a third were outside of Europe.</p></div></a></article>
+</div>
+<div class="col-md-6 mb-3 d-md-flex">
+<article class="card flex-fill"><a class="text-decoration-none" href="https://world-lotteries.org/insights/news/association-news/the-wla-launches-new-special-edition-magazines"><div class="card-body p-4"><small class="d-block text-muted mb-2">1. May 2026</small><img src="https://world-lotteries.org/volumes/content-images/Logos/WLA_RGB_2021.jpg" width="40%"/><div class="h5">
+                    The WLA launches new Special Edition Magazines
+                                    </div><p>The Special Edition Magazines offer a roundup of articles on key topics that affect the regulated lottery and sports betting industry.</p></div></a></article>
+</div>
+<div class="col-md-6 mb-3 d-md-flex">
+<article class="card flex-fill"><a class="text-decoration-none" href="https://world-lotteries.org/insights/news/association-news/useful-tips-for-achieving-the-highest-level-of-wla-responsible-gaming-certification"><div class="card-body p-4"><small class="d-block text-muted mb-2">12. Mar 2026</small><img src="https://world-lotteries.org/volumes/content-images/Logos/WLA_RGB_2021.jpg" width="40%"/><div class="h5">
+                    Useful tips for achieving the highest level of WLA Responsible Gaming certification
+                                    </div><p>In an environment where regulators are more demanding, public scrutiny is higher, and illegal operators are increasingly aggressive — the regulated lotteries and state-licensed operators must demonstrate, not just declare, that player protection is embedded into their governance, operations, and culture.</p></div></a></article>
+</div>
+<div class="col-md-6 mb-3 d-md-flex">
+<article class="card flex-fill"><a class="text-decoration-none" href="https://world-lotteries.org/insights/news/association-news/wla-publishes-latest-global-lottery-data-compendium"><div class="card-body p-4"><small class="d-block text-muted mb-2">9. Mar 2026</small><img src="https://world-lotteries.org/volumes/content-images/Logos/WLA_RGB_2021.jpg" width="40%"/><div class="h5">
+                    WLA publishes latest Global Lottery Data Compendium
+                                    </div><p>The WLA has published the 12th Edition of the Global Lottery Data Compendium, available at publications.world-lotteries.org in the Statistics and Data section.</p></div></a></article>
+</div>
+<div class="col-md-6 mb-3 d-md-flex">
+<article class="card flex-fill"><a class="text-decoration-none" href="https://world-lotteries.org/insights/news/association-news/a-look-back-at-wla-achievements-in-2025"><div class="card-body p-4"><small class="d-block text-muted mb-2">24. Feb 2026</small><img src="https://world-lotteries.org/volumes/content-images/Logos/WLA_RGB_2021.jpg" width="40%"/><div class="h5">
+                    A look back at WLA achievements in 2025
+                                    </div><p>The 2025 WLA Annual Review is available on the WLA Resource and Information hub.
+
+It highlights the many milestones achieved by the Executive Committee, WLA Committees and head office, during the second year of rolling out the new strategy initiatives.</p></div></a></article>
+</div>
+<div class="col-md-6 mb-3 d-md-flex">
+<article class="card flex-fill"><a class="text-decoration-none" href="https://world-lotteries.org/insights/news/association-news/wla-and-the-lottery-corporation-begin-countdown-to-the-world-lottery-summit"><div class="card-body p-4"><small class="d-block text-muted mb-2">8. Jan 2026</small><img src="https://world-lotteries.org/volumes/content-images/WLS2026/WLS_26_Logo_date_1200px.png" width="40%"/><div class="h5">
+                    WLA and The Lottery Corporation begin countdown to the World Lottery Summit
+                                    </div><p>As we start the new year, we look ahead to our industry's landmark event, the World Lottery Summit.
+
+The WLA and host lottery The Lottery Corporation look forward to welcoming all attendees to WLS 2026, which will take part in the stunning city of Sydney, at the iconic Darling Harbour, from 9-12 November.</p></div></a></article>
+</div>
+</div>
+</div>
+<div class="col-lg-3">
+<div class="content-container"><div class="mb-7"><h3 class="h5 mb-3 min-">Recent News</h3><div><ul class="list-unstyled"><li class="py-1"><a class="text-primary" href="https://world-lotteries.org/insights/news/association-news/sports-betting-experts-discuss-global-market-trends-and-challenges-during-istanbul-seminar">
+                                    Sports betting experts discuss global market trends and challenges during Istanbul seminar
+                                    <small class="text-primary d-block">22. May 2026</small></a></li><li class="dropdown-divider"></li><li class="py-1"><a class="text-primary" href="https://world-lotteries.org/insights/news/association-news/the-wla-launches-new-special-edition-magazines">
+                                    The WLA launches new Special Edition Magazines
+                                    <small class="text-primary d-block">1. May 2026</small></a></li><li class="dropdown-divider"></li><li class="py-1"><a class="text-primary" href="https://world-lotteries.org/insights/news/association-news/useful-tips-for-achieving-the-highest-level-of-wla-responsible-gaming-certification">
+                                    Useful tips for achieving the highest level of WLA Responsible Gaming certification
+                                    <small class="text-primary d-block">12. Mar 2026</small></a></li><li class="dropdown-divider"></li><li class="py-1"><a class="text-primary" href="https://world-lotteries.org/insights/news/association-news/wla-publishes-latest-global-lottery-data-compendium">
+                                    WLA publishes latest Global Lottery Data Compendium
+                                    <small class="text-primary d-block">9. Mar 2026</small></a></li><li class="dropdown-divider"></li></ul></div></div></div>
+</div>
+</div>
+</div>
+<div class="container space-1-bottom">
+<div class="row">
+<div class="col-12 text-center">
+</div>
+</div>
+</div>
+</main>
+<div class="footer">
+<div class="footer__contributor-container">
+<div class="container-xxl">
+<div class="text-center u-divider-wrapper">
+<span class="footer__contributor-title">Platinum Contributors</span>
+</div>
+<ul class="row list-unstyled footer__contributor-list">
+<li class="col-sm footer__contributor footer__contributor--visible mb-4 mb-sm-0">
+<div class="col-12 footer__contributor-box">
+<a href="https://www.brightstarlottery.com/" target="_blank">
+<img alt="Brightstar logo TM 628x200" class="footer__contributor-image" src="https://world-lotteries.org/volumes/footer/Brightstar_logo_TM_628x200.png"/>
+</a>
+</div>
+</li>
+<li class="col-sm footer__contributor footer__contributor--visible mb-4 mb-sm-0">
+<div class="col-12 footer__contributor-box">
+<a href="https://www.intralot.com/" target="_blank">
+<img alt="Logo ballys intralot 372x200px" class="footer__contributor-image" src="https://world-lotteries.org/volumes/footer/logo_ballys-intralot_372x200px.png"/>
+</a>
+</div>
+</li>
+<li class="col-sm footer__contributor footer__contributor--visible mb-4 mb-sm-0">
+<div class="col-12 footer__contributor-box">
+<a href="https://www.scientificgames.com/" target="_blank">
+<img alt="SG Corp 2022" class="footer__contributor-image" src="https://world-lotteries.org/volumes/footer/SG_Corp_2022.png"/>
+</a>
+</div>
+</li>
+<li class="col-sm footer__contributor footer__contributor--visible mb-4 mb-sm-0">
+<div class="col-12 footer__contributor-box">
+<a href="https://www.pollardbanknote.com/" target="_blank">
+<img alt="Pollard Banknote 560x142" class="footer__contributor-image" src="https://world-lotteries.org/volumes/footer/Pollard-Banknote_560x142.png"/>
+</a>
+</div>
+</li>
+</ul>
+<div class="text-center u-divider-wrapper">
+<span class="footer__contributor-title footer__contributor-title--mb">Gold Contributors</span>
+</div>
+<ul class="row list-unstyled footer__contributor-list">
+<li class="col-sm footer__contributor footer__contributor--visible mb-4 mb-sm-0">
+<div class="col-12 footer__contributor-box">
+<a href="https://www.openbet.com/" target="_blank">
+<img alt="Open Bet Footer RGB" class="footer__contributor-image footer__contributor-image--small" src="https://world-lotteries.org/volumes/footer/OpenBet-Footer-RGB.png"/>
+</a>
+</div>
+</li>
+<li class="col-sm footer__contributor footer__contributor--visible mb-4 mb-sm-0">
+<div class="col-12 footer__contributor-box">
+<a href="https://www.jumbointeractive.com/" target="_blank">
+<img alt="Jumbo" class="footer__contributor-image footer__contributor-image--small" src="https://world-lotteries.org/volumes/footer/Jumbo.png"/>
+</a>
+</div>
+</li>
+<li class="col-sm footer__contributor footer__contributor--visible mb-4 mb-sm-0">
+<div class="col-12 footer__contributor-box">
+<a href="https://carmanahsigns.com/" target="_blank">
+<img alt="Caramanah Signs" class="footer__contributor-image footer__contributor-image--small" src="https://world-lotteries.org/volumes/footer/Caramanah_Signs.png"/>
+</a>
+</div>
+</li>
+<li class="col-sm footer__contributor footer__contributor--visible mb-4 mb-sm-0">
+<div class="col-12 footer__contributor-box">
+<a href="https://www.aristocrat.com/aristocrat-interactive/" target="_blank">
+<img alt="Aristocrat Interactive Footer 475x203" class="footer__contributor-image footer__contributor-image--small" src="https://world-lotteries.org/volumes/footer/Aristocrat-Interactive-Footer_475x203.png"/>
+</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="footer__bottom-container container-xxl">
+<p class="text-gold bottom-container__subtitle">
+                                    World Lottery Association
+                            </p>
+<p class="mb-0">
+<span class="text-gold">Lausanne Office:</span>
+                                                                                    Avenue de Provence 14 <span class="text-gold">•</span>                                                            Case postale 1013 <span class="text-gold">•</span>                                                            1001 Lausanne <span class="text-gold">•</span>                                                            Switzerland <span class="text-gold">•</span>                                                            +41 21 518 9600 <span class="text-gold">•</span> <a class="__cf_email__" data-cfemail="21484f474e61564e534d450c4d4e555544534844520f4e5346" href="/cdn-cgi/l/email-protection">[email protected]</a> </p>
+<p class="mb-0">
+<span class="text-gold">Montreal Office:</span>
+                                                                                    Bureau R.205 <span class="text-gold">•</span>                                                            c/o Loto-Québec <span class="text-gold">•</span>                                                            325 rue Bridge <span class="text-gold">•</span>                                                            Montréal, Québec H3K 2C7 <span class="text-gold">•</span>                                                            Canada <span class="text-gold">•</span>                                                            +1 514 282 0273 <span class="text-gold">•</span> <a class="__cf_email__" data-cfemail="533a3d353c13243c213f377e3f3c272736213a36207d3c2134" href="/cdn-cgi/l/email-protection">[email protected]</a> </p>
+<div class="social-container">
+<a href="https://www.linkedin.com/company/world-lottery-association---wla" target="_blank">
+<span class="fab fa-linkedin"></span>
+</a>
+<a href="https://www.facebook.com/WorldLotteryAssociation" target="_blank">
+<span class="fab fa-facebook-square"></span>
+</a>
+<a href="https://twitter.com/wla_org" target="_blank">
+<span class="fab fa-square-x-twitter"></span>
+</a>
+</div>
+<p class="text-gold mb-0">Follow us on these channels</p>
+</div>
+<div class="footer__copyright-container">
+<div class="container-xxl">
+<div class="row">
+<div class="col-12 col-md-6 text-center text-md-left">
+<p class="footer__copyright">Copyright 2026 World Lottery Association. All Rights
+                            Reserved.</p>
+</div>
+<div class="col-12 col-md-6 text-center text-md-right">
+<a class="footer__meta-links" href="https://world-lotteries.org/disclaimer">Disclaimer</a> <span class="footer__point-divider">•</span>
+<a class="footer__meta-links" href="https://world-lotteries.org/imprint">Imprint</a> <span class="footer__point-divider">•</span>
+<a class="footer__meta-links" href="https://world-lotteries.org/volumes/downloads/Download_Center/Legal/GDPR/202103_WLA_Privacy_Policy.pdf" target="_blank">Privacy Policy</a> <span class="footer__point-divider">•</span> <a class="footer__meta-links" href="https://world-lotteries.org/volumes/downloads/Download_Center/Legal/GDPR/202103_WLA_Cookie_Policy.pdf" target="_blank">Cookie Policy</a> </div>
+</div>
+</div>
+</div>
+</div>
+<div class="cookiebot">
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script async="" id="CookieDeclaration" src="https://consent.cookiebot.com/e73d2180-4e16-4d01-a5e9-42c98475ab19/cd.js" type="text/javascript"></script>
+</div>
+<script src="/assets/js/main.min.js?v=202605221" type="text/javascript"></script>
+<script src="https://world-lotteries.org/cpresources/b9e2e42d/js/blitzInjectScript.js?v=1776339191"></script></body>
+</html>
+<!-- Cached by Blitz on 2026-05-22T13:14:00+02:00 -->

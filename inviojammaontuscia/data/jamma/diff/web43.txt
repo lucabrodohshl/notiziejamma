@@ -1,0 +1,53 @@
+<link href="https://www.coljuegos.gov.co/media/css/user.min.css?nxcache=1780555362" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/mod/Publicaciones/css/user.css?nxcache=1780555362" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/info/coljuegos/web/portal/css/user.min.css?nxcache=1780555362" rel="stylesheet" type="text/css"/>
+<link href="https://www.coljuegos.gov.co/mod/Bloques/css/bloqueMegamenu.css?nxcache=1780555362" rel="stylesheet" type="text/css"/>
+<input name="tk" type="hidden" value="93829984fccbf665e8461263e51b13af"/>
+<img alt="MrYoker, el nuevo operador en línea autorizado por Coljuegos" class="img-responsive" src="\info\coljuegos\media\pubInt\thumbs\thpubInt_400X400_307328.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307328/mryoker-el-nuevo-operador-en-linea-autorizado-por-coljuegos/">
+                            MrYoker, el nuevo operador en línea autorizado por Coljuegos
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            A través del contrato de concesión C2261 de 2026, Coljuegos autorizó la entrada en operación del portal www.mryoker.co
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 1875</span>
+<span class="date"><span class="fa fa-clock-o"></span>26 May.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<img alt="Coljuegos y Fiscalía realizaron operativo contra torneos ilegales de póker en Barranquilla" class="img-responsive" src="\info\coljuegos\media\pub\thumbs\thpub_400X400_307325.webp"/>
+</div>
+<div class="post-content">
+<h2 class="title">
+<a href="https://www.coljuegos.gov.co/publicaciones/307325/coljuegos-y-fiscalia-realizaron-operativo-contra-torneos-ilegales-de-poker-en-barranquilla/">
+                            Coljuegos y Fiscalía realizaron operativo contra torneos ilegales de póker en Barranquilla
+                        </a>
+</h2>
+<p class="pgel desc-cat-doc cutText" data-length="275">
+                            “Queremos ser enfáticos: el póker no es un deporte, es un juego de suerte y azar contemplado en la Ley 643 de 2001, específicamente en el artículo 34. Según nuestro ordenamiento jurídico, ningún acto administrativo puede estar por encima de la ley”, dijo Hincapié.
+                        </p>
+</div>
+<div class="post-meta">
+<span class="view"><span class="fa fa-eye"></span> 2960</span>
+<span class="date"><span class="fa fa-clock-o"></span>12 May.-26</span>
+</div>
+</div>
+<div class="contentPubTema">
+<div class="contentImage">
+<span class="view"><span class="fa fa-eye"></span> 1133</span>
+<span class="view"><span class="fa fa-eye"></span> 2184</span>
+<span class="view"><span class="fa fa-eye"></span> 3490</span>
+<span class="view"><span class="fa fa-eye"></span> 1066</span>
+<span class="view"><span class="fa fa-eye"></span> 1209</span>
+<span class="view"><span class="fa fa-eye"></span> 4518</span>
+<span class="view"><span class="fa fa-eye"></span> 1097</span>
+<span class="view"><span class="fa fa-eye"></span> 1091</span>
+<span aria-hidden="true" class="fa fa-volume-up fa-2x" data-token="df44e86d4173d5623cff49b56db5caba" data-url="https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&amp;lTipo=vozme" id="vozme"></span>
+<script src="https://www.coljuegos.gov.co/mod/Publicaciones/js/user.js?nxcache=1780555362"></script>

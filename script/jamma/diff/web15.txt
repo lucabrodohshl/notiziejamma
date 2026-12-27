@@ -1,0 +1,5 @@
+<div class="acymailing_module" id="acymailing_module_formAcymailing49031">
+<form action="/index.php/enimerosi/deltia-typou" id="formAcymailing49031" method="post" name="formAcymailing49031" onsubmit="return submitacymailingform('optin','formAcymailing49031')">
+<input class="inputbox" id="user_email_formAcymailing49031" name="user[email]" onblur="if(this.value=='') this.value='γράψτε το e-mail σας…';" onfocus="if(this.value == 'γράψτε το e-mail σας…') this.value = '';" placeholder="γράψτε το e-mail σας…" style="width:100%" title="γράψτε το e-mail σας…" type="text" value="γράψτε το e-mail σας…"/>
+<input class="button subbutton btn btn-primary" name="Submit" onclick="try{ return submitacymailingform('optin','formAcymailing49031'); }catch(err){alert('The form could not be submitted '+err);return false;}" type="submit" value="ΕΓΓΡΑΦΗ"/>
+<input name="acyformname" type="hidden" value="formAcymailing49031"/>

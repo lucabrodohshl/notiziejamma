@@ -1,0 +1,170 @@
+<script defer="" src="/sites/default/files/eu_cookie_compliance/eu_cookie_compliance.script.js?tg0cay"></script>
+<link href="/sites/default/files/css/css_TJZwsugn5MpZMPlgKp5GWcAranBYh94dMWt4HIWbq30.css?delta=0&amp;language=en&amp;theme=novomatic&amp;include=eJxtUGtSxiAMvBCWIzEprDQaCENotZ5e7DcddfRHMtnNe8kMI3B9QRzafTRbKBWuYWwoCHqgd04Ijv4WTgskkmchV7diDPSA96aGFJ5ZJjSfUdFJXJQ54fQrGe64wIwy7MZV08xph099byQL7UOjliYYvxOJSTQ_qKq9kPAHHPYQVV8Z4WpiqhH-PzKs1OGqHlpocPRZdCV5snEK1-wadcqd2mb3vm9m2WvbV2HbkJyBetzCzzP9pdsyFeR51ZdEzk4bKI_PD8ab-csvRdMu-ARQvpdO" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/css/css_sSP2a6oGmMbvNo80qDAcpjY4Rx3zAsSl-ZHba1qW80s.css?delta=1&amp;language=en&amp;theme=novomatic&amp;include=eJxtUGtSxiAMvBCWIzEprDQaCENotZ5e7DcddfRHMtnNe8kMI3B9QRzafTRbKBWuYWwoCHqgd04Ijv4WTgskkmchV7diDPSA96aGFJ5ZJjSfUdFJXJQ54fQrGe64wIwy7MZV08xph099byQL7UOjliYYvxOJSTQ_qKq9kPAHHPYQVV8Z4WpiqhH-PzKs1OGqHlpocPRZdCV5snEK1-wadcqd2mb3vm9m2WvbV2HbkJyBetzCzzP9pdsyFeR51ZdEzk4bKI_PD8ab-csvRdMu-ARQvpdO" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/asset_injector/css/admin_theme_override_-231817df87677c02d3dbd8f4fe688087.css?tg0cay" media="all" rel="stylesheet"/>
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-block_1 js-view-dom-id-d7473eabf5f221d22d5d1779b1305422800b63f985e820ef7e88a97c90d90676">
+<div class="view view-promotion-site-no-game- view-id-promotion_site_no_game_ view-display-id-block_1 js-view-dom-id-23cc35308ebf30a0928c110be11e6f9e3d3b37d7a6998e093be255a6b933e2e4">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-block_2 js-view-dom-id-14271223e87d98c060669cf66a3d28d6e1c03fe3ce733d76ca900af050484a42">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-default js-view-dom-id-1fb0aca9cba0d37eb9f5f08997d9613a1daf3f3874eab232ff436ab0832dd1bf">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-block_1 js-view-dom-id-d4be942e5694d37f62a38855e61c069152ca2ef98a0884164bfad50fac71c5da">
+<div class="view view-promotion-site-no-game- view-id-promotion_site_no_game_ view-display-id-block_1 js-view-dom-id-7ac2910ad36d0b8e2a3b4a5b5325ecc92b9a3b7b7e86c8e427f134da1b3905aa">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-block_2 js-view-dom-id-12f0a87619c730416d7557a923f42100aafccbb402ede401b4d6fcad0cd5bef5">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-default js-view-dom-id-445a887486cd11ccab30f2604158f03e41f2ce1e143c3c2971865cee60e19e07">
+<div class="view view-pressemitteilungen view-id-pressemitteilungen view-display-id-block_1 js-view-dom-id-88b43930b32bbe1ac832e16ac1893208c8b7ef1aa055e32a1f42a42ac2edaac8">
+<div about="/en/explore-novomatic/press/press-releases/strong-customer-response-marks-successful-belgrade-future" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4335">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-06/NOVOMATIC_BFG_1.jpg?itok=5ygWHZSG" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-06-03T12:00:00Z">03.06.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/strong-customer-response-marks-successful-belgrade-future"><span class="field field--name-title field--type-string field--label-hidden">Strong customer response marks successful Belgrade Future Gaming 2026 for NOVOMATIC</span>
+</a>
+</h3>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><p><em>High visitor interest, Balkan-focused content and meaningful customer interactions underline </em></p></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div about="/en/explore-novomatic/press/press-releases/novomatic-celebrates-highly-successful-g2e-asia-2026-in" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4333">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-06/NOVOMATIC_G2E%20Macao%20Review_1.jpeg?itok=PhGM22b9" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-06-01T12:00:00Z">01.06.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/novomatic-celebrates-highly-successful-g2e-asia-2026-in"><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC celebrates highly successful G2E Asia 2026 in Macao</span>
+</a>
+</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div about="/en/explore-novomatic/press/press-releases/novomatic-gaming-colombia-drives-the-launch-of-new-xtension" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4332">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-05/NOVOMATIC_SAGSE%20Panama%201.jpg?itok=bWELcCv7" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-05-28T12:00:00Z">28.05.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/novomatic-gaming-colombia-drives-the-launch-of-new-xtension"><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC Gaming Colombia Drives the Launch of new XTENSION LINK™ Volumes at SAGSE Panama 2026</span>
+</a>
+</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div about="/en/explore-novomatic/press/press-releases/novomatic-to-showcase-strong-portfolio-and-regional" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4319">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-05/NOVOMATIC_BFG%20Preview_1_0.png?itok=T-xNm8_l" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-05-13T12:00:00Z">13.05.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/novomatic-to-showcase-strong-portfolio-and-regional"><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC to Showcase Strong Portfolio and Regional Highlights at Belgrade Future Gaming 2026</span>
+</a>
+</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="view view-games-sticky- view-id-games_sticky_ view-display-id-block_1 js-view-dom-id-e738fe74f098e6ebb42d3d32054da3a16689858ec550d32fd9f7e415add8e3c9">
+<div class="view view-kontakt-sticky- view-id-kontakt_sticky_ view-display-id-block_1 js-view-dom-id-7d718c3d82c85e3766cc3c1199b76eb898b72e46580ddafea4cea540093b9c66">
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"en\/","currentPath":"node\/70","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1UVtywyAMvBAxR2Jk2NpKADFITuOeviRp2nSafgDax8AsS6qwwPWIaNJ9VJ0oFa7BVhQEOaN3TgiO_hrHCpTzMoxc3Qwz9IBLE0UKb5wHVE-bSdBtLmz_WRZUdMou5vHI7mdSPOYCVVqgD1wlDU06fOpbozxdr49SWoZ9CVV6ocwfcNhCFDkxws3BVCP8KzLM1OEKmRTx98NVOcsYOfoo1SjaQQc47U_CkmWmfNDYuZm-EGzPXJcn4Xs63C2uUaelU1v1EeiHmbbatjmzrkhOQT2u4Tmuv1U0jbJ4BL624XRXQ7n_4Jnxrv62T3Skyy-iSNoyPgGuZsij","theme":"novomatic","theme_token":null},"ajaxTrustedUrl":{"\/en\/startseite":true,"\/en\/search\/search-site":true},"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022\u003E\n      \u003Cp\u003EWe use Cookies for web statistics, with which we adapt and improve our advertising offer as well as for personalized advertising. For this use, we need your consent, which you can revoke at any time.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy tapping any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":true,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/en","popup_link_new_window":true,"popup_position":false,"fixed_top_position":true,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":0,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true,"unverified_scripts":["\/matomo_tracking_script"]},"views":{"ajax_path":"\/en\/views\/ajax","ajaxViews":{"views_dom_id:7d718c3d82c85e3766cc3c1199b76eb898b72e46580ddafea4cea540093b9c66":{"view_name":"kontakt_sticky_","view_display_id":"block_1","view_args":"","view_path":"\/node\/70","view_base_path":null,"view_dom_id":"7d718c3d82c85e3766cc3c1199b76eb898b72e46580ddafea4cea540093b9c66","pager_element":0},"views_dom_id:2c5443b0c0ea328694d33d7fd3841d57a606c4e9f10e7a6eb24a5be137450292":{"view_name":"novomatic_global_sticky_","view_display_id":"block_1","view_args":"","view_path":"\/node\/70","view_base_path":null,"view_dom_id":"2c5443b0c0ea328694d33d7fd3841d57a606c4e9f10e7a6eb24a5be137450292","pager_element":0}}},"search_autocomplete":{"search_block":{"source":"\/en\/callback\/nodes","selector":"","minChars":3,"maxSuggestions":10,"autoSubmit":true,"autoRedirect":true,"theme":"minimal","filters":["q","title"],"noResult":{"group":{"group_id":"no_results"},"label":"Keine Ergebnisse f\u00fcr [search-phrase] gefunden. Bitte dr\u00fccken Sie ENTER um eine vollst\u00e4ndige Suche auszuf\u00fchren.","value":"[search-phrase]","link":""},"moreResults":{"group":{"group_id":"more_results"},"label":"Alle Ergebnisse f\u00fcr [search-phrase]. ","value":"[search-phrase]","link":""}}},"user":{"uid":0,"permissionsHash":"71fc8109c36a314b5a50f0aa97e87532dcbee06c3322faf7db7c7d145c7dd129"}}</script>
+<script src="/sites/default/files/languages/en_BjV7tTAOasP1U10AHVi6QxptfHlIZdE_wEbT7W1mp4E.js?tg0cay"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.9"></script>
+<script src="/core/misc/drupal.js?v=10.6.9"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widget-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/autocomplete-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/menu-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=10.6.9"></script>
+<script src="/core/misc/autocomplete.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=10.6.9"></script>
+<script src="/core/misc/debounce.js?v=10.6.9"></script>
+<script src="/core/misc/progress.js?v=10.6.9"></script>
+<script src="/core/misc/announce.js?v=10.6.9"></script>
+<script src="/core/misc/message.js?v=10.6.9"></script>
+<script src="/core/misc/ajax.js?v=10.6.9"></script>
+<script src="/themes/contrib/stable/js/ajax.js?v=10.6.9"></script>
+<script src="/core/misc/jquery.tabbable.shim.js?v=10.6.9"></script>
+<script src="/core/misc/position.js?v=10.6.9"></script>
+<script src="/libraries/dompurify/dist/purify.min.js?tg0cay"></script>
+<script src="/modules/contrib/search_autocomplete/js/jquery.autocomplete.js?v=10.6.9"></script>
+<script src="/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?tg0cay"></script>
+<script src="/modules/contrib/matomo/js/matomo.js?tg0cay"></script>
+<script src="/core/misc/displace.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog-deprecation.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog.position.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog.jquery-ui.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog.ajax.js?v=10.6.9"></script>
+<script src="/core/modules/views/js/base.js?v=10.6.9"></script>
+<script src="/core/modules/views/js/ajax_view.js?v=10.6.9"></script>

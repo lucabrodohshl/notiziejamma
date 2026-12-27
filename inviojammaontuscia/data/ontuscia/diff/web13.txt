@@ -1,0 +1,49 @@
+                        61 notizie trovate in ordine di pubblicazione
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://www.comune.caprarola.vt.it/wp-content/uploads/2026/06/ANTEPRIMA_CAPRAROLA_2026_elenco-ammessi-prova-scritta.png" title="ANTEPRIMA_CAPRAROLA_2026_elenco-ammessi-prova-scritta"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">24 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://www.comune.caprarola.vt.it/novita/concorso-per-n-2-posti-area-operatori-esperti-elenco-degli-ammessi-alla-prova-scritta/">
+<h3 class="h5 card-title u-grey-light">Concorso per n. 2 posti Area operatori esperti: elenco degli ammessi alla prova scritta</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Copertura a tempo parziale - part time (12 ore settimanali) ed indeterminato. Profilo di operatore amministrativo.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img class="rounded-top img-fluid img-responsive" src="https://www.comune.caprarola.vt.it/wp-content/uploads/2026/06/concorso.jpg" title="concorso"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        AVVISI                    </span>
+<span class="data">16 GIU 2026</span>
+</div>
+<a class="text-decoration-none" href="https://www.comune.caprarola.vt.it/novita/concorso-operatori-esperti-bolognetta-elenco-ammessi-e-calendario-prove/">
+<h3 class="h5 card-title u-grey-light">Concorso operatori esperti Caprarola – Elenco ammessi e calendario prove</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Concorso 2 Operatori Esperti: pubblicato l'elenco dei candidati ammessi con riserva (Allegato A) e il calendario ufficiale delle prove d'esame dal 22 giugno 2026.                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

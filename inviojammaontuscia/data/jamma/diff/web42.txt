@@ -1,0 +1,327 @@
+<link href="/sites/default/files/css/css_kYhRGTT89HaItol1jK64ejSf-t2lm6YLQNoQLKOo2Rg.css?delta=0&amp;language=en&amp;theme=agco&amp;include=eJx1UAGOwyAM-xCDJ6FQ3JYbJYiE2_b7o1OnTepNQo4TR3ECxahM5eHoIHZuXNTQMrGjWg390N1npojmPrjVtXEIaCbQdPXK41X3wb3iriZAFc3jXlkQ_ZzySMUtKGiUzcQNbuKtckFRsbvr5RK6KpcvYpq-SjmVqxmue3Sx9UrZHqmp1GhpVFd5Ke-K7aX2kJOsiEaS4pYiPGU0dakkNfIQxTauE5jfhJu4J9qNY88wN4SZ2-aOaPdvOhWf2-7Dz4qITeJ1HVBpge-CuedTHzK2ca2NUEpZrPKy_OP-atsgMqZ91blq4iInfYc_8wjP4w" media="all" rel="stylesheet">
+<link href="/sites/default/files/css/css_K77rA38c9GiBYV80ep6nQaBeBFJCrgSABz3ZUPomu20.css?delta=1&amp;language=en&amp;theme=agco&amp;include=eJx1UAGOwyAM-xCDJ6FQ3JYbJYiE2_b7o1OnTepNQo4TR3ECxahM5eHoIHZuXNTQMrGjWg390N1npojmPrjVtXEIaCbQdPXK41X3wb3iriZAFc3jXlkQ_ZzySMUtKGiUzcQNbuKtckFRsbvr5RK6KpcvYpq-SjmVqxmue3Sx9UrZHqmp1GhpVFd5Ke-K7aX2kJOsiEaS4pYiPGU0dakkNfIQxTauE5jfhJu4J9qNY88wN4SZ2-aOaPdvOhWf2-7Dz4qITeJ1HVBpge-CuedTHzK2ca2NUEpZrPKy_OP-atsgMqZ91blq4iInfYc_8wjP4w" media="all" rel="stylesheet">
+<link href="/webform/css/is_this_page_useful/custom.css?tg1f42" media="all" rel="stylesheet"/>
+<script defer="" src="/themes/custom/agco/dist/app.js?tg1f42"></script>
+<button aria-controls="main-1508017390" aria-expanded="false" class="text-2xl font-bold leading-none py-6 px-4 hover:shadow-b-3 aria-expanded:shadow-b-3" type="button">
+<div class="px-6 py-8 shadow-2xl border-1 border-agco-grey/20 absolute left-0 right-0 z-10 bg-white top-full -mt-3" id="main-1508017390" style="display: none;">
+<button aria-controls="main-20384764" aria-expanded="false" class="text-2xl font-bold leading-none py-6 px-4 hover:shadow-b-3 aria-expanded:shadow-b-3" type="button">
+<div class="px-6 py-8 shadow-2xl border-1 border-agco-grey/20 absolute left-0 right-0 z-10 bg-white top-full -mt-3" id="main-20384764" style="display: none;">
+<button aria-controls="main-2144928486" aria-expanded="false" class="text-2xl font-bold leading-none py-6 px-4 hover:shadow-b-3 aria-expanded:shadow-b-3" type="button">
+<div class="px-6 py-8 shadow-2xl border-1 border-agco-grey/20 absolute left-0 right-0 z-10 bg-white top-full -mt-3" id="main-2144928486" style="display: none;">
+<button aria-controls="main-797342052" aria-expanded="false" class="text-2xl font-bold leading-none py-6 px-4 hover:shadow-b-3 aria-expanded:shadow-b-3" type="button">
+<div class="px-6 py-8 shadow-2xl border-1 border-agco-grey/20 absolute left-0 right-0 z-10 bg-white top-full -mt-3" id="main-797342052" style="display: none;">
+<button aria-controls="main-716094861" aria-expanded="false" class="text-2xl font-bold leading-none py-6 px-4 hover:shadow-b-3 aria-expanded:shadow-b-3 bg-agco-blue/30" type="button">
+<div class="px-6 py-8 shadow-2xl border-1 border-agco-grey/20 absolute left-0 right-0 z-10 bg-white top-full -mt-3" id="main-716094861" style="display: none;">
+<div class="field field--name-field-listing field--type-viewsreference field--label-hidden field__item"><div class="views-element-container"><div class="view view-search-news view-id-search_news view-display-id-block_1 js-view-dom-id-fdbe3675e529c957699cb80b357d3b377e026fd024c4664a64d08b401797feb5">
+      Displaying results 1 - 10 of 706
+  Horse Racing
+</div>
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  Information Bulletin
+</div>
+</div>
+<div>
+<strong><time class="datetime" datetime="2026-05-29T12:00:00Z">May 29, 2026</time>
+</strong>
+</div>
+</div>
+</div>
+<div> <div class="prose-h5:mt-0 prose-h5:mb-1">
+<h5><a href="/en/news/changes-person-licensing-services-select-standardbred-racetracks" hreflang="en">Changes to In-Person Licensing Services at Select Standardbred Racetracks </a></h5>
+</div>
+</div>
+<div></div>
+<div></div>
+</div>
+<div class="border-t-2 border-agco-grey/20 py-6">
+<div class="mb-4">
+<div class="flex flex-wrap gap-4 justify-between align-baseline">
+<div class="flex gap-4">
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  Alcohol
+</div>
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  News release
+</div>
+</div>
+<div>
+<strong><time class="datetime" datetime="2026-05-28T12:00:00Z">May 28, 2026</time>
+</strong>
+</div>
+</div>
+</div>
+<div> <div class="prose-h5:mt-0 prose-h5:mb-1">
+<h5><a href="/en/news/agco-issues-3-week-suspension-liquor-licence-al-omara-cafe-banquet-hall-hamilton" hreflang="en">AGCO issues 3-week suspension of liquor licence for Al‑Omara Cafe &amp; Banquet Hall in Hamilton</a></h5>
+</div>
+</div>
+<div></div>
+<div></div>
+</div>
+<div class="border-t-2 border-agco-grey/20 py-6">
+<div class="mb-4">
+<div class="flex flex-wrap gap-4 justify-between align-baseline">
+<div class="flex gap-4">
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  Lottery and Gaming
+</div>
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  News release
+</div>
+</div>
+<div>
+<strong><time class="datetime" datetime="2026-05-21T12:00:00Z">May 21, 2026</time>
+</strong>
+</div>
+</div>
+</div>
+<div> <div class="prose-h5:mt-0 prose-h5:mb-1">
+<h5><a href="/en/news/number-ontarians-choosing-regulated-over-unregulated-online-gaming-sites-surges-91-ipsos-study" hreflang="en">Number of Ontarians choosing regulated over unregulated online gaming sites surges to 91%: Ipsos study</a></h5>
+</div>
+</div>
+<div></div>
+<div></div>
+</div>
+<div class="border-t-2 border-agco-grey/20 py-6">
+<div class="mb-4">
+<div class="flex flex-wrap gap-4 justify-between align-baseline">
+<div class="flex gap-4">
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  Alcohol
+</div>
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  Information Bulletin
+</div>
+</div>
+<div>
+<strong><time class="datetime" datetime="2026-05-19T12:00:00Z">May 19, 2026</time>
+</strong>
+</div>
+</div>
+</div>
+<div> <div class="prose-h5:mt-0 prose-h5:mb-1">
+<h5><a href="/en/news/temporary-province-wide-extension-alcohol-hours" hreflang="en">Temporary province-wide extension of alcohol hours </a></h5>
+</div>
+</div>
+<div></div>
+<div></div>
+</div>
+<div class="border-t-2 border-agco-grey/20 py-6">
+<div class="mb-4">
+<div class="flex flex-wrap gap-4 justify-between align-baseline">
+<div class="flex gap-4">
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  Lottery and Gaming
+</div>
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+  Article
+</div>
+</div>
+<div>
+<strong><time class="datetime" datetime="2026-05-14T12:00:00Z">May 14, 2026</time>
+</strong>
+</div>
+</div>
+</div>
+<div> <div class="prose-h5:mt-0 prose-h5:mb-1">
+<h5><a href="/en/news/agcos-centralized-self-exclusion-standards-are-now-effect" hreflang="en">AGCO’s Centralized Self-Exclusion Standards Are Now in Effect</a></h5>
+</div>
+</div>
+<div></div>
+<div></div>
+</div>
+<div class="border-t-2 border-agco-grey/20 py-6">
+<div class="mb-4">
+<div class="flex flex-wrap gap-4 justify-between align-baseline">
+<div class="flex gap-4">
+<div class="text-white bg-agco-blue-badge text-sm font-extrabold leading-loose inline-block px-4" data-component-id="agco:badge">
+<input autocomplete="off" data-component-id="agco:input" data-drupal-selector="form-iwwvah4-s1ehgoxjqmisphlrbojoiz-g5xlveug3rb0" name="form_build_id" type="hidden" value="form-iWWVAh4-s1eHGOXJqMISPhLrbojoiZ-G5xlVEUG3rB0"/>
+<button aria-controls="panel-1670441474" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1670441474">
+<button aria-controls="panel-983111759" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-983111759">
+<button aria-controls="panel-1918734207" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1918734207">
+<button aria-controls="panel-1356235985" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1356235985">
+<button aria-controls="panel-689701849" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-689701849">
+<button aria-controls="panel-948997985" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-948997985">
+<button aria-controls="panel-170143875" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-170143875">
+<button aria-controls="panel-1707389876" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1707389876">
+<button aria-controls="panel-1300095606" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1300095606">
+<button aria-controls="panel-1440283133" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1440283133">
+<button aria-controls="panel-1563979173" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1563979173">
+<button aria-controls="panel-662754558" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-662754558">
+<button aria-controls="panel-1229867530" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1229867530">
+<button aria-controls="panel-2048585213" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-2048585213">
+<button aria-controls="panel-1726067674" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1726067674">
+<button aria-controls="panel-1508938045" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1508938045">
+<button aria-controls="panel-599509261" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-599509261">
+<button aria-controls="panel-617968251" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-617968251">
+<button aria-controls="panel-437573031" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-437573031">
+<button aria-controls="panel-1045361475" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1045361475">
+<button aria-controls="panel-1160654951" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1160654951">
+<button aria-controls="panel-129912850" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-129912850">
+<button aria-controls="panel-1683582921" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1683582921">
+<button aria-controls="panel-740003265" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-740003265">
+<button aria-controls="panel-650746840" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-650746840">
+<button aria-controls="panel-1218497093" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1218497093">
+<button aria-controls="panel-1707339533" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1707339533">
+<button aria-controls="panel-36424701" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-36424701">
+<button aria-controls="panel-1472552538" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1472552538">
+<button aria-controls="panel-1681939905" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1681939905">
+<button aria-controls="panel-1179850288" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1179850288">
+<button aria-controls="panel-1345765099" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1345765099">
+<button aria-controls="panel-1459231881" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1459231881">
+<button aria-controls="panel-1104123260" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1104123260">
+<button aria-controls="panel-677148342" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-677148342">
+<button aria-controls="panel-1306543970" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1306543970">
+<button aria-controls="panel-2039970508" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-2039970508">
+<button aria-controls="panel-1581354425" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1581354425">
+<button aria-controls="panel-281155918" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-281155918">
+<button aria-controls="panel-1845256340" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1845256340">
+<button aria-controls="panel-1315015763" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1315015763">
+<button aria-controls="panel-1952921190" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1952921190">
+<button aria-controls="panel-225676475" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-225676475">
+<button aria-controls="panel-839144721" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-839144721">
+<button aria-controls="panel-868114483" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-868114483">
+<button aria-controls="panel-1452449157" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1452449157">
+<button aria-controls="panel-760841420" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-760841420">
+<button aria-controls="panel-2114722279" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-2114722279">
+<button aria-controls="panel-980533573" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-980533573">
+<button aria-controls="panel-906527995" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-906527995">
+<button aria-controls="panel-1840444428" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1840444428">
+<button aria-controls="panel-572655004" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-572655004">
+<button aria-controls="panel-38780777" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-38780777">
+<button aria-controls="panel-171683285" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-171683285">
+<button aria-controls="panel-271431699" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-271431699">
+<button aria-controls="panel-736818057" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-736818057">
+<button aria-controls="panel-1403819172" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1403819172">
+<button aria-controls="panel-257367884" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-257367884">
+<button aria-controls="panel-1003430796" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1003430796">
+<button aria-controls="panel-463203907" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-463203907">
+<button aria-controls="panel-1140127158" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1140127158">
+<button aria-controls="panel-1382833999" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1382833999">
+<button aria-controls="panel-1198115203" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1198115203">
+<button aria-controls="panel-1377787174" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1377787174">
+<button aria-controls="panel-2076530646" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-2076530646">
+<button aria-controls="panel-1223596629" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1223596629">
+<button aria-controls="panel-12592269" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-12592269">
+<button aria-controls="panel-542061589" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-542061589">
+<button aria-controls="panel-1057286098" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1057286098">
+<button aria-controls="panel-966598860" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-966598860">
+<button aria-controls="panel-502500482" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-502500482">
+<button aria-controls="panel-1527503874" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1527503874">
+<button aria-controls="panel-935205285" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-935205285">
+<button aria-controls="panel-1843279363" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1843279363">
+<button aria-controls="panel-672230271" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-672230271">
+<button aria-controls="panel-704278124" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-704278124">
+<button aria-controls="panel-1014203384" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1014203384">
+<button aria-controls="panel-634370884" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-634370884">
+<button aria-controls="panel-791810208" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-791810208">
+<button aria-controls="panel-470504694" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-470504694">
+<button aria-controls="panel-1755654039" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1755654039">
+<button aria-controls="panel-289900340" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-289900340">
+<button aria-controls="panel-1911301576" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1911301576">
+<button aria-controls="panel-713314329" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-713314329">
+<button aria-controls="panel-1381237805" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1381237805">
+<button aria-controls="panel-1638578992" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1638578992">
+<button aria-controls="panel-1024989726" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1024989726">
+<button aria-controls="panel-361825816" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-361825816">
+<button aria-controls="panel-1447275221" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1447275221">
+<button aria-controls="panel-649246777" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-649246777">
+<button aria-controls="panel-2036775768" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-2036775768">
+<button aria-controls="panel-1770737666" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-1770737666">
+<button aria-controls="panel-2105212913" aria-expanded="false" class="absolute right-0 top-0 bottom-0 w-10 grid place-items-center rotate-180 aria-expanded:rotate-0 transition-all duration-300 ease-in-out" data-js="disclosure-toggle">
+<div aria-expanded="false" class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] aria-expanded:grid-rows-[1fr] *:overflow-hidden" data-js="disclosure-content" id="panel-2105212913">
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"en\/","currentPath":"node\/376811","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJyFUotu5CAM_CECnxQ54LDeEoyw2cffH7RbXW9TdFLkmJmx8QMIQRny08HLsXvlrAaiZwelfDmZAxq4wmNNDAGr--FbvVTeNqxmA_-xKvevuB_-epUppfhQs6Eq1hUfhQXDulPqR3ERM1ZIxnNF5_konDGr2FHRsmwQIk653ENnZFPlPCEDiU8src5S71yPBRMeHZtIyE_TUy5tGja4ZZG2HfQfzZjaTpjCRJYof0yoAnE6Gel9eTU9-UjgQm0Fkn0dTWSOCVfIkJ5Kvu_nDTAFKsQK5SLfsX8R23rpWyK5YDBCincKPTZhVUe5NyxPUTz64xA0N8K7uE9rx0v7Bzg4tITmjtvYhXv9v3Tv4GeL47YzI2JJVr10M2ayNsG9pZPutWobUIGSWIHbOdm7SDnGX0r8lh0o0q-c8lyUOMuJH-YEXuEG4isV_a2fPwsYfsM","theme":"agco","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true,"\/en\/general\/news?ajax_form=1":true,"\/en\/general\/news":true},"ajaxLoader":{"markup":"\u003Cdiv class=\u0022ajax-throbber sk-wave\u0022\u003E\n              \u003Cdiv class=\u0022sk-wave-rect\u0022\u003E\u003C\/div\u003E\n              \u003Cdiv class=\u0022sk-wave-rect\u0022\u003E\u003C\/div\u003E\n              \u003Cdiv class=\u0022sk-wave-rect\u0022\u003E\u003C\/div\u003E\n              \u003Cdiv class=\u0022sk-wave-rect\u0022\u003E\u003C\/div\u003E\n            \u003C\/div\u003E","hideAjaxMessage":false,"alwaysFullscreen":false,"throbberPosition":"body"},"back_to_top":{"back_to_top_button_trigger":100,"back_to_top_speed":1200,"back_to_top_prevent_on_mobile":false,"back_to_top_prevent_in_admin":false,"back_to_top_button_type":"text","back_to_top_button_text":"\u003Cdiv class=\u0022flex items-center\u0022\u003E\u003Cspan class=\u0022hidden sm:block\u0022\u003E Back to top \u003C\/span\u003E\u003Cspan class=\u0022block sm:hidden\u0022\u003ETop\u003C\/span\u003E\u003Csvg  class=\u0022ml-1 icon--arrow-up\u0022 data-component-id=\u0022agco:icon\u0022 aria-hidden=\u0022true\u0022\u003E\n  \u003Cuse xlink:href=\u0022\/themes\/custom\/agco\/components\/icon\/sprite.svg#arrow-up\u0022\u003E\u003C\/use\u003E\n\u003C\/svg\u003E\n\u003C\/div\u003E"},"google_analytics":{"account":"G-FJVMJN7HKZ","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackUrlFragments":true},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":false,"extTitleNoOverride":false,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"0","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"","extInclude":"(.*\\.pdf)|(.*\\.xls)|(.*\\.xlsx)","extCssExclude":"","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"0","telClass":"","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"ajax":{"edit-actions-submit":{"callback":"::submitAjaxForm","event":"click","effect":"none","speed":500,"progress":{"type":"throbber","message":""},"disable-refocus":true,"url":"\/en\/general\/news?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Send feedback"}}},"views":{"ajax_path":"\/en\/views\/ajax","ajaxViews":{"views_dom_id:fdbe3675e529c957699cb80b357d3b377e026fd024c4664a64d08b401797feb5":{"view_name":"search_news","view_display_id":"block_1","view_args":"","view_path":"\/node\/376811","view_base_path":null,"view_dom_id":"fdbe3675e529c957699cb80b357d3b377e026fd024c4664a64d08b401797feb5","pager_element":0,"viewsreference":{"compressed":"eJxdkNEKgzAMRf8lzz4oY1b8mdKR6AJplTYORPz3tegU9hDC5dybC9kAnTroN3BxXDwFhT4sIhW8ySHFnxL2fKFpGBJdanbj7VNWIejrvQIK7iWENluVw5hKyYnPvZdwzJ02D-tqdZ0LDRMS_DPGTB6m7ZrmZgOToA3Ol9ghhFOpuz2RPpx4CseFZ2ca02Z6uFnJWyQpP6j3LwIZXew"}}}},"sitewideAlert":{"refreshInterval":15000,"automaticRefresh":false},"user":{"uid":0,"permissionsHash":"eb65a3d67c0958099ac562af506d3bf075d4e0b9ec01345e75e2ddab68673ebe"}}</script>
+<script src="/sites/default/files/js/js_vOMxXx_ChEhTcNfu--lgaJqy2rpO93B09dqxqRqpsrA.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=agco&amp;include=eJyFT1uOwzAIvJBrH8kiNklJHWMBefT261T5qLZbrYSGYRjxgJyNoT4DXMSPwtUcTIkDtOZghiMWhowS3ri3u_AwoLgB0iMa92jhjcdZ3YBmKBGPxoo5jlR6qWHCigLFJRYMiZfGFaupP3febpk0FdZV0OFhheojZFkbFH-VbmKeCkaoUJ5GqQ_8JTglw51ylwqKBapkbiPcNbzQn4-4HYeRZQlX_lvEgks_zmc0oKJeYcN_TcZTv-erbUFVmL73uRlx1Y_-CR_iDBtoEmrmSaPdO7Q-PK6K41p-AGjVu1U"></script>
+<script src="/sites/default/files/js/js_7YB4bpCi-crsN7OONyob6asN_MmNAIItHM71sm-QEzA.js?scope=footer&amp;delta=2&amp;language=en&amp;theme=agco&amp;include=eJyFT1uOwzAIvJBrH8kiNklJHWMBefT261T5qLZbrYSGYRjxgJyNoT4DXMSPwtUcTIkDtOZghiMWhowS3ri3u_AwoLgB0iMa92jhjcdZ3YBmKBGPxoo5jlR6qWHCigLFJRYMiZfGFaupP3febpk0FdZV0OFhheojZFkbFH-VbmKeCkaoUJ5GqQ_8JTglw51ylwqKBapkbiPcNbzQn4-4HYeRZQlX_lvEgks_zmc0oKJeYcN_TcZTv-erbUFVmL73uRlx1Y_-CR_iDBtoEmrmSaPdO7Q-PK6K41p-AGjVu1U"></script>
+<script src="/webform/javascript/is_this_page_useful/custom.js?tg1f42"></script>

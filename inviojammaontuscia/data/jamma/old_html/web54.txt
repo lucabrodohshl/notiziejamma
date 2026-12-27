@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=2.0" name="viewport"/>
+<meta content="Dipartimento delle Finanze" name="description"/>
+<!-- favicon -->
+<link href="/system/modules/it.gov.sogei.template.mysettings.finanze/resources/img/favicon/favicon.ico" rel="icon" sizes="16x16" type="image/x-icon"/>
+<link href="/export/system/modules/it.gov.sogei.template.mysettings.finanze/resources/img/favicon/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/export/system/modules/it.gov.sogei.template.mysettings.finanze/resources/img/favicon/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/export/system/modules/it.gov.sogei.template.mysettings.finanze/resources/img/favicon/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<!-- Bootstrap icons -->
+<link href="/export/system/modules/it.gov.sogei.template.resources/resources/css/bootstrap-icons.css" rel="stylesheet">
+<!-- fonts -->
+<link href="/export/system/modules/it.gov.sogei.template.resources/resources/css/fonts-df.css" rel="stylesheet">
+<!-- CSS del tema -->
+<link href="/export/system/modules/it.gov.sogei.template.resources/resources/css/mef.css" rel="stylesheet">
+<!-- CSS custom -->
+<link href="/export/system/modules/it.gov.sogei.template.mysettings.finanze/resources/css/finanze.min.css" rel="stylesheet">
+<!-- Bootstrap JS -->
+<script src="/export/system/modules/it.gov.sogei.template.resources/resources/js/plugins/jquery.min.js"></script>
+<script src="/export/system/modules/it.gov.sogei.template.resources/resources/js/bootstrap.bundle.min.js"></script>
+<title>Dipartimento Finanze - Archivio Notizie</title>
+<link href="/export/system/modules/it.gov.sogei.archive/resources/css/archivio.min.css" rel="stylesheet" type="text/css"/>
+<link href="/export/system/modules/it.gov.sogei.template.resources/resources/css/FlexContent.css" rel="stylesheet" type="text/css"/></link></link></link></link></head>
+<body>
+<!-- skiplink start -->
+<div aria-label="skiplink" class="skiplinks ms-2" id="quickAccessNav" role="navigation">
+<h1 class="visually-hidden">Dipartimento delle Finanze</h1>
+<h2 class="visually-hidden">Menu di accesso rapido</h2>
+<a class="visually-hidden-focusable" href="#navbar-menu">Vai al menu principale</a>
+<a class="visually-hidden-focusable" href="#search1">Vai al campo cerca nel sito</a>
+<a class="visually-hidden-focusable" href="#main">Vai al contenuto principale</a>
+<a class="visually-hidden-focusable" href="#footer">Vai al contenuto del footer</a>
+</div>
+<!-- / skiplink end --><div aria-hidden="true" aria-labelledby="Note-Legali-label" class="modal fade" data-bs-backdrop="static" id="Note-Legali" tabindex="-1">
+<div class="modal-dialog modal-xl modal-dialog-scrollable">
+<div class="modal-content">
+<div class="modal-header">
+<h1 class="modal-title" id="Note-Legali-label">Note Legali</h1>
+<button aria-label="Chiudi la finestra di Note Legali" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body">
+<div class="text">
+<h2>Termini e condizioni</h2>
+<h3>Disclaimer</h3>
+<p>L'utente riconosce ed accetta che l'uso di questo sito è a suo esclusivo rischio e pericolo. L'utente accetta che il sito e tutti i suoi contenuti, ivi compresi i servizi eventualmente offerti, sono forniti "così come sono" e "con tutti gli errori".</p>
+<p>Il Ministero dell'Economia e delle Finanze, pertanto, non rilascia alcun tipo di garanzia, esplicita o implicita, riguardo tali contenuti, ivi compresi, senza alcuna limitazione, la liceità, il diritto di proprietà, la convenienza o l'adeguatezza a particolari scopi o usi.</p>
+<p>Il Ministero dell'Economia e delle Finanze non garantisce che il sito sia compatibile con le apparecchiature dell'utente o che sia privo di errori o virus, bachi o "cavalli di Troia". Il Ministero dell'Economia e delle Finanze non è responsabile per i danni subiti dall'utente a causa di tali elementi di carattere distruttivo.</p>
+<p>L'utente riconosce e accetta che il Ministero dell'Economia e delle Finanze, i suoi collaboratori o i suoi fornitori non sono responsabili:</p>
+<ol>
+<li>per i danni causati da negligenze del Ministero dell'Economia e delle Finanze, dei suoi collaboratori, subappaltatori, fornitori o per i danni comunque derivanti da questo sito, nonchè per i mancati guadagni, per le perdite, per i danni incidentali o consequenziali o per qualsiasi altro danno parziale o totale, diretto o indiretto;</li>
+<li>per disfunzioni nell'utilizzazione dei materiali o dei servizi di questo sito causate dal computer o dalle apparecchiature dell'utente.<br/>Il Ministero dell'Economia e delle Finanze non è in alcun modo responsabile dei contenuti e dei servizi posti in siti Web a cui doveste accedere tramite il presente sito.</li>
+</ol>
+<p>Quando accedete ad un altro sito Web, ricordate che esso è indipendente dal presente sito e che quest'ultimo non ha alcun controllo sul contenuto del sito in questione. Inoltre l'esistenza di un collegamento ipertestuale (link) verso un altro sito non comporta l'approvazione o un'accettazione di responsabilità, neanche parziale e/o indiretta, da parte del Ministero dell'Economia e delle Finanze circa il contenuto o l'utilizzazione del sito.</p>
+<p>Il Ministero dell'Economia e delle Finanze inoltre non è responsabile in alcun modo per la bontà dei servi di connettività da Voi utilizzati per connetterVi alla rete e raggiungere il sito e fruire dei servizi nello stesso accessibili.</p>
+<p>Il Ministero dell'Economia e delle Finanze non può in alcun modo essere ritenuto responsabile per la disponibilità continua delle linee telefoniche e delle apparecchiature che l'utente utilizza per accedere al presente sito.</p>
+<p>Il Ministero dell'Economia e delle Finanze si riserva il diritto di inibire o proibire o sospendere, in qualsiasi momento e senza preavviso, l'accesso al presente sito ed ai relativi servizi.</p>
+<h3>Limitazione di responsabilità</h3>
+<p>In nessuna circostanza, ivi compresa, senza alcun limitazione la negligenza, il Ministero dell'Economia e delle Finanze, i suoi fornitori o i collaboratore potranno essere ritenuti responsabili per qualsiasi danno diretto, indiretto, incidentale, consequenziale, legato all'uso del presente sito Web o di altri siti Web ad esso collegati da un link ipertesto, ivi compresi senza alcuna limitazione, i danni quali la perdita di profitti o fatturato, l'interruzione di attività aziendale o professionale, la perdita di programmi o altro tipo di dati ubicati sul sistema informatico dell'utente o altro sistema, e ciò anche qualora il Dipartimento dell'Amministrazione Generale del Personale e dei Servizi fosse stato espressamente messo al corrente della possibilità del verificarsi di tali danni. La presente clausola di esclusione della responsabillità non ha lo scopo di eludere il rispetto dei requisiti prescritti dalla normativa vigente, né di escludere la responsabilità per i casi nei quali essa non possa essere esclusa ai sensi della normativa applicabile.</p></div>
+</div>
+<div class="modal-footer justify-content-center">
+<button aria-label="Chiudi la finestra delle note legali" class="btn btn-primary" data-bs-dismiss="modal" type="button">Chiudi<span class="visually-hidden"> finestra di dialogo</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- header -->
+<header aria-label="Funzioni di servizio" id="mainheader">
+<div id="flexcontent-header"><div class="row-fluid">
+<div class="col-12">
+<div class="agenzia-header">
+<div class="container-fluid py-2 header-top-dark">
+<div class="row gx-variable">
+<div class="col-12">
+<div><div>
+<div class="flexcontent-text text">
+<div class="row gx-variable align-items-center">
+<div class="col d-none d-md-block"><a aria-label="Ministero dell'Economia e delle Finanze - vai al sito" class="link-white fw-semibold" href="http://www.mef.gov.it/" title="Ministero dell'Economia e delle Finanze - vai al sito">Ministero dell'Economia e delle Finanze</a></div>
+<div class="col d-block d-lg-none"><a aria-label="Ministero dell'Economia e delle Finanze" class="link-white fw-semibold" href="http://www.mef.gov.it/" title="Ministero dell'Economia e delle Finanze">MEF</a></div>
+<div class="col col-md-auto text-end menu-servizi">
+<ul class="list-inline d-inline-block">
+<li class="list-inline-item" style="border-right: 0;"><a data-focus-mouse="false" href="/it/contatti/" title="Contatti">Contatti </a></li>
+</ul>
+</div>
+</div></div>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row-fluid">
+<div class="col-12">
+<div class="page-header">
+<div class="container-fluid py-3 py-md-4 header-dark">
+<div class="row gx-variable">
+<div class="col-12">
+<div><div>
+<div class="flexcontent-text text">
+<div class="row gx-variable align-items-center">
+<div class="col-auto d-block d-lg-none"><button aria-controls="navbar-menu" aria-expanded="false" class="navbar-toggler bi bi-list bi-2x" data-bs-target="#navbar-menu" data-bs-toggle="offcanvas" type="button"> <span class="visually-hidden">Apri menu principale</span> </button></div>
+<div class="col" id="brand-wrapper"><a aria-label="Home page del Dipartimento delle Finanze" data-focus-mouse="false" href="/it/" title="Home page del Dipartimento delle Finanze"> <img alt="Logo Dipartimento delle Finanze" class="logo" src="/export/sites/finanze/.galleries/logo/DF-logo-header-negativo.svg"/> </a></div>
+<!-- <div class="col">
+ <h1><img src="resources/img/DF versione web-negativo.svg" alt="" class="d-none d-lg-inline-block logo">
+ </h1>
+ </div> -->
+<div class="col-auto d-none d-md-block text-end"><span class="me-3">Seguici su:</span>
+<ul class="list-inline d-inline-block">
+<li class="list-inline-item"><a aria-label="Facebook del MEF - apre nuova scheda" class="link-white" data-focus-mouse="false" href="https://www.facebook.com/ministeroeconomiaefinanze/" rel="noopener" target="_blank" title="Facebook del MEF - apre nuova scheda"><em class="bi bi-facebook"><span class="visually-hidden">Facebook del MEF</span></em></a></li>
+<li class="list-inline-item"><a aria-label="LinkedIn del MEF - apre nuova scheda" class="link-white" href="https://www.linkedin.com/company/mefgov/" rel="noopener" target="_blank" title="LinkedIn del MEF - apre nuova scheda"><em class="bi bi-linkedin"><span class="visually-hidden">LinkedIn del MEF</span></em></a></li>
+<li class="list-inline-item"><a aria-label="Telegram del MEF - apre nuova scheda" class="link-white" href="https://telegram.me/mef_gov" rel="noopener" target="_blank" title="Telegram del MEF - apre nuova scheda"><em class="bi bi-telegram"><span class="visually-hidden">Telegram del MEF</span></em></a></li>
+<li class="list-inline-item"><a aria-label="YouTube del MEF - apre nuova scheda" class="link-white" data-focus-mouse="false" href="https://www.youtube.com/channel/UCd_IYYK1S1VCxRFcROegCxw" rel="noopener" target="_blank" title="YouTube del MEF - apre nuova scheda"><em class="bi bi-youtube"><span class="visually-hidden">YouTube del MEF</span></em></a></li>
+<li class="list-inline-item"><a aria-label="Instagram del MEF - apre nuova scheda" class="link-white" href="https://www.instagram.com/MEF_GOV/" rel="noopener" target="_blank" title="Instagram del MEF - apre nuova scheda"><em class="bi bi-instagram"><span class="visually-hidden">Instagram del MEF</span></em></a></li>
+<li class="list-inline-item"><a aria-label="Flickr del MEF - apre nuova scheda" class="link-white" href="https://www.flickr.com/photos/mef_gov/" rel="noopener" target="_blank" title="Flickr del MEF - apre nuova scheda"><em class="fa-brands fa-flickr text-white"><span class="visually-hidden">Flickr del MEF</span></em></a></li>
+<li class="list-inline-item"><a aria-label="Twitter del MEF - apre nuova scheda" class="link-white" href="https://twitter.com/MEF_GOV" rel="noopener" target="_blank" title="Twitter del MEF - apre nuova scheda"><em class="bi bi-twitter-x"><span class="visually-hidden">Twitter del MEF</span></em></a></li>
+</ul>
+<form action="/it/ricerca/" class="navbar-form" name="search"><label class="visually-hidden" for="search1">Cerca nel sito:</label>
+<div class="input-group"><input class="form-control border-white" id="search1" name="sq" placeholder="Cerca..." type="text"/> <input id="reset-main" name="rsm" type="hidden" value="true"/><button class="btn btn-outline-white bi bi-search" type="submit"> <span class="visually-hidden">Cerca</span> </button></div>
+</form></div>
+</div></div>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></header>
+<!-- / header -->
+<!-- main nav start -->
+<section id="navbar_top">
+<div id="flexcontent-menu">
+<hr class="my-0 py-0"/>
+<nav aria-label="Menu principale" class="navbar navbar-expand-lg has-megamenu navbar-dark shadow">
+<h1 class="visually-hidden">Menu principale</h1>
+<div class="container-fluid">
+<div class="offcanvas offcanvas-end text-bg-light" id="navbar-menu">
+<div class="offcanvas-header justify-content-between border-0">
+<h1 class="offcanvas-title" id="offcanvas-navbar-label">Menù</h1>
+<button aria-label="Chiudi menu" class="btn-close" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body">
+<form action="/it/ricerca/" aria-hidden="true" class="navbar-form" name="search">
+<label class="visually-hidden" for="search2">Cerca nel sito:</label>
+<div class="input-group">
+<input class="form-control border-white" id="search2" name="sq" placeholder="Cerca..." type="text"/>
+<button class="btn btn-outline-white bg-primary" type="submit">
+<i class="bi bi-search"></i>
+<span class="visually-hidden">Cerca</span>
+</button>
+</div>
+</form>
+<ul class="navbar-nav me-auto">
+<li class="nav-item megamenu">
+<a aria-expanded="true" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Il Dipartimento</a>
+<div class="dropdown-menu shadow">
+<div class="container-fluid">
+<div>
+<a class="megamenu-title" href="/it/il-dipartimento/">Vai alla sezione Il Dipartimento</a>
+<ul class="row">
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/amministrazione-trasparente/">Amministrazione Trasparente</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/missione/">Missione</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/organigramma/">Organigramma</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/la-governance-sulle-agenzie-fiscali/">Governance sulle Agenzie fiscali</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/governo-sistema-informativo-della-fiscalita/">Governo sistema informativo della fiscalità</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/Documenti-e-report-di-economia-e-finanza/">Documenti e report di economia e finanza</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/Analisi-economiche-e-fiscali-note-tematiche/">Analisi economiche e fiscali - note tematiche</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/concorsi-e-formazione/">Borse di studio e formazione</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/collana-di-lavori-e-di-ricerca/">Collana di lavori e di ricerca</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/Audizioni-e-interventi/">Audizioni e interventi</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/comunicazione/">Comunicazione</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/Modelli-economici-e-strumenti-di-analisi/">Modelli economici e strumenti di analisi</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/fisco-e-contribuenti/">Fisco e contribuenti</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/fisco-e-storia/">Fisco e storia</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/Eventi/">Eventi</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/il-dipartimento/affidamentodeibenisequestrati/">Affidamento dei beni sequestrati</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="true" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Fiscalità</a>
+<ul class="dropdown-menu shadow">
+<li>
+<a class="dropdown-title" href="/it/fiscalita/">Vai alla sezione Fiscalità</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/fiscalita/fiscalita-nazionale/">Fiscalità nazionale</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/fiscalita/fiscalita-regionale-e-locale/">Fiscalità regionale e locale</a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="true" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Fiscalità UE e internazionale</a>
+<ul class="dropdown-menu shadow">
+<li>
+<a class="dropdown-title" href="/it/Fiscalita-dellUnione-europea-e-internazionale/">Vai alla sezione Fiscalità UE e internazionale</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/Fiscalita-dellUnione-europea-e-internazionale/convenzioni-e-accordi/">Convenzioni e accordi</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/Fiscalita-dellUnione-europea-e-internazionale/organizzazioni-internazionali/">Organizzazioni internazionali</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/Fiscalita-dellUnione-europea-e-internazionale/procedure-amichevoli-internazionali/">Procedure amichevoli internazionali</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/Fiscalita-dellUnione-europea-e-internazionale/unione-europea/">Unione Europea</a>
+</li>
+</ul>
+</li>
+<li class="nav-item megamenu">
+<a aria-expanded="true" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Dati e Statistiche</a>
+<div class="dropdown-menu shadow">
+<div class="container-fluid">
+<div>
+<a class="megamenu-title" href="/it/statistiche-fiscali/">Vai alla sezione Dati e Statistiche</a>
+<ul class="row">
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/agevolazioni-fiscali-di-carattere-ambientale/">Agevolazioni fiscali di carattere ambientale</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/DichiarazioniFiscali-/">Dichiarazioni fiscali</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/fiscalitaambientalenellaue/">Fiscalità ambientale nella UE</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/open-data-comunale-principali-variabili-irpef/">Open data comunali: principali variabili IRPEF</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/osservatorio-sulle-partite-iva-/">Osservatorio sulle partite IVA</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/studi_settore/">Indici Sintetici di Affidabilità - ex Studi di Settore</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/capacita-fiscale-dei-comuni/">Capacità fiscale dei Comuni</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/statistiche-sul-contenzioso-tributario/">Statistiche sul contenzioso tributario</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/calendario-delle-pubblicazioni/">Calendario delle pubblicazioni</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/gli-immobili-in-italia/">Gli immobili in Italia</a>
+</li>
+<li class="col-12 col-lg-4">
+<a class="megamenu-item" href="/it/statistiche-fiscali/informativa-sulla-privacy/">Informativa sulla privacy</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="true" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Entrate tributarie</a>
+<ul class="dropdown-menu shadow">
+<li>
+<a class="dropdown-title" href="/it/entrate-tributarie/">Vai alla sezione Entrate tributarie</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/entrate-tributarie/entrate-tributarie-nazionali/">Entrate tributarie nazionali</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/entrate-tributarie/entrate-tributarie-internazionali-/">Entrate tributarie internazionali</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/entrate-tributarie/monitoraggio-entrate-tributarie/">Monitoraggio entrate tributarie e contributive</a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="true" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Consultazioni pubbliche</a>
+<ul class="dropdown-menu shadow">
+<li>
+<a class="dropdown-title" href="/it/consultazioni-pubbliche/">Vai alla sezione Consultazioni pubbliche</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/consultazioni-pubbliche/consultazioni-aperte/">Consultazioni aperte</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/consultazioni-pubbliche/consultazioni-chiuse/">Consultazioni chiuse</a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="true" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Progetti europei</a>
+<ul class="dropdown-menu shadow">
+<li>
+<a class="dropdown-title" href="/it/Progetti-europei/">Vai alla sezione Progetti europei</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/Progetti-europei/Economic-Analysis-for-Climate-Action-2/">Economic Analysis for Climate Action 2</a>
+</li>
+<li>
+<a class="dropdown-item" href="/it/Progetti-europei/PRO.DI.GI.T/">PRO.DI.GI.T</a>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</section>
+<!-- / main nav end -->
+<div id="pop-up"></div><!-- Breadcrumb start -->
+<div class="container-fluid pt-3">
+<nav aria-label="Ti trovi in">
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a aria-label="Vai alla pagina - Home Page del sito Dipartimento delle Finanze" href="/" title="Vai alla pagina - Home Page del sito Dipartimento delle Finanze">
+<span class="visually-hidden">Home</span>
+<i class="bi bi-house-fill primary-color"></i>
+</a>
+</li>
+<li class="breadcrumb-item">
+<a aria-label="Vai alla pagina Archivi dal Breadcrumb" href="/it/archivi/">Archivi</a>
+</li>
+<li aria-current="page" class="breadcrumb-item active">Archivio Notizie</li>
+</ol>
+</nav>
+</div>
+<!-- / Breadcrumb end --><!-- main body content start -->
+<div class="container-fluid">
+<div class="row gx-variable">
+<!-- content start -->
+<div class="col">
+<main class="py-3 py-lg-4" id="main">
+<div id="flexcontent-main">
+<span class="visually-hidden">
+<h1>Archivio Notizie</h1>
+</span>
+<div id="flexcontent"><div class="row gx-variable">
+<div class="col-12">
+<div><h1 class="h2 fw-bold my-3">Archivio Notizie</h1>
+<div class="row gx-variable py-3 py-lg-4">
+<div class="col-12 col-lg-3 col-xl-3">
+<aside class="mod-sidebar-wrapper">
+<nav aria-label="Menu filtri archivio" class="sidebar sidebar-expand-lg sidebar-light">
+<div class="sidebar-header">
+<span class="sidebar-title">Filtra per:</span>
+<button aria-controls="offcanvas-sidebar" class="navbar-toggler d-block d-lg-none" data-bs-target="#offcanvas-sidebar" data-bs-toggle="offcanvas" type="button">
+<span class="visually-hidden">Apri menu filtri</span>
+<i class="bi bi-list bi-lg"></i>
+</button>
+</div>
+<div aria-labelledby="offcanvas-sidebar-label" class="offcanvas offcanvas-end" id="offcanvas-sidebar" tabindex="-1">
+<div class="offcanvas-header">
+<h1 class="offcanvas-title" id="offcanvas-sidebar-label">
+							Filtri<span class="visually-hidden"> News</span>
+</h1>
+<button aria-label="Chiudi menu" class="btn-close" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body mod-filtri">
+<div class="sidebar-linklist-wrapper" id="sidebar-menu">
+<div class="year-month-wrapper mb-1 mb-lg-3">
+<h2 class="sidebar-title-item bg-primary p-2 p-lg-3"><span class="visually-hidden">Filtra per:</span>Anno / Mese</h2>
+<ul class="nav list-year hide-list p-0">
+<li class="nav-item">
+<a aria-label="Filtra per anno 2026" class="year-filter nav-link" data-value="2026" href="#" title="Filtra per anno 2026">2026</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">45</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2025" class="year-filter nav-link" data-value="2025" href="#" title="Filtra per anno 2025">2025</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">91</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2024" class="year-filter nav-link" data-value="2024" href="#" title="Filtra per anno 2024">2024</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">93</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2023" class="year-filter nav-link" data-value="2023" href="#" title="Filtra per anno 2023">2023</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">90</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2022" class="year-filter nav-link" data-value="2022" href="#" title="Filtra per anno 2022">2022</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">96</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2021" class="year-filter nav-link" data-value="2021" href="#" title="Filtra per anno 2021">2021</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">116</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2020" class="year-filter nav-link" data-value="2020" href="#" title="Filtra per anno 2020">2020</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">107</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2019" class="year-filter nav-link" data-value="2019" href="#" title="Filtra per anno 2019">2019</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">97</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2018" class="year-filter nav-link" data-value="2018" href="#" title="Filtra per anno 2018">2018</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">94</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2017" class="year-filter nav-link" data-value="2017" href="#" title="Filtra per anno 2017">2017</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">1</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per anno 2016" class="year-filter nav-link" data-value="2016" href="#" title="Filtra per anno 2016">2016</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">3</span>
+</li>
+</ul>
+</div>
+<div class="category-wrapper mb-1 mb-lg-3">
+<h2 class="sidebar-title-item bg-primary p-2 p-lg-3"><span class="visually-hidden">Filtra per:</span>Categorie</h2>
+<ul class="nav hide-list p-0">
+<li class="nav-item">
+<a aria-label="Filtra per categoria: Circolari e Risoluzioni" class="category-filter nav-link" data-value="/sites/finanze/.categories/CircolariRisoluzioni/" href="#" title="Filtra per categoria: Circolari e Risoluzioni">Circolari e Risoluzioni</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">4</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per categoria: Dati e statistiche" class="category-filter nav-link" data-value="/sites/finanze/.categories/DatiStatistiche/" href="#" title="Filtra per categoria: Dati e statistiche">Dati e statistiche</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">86</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per categoria: Decreti Fiscalita Nazionale" class="category-filter nav-link" data-value="/sites/finanze/.categories/DecretiFiscalitaNazionale/" href="#" title="Filtra per categoria: Decreti Fiscalita Nazionale">Decreti Fiscalita Nazionale</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">9</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per categoria: Entrate tributarie" class="category-filter nav-link" data-value="/sites/finanze/.categories/EntrateTributarie/" href="#" title="Filtra per categoria: Entrate tributarie">Entrate tributarie</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">238</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per categoria: Fiscalità comunitaria e internazionale" class="category-filter nav-link" data-value="/sites/finanze/.categories/FiscalitaComInter/" href="#" title="Filtra per categoria: Fiscalità comunitaria e internazionale">Fiscalità comunitaria e internazionale</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">57</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per categoria: Fiscalità Nazionale" class="category-filter nav-link" data-value="/sites/finanze/.categories/FiscalitaNazionale/" href="#" title="Filtra per categoria: Fiscalità Nazionale">Fiscalità Nazionale</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">11</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per categoria: Fiscalità regionale e locale" class="category-filter nav-link" data-value="/sites/finanze/.categories/FiscalitaRegLoc/" href="#" title="Filtra per categoria: Fiscalità regionale e locale">Fiscalità regionale e locale</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">54</span>
+</li>
+<li class="nav-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter nav-link" data-value="/sites/finanze/.categories/rss/" href="#" title="Filtra per categoria: rss">rss</a>
+<span class="badge bg-primary rounded-pill mx-1 mx-lg-2">299</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</aside>
+</div>
+<div class="col">
+<section class="section pt-0 grid-list-view-wrapper">
+<div class="section-header pt-2 pt-lg-0 d-lg-flex align-items-center justify-content-between">
+<div class="risult-count py-2 py-lg-0">
+<span>Risultati trovati:<strong> 836</strong></span>
+</div>
+<div class="actions-reset-filters py-2 py-lg-0">
+<a aria-label="Cancella tutti i filtri" class="btn btn-outline-azzurro rounded-pill text-uppercase" data-bs-placement="top" data-bs-title="Cancella tutti i filtri" data-bs-toggle="tooltip" href="#" id="reset-filters" title="Cancella tutti i filtri">
+<i class="bi bi-x-circle-fill bi-lg pe-1"></i> 
+					Cancella tutti i filtri</a>
+</div>
+</div>
+<div class="section-body list-view">
+<div class="row">
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 28-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Comunicato del 28 maggio 2026 - Recupero ICI - Dichiarazione WEB e Nuova versione del modulo di controllo delle dichiarazioni telematiche" href="/it/archivi/notizie/dettaglio-notizie/Comunicato-del-28-maggio-2026-Recupero-ICI-Dichiarazione-WEB-e-Nuova-versione-del-modulo-di-controllo-delle-dichiarazioni-telematiche/" title="Comunicato del 28 maggio 2026 - Recupero ICI - Dichiarazione WEB e Nuova versione del modulo di controllo delle dichiarazioni telematiche">Comunicato del 28 maggio 2026 - Recupero ICI - Dichiarazione WEB e Nuova versione del modulo di controllo delle dichiarazioni telematiche</a>
+</h2>
+<p class="card-text">
+					
+						
+							
+							
+								
+									
+									
+									
+									A partire dal 28 maggio 2026: • è pubblicato nell’area riservata del sito web dell’Agenzia delle Entrate, un servizio del Dipartimento che consente agli utenti di predisporre e inviare interattivamente la dichiarazione relativa al periodo di imposta...
+								
+								
+							
+						
+						
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 26-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Dichiarazioni Irpef e indici sintetici di affidabilità fiscale (ISA), riferiti alle dichiarazioni anno d’imposta 2024" href="/it/archivi/notizie/dettaglio-notizie/Dichiarazioni-Irpef-e-indici-sintetici-di-affidabilita-fiscale-ISA-riferiti-alle-dichiarazioni-anno-dimposta-2024/" title="Dichiarazioni Irpef e indici sintetici di affidabilità fiscale (ISA), riferiti alle dichiarazioni anno d’imposta 2024">Dichiarazioni Irpef e indici sintetici di affidabilità fiscale (ISA), riferiti alle dichiarazioni anno d’imposta 2024</a>
+</h2>
+<p class="card-text">
+					
+						
+						Si rendono disponibili i dati relativi a:...
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: Dati e statistiche" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/DatiStatistiche/" href="#" title="Dati e statistiche">Dati e statistiche</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 25-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Entrate tributarie e contributive marzo 2026" href="/it/archivi/notizie/dettaglio-notizie/Entrate-tributarie-e-contributive-marzo-2026/" title="Entrate tributarie e contributive marzo 2026">Entrate tributarie e contributive marzo 2026</a>
+</h2>
+<p class="card-text">
+					
+						
+							
+							
+								
+									
+									
+									
+									Le entrate tributarie e contributive nel periodo gennaio-marzo 2026 mostrano nel complesso una crescita di 6.119 milioni di euro (+2,9 per cento) rispetto all’analogo periodo dell’anno precedente. La dinamica osservata è la risultante dell’aumento delle...
+								
+								
+							
+						
+						
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: Entrate tributarie" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/EntrateTributarie/" href="#" title="Entrate tributarie">Entrate tributarie</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 22-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Circolare n. 1/DF del 22 maggio 2026" href="/it/archivi/notizie/dettaglio-notizie/Circolare-n.-1-DF-del-22-maggio-2026/" title="Circolare n. 1/DF del 22 maggio 2026">Circolare n. 1/DF del 22 maggio 2026</a>
+</h2>
+<p class="card-text">
+					
+						
+							
+							
+								
+									
+									
+									
+									A seguito della sentenza 16 dicembre 2025, n. 12225, pubblicata il 1° maggio 2026, con la quale le Sezioni Unite della Corte di Cassazione hanno affermato la natura tributaria del canone patrimoniale di concessione, autorizzazione o esposizione...
+								
+								
+							
+						
+						
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: Fiscalità regionale e locale" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/FiscalitaRegLoc/" href="#" title="Fiscalità regionale e locale">Fiscalità regionale e locale</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 19-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Global Minimum Tax: intesa tra i Paesi OCSE per presentare la Comunicazione Rilevante con il sistema centralizzato" href="/it/archivi/notizie/dettaglio-notizie/Global-Minimum-Tax-intesa-tra-i-Paesi-OCSE-per-presentare-la-Comunicazione-Rilevante-con-il-sistema-centralizzato/" title="Global Minimum Tax: intesa tra i Paesi OCSE per presentare la Comunicazione Rilevante con il sistema centralizzato">Global Minimum Tax: intesa tra i Paesi OCSE per presentare la Comunicazione Rilevante con il sistema centralizzato</a>
+</h2>
+<p class="card-text">
+					
+						
+							
+							
+								
+									
+									
+									
+									I Paesi che hanno adottato la Global Minimum Tax dal 2024, tra cui l’Italia, hanno raggiunto un'intesa comune per preservare i benefici amministrativi e di conformità del sistema di presentazione centralizzata della comunicazione rilevante (GIR). La...
+								
+								
+							
+						
+						
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 15-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Entrate tributarie internazionali marzo 2026" href="/it/archivi/notizie/dettaglio-notizie/Entrate-tributarie-internazionali-marzo-2026-00001/" title="Entrate tributarie internazionali marzo 2026">Entrate tributarie internazionali marzo 2026</a>
+</h2>
+<p class="card-text">
+					
+						
+						Si pubblica il bollettino relativo alle entrate tributarie internazionali del mese di marzo 2026...
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: Entrate tributarie" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/EntrateTributarie/" href="#" title="Entrate tributarie">Entrate tributarie</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 14-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Osservatorio sulle partite IVA – primo trimestre 2026" href="/it/archivi/notizie/dettaglio-notizie/Osservatorio-sulle-partite-IVA-primo-trimestre-2026/" title="Osservatorio sulle partite IVA – primo trimestre 2026">Osservatorio sulle partite IVA – primo trimestre 2026</a>
+</h2>
+<p class="card-text">
+					
+						
+						Nel primo trimestre del 2026 sono state aperte 184.895 nuove partite Iva...
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: Dati e statistiche" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/DatiStatistiche/" href="#" title="Dati e statistiche">Dati e statistiche</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 14-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Transizione 4.0: Rapporto finale di valutazione per il periodo 2020–2023" href="/it/archivi/notizie/dettaglio-notizie/Transizione-4.0-Rapporto-finale-di-valutazione-per-il-periodo-20202023/" title="Transizione 4.0: Rapporto finale di valutazione per il periodo 2020–2023">Transizione 4.0: Rapporto finale di valutazione per il periodo 2020–2023</a>
+</h2>
+<p class="card-text">
+					
+						
+						E' pubblicato sul sito internet del Ministero dell'economia e delle finanze il Rapporto Finale approvato dal Comitato scientifico per la valutazione dell’impatto economico degli interventi del “Piano Transizione 4.0”, insieme a una sintesi dei risultati.
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 13-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Provvedimento del Direttore Generale delle Finanze e del Direttore dell’Agenzia delle Entrate del 12 maggio 2026" href="/it/archivi/notizie/dettaglio-notizie/Provvedimento-del-Direttore-Generale-delle-Finanze-e-del-Direttore-dellAgenzia-delle-Entrate-del-12-maggio-2026/" title="Provvedimento del Direttore Generale delle Finanze e del Direttore dell’Agenzia delle Entrate del 12 maggio 2026">Provvedimento del Direttore Generale delle Finanze e del Direttore dell’Agenzia delle Entrate del 12 maggio 2026</a>
+</h2>
+<p class="card-text">
+					
+						
+							
+							
+								
+									
+									
+									
+									E' stato firmato il Provvedimento del Direttore Generale delle Finanze e del Direttore dell’Agenzia delle Entrate, del 12 maggio 2026, che modifica gli allegati C e D al decreto del Ministro dell’Economia e delle Finanze 28 dicembre 2015, recante...
+								
+								
+							
+						
+						
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+<div class="col-12 col-lg-6 col-xl-4 mb-4">
+<div class="card left-border-over h-100 shadow border-0">
+<div class="card-wrapper">
+<div class="card-body">
+<div class="card-date text-muted">
+					Data: 12-05-2026
+				</div>
+<h2 class="card-title">
+<a aria-label="Decreto 11 maggio 2026 del Vice Ministro dell’Economia e delle Finanze" href="/it/archivi/notizie/dettaglio-notizie/Decreto-11-maggio-2026-del-Vice-Ministro-dellEconomia-e-delle-Finanze/" title="Decreto 11 maggio 2026 del Vice Ministro dell’Economia e delle Finanze">Decreto 11 maggio 2026 del Vice Ministro dell’Economia e delle Finanze</a>
+</h2>
+<p class="card-text">
+					
+						
+							
+							
+								
+									
+									
+									
+									E' in corso di pubblicazione nella Gazzetta Ufficiale il decreto dell’11 maggio 2026 del Vice Ministro dell’Economia e delle Finanze recante “Approvazione della metodologia in base alla quale l’Agenzia delle entrate formula una proposta di concordato...
+								
+								
+							
+						
+						
+					
+				</p>
+</div>
+<div class="card-footer">
+<ul class="list-inline list-categories">
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: Decreti Fiscalita Nazionale" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/DecretiFiscalitaNazionale/" href="#" title="Decreti Fiscalita Nazionale">Decreti Fiscalita Nazionale</a>
+</li>
+<li class="list-inline-item">
+<a aria-label="Filtra per categoria: rss" class="category-filter btn btn-sm mb-1 mb-lg-2 btn-outline-azzurro rounded-pill" data-value="/sites/finanze/.categories/rss/" href="#" title="rss">rss</a>
+</li>
+</ul>
+</div>
+</div>
+</div></div>
+</div>
+<!-- pagination -->
+<div class="pagination-wrapper my-2 my-lg-4">
+<nav aria-label="Paginazione">
+<ul class="pagination justify-content-center">
+<li class="page-item disabled">
+<a class="page-link" data-value="reloaded&amp;page=1" href="#">
+<span class="visually-hidden">Prima pagina</span>
+<i class="bi bi-chevron-double-left bi-lg"></i>
+</a>
+</li>
+<li class="page-item disabled">
+<a class="page-link" data-value="reloaded&amp;page=0" href="#">
+<span class="visually-hidden">Pagina precedente</span>
+<i class="bi bi-chevron-left bi-lg"></i>
+</a>
+</li>
+<li aria-current="page" class="page-item active">
+<span class="page-link">
+<span class="visually-hidden">Pagina</span>1</span>
+</li>
+<li class="page-item">
+<a class="page-link" data-value="reloaded&amp;page=2" href="#">
+<span class="visually-hidden">Pagina</span>2</a>
+</li>
+<li class="page-item">
+<a class="page-link" data-value="reloaded&amp;page=3" href="#">
+<span class="visually-hidden">Pagina</span>3</a>
+</li>
+<li class="page-item">
+<a class="page-link" data-value="reloaded&amp;page=2" href="#">
+<span class="visually-hidden">Pagina successiva</span>
+<i class="bi bi-chevron-right bi-lg"></i>
+</a>
+</li>
+<li class="page-item">
+<a class="page-link" data-value="reloaded&amp;page=84" href="#">
+<span class="visually-hidden">Ultima pagina</span>
+<i class="bi bi-chevron-double-right bi-lg"></i>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</section></div>
+</div>
+<script src="/export/system/modules/it.gov.sogei.archive/resources/js/archivio.js"></script>
+<script src="/export/system/modules/it.gov.sogei.archive/resources/js/mod-archivio.min.js"></script>
+</div></div>
+</div>
+</div></div>
+</main>
+</div>
+<!-- / content end -->
+</div>
+</div>
+<!-- / main body content end --><footer id="footer">
+<div class="footer-dark">
+<div class="row-fluid">
+<div class="col-12">
+<div id="flexcontent-footer"><div class="container-fluid py-3 py-md-4">
+<div class="row gx-variable">
+<div class="col-12">
+<div><div>
+<div class="flexcontent-text text">
+<div class="row mb-4">
+<div class="col-12"><img alt="Logo Dipartimento delle Finanze" class="logo" src="/export/sites/finanze/.galleries/logo/DF-logo-footer-negativo.svg" title="Logo Dipartimento delle Finanze"/>
+<h1 class="visually-hidden">Dipartimento delle Finanze</h1>
+</div>
+</div></div>
+</div>
+</div></div>
+</div>
+<hr/>
+<div class="row gx-variable">
+<div class="col-12 col-lg-4">
+<div><div>
+<h2 class="h2 fw-bold">Dipartimento</h2>
+<div class="flexcontent-text text">
+<ul class="list-group py-lg-3">
+<li class="list-group-item bg-transparent border-0 p-0"><a class="link-white" href="/it/il-dipartimento/area-riservata-ai-soggetti-istituzionali/" title="Area riservata ai soggetti istituzionali">Area riservata ai soggetti istituzionali</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a class="link-white" href="/it/il-dipartimento/missione/">Missione</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a class="link-white" href="/it/il-dipartimento/organigramma/">Organigramma</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a class="link-white" href="/it/il-dipartimento/amministrazione-trasparente/">Amministrazione trasparente</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a class="link-white" href="/it/il-dipartimento/concorsi-e-formazione/">Borse di studio e formazione</a></li>
+</ul></div>
+</div>
+</div></div>
+<div class="col-12 col-lg-4">
+<div><div>
+<h2 class="h2 fw-bold">Agenzie</h2>
+<div class="flexcontent-text text">
+<ul class="list-group py-lg-3">
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Vai al sito Agenzia delle Entrate - link esterno - apre una nuova finestra" class="link-white" href="https://www.agenziaentrate.gov.it/portale/" rel="noopener" target="_blank" title="Vai al sito Agenzia delle Entrate - link esterno - apre una nuova finestra">Agenzia delle Entrate</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Vai al sito Agenzia delle Entrate Riscossione - link esterno - apre una nuova finestra" class="link-white" href="https://www.agenziaentrateriscossione.gov.it/it/" rel="noopener" target="_blank" title="Vai al sito Agenzia delle Entrate Riscossione - link esterno - apre una nuova finestra">Agenzia delle Entrate Riscossione</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Vai al sito Agenzia delle Dogane e Monopoli - link esterno - apre una nuova finestra" class="link-white" href="https://www.adm.gov.it/portale/" rel="noopener" target="_blank" title="Vai al sito Agenzia delle Dogane e Monopoli - link esterno - apre una nuova finestra">Agenzia delle Dogane e Monopoli</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Vai al sito Agenzia del Demanio - link esterno - apre una nuova finestra" class="link-white" href="https://www.agenziademanio.it/it/" rel="noopener" target="_blank" title="Vai al sito Agenzia del Demanio - link esterno - apre una nuova finestra">Agenzia del Demanio</a></li>
+</ul></div>
+</div>
+</div></div>
+<div class="col-12 col-lg-4">
+<div><div>
+<h2 class="h2 fw-bold">Altri Dipartimenti</h2>
+<div class="flexcontent-text text">
+<ul class="list-group py-lg-3">
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Dipartimento del Tesoro - link esterno - apre una nuova finestra" class="link-white" href="/.galleries/link_siti_esterni/HPTesoro.ext" rel="noopener" target="_blank" title="Dipartimento del Tesoro - link esterno - apre una nuova finestra">Tesoro</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Dipartimento Economia - link esterno - apre una nuova finestra" class="link-white" href="/.galleries/link_siti_esterni/HPEconomia.ext" rel="noopener" target="_blank" title="Dipartimento Economia - link esterno - apre una nuova finestra">Economia</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Dipartimento Ragioneria - link esterno - apre una nuova finestra" class="link-white" href="/.galleries/link_siti_esterni/HPRGS.ext" rel="noopener" target="_blank" title="Dipartimento Ragioneria - link esterno - apre una nuova finestra">Ragioneria</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Dipartimento Giustizia Tributaria - Link esterno - apre una nuova finestra" class="link-white" href="/.galleries/link_siti_esterni/HPGiustTribut.ext" rel="noopener" target="_blank" title="Dipartimento Giustizia Tributaria - Link esterno - apre una nuova finestra">Giustizia Tributaria</a></li>
+<li class="list-group-item bg-transparent border-0 p-0"><a aria-label="Dipartimento Affari Generali - link esterno - apre una nuova finestra" class="link-white" href="/.galleries/link_siti_esterni/HPDAG.ext" rel="noopener" target="_blank" title="Dipartimento Affari Generali - link esterno - apre una nuova finestra">Affari Generali</a></li>
+</ul></div>
+</div>
+</div></div>
+</div>
+<hr/>
+<div class="row gx-variable">
+<div class="col-12">
+<div><div>
+<div class="flexcontent-text text">
+<div class="row gx-variable">
+<div class="col">
+<h2 class="visually-hidden">Altre informazioni</h2>
+<ul class="list-inline d-inline-block me-3">
+<li class="list-inline-item"><a aria-label="Note legali - Apertura in finestra modale" class="link-white" data-bs-target="#Note-Legali" data-bs-toggle="modal" href="/it/note-legali/" title="Apri il pannello delle Note legali">Note legali</a></li>
+<li class="list-inline-item"><a aria-label="vai alla pagina Preferenze Cookie" class="link-white" href="/it/preferenze-cookie/" title="vai alla pagina Preferenze Cookie">Preferenze Cookie</a></li>
+<li class="list-inline-item"><a aria-label="vai alla pagina Copyright" class="link-white" href="/it/copyright/" title="vai alla pagina Copyright">Copyright</a></li>
+<li class="list-inline-item"><a aria-label="Privacy - file pdf" class="link-white" href="/export/sites/finanze/.galleries/Documenti/dipartimento_pol_fisc/informativaPrivacySitoDF.pdf" title="Privacy - file pdf">Privacy</a></li>
+<li class="list-inline-item"><a aria-label="Dichiarazione di accessibilità - link esterno al sito Agid - apre nuova scheda" class="link-white" href="https://form.agid.gov.it/view/25597940-956d-11f0-8e98-83c59d87f31b" rel="noopener" target="_blank" title="Dichiarazione di accessibilità - link esterno al sito Agid - apre nuova scheda">Dichiarazione di accessibilità</a></li>
+</ul>
+</div>
+<div class="col-auto text-end"><span class="me-3">Seguici su:</span>
+<ul class="list-inline d-inline-block">
+<li class="list-inline-item"><a aria-label="Facebook del MEF - link esterno - apre nuova scheda" class="link-white bi bi-facebook" data-focus-mouse="false" href="https://www.facebook.com/ministeroeconomiaefinanze/" rel="noopener" target="_blank" title="Facebook del MEF - link esterno - apre nuova scheda"> <span class="visually-hidden">Facebook del MEF</span></a></li>
+<li class="list-inline-item"><a aria-label="LinkedIn del MEF - link esterno - apre nuova scheda" class="link-white bi bi-linkedin" href="https://www.linkedin.com/company/mefgov/" rel="noopener" target="_blank" title="LinkedIn del MEF - link esterno - apre nuova scheda"> <span class="visually-hidden">LinkedIn del MEF</span> </a></li>
+<li class="list-inline-item"><a aria-label="Telegram del MEF - link esterno - apre nuova scheda" class="link-white bi bi-telegram" href="https://telegram.me/mef_gov" rel="noopener" target="_blank" title="Telegram del MEF - link esterno - apre nuova scheda"> <span class="visually-hidden">Telegram del MEF</span> </a></li>
+<li class="list-inline-item"><a aria-label="YouTube del MEF - link esterno - apre nuova scheda" class="link-white bi bi-youtube" data-focus-mouse="false" href="https://www.youtube.com/channel/UCd_IYYK1S1VCxRFcROegCxw" rel="noopener" target="_blank" title="YouTube del MEF - link esterno - apre nuova scheda"> <span class="visually-hidden">YouTube del MEF</span> </a></li>
+<li class="list-inline-item"><a aria-label="Instagram del MEF - link esterno - apre nuova scheda" class="link-white bi bi-instagram" href="https://www.instagram.com/MEF_GOV/" rel="noopener" target="_blank" title="Instagram del MEF - link esterno - apre nuova scheda"> <span class="visually-hidden">Instagram del MEF</span> </a></li>
+<li class="list-inline-item"><a aria-label="Flickr del MEF - link esterno - apre nuova scheda" class="link-white" href="https://www.flickr.com/photos/mef_gov/" rel="noopener" target="_blank" title="Flickr del MEF - link esterno - apre nuova scheda"><em class="fa-brands fa-flickr text-white"><span class="visually-hidden">Flickr del MEF</span></em></a></li>
+<li class="list-inline-item"><a aria-label="X - apre nuova scheda" class="link-white bi bi-twitter-x" href="https://twitter.com/MEF_GOV" rel="noopener" target="_blank" title="X del MEF - link esterno - apre nuova scheda"> <span class="visually-hidden">Twitter del MEF</span> </a></li>
+</ul>
+</div>
+</div></div>
+</div>
+</div></div>
+</div>
+</div>
+<div class="container-fluid py-3 py-md-4 footer-bottom-dark">
+<div class="row gx-variable">
+<div class="col-12">
+<div><div>
+<div class="flexcontent-text text">
+<div class="credit my-0"><span class="legale">© MEF Ministero dell'Economia e delle Finanze - Dipartimento delle Finanze - Via dei Normanni, 5 - 00184 Roma</span></div></div>
+</div>
+</div></div>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<!-- back to top -->
+<a class="btn btn-warning back-to-top shadow" href="#" id="back-to-top">
+<i aria-hidden="true" class="bi bi-arrow-up-short" style="font-size:2em;"></i><span class="visually-hidden">Torna a inizio pagina</span>
+</a>
+</footer>
+<!-- JS custom -->
+<script src="/export/system/modules/it.gov.sogei.template.mysettings.finanze/resources/js/finanze.js"></script>
+<script src="/export/system/modules/it.gov.sogei.captcha.base/resources/js/captcha.js"></script>
+<!-- Matomo - Fatturazione Elettronica -->
+<script type="text/javascript">
+	  var _paq = window._paq || [];
+	  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+	  _paq.push(["setDocumentTitle", document.domain + "/" + document.title]);
+	  _paq.push(["setCookieDomain", "*.www.finanze.gov.it"]);
+	  _paq.push(["setDomains", ["*.www.finanze.gov.it","*.www1.finanze.gov.it"]]);
+	  _paq.push(['trackPageView']);
+	  _paq.push(['enableLinkTracking']);
+	  (function() {
+		var u=" https://aaws-aanalytics.sogei.it/piwik/";
+		_paq.push(['setTrackerUrl', u+'matomo.php']);
+		_paq.push(['setSiteId', '8']);
+		var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+		g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+	  })();
+	</script>
+<noscript><p><img alt="" src="https://aaws-aanalytics.sogei.it/piwik/matomo.php?idsite=8&amp;rec=1" style="border:0;"/></p></noscript>
+<!-- End Matomo Code -->
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+<!-- Warning: The two script blocks below must remain inline. Moving them to an external -->
+<!-- JavaScript include file can cause serious problems with cross-domain tracking.      -->
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+<script type="text/javascript">
+		//<![CDATA[
+		var _tag=new WebTrends();
+		_tag.dcsGetId();
+		//]]>
+	</script>
+<script type="text/javascript">
+	//<![CDATA[
+	_tag.dcsCustom=function(){
+	// Add custom parameters here.
+	//_tag.DCSext.param_name=param_value;
+	}
+	_tag.dcsCollect();
+	//]]>
+	</script>
+</body>
+</html>

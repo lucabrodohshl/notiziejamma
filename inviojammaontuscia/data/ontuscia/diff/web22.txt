@@ -1,0 +1,2 @@
+<meta content="278WChW9gvn2WcOy6NoYEn6crWHXR1h4AxoidmjX" name="csrf-token"/>
+<input name="_token" type="hidden" value="278WChW9gvn2WcOy6NoYEn6crWHXR1h4AxoidmjX"/> <input name="type" type="hidden" value=""/>

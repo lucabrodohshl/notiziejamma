@@ -1,0 +1,42 @@
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-200 form-item-field-global-tr-mot-cles-target-id-200">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-200" id="edit-field-global-tr-mot-cles-target-id-200" name="field_global_tr_mot_cles_target_id[200]" type="checkbox" value="200"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-200 form-item-field-global-tr-mot-cles-target-id-200 form-check-label" for="edit-field-global-tr-mot-cles-target-id-200">
+        #Les opérateurs
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-213 form-item-field-global-tr-mot-cles-target-id-213">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-213" id="edit-field-global-tr-mot-cles-target-id-213" name="field_global_tr_mot_cles_target_id[213]" type="checkbox" value="213"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-213 form-item-field-global-tr-mot-cles-target-id-213 form-check-label" for="edit-field-global-tr-mot-cles-target-id-213">
+        #Sport
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-199 form-item-field-global-tr-mot-cles-target-id-199">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-199" id="edit-field-global-tr-mot-cles-target-id-199" name="field_global_tr_mot_cles_target_id[199]" type="checkbox" value="199"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-199 form-item-field-global-tr-mot-cles-target-id-199 form-check-label" for="edit-field-global-tr-mot-cles-target-id-199">
+        #Les textes
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-122 form-item-field-global-tr-mot-cles-target-id-122">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-122" id="edit-field-global-tr-mot-cles-target-id-122" name="field_global_tr_mot_cles_target_id[122]" type="checkbox" value="122"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-122 form-item-field-global-tr-mot-cles-target-id-122 form-check-label" for="edit-field-global-tr-mot-cles-target-id-122">
+        #Chiffres clés
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-242 form-item-field-global-tr-mot-cles-target-id-242">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-242" id="edit-field-global-tr-mot-cles-target-id-242" name="field_global_tr_mot_cles_target_id[242]" type="checkbox" value="242"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-242 form-item-field-global-tr-mot-cles-target-id-242 form-check-label" for="edit-field-global-tr-mot-cles-target-id-242">
+        #English
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-225 form-item-field-global-tr-mot-cles-target-id-225">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-225" id="edit-field-global-tr-mot-cles-target-id-225" name="field_global_tr_mot_cles_target_id[225]" type="checkbox" value="225"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-225 form-item-field-global-tr-mot-cles-target-id-225 form-check-label" for="edit-field-global-tr-mot-cles-target-id-225">
+        #Evénements
+      </label>
+</div>
+<input autocomplete="off" class="form-control" data-drupal-selector="form-hqyvqqhdrg66hnteeahdcaspgptea1zih0p1lm1l7-i" name="form_build_id" type="hidden" value="form-hqYVQQhDrg66hNTEeAhDCasPgpTEA1ziH0p1Lm1L7_I">
+<h3 class="bloc-a-la-une-item-title">Collège du 16 décembre </h3>
+<p class="bloc-a-la-une-item-date">Actualité, 22/12/2025</p>
+<p>Le collège de l'ANJ s'est réuni le 16 décembre 2025. Il a pris des décisions portant sur : des autorisations de jeux de loterie sous droits exclusifs, une modification de la liste sport, une modification <span>de la décision n° 2025-132 du 3 juillet 2025 portant approbation du programme annuel des jeux et paris de la société La Française des Jeux pour l'année 2026</span>, <span>l’adoption des exigences techniques relatives à la certification des opérateurs, l’adoption des exigences techniques relatives à l’homologation des logiciels de jeux et de paris </span>et enfin les stratégies promotionnelles des opérateurs <span>pour l’année 2026.</span></p>
+<a href="  https://anj.fr/sites/default/files/2025-12/12%20-%20CR%20D%C3%A9lib%C3%A9ration%2016%20d%C3%A9cembre.pdf">
+                <span class="sr-only">Collège du 16 décembre </span>

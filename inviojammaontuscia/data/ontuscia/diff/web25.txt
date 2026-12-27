@@ -1,0 +1,4 @@
+<script nonce="fZxej1suQSsMV7jnSSG66CiG3alqZt7k">
+<meta content="5Rl2k60jvEotXOWyM27MHGTKCIgGj56V6ELp0Xae" name="csrf-token"/>
+<script async="" nonce="fZxej1suQSsMV7jnSSG66CiG3alqZt7k" src="https://comune.vallerano.vt.it/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<script nonce="fZxej1suQSsMV7jnSSG66CiG3alqZt7k">

@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<!-- SEO -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+                        Novità
+ | Comune di Cellere
+            </title>
+<link href="https://mycity.s3.sbg.io.cloud.ovh.net/2951507/logo-comune-compact.png" rel="icon" type="image/png"/>
+<meta content="#0F6E00" name="theme-color"/>
+<link href="/manifest.json" rel="manifest"/>
+<link href="" rel="apple-touch-icon"/>
+<script nonce="zSRzVW5DIHUof8sFP6odwtqSc0ipgJEv">
+        if ("serviceWorker" in navigator) navigator.serviceWorker.register("/service-worker.js");
+    </script>
+<!-- CSRF Token -->
+<meta content="gtYXXIrHYJvFWopzHz5iEASzMBWroC9BRL1Mldjq" name="csrf-token"/>
+<!-- IE -->
+<script crossorigin="anonymous" defer="" integrity="sha384-1VSQy5k+QwdaUkm5HnEi7c51pl417Wh8qB0FK/9YT1nYBm9yJtOGe271k0a1Oi2C" src="//cdnjs.cloudflare.com/polyfill/v2/polyfill.min.js"></script>
+<!-- Layout Scripts -->
+<script defer="" src="/js/manifest.js?id=5f57a76db7bef139dd5f68a2f43efbca"></script>
+<script async="" src="/js/vendor.js?id=51393c43603619bb4dc3428991cdd7b4"></script>
+<script async="" src="/js/frontend/agid4/layout.js?id=d291dae4549c61050249e7ddf768e6b5"></script>
+<!-- Fonts Preload -->
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/lora/Lora-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/lora/Lora-Italic.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/lora/Lora-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/roboto_mono/RobotoMono-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/roboto_mono/RobotoMono-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/roboto_mono/RobotoMono-Thin.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/titillium_web/TitilliumWeb-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/titillium_web/TitilliumWeb-Light.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/titillium_web/TitilliumWeb-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.cellere.vt.it/fonts/titillium_web/TitilliumWeb-SemiBold.ttf" rel="preload" type="font/ttf"/>
+<!-- Bootstrap Italia -->
+<!--<script src="/js/frontend/agid4/bootstrap-italia.bundle.js?id=2c640d3aff624839d6081a339bc89d57" async></script>-->
+<script async="" nonce="zSRzVW5DIHUof8sFP6odwtqSc0ipgJEv" src="https://comune.cellere.vt.it/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<link as="style" href="/css/frontend-agid4/bootstrap-italia/verdescuro/bootstrap-italia.min.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="/css/frontend-agid4/bootstrap-italia/verdescuro/bootstrap-italia.min.css" rel="stylesheet"/></noscript>
+<link as="style" href="/css/frontend-agid4/themes/verdescuro.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="/css/frontend-agid4/themes/verdescuro.css" rel="stylesheet"/></noscript>
+<!-- Fonts & Icons -->
+<link as="style" href="https://comune.cellere.vt.it/fontastic/styles.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://comune.cellere.vt.it/fontastic/styles.css" rel="stylesheet"/></noscript>
+<link as="style" href="https://comune.cellere.vt.it/fonts/fabicon/fabicon.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://comune.cellere.vt.it/fonts/fabicon/fabicon.css" rel="stylesheet"/></noscript>
+<link as="style" href="https://comune.cellere.vt.it/fonts/fabicon/lightgallery.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://comune.cellere.vt.it/fonts/fabicon/lightgallery.css" rel="stylesheet"/></noscript>
+<link as="style" crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.0.10/css/all.css" integrity="sha384-+d0P83n9kaQMCwj8F4RJB66tzIwOKmrdb46+porD/OvrJ+37WqIM7UoBtwHO6Nlg" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript>
+<link crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.0.10/css/all.css" integrity="sha384-+d0P83n9kaQMCwj8F4RJB66tzIwOKmrdb46+porD/OvrJ+37WqIM7UoBtwHO6Nlg" rel="stylesheet"/>
+</noscript>
+<!-- SPID -->
+<link href="https://comune.cellere.vt.it/vendor/spid-auth/css/agid-spid-enter.min.1.0.0.css" rel="stylesheet" type="text/css"/>
+<!-- Smart App Banners -->
+<!-- Smart App Banner IOs -->
+<!-- Android -->
+<!-- Cookiebar & Web Analytics -->
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://ingestion.webanalytics.italia.it/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', 'kjpRLlZ01y']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+<!-- Translation Plugin -->
+<!-- Stacks -->
+</head>
+<body class="titillium cellere">
+<div id="app">
+<!-- Cookie Banner -->
+<div class="cookiealert bg-primary d-none pt-2 px-0" id="cookie-bar" style="display: block;">
+<div class="d-flex justify-content-end">
+<span class="declinecookies2 icon icon-cross clickable text-white"></span>
+</div>
+<div class="text-center px-3">
+<p class="mb-3">
+                        Questo sito utilizza cookie tecnici e statistici anonimizzati. La chiusura del banner mediante
+                        selezione dell'apposito comando contraddistinto dalla X o tramite il pulsante "Continua la
+                        navigazione" comporta la continuazione della navigazione in assenza di cookie o altri strumenti
+                        di tracciamento diversi da quelli sopracitati.
+                        <br/><a class="cookiebar-btn" href="https://comune.cellere.vt.it/informativa-cookie">COOKIE POLICY</a>
+</p>
+<button aria-label="Close" class="btn btn-sm btn-outline-secondary acceptcookies">
+                        Continua la navigazione
+                    </button>
+</div>
+</div>
+<header class="it-header-wrapper it-header-sticky">
+<div class="it-header-slim-wrapper d-print-none">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<a aria-label="Vai al portale Lazio - link esterno - apertura nuova scheda" class="navbar-brand" href="http://www.regione.lazio.it" target="_blank" title="Vai al portale Lazio">Regione
+                                    Lazio</a>
+<div class="it-header-slim-right-zone">
+<a class="btn btn-primary btn-icon btn-full" data-element="personal-area-login" href="/login" title="Accedi">
+<span aria-hidden="true" class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-user">
+</use>
+</svg>
+</span>
+<span class="d-none d-lg-block">Accedi all'area personale</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="https://comune.cellere.vt.it/home" tabindex="-1" title="Vai alla Homepage">
+<img alt="Comune di Cellere" class="img-fluid stemma" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/2951507/logo-comune-compact.png"/>
+<div class="it-brand-text">
+<div class="no_toc it-brand-title">Comune di Cellere</div>
+</div>
+</a>
+</div>
+<div class="it-right-zone d-print-none">
+<div class="it-socials d-none d-lg-flex">
+<span>Seguici su</span>
+<ul>
+<li>
+<div>
+<a aria-label="Facebook" class="" href="https://www.facebook.com/ComunediCellere" target="_blank" title="Facebook">
+<svg class="icon icon-sm icon-white align-top">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-facebook">
+</use>
+</svg>
+<span class="visually-hidden">Facebook</span>
+</a>
+</div>
+</li>
+</ul>
+</div>
+<search-widget advanced-search-url="https://comune.cellere.vt.it/ricerca-avanzata" modules="[]" scenario-id="1584" search-url="https://comune.cellere.vt.it/api/v1/scenarios/1584/search" theme="agid4">
+</search-widget>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper d-print-none" id="header-nav-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<nav aria-label="Navigazione principale" class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav10" aria-expanded="false" aria-label="Mostra/Nascondi la navigazione" class="custom-navbar-toggler" data-bs-target="#nav10" data-bs-toggle="navbarcollapsible" type="button">
+<svg class="icon">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav10">
+<div class="overlay" style="display: none;"></div>
+<div class="close-div">
+<button class="btn close-menu" type="button">
+<span class="visually-hidden text-white">Nascondi la navigazione</span>
+<svg class="icon">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-close-big">
+</use>
+</svg>
+</button>
+</div>
+<div class="menu-wrapper d-flex flex-column">
+<a aria-label="homepage" class="logo-hamburger border-bottom" href="https://comune.cellere.vt.it/home">
+<img alt="Comune di Cellere" class="img-fluid stemma" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/2951507/logo-comune-compact.png"/>
+<div class="it-brand-text">
+<div class="it-brand-title">Comune di Cellere</div>
+</div>
+</a>
+<div class="menu-wrapper-nav">
+<ul class="navbar-nav main_menu" data-element="main-navigation">
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="management" href="https://comune.cellere.vt.it/amministrazione" role="button" title="Vai alla pagina: Amministrazione">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link active" data-element="news" href="https://comune.cellere.vt.it/novita" role="button" title="Vai alla pagina: Novità">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="all-services" href="https://comune.cellere.vt.it/servizi" role="button" title="Vai alla pagina: Servizi">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="live" href="https://comune.cellere.vt.it/vivere-il-comune" role="button" title="Vai alla pagina: Vivere il comune">
+<span>Vivere il comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-secondary">
+<li class="nav-item">
+<a class="nav-link" href="https://comune.cellere.vt.it/argomenti/argomento-dettaglio/1795619" title="Vai alla pagina: Accesso all'informazione">Accesso all'informazione</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://comune.cellere.vt.it/argomenti/argomento-dettaglio/3507747" title="Vai alla pagina: Tributi e tasse">Tributi e tasse</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://comune.cellere.vt.it/argomenti/argomento-dettaglio/3507749" title="Vai alla pagina: Sociale ed assistenza alla persona">Sociale ed assistenza alla persona</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-element="all-topics" href="/argomenti" title="Vai alla pagina: Tutti gli argomenti"><span class="fw-bold">Tutti gli
+                                                                    argomenti...</span></a>
+</li>
+</ul>
+<div class="it-socials">
+<span>Seguici su</span>
+<ul>
+<li>
+<a class="nav-link" href="https://www.facebook.com/ComunediCellere" target="_blank" title="Facebook">
+<span class="icon icon-sm icon-white align-top icon-fb ciaone"></span>
+</a>
+</li>
+</ul>
+</div>
+<ul class="navbar-nav main_menu d-lg-none">
+</ul>
+</div>
+<div class="mobile-login nav-item d-lg-none px-4 py-2 border-top">
+<a class="btn btn-success" href="/login" title="login">Accedi </a>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Top -->
+<div class="container" id="breadcrumbs-container">
+<div class="row justify-content-center">
+<div class="col-12 col-lg-10">
+<div class="cmp-breadcrumbs" role="navigation">
+<nav class="breadcrumb-container">
+<ol class="breadcrumb p-0" data-element="breadcrumb">
+<li class="breadcrumb-item">
+<a href="https://comune.cellere.vt.it/home" title="Vai alla pagina: Home Page">Home Page</a><span class="separator">/</span>
+</li>
+<li class="breadcrumb-item">
+<span>Novità</span>
+</li>
+</ol>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<div class="container" id="main-container">
+<div class="row justify-content-center">
+<div class="col-12 col-lg-10">
+<div class="cmp-heading pb-3 pb-lg-4">
+<div class="row">
+<div class="col-lg-8">
+<div class="categoryicon-top d-flex" style="">
+<h1 class="title-xxxlarge d-flex" data-element="page-name">Novità</h1>
+</div>
+<!-- Nome alternativo luogo -->
+<p class="subtitle-small mb-2">Tutte le novità comunali per i cittadini per restare aggiornati.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Highlights -->
+<!-- Highlights -->
+<!-- 2 Varianti: 1) sfondo bianco con ombra superiore (es: pagina Novità); 2) sfondo grigio (es: pagina amministrazione) -->
+<section class="pb-5">
+<div class="container mb-4" style="box-shadow: rgb(0, 0, 0, 0.4) 0px 16px 23px -20px; height: 45px; margin-top: -25px;"></div>
+<div class="container pt-5">
+<h2 class="title-xxlarge mb-4">In evidenza</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Tassa rifiuti - TARI 2026" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5153277/conversions/immagine-tari-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            18 giu 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/notizie/3601646/tassa-rifiuti-tari-2026" title="Leggi di più: Tassa rifiuti - TARI 2026">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Tassa rifiuti - TARI 2026</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Acconto anno 2026 - Scadenza 31 luglio 2026
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Avviso - Scadenza IMU" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5136908/conversions/LogoIMU-1-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            11 giu 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/notizie/3596113/avviso-scadenza-imu" title="Leggi di più: Avviso - Scadenza IMU">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Avviso - Scadenza IMU</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Si ricorda che il 16 giugno scade la prima rata del versamento IMU 2026
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Avviso  Pubblico per contributi destinato a nuove imprese" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/5131514/conversions/images-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            09 giu 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/notizie/3594335/avviso-pubblico-contributi-destinato-nuove-imprese" title="Leggi di più: Avviso  Pubblico per contributi destinato a nuove imprese">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Avviso  Pubblico per contributi destinato a nuove imprese</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Bando pubblico di cui al Decreto del Presidente del Consiglio dei Ministri del 30.09.2021, che ripartisce il Fondo di sostegno ai Comuni marginali per gli anni 2021-2023. Annualità 2023 - Seconda (...)
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Contributo per l'acquisto di sostituti del latte materno" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/4946974/conversions/latte-in-polvere-ok-scaled-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Notizie
+                        </span>
+<span class="data">
+                            26 feb 2026
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/notizie/3545240/contributo-acquisto-sostituti-latte-materno" title="Leggi di più: Contributo per l'acquisto di sostituti del latte materno">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Contributo per l'acquisto di sostituti del latte materno</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Contributo per l'acquisto di sostituti del latte materno alle donne affette da condizioni patologiche che impediscono la pratica naturale dell'allattamento
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Scadenza anticipata delle carte d'Identità cartecee" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/4795633/conversions/740c85933c2f1acb58de280f9a8469e3-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Novità
+                        </span>
+<span class="data">
+                            28 ott 2025
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/notizie/3484365/carte-d-identita-cartecee" title="Leggi di più: Scadenza anticipata delle carte d'Identità cartecee">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Scadenza anticipata delle carte d'Identità cartecee</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Tutte le carte d'identità in formato cartaceo, qualunque sia la data di scadenza riportata sul retro, perderanno la loro validità il 3 agosto 2026. Recati all'Ufficio Anagrafe per il rilascio dell (...)
+                    </p>
+</div>
+</div>
+</div>
+</div> <div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="img-responsive-wrapper cmp-list-card-img__wrapper">
+<div class="img-responsive img-responsive-panoramic h-100">
+<figure class="img-wrapper">
+<img alt="Attivazione Sportello Unico per l'Edilizia" class="rounded-top img-fluid" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/4773630/conversions/tecnico-lavoripubblici-urbanistica-thumb.jpg"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="text-primary title-xsmall-semi-bold fw-semibold">
+                            Notizie
+                        </span>
+<span class="data">
+                            10 ott 2025
+                        </span>
+</div>
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/notizie/3476018/attivazione-sportello-unico-edilizia" title="Leggi di più: Attivazione Sportello Unico per l'Edilizia">
+<div class="d-flex align-items-center">
+<h3 class="text-break">Attivazione Sportello Unico per l'Edilizia</h3>
+</div>
+</a>
+<p class="cmp-list-card-img__body-description text-secondary mb-0">
+                        Attivazione S.U.E.
+                    </p>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</section>
+<!-- Sezione "Esplora Info" -->
+<section>
+<div class="bg-grey-card">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<h2 class="title-xxlarge text-secondary mb-4 mt-5 mb-lg-10">Esplora tutte le
+                                Novità</h2>
+</div>
+<div class="col-12 pt-3 pb-lg-50">
+<explore-info :contents="[{&quot;id&quot;:3601646,&quot;scenario_id&quot;:1584,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:153506,&quot;title&quot;:&quot;Tassa rifiuti - TARI 2026&quot;,&quot;permalink&quot;:&quot;tassa-rifiuti-tari-2026&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-06-18T13:55:00.000000Z&quot;,&quot;unpublish_date&quot;:&quot;2026-09-30T13:55:00.000000Z&quot;,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;Acconto anno 2026 - Scadenza 31 luglio 2026&quot;,&quot;body&quot;:null,&quot;created_by&quot;:44,&quot;updated_by&quot;:44,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-06-18T13:56:07.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-06-18T13:57:00.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:1795596,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:&quot;2026-06-18T13:55:00.000000Z&quot;,&quot;unhighlighed_app&quot;:&quot;2026-09-30T13:55:00.000000Z&quot;,&quot;highlighed_site&quot;:&quot;2026-06-18T13:55:00.000000Z&quot;,&quot;unhighlighed_site&quot;:&quot;2026-09-30T13:55:00.000000Z&quot;,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:1,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5153277\/conversions\/immagine-tari-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5153277\/immagine-tari.jpg&quot;,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5153277\/immagine-tari.jpg&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.cellere.vt.it\/notizie\/3601646\/tassa-rifiuti-tari-2026&quot;,&quot;abstract_ellipsized&quot;:&quot;Acconto anno 2026 - Scadenza 31 luglio 2026&quot;,&quot;formatted_date&quot;:&quot;18\/06\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:1795596,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3596113,&quot;scenario_id&quot;:1584,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:152242,&quot;title&quot;:&quot;Avviso - Scadenza IMU&quot;,&quot;permalink&quot;:&quot;avviso-scadenza-imu&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-06-11T08:15:00.000000Z&quot;,&quot;unpublish_date&quot;:&quot;2026-10-31T09:15:00.000000Z&quot;,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;Si ricorda che il 16 giugno scade la prima rata del versamento IMU 2026&quot;,&quot;body&quot;:null,&quot;created_by&quot;:44,&quot;updated_by&quot;:44,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-06-11T08:18:35.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-06-11T08:21:12.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:1795596,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:&quot;2026-06-11T08:15:00.000000Z&quot;,&quot;unhighlighed_app&quot;:&quot;2026-10-31T09:15:00.000000Z&quot;,&quot;highlighed_site&quot;:&quot;2026-06-11T08:15:00.000000Z&quot;,&quot;unhighlighed_site&quot;:&quot;2026-10-31T09:15:00.000000Z&quot;,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:1,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5136908\/conversions\/LogoIMU-1-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5136908\/LogoIMU-1.jpg&quot;,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5136908\/LogoIMU-1.jpg&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.cellere.vt.it\/notizie\/3596113\/avviso-scadenza-imu&quot;,&quot;abstract_ellipsized&quot;:&quot;Si ricorda che il 16 giugno scade la prima rata del versamento IMU 2026&quot;,&quot;formatted_date&quot;:&quot;11\/06\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:1795596,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3595209,&quot;scenario_id&quot;:1584,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:152017,&quot;title&quot;:&quot;Campagna antincendio boschivo 2026&quot;,&quot;permalink&quot;:&quot;campagna-antincendio-boschivo-2026&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-06-10T08:48:29.000000Z&quot;,&quot;unpublish_date&quot;:null,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;Stabilito il periodo di massima pericolosit\u00e0 dal 15 giugno al 15 ottobre e adottata l'ordinanza con divieti e prescrizioni&quot;,&quot;body&quot;:null,&quot;created_by&quot;:22172,&quot;updated_by&quot;:22172,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-06-10T08:48:29.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-06-10T08:52:01.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:1795596,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:&quot;2026-06-10T08:50:00.000000Z&quot;,&quot;unhighlighed_app&quot;:&quot;2026-10-15T08:50:00.000000Z&quot;,&quot;highlighed_site&quot;:&quot;2026-06-10T08:50:00.000000Z&quot;,&quot;unhighlighed_site&quot;:&quot;2026-10-15T08:50:00.000000Z&quot;,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5134300\/conversions\/aib-2-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5134300\/aib-2.jpg&quot;,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5134300\/aib-2.jpg&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.cellere.vt.it\/notizie\/3595209\/campagna-antincendio-boschivo-2026&quot;,&quot;abstract_ellipsized&quot;:&quot;Stabilito il periodo di massima pericolosit\u00e0 dal 15 giugno al 15 ottobre e adottata l'ordinanza con divieti e prescrizioni&quot;,&quot;formatted_date&quot;:&quot;10\/06\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:1795596,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:&quot;2026-10-15 23:55:00&quot;,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3594335,&quot;scenario_id&quot;:1584,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:151828,&quot;title&quot;:&quot;Avviso  Pubblico per contributi destinato a nuove imprese&quot;,&quot;permalink&quot;:&quot;avviso-pubblico-contributi-destinato-nuove-imprese&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-06-09T08:25:00.000000Z&quot;,&quot;unpublish_date&quot;:&quot;2026-07-01T08:25:00.000000Z&quot;,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;Bando pubblico di cui al Decreto del Presidente del Consiglio dei Ministri del 30.09.2021, che ripartisce il Fondo di sostegno ai Comuni marginali per gli anni 2021-2023. Annualit\u00e0 2023 - Seconda pubblicazione&quot;,&quot;body&quot;:null,&quot;created_by&quot;:44,&quot;updated_by&quot;:44,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-06-09T08:47:16.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-06-09T08:48:50.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:1795596,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:&quot;2026-06-09T08:25:00.000000Z&quot;,&quot;unhighlighed_app&quot;:&quot;2026-07-01T08:25:00.000000Z&quot;,&quot;highlighed_site&quot;:&quot;2026-06-09T08:25:00.000000Z&quot;,&quot;unhighlighed_site&quot;:&quot;2026-07-01T08:25:00.000000Z&quot;,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:1,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5131514\/conversions\/images-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5131514\/images.jpg&quot;,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5131514\/images.jpg&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.cellere.vt.it\/notizie\/3594335\/avviso-pubblico-contributi-destinato-nuove-imprese&quot;,&quot;abstract_ellipsized&quot;:&quot;Bando pubblico di cui al Decreto del Presidente del Consiglio dei Ministri del 30.09.2021, che ripartisce il Fondo di sostegno ai Comuni marginali per gli anni 2021-2023. Annualit\u00e0 2023 - Seconda (...)&quot;,&quot;formatted_date&quot;:&quot;09\/06\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:1795596,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3577160,&quot;scenario_id&quot;:1584,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:147226,&quot;title&quot;:&quot;8 maggio, Giornata Mondiale della Croce Rossa&quot;,&quot;permalink&quot;:&quot;8-maggio-giornata-mondiale-croce-rossa&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-05-08T09:10:00.000000Z&quot;,&quot;unpublish_date&quot;:null,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;Il Comune di Cellere espone la bandiera dell'Organizzazione Umanitaria pi\u00f9 grande al mondo&quot;,&quot;body&quot;:null,&quot;created_by&quot;:22172,&quot;updated_by&quot;:22172,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-05-08T10:11:10.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-05-08T10:36:58.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:1795596,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:&quot;2026-05-08T08:10:00.000000Z&quot;,&quot;unhighlighed_app&quot;:null,&quot;highlighed_site&quot;:&quot;2026-05-08T08:10:00.000000Z&quot;,&quot;unhighlighed_site&quot;:null,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5064900\/conversions\/IMG_6618-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5064900\/IMG_6618.JPEG&quot;,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/5064900\/IMG_6618.JPEG&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.cellere.vt.it\/notizie\/3577160\/8-maggio-giornata-mondiale-croce-rossa&quot;,&quot;abstract_ellipsized&quot;:&quot;Il Comune di Cellere espone la bandiera dell'Organizzazione Umanitaria pi\u00f9 grande al mondo&quot;,&quot;formatted_date&quot;:&quot;08\/05\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:1795596,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;2&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3548651,&quot;scenario_id&quot;:1584,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:137801,&quot;title&quot;:&quot;Raccolta fondi per Mattia&quot;,&quot;permalink&quot;:&quot;raccolta-fondi-mattia&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-03-06T13:45:00.000000Z&quot;,&quot;unpublish_date&quot;:null,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;Giovane Carabiniere in servizio a Cellere coinvolto in un grave incidente stradale&quot;,&quot;body&quot;:null,&quot;created_by&quot;:22172,&quot;updated_by&quot;:22172,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-03-06T13:45:25.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-03-06T13:51:29.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:1795596,&quot;order&quot;:1,&quot;icon&quot;:null,&quot;highlighed_app&quot;:null,&quot;unhighlighed_app&quot;:null,&quot;highlighed_site&quot;:&quot;2026-03-06T00:00:00.000000Z&quot;,&quot;unhighlighed_site&quot;:&quot;2026-03-31T00:00:00.000000Z&quot;,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4958708\/conversions\/volontariato-3-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4958708\/volontariato-3.jpg&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.cellere.vt.it\/notizie\/3548651\/raccolta-fondi-mattia&quot;,&quot;abstract_ellipsized&quot;:&quot;Giovane Carabiniere in servizio a Cellere coinvolto in un grave incidente stradale&quot;,&quot;formatted_date&quot;:&quot;06\/03\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:1795596,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;2&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}}]" load-url="https://comune.cellere.vt.it/menu/1795596/carica" menu-name="novità" menu-type="0" sort-name="cronologico" total="28"></explore-info>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione "Esplora per Categoria" -->
+<!-- Chiamo drettamente contents perchè voglio i menu e non altri tipi di info -->
+<div class="py-5">
+<div class="container">
+<h2 class="title-xxlarge mb-4 text-secondary">Esplora per Categoria</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<!-- <div class="scheda-icona lightgrey-bg-b1">
+                    <span alt="" class="fabicon fabicon-10-info-news"></span>
+                </div> -->
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/notizie" title="Notizie">
+<h3 class="card-title t-primary title-xlarge">
+                            Notizie
+                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                        Gli ultimi aggiornamenti sugli avvenimenti e la vita culturale nel Comune.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<!-- <div class="scheda-icona lightgrey-bg-b1">
+                    <span alt="" class="fabicon fabicon-30-moduli-bandi"></span>
+                </div> -->
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/comunicati" title="Comunicati">
+<h3 class="card-title t-primary title-xlarge">
+                            Comunicati
+                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                        Le comunicazioni ufficiali del Sindaco, degli organi politici e degli uffici comunali.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<!-- <div class="scheda-icona lightgrey-bg-b1">
+                    <span alt="" class="fabicon fabicon-20-generica-pericolo"></span>
+                </div> -->
+<a class="text-decoration-none" href="https://comune.cellere.vt.it/avvisi" title="Avvisi">
+<h3 class="card-title t-primary title-xlarge">
+                            Avvisi
+                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                        Bandi di gara, avvisi di concorso e tutte le opportunità per cittadini e imprese.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sezione "Esplora per Categoria" -->
+<div class="py-5">
+<div class="container">
+<h2 class="title-xxlarge mb-4 text-secondary">Esplora per Tipo</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="https://comune.cellere.vt.it/novita/2-comunicato-stampa" title="Comunicati">
+<h3 class="card-title t-primary title-xlarge">
+                                            Comunicati
+                                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                                        Le comunicazioni ufficiali degli organi politici e degli uffici amministrativi.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="https://comune.cellere.vt.it/novita/3-avviso" title="Avvisi">
+<h3 class="card-title t-primary title-xlarge">
+                                            Avvisi
+                                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                                        Bandi di gara, avvisi di concorso e tutte le opportunità per cittadini e imprese.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Review -->
+<div class="bg-primary pt-3 pb-3">
+<div class="container mt-4 d-md-flex align-items-center">
+<div class="d-md-flex align-items-center mb-3 mb-md-0">
+<div class="d-flex align-items-center mb-3 mb-md-0">
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+</div>
+<span class="ms-md-3 text-white fw-bold" style="font-size: 1.25rem;">0.0</span>
+<span class="ms-3 text-white" style="font-size: 1.25rem;">0 utenti hanno valutato questa pagina</span>
+</div>
+<a class="ms-auto text-white fw-bold" href="https://comune.cellere.vt.it/valutazioni">Vedi tutte le valutazioni</a>
+</div>
+<div class="container">
+<div class="row d-flex justify-content-center bg-primary">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-5 pb-lg-80" id="rating-card">
+<review-section model-id="1795596" model-type="App\Models\Menu" post-url="https://comune.cellere.vt.it/api/internals/frontend/scenarios/1584/review/store" review-type="page">
+</review-section>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom -->
+<div class="d-flex justify-content-center p-contacts bg-grey-card">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" data-element="faq" href="/faq" title="Leggi le domande frequenti">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="/richiesta-assistenza" title="Richiedi assistenza">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" href="tel:0761 451791">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il numero 0761 451791</span>
+</a>
+</li>
+<li>
+<a data-element="appointment-booking" href="/agenda-smart" title="Prenota appuntamento">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota appuntamento</span>
+</a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in città</h2>
+<ul class="contact-list p-0">
+<li>
+<a data-element="report-inefficiency" href="/segnalazioni/segnalazione-disservizio/crea" title="Segnala un disservizio">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio </span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<a aria-hidden="true" class="back-to-top shadow" data-attribute="back-to-top" href="#" id="example" title="Vai al inizio">
+<span class="icon icon-arrow-up-light"></span>
+</a>
+<footer class="it-footer" id="footer">
+<div class="it-footer-main">
+<div class="container">
+<div class="row">
+<div class="col-12 footer-items-wrapper logo-wrapper">
+<a class="ue-logo" href="https://next-generation-eu.europa.eu/index_it">
+<img alt="logo Unione Europea" height="56" loading="lazy" src="https://italia.github.io/design-comuni-pagine-statiche/assets/images/logo-eu-inverted.svg" width="178"/>
+</a>
+<div class="it-brand-wrapper">
+<a href="https://comune.cellere.vt.it/home" title="Vai alla Homepage">
+<img alt="Stemma" class="icon" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/2951507/logo-comune-compact.png"/>
+<div class="it-brand-text">
+<h2 class="no_toc">
+                                            Comune di Cellere
+                                        </h2>
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Amministrazione</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.cellere.vt.it/organi-di-governo" title="Vai a: Organi di governo">Organi di governo</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/aree-amministrative" title="Vai a: Aree amministrative">Aree amministrative</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/uffici" title="Vai a: Uffici">Uffici</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/enti-e-fondazioni" title="Vai a: Enti e fondazioni">Enti e fondazioni</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/politici" title="Vai a: Politici">Politici</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/personale-amministrativo" title="Vai a: Personale amministrativo">Personale amministrativo</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/documenti-e-dati" title="Vai a: Documenti e dati">Documenti e dati</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6 footer-items-wrapper">
+<h3 class="footer-heading-title">Servizi</h3>
+<div class="row">
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="https://comune.cellere.vt.it/anagrafe-e-stato-civile" title="Vai a: Anagrafe e stato civile">Anagrafe e stato civile</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/cultura-e-tempo-libero" title="Vai a: Cultura e tempo libero">Cultura e tempo libero</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/vita-lavorativa" title="Vai a: Vita lavorativa">Vita lavorativa</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/imprese-e-commercio" title="Vai a: Imprese e commercio">Imprese e commercio</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/appalti-pubblici" title="Vai a: Appalti pubblici">Appalti pubblici</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/catasto-e-urbanistica" title="Vai a: Catasto e urbanistica">Catasto e urbanistica</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/turismo" title="Vai a: Turismo">Turismo</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/mobilita-e-trasporti" title="Vai a: Mobilità e trasporti">Mobilità e trasporti</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="https://comune.cellere.vt.it/educazione-e-formazione" title="Vai a: Educazione e formazione">Educazione e formazione</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/giustizia-e-sicurezza-pubblica" title="Vai a: Giustizia e sicurezza pubblica">Giustizia e sicurezza pubblica</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/tributi-finanze-e-contravvenzioni" title="Vai a: Tributi, finanze e contravvenzioni">Tributi, finanze e contravvenzioni</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/ambiente" title="Vai a: Ambiente">Ambiente</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/salute-benessere-e-assistenza" title="Vai a: Salute, benessere e assistenza">Salute, benessere e assistenza</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/autorizzazioni" title="Vai a: Autorizzazioni">Autorizzazioni</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/agricoltura-e-pesca" title="Vai a: Agricoltura e pesca">Agricoltura e pesca</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Novità</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.cellere.vt.it/novita/1-news" title="Vai a: Notizie">
+                                                Notizie
+                                            </a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/novita/2-comunicato-stampa" title="Vai a: Comunicati">
+                                                Comunicati
+                                            </a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/novita/3-avviso" title="Vai a: Avvisi">
+                                                Avvisi
+                                            </a>
+</li>
+</ul>
+<h3 class="footer-heading-title">Vivere il comune</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.cellere.vt.it/luoghi" title="Vai a: Luoghi">Luoghi</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/eventi" title="Vai a: Eventi">Eventi</a>
+</li>
+</ul>
+</div>
+<div class="col-md-9 mt-md-4 footer-items-wrapper">
+<h3 class="footer-heading-title">Contatti</h3>
+<div class="row">
+<div class="col-md-4">
+<div class="footer-info">
+<address>
+                                                                                            Comune di Cellere<br><p><strong>Uffici comunali temporaneamente trasferiti in Cellere, Via S. Giovanni Bosco 1  (ex Scuole Elementari)</strong></p>
+<p><a href="https://www.halleyweb.com/c056020/zf/index.php/trasparenza/index/index/categoria/132">IBAN e pagamenti informatici</a></p>
+<p><a href="https://www.indicepa.gov.it/ipa-portale/consultazione/indirizzo-sede/ricerca-ente/scheda-ente/5401/elenco-unita-organizzative/5401/ente">Codice IPA e fatturazione elettronica </a></p>
+<p><a href="http://cellere.halleyas.com">Portale Halley</a> - <a href="https://www.halleyweb.com/c056020/po/po_exlogin.php" target="_blank">Extranet</a></p>
+<p><a href="https://comune.cellere.vt.it/documenti/3486400/sistema-videosorveglianza-comunale">Videosorveglianza urbana (informativa privacy e DPIA)</a></p>
+<p> </p>
+                                                                                                                                        Codice fiscale: 00219310562<br/>
+                                                                                                                                        P.IVA: 00219310562<br/>
+</br></address>
+                                                                                    Tel: 0761 451791<br/>
+                                                                                                                                                                    Email: <a href="mailto:protocollo@comune.cellere.vt.it" title="Scrivi a: protocollo@comune.cellere.vt.it">protocollo@comune.cellere.vt.it</a><br/>
+                                                                                                                                                                            PEC: <a href="mailto:protocollo@pec.comune.cellere.vt.it" title="Scrivi a: protocollo@pec.comune.cellere.vt.it">protocollo@pec.comune.cellere.vt.it</a><br/>
+                                                                                            PEC: <a href="mailto:polizia.locale@pec.comune.cellere.vt.it" title="Scrivi a: polizia.locale@pec.comune.cellere.vt.it">polizia.locale@pec.comune.cellere.vt.it</a><br/>
+</div>
+</div>
+<div class="col-md-4">
+<ul class="footer-list">
+<li>
+<a data-element="faq" href="/faq" title="Leggi le FAQ">Leggi le FAQ</a>
+</li>
+<li>
+<a href="/agenda-smart" title="Prenotazione appuntamento">Prenotazione appuntamento</a>
+</li>
+<li>
+<a data-element="report-inefficiency" href="/segnalazioni/segnalazione-disservizio/crea" title="Segnalazione disservizio">Segnalazione disservizio</a>
+</li>
+<li>
+<a href="/richiesta-assistenza" title="Richiesta d'assistenza">Richiesta d'assistenza</a>
+</li>
+</ul>
+</div>
+<div class="col-md-4">
+<ul class="footer-list">
+<li>
+<a href="https://www.halleyweb.com/c056020/zf/index.php/trasparenza/index/index" target='"_blank"' title="Amministrazione trasparente">Amministrazione
+                                                        trasparente</a>
+</li>
+<!-- -->
+<li>
+<a data-element="privacy-policy-link" href="/privacy" title="Informativa privacy">Informativa privacy</a>
+</li>
+<li>
+<a data-element="legal-notes" href="https://comune.cellere.vt.it/note-legali" title="Note legali">Note legali</a>
+</li>
+<li>
+<a data-element="accessibility-link" href="https://form.agid.gov.it/view/dc0c4bc0-9795-11f0-bd25-27e695fcee75" target='"_blank"' title="Dichiarazione di accessibilità">Dichiarazione di
+                                                        accessibilità</a>
+</li>
+<li>
+<a href="https://comune.cellere.vt.it/piano-miglioramento" title="Piano di miglioramento del sito">Piano di miglioramento del sito e dei servizi
+                                                </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 mt-md-4 footer-items-wrapper">
+<h3 class="footer-heading-title">Seguici su</h3>
+<ul class="list-inline text-start social">
+<li class="list-inline-item">
+<div>
+<a aria-label="Facebook" class="p-2 text-white" href="https://www.facebook.com/ComunediCellere" target="_blank" title="Facebook">
+<svg class="icon icon-sm icon-white align-top">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-facebook">
+</use>
+</svg>
+<span class="visually-hidden">Facebook</span>
+</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="row">
+<div class="col-12 footer-items-wrapper">
+<div class="footer-bottom d-flex justify-content-between">
+<a href="https://comune.cellere.vt.it/mappa-del-sito" title="Mappa del sito">Mappa del sito</a>
+<p><span class="fs-5 align-middle">©</span> <a href="https://www.mycity.it/" target="_parent" title="Sito MyCity">MyCity</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script nonce="zSRzVW5DIHUof8sFP6odwtqSc0ipgJEv">
+        function showS() {
+            var a = document.querySelector("#search-display");
+            a.dispatchEvent(new Event('change'));
+        }
+    </script>
+<script src="https://maps.googleapis.com/maps/api/js?libraries=places&amp;key=AIzaSyCMQe6lO-x3pMPVNe9OqOsZxbytUfKO1JA&amp;loading=async"></script>
+</body>
+</html>

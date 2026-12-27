@@ -1,0 +1,84 @@
+            return 'available_languages.jsp?browserId=other&themeId=anactheme_WAR_anactheme&colorSchemeId=01&minifierType=js&languageId=it_IT&t=1766802527619';
+    Liferay.authToken = 'S2Xx7gML';
+<script src="/o/js_loader_modules?t=1766801252910" type="text/javascript"></script>
+<script src="/o/js_loader_config?t=1766801254791" type="text/javascript"></script>
+<script data-senna-track="temporary" src="/o/js_bundle_config?t=1766801317274" type="text/javascript"></script>
+<nav class="quick-access-nav" id="ikoc_quickAccessNav">
+<div class="clearfix journal-content-article" data-analytics-asset-id="362335645" data-analytics-asset-title="Amministrazione Trasparente, da Anac ulteriori cinque schemi di pubblicazione" data-analytics-asset-type="web-content">
+<div class="wd-card-text">
+<div class="card-wrapper">
+<div class="card">
+<div class="card-body">
+<div class="category-top">
+<svg class="icon icon-sm">
+<use xlink:href="https://www.anticorruzione.it/o/anac-theme/images/wd-sprite.svg#wd-newspaper-fold"></use>
+</svg>
+<span class="category">Notizie</span>
+<span class="data">— 23 dic 2025</span>
+</div>
+<div class="text-zone">
+<div class="text-top">
+<h3 class="card-title">
+<a href="/-/news.23.12.2025-cinque-schemi-pubblicazione" title="Amministrazione Trasparente, da Anac ulteriori cinque schemi di pubblicazione">
+                                    Amministrazione Trasparente, da Anac ulteriori cinque schemi di pubblicazione
+                            </a>
+</h3>
+<div class="free-text">
+                                Prevista una sperimentazione su base volontaria di 12 mesi
+                        </div>
+</div>
+<a class="read-more" href="/-/news.23.12.2025-cinque-schemi-pubblicazione">
+<span>Leggi tutto
+                        <span class="sr-only">
+                            Amministrazione Trasparente, da Anac ulteriori cinque schemi di pubblicazione
+                        </span>
+</span><span class="arrow">→</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-4">
+<div class="clearfix journal-content-article" data-analytics-asset-id="362332244" data-analytics-asset-title="Trasparenza, modifiche a schemi di pubblicazione su risorse e controlli e istruzioni operative" data-analytics-asset-type="web-content">
+<div class="wd-card-text">
+<div class="card-wrapper">
+<div class="card">
+<div class="card-body">
+<div class="category-top">
+<svg class="icon icon-sm">
+<use xlink:href="https://www.anticorruzione.it/o/anac-theme/images/wd-sprite.svg#wd-newspaper-fold"></use>
+</svg>
+<span class="category">Notizie</span>
+<span class="data">— 23 dic 2025</span>
+</div>
+<div class="text-zone">
+<div class="text-top">
+<h3 class="card-title">
+<a href="/-/news.23.12.2025.modifiche-schemi-pubblicazione" title="Trasparenza, modifiche a schemi di pubblicazione su risorse e controlli e istruzioni operative">
+                                    Trasparenza, modifiche a schemi di pubblicazione su risorse e controlli e istruzioni operative
+                            </a>
+</h3>
+<div class="free-text">
+                                Modelli standard aggiornati alla luce dell’esperienza applicativa e dei suggerimenti dei soggetti...
+                        </div>
+</div>
+<a class="read-more" href="/-/news.23.12.2025.modifiche-schemi-pubblicazione">
+<span>Leggi tutto
+                        <span class="sr-only">
+                            Trasparenza, modifiche a schemi di pubblicazione su risorse e controlli e istruzioni operative
+                        </span>
+</span><span class="arrow">→</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-4">
+			Mostrati 1 - 21 su 1.495 risultati.
+		var form = AUI.$(document.hxax__com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_afI977BJQWPo_pageIteratorFm);

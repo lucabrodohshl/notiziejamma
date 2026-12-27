@@ -1,0 +1,13 @@
+<div class="views-element-container"><div class="dgoj-list dgoj-list-news view view-news view-id-news view-display-id-page_news js-view-dom-id-ead1ad77b3b16e1e3226d84cc37f32dcacee3eea401c57073832f237fb1638d1">
+      Mostrando 1 - 10 de 349
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/resumen-t3-2025" hreflang="es"><img alt="Resumen T3-2025" class="img-fluid image-style-dgoj-views" height="76" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/Captura%20de%20pantalla%202025-12-19%20140641.jpg?itok=b3BDoRRq" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2025-12-22T12:00:00Z">22/12/2025</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/resumen-t3-2025" hreflang="es">Resumen T3-2025</a> </h2>
+<div class="dgoj-list-summary"> <p class="text-align-justify">Se publica el 3<a class="ext" href="https://app.powerbi.com/view?r=eyJrIjoiNjMwYjczZDEtYWVjZS00ODVjLWJiMjctMzQzYjVlZmYyZWRjIiwidCI6ImY2NTQwYWFiLTlkOWItNDBiNS05ODYzLTQ4YTllMWIyYjU4YyIsImMiOjl9" target="_blank" title="Abre nueva ventana">º informe trimestral</a> sobre la </p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=99">Estudios</a></span><span><a href="novedades?topic=112">Mercado del juego</a></span> </div>
+</div></div>

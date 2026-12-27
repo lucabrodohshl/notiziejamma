@@ -1,0 +1,62 @@
+<link href="/sites/aglc.ca/files/css/css_43QJikpM7HSKG2soQ_D0-wvHUuykhTkgzMAusRiKYfs.css?delta=0&amp;language=en&amp;theme=aglc&amp;include=eJyFikFyAyEMBD9EoSdtiWW8qAKISJC183rbOSTxyZep7q7ho-6kJod0rtssaAgJc8I2XIc68naR-lCnAx3GNexqoK7WuMo3wkX75BOuDfSP44n0VH97iF6kBe1Dpc_NwbYXetUw2PgwHsUp2xpc41-Jq4-VqnhBDp9L9o_JyemXgt98olFiR_gSnE4_G5vmVXEH6SxmaA" media="all" rel="stylesheet"/>
+<link href="https://use.fontawesome.com/releases/v6.4.2/css/all.css" media="all" rel="stylesheet"/>
+<link href="https://use.fontawesome.com/releases/v6.4.2/css/v4-shims.css" media="all" rel="stylesheet"/>
+<link href="/sites/aglc.ca/files/css/css_bnMI14WL3sd8yx2vGVH8rxjkMYG4BXj9SYNSOy1Fptw.css?delta=3&amp;language=en&amp;theme=aglc&amp;include=eJyFikFyAyEMBD9EoSdtiWW8qAKISJC183rbOSTxyZep7q7ho-6kJod0rtssaAgJc8I2XIc68naR-lCnAx3GNexqoK7WuMo3wkX75BOuDfSP44n0VH97iF6kBe1Dpc_NwbYXetUw2PgwHsUp2xpc41-Jq4-VqnhBDp9L9o_JyemXgt98olFiR_gSnE4_G5vmVXEH6SxmaA" media="all" rel="stylesheet"/>
+<link href="/sites/aglc.ca/files/css/css_WwgK6rnry4vLGwOLPvWoUwr7eQRS_cL9Iwdp4k3ONXo.css?delta=4&amp;language=en&amp;theme=aglc&amp;include=eJyFikFyAyEMBD9EoSdtiWW8qAKISJC183rbOSTxyZep7q7ho-6kJod0rtssaAgJc8I2XIc68naR-lCnAx3GNexqoK7WuMo3wkX75BOuDfSP44n0VH97iF6kBe1Dpc_NwbYXetUw2PgwHsUp2xpc41-Jq4-VqnhBDp9L9o_JyemXgt98olFiR_gSnE4_G5vmVXEH6SxmaA" media="all" rel="stylesheet"/>
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/23","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJyFkEFuQyEMRC_kwJGQAQesAKY25Lc5fX66aNNVJWv03mhWxtKSj5hulyXnTcBXIcqFB7awKnWCSGuRBvqcYpTDldup5gsNUmyQRMkP0Y6NHwRXGQsPMunk39gdFF9q_w6cVe4gYwqPFYxQU_V_FSYqFsVZzWfdE5v7bdwec8fGVinD5FGy9KC7-zeGj83ptjCa_yGwL1vUz3cYwZ3pMP-drkvejZ7th3YY","theme":"aglc","theme_token":null},"ajaxTrustedUrl":{"\/news":true},"onPointSearch":{"onPointKey":"71296436-6428-4415-ae20-fe0b480c01b0","onPointInput":".search-input","onPointPredict":false,"onPointPrimary":"#Search4Label","onPointSuggestedTitle":"Popular Searches","onPointSuggested":false,"onPointPath":"\/search-results","onPointUrlFilter":false,"onPointUrlExcludeFilter":false},"pingdom_rum":{"hash":"59ea4b6d97212ce2bd60744b"},"smartIp":"{\u0022location\u0022:[]}","smartIpSrc":{"smartIp":"smart_ip","geocodedSmartIp":"geocoded_smart_ip","w3c":"w3c"},"quicktabs":{"qt_news_type_tab":{"tabs":[{"title":"All news","weight":0,"type":"view_content","content":{"view_content":{"options":{"vid":"news_listing","display":"block_1","args":"all-news"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"block_content":{"options":{"bid":"views_block:news_listing-block_1","block_title":"","display_title":false}},"qtabs_content":{"options":{"machine_name":"bulletin_type_tabs"}}},"tab_page":0},{"title":"Gaming News","weight":0,"type":"view_content","content":{"view_content":{"options":{"vid":"news_listing","display":"block_2","args":"gaming-news"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"block_content":{"options":{"bid":"views_block:news_listing-block_2","block_title":"","display_title":false}},"qtabs_content":{"options":{"machine_name":"bulletin_type_tabs"}}},"tab_page":1},{"title":"Liquor News","weight":0,"type":"view_content","content":{"view_content":{"options":{"vid":"news_listing","display":"block_3","args":"liquor-news"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"block_content":{"options":{"bid":"views_block:news_listing-block_3","block_title":"","display_title":false}},"qtabs_content":{"options":{"machine_name":"bulletin_type_tabs"}}},"tab_page":2},{"title":"Cannabis News","weight":0,"type":"view_content","content":{"view_content":{"options":{"vid":"news_listing","display":"block_4","args":"cannabis-news"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"block_content":{"options":{"bid":"views_block:news_listing-block_4","block_title":"","display_title":false}},"qtabs_content":{"options":{"machine_name":"bulletin_type_tabs"}}},"tab_page":3},{"title":"Tobacco News","weight":0,"type":"view_content","content":{"view_content":{"options":{"vid":"news_listing","display":"block_5","args":"tobacco-news"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"block_content":{"options":{"bid":"views_block:news_listing-block_1","block_title":"","display_title":false}},"qtabs_content":{"options":{"machine_name":"bulletin_type_tabs"}}},"tab_page":4}]}},"user":{"uid":0,"permissionsHash":"fa4b65eea5044327274e26d6d94fcd772605750a602d1836a30b0260af1fb242"}}</script>
+<script src="/sites/aglc.ca/files/js/js_Y6TqR7UL3bvI6HZ1b9KMXYN1oquJYeTZfddkhD3iu2U.js?scope=header&amp;delta=0&amp;language=en&amp;theme=aglc&amp;include=eJxViEEOwzAIwD7ExJMQSVmKmkBKqLTnr7tMm-SDbW69YuF6PNJvJvBneGhT4065yxAokilB8pq-ZKOn9jsXNjEJ7uA2XS1pCUfd8T9hqrXNB8U18MfhvLQeyWXh1949Ozeo"></script>
+<div class="aurora-container-lrg">
+<div class="aurora-container-lrg">
+<div class="aurora-container-lrg">
+<a data-drupal-link-system-path="node/86" href="/gaming/charitable-gaming-licensing/bingo-licences">Bingo licences</a>
+</li>
+<li class="menu-main__item">
+<a data-drupal-link-system-path="node/527" href="/gaming/gaming-licensing/charitable-casino-licences">Charitable casino licences</a>
+<a data-drupal-link-system-path="node/3500" href="/gaming/charitable-gaming-licensing/raffle-licenses">Raffle licences</a>
+<a data-drupal-link-system-path="node/87" href="/gaming/charitable-gaming-licensing/pull-ticket-licences">Pull ticket licences</a>
+<li class="menu-main__item menu-main__item--collapsed">
+<div class="image">
+<div class="media media--view-mode--menu-cta">
+<a class="link link--arrow" href="https://selfexclusion.ca" target="_blank">
+<div class="aurora-container-lrg">
+<li class="menu-main__item">
+<a data-drupal-link-system-path="node/3554" href="/liquor/about-liquor-alberta/alberta-whisky">Alberta Whisky Act</a>
+</li>
+<div class="image">
+<div class="media media--view-mode--menu-cta">
+<a class="link link--arrow" href="https://aglc.ca/event-licence" target="_blank">
+<div class="aurora-container-lrg">
+<div class="image">
+<div class="media media--view-mode--menu-cta">
+<div class="aurora-container-lrg">
+<div><div class="views-element-container"><div class="news-article-listing js-view-dom-id-ba53b275bb05c133b092922689d72bf71996d1639ecd8c8d13c75cafa172d73a">
+<div><div class="views-element-container"><div class="news-article-listing js-view-dom-id-e31646b8dc32401d7e86c864371b5fbc5b1b7f81fff506f70c129964bbde15f8">
+<div><div class="views-element-container"><div class="news-article-listing js-view-dom-id-316d76bd97ff7bf6619ee6bdefc3b2ae7d633d90c05182bf4037827d1f60f03c">
+<div><div class="views-element-container"><div class="news-article-listing js-view-dom-id-f7e1af820f216bbf247a3fbf541d871acbf00d9a0c8807506f480fda58ebeca4">
+<div><div class="views-element-container"><div class="news-article-listing js-view-dom-id-f6ce92001490f88128be82ef674b7c7c3f1f23d03900a55e03ce0d697646151c">
+<button class="back-to-top js-back-to-top">
+<svg aria-hidden="true" class="icon icon--up" fill="none" height="10" viewbox="0 0 16 10" width="16" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3124_12803)">
+<path d="M7.19313 0.334709C7.63941 -0.11157 8.36416 -0.11157 8.81044 0.334709L15.6653 7.18956C16.1116 7.63584 16.1116 8.36059 15.6653 8.80687C15.219 9.25315 14.4943 9.25315 14.048 8.80687L8 2.7589L1.95202 8.8033C1.50575 9.24958 0.780988 9.24958 0.334709 8.8033C-0.11157 8.35702 -0.11157 7.63227 0.334709 7.18599L7.18956 0.331139L7.19313 0.334709Z" fill="white"></path>
+</g>
+<defs>
+<clippath id="clip0_3124_12803">
+<rect fill="white" height="9.14158" width="16"></rect>
+</clippath>
+</defs>
+</svg>
+<span class="text">Back to top</span>
+</button>
+<div class="aurora-container-lrg">
+<a data-drupal-link-system-path="node/3240" href="/about-us">About AGLC</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/799" href="/about/board" rel="" target="">Board</a>
+<a data-drupal-link-system-path="node/269" href="/about/financials-and-expenses" rel="" target="">Financials and expenses</a>
+<a data-drupal-link-system-path="node/3464" href="/about-us/publications">Publications</a>
+</li>
+<li>
+<a data-drupal-link-system-path="node/778" href="/about/data-information-security-classification" rel="" target="">Data &amp; Information Security Classification</a>
+<a data-drupal-link-system-path="node/90" href="/about/access-information">Access to Information</a>
+<a data-drupal-link-system-path="node/2619" href="/about/accessible-communications">Accessible Communications</a>
+<script src="/sites/aglc.ca/files/js/js_1sSZr55-4vyvsUPJMVRUNqR-wlicqKHuJ32bMpHmkiM.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=aglc&amp;include=eJxViEEOwzAIwD7ExJMQSVmKmkBKqLTnr7tMm-SDbW69YuF6PNJvJvBneGhT4065yxAokilB8pq-ZKOn9jsXNjEJ7uA2XS1pCUfd8T9hqrXNB8U18MfhvLQeyWXh1949Ozeo"></script>

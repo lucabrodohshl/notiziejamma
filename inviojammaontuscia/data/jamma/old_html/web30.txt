@@ -1,0 +1,2687 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+<head>
+<meta charset="utf-8"/>
+<script>window._paq = window._paq || [];(function(){var u=(("https:" == document.location.protocol) ? "https://tracking.novomatic.com/" : "https://tracking.novomatic.com/");_paq.push(["setSiteId", "3"]);_paq.push(["setTrackerUrl", u+"matomo.php"]);_paq.push(["setDoNotTrack", 1]);if (!window.matomo_search_results_active) {_paq.push(["trackPageView"]);}_paq.push(["setIgnoreClasses", ["no-tracking","colorbox"]]);_paq.push(["enableLinkTracking"]);var d=document,g=d.createElement("script"),s=d.getElementsByTagName("script")[0];g.type="text/javascript";g.defer=true;g.async=true;g.src=u+"matomo.js";s.parentNode.insertBefore(g,s);})();</script>
+<link href="https://www.novomatic.com/en" rel="shortlink"/>
+<link href="https://www.novomatic.com/en" rel="canonical"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/sites/default/files/favicon.ico" rel="icon" type="image/vnd.microsoft.icon"/>
+<link href="https://www.novomatic.com/" hreflang="de" rel="alternate"/>
+<link href="https://www.novomatic.com/en" hreflang="en" rel="alternate"/>
+<script defer="" src="/sites/default/files/eu_cookie_compliance/eu_cookie_compliance.script.js?tg0cay"></script>
+<title>NOVOMATIC - Winning Technology</title>
+<meta content="The NOVOMATIC Group with more than 3.9 billion euros in sales in 2015 one of the largest gaming technology companies in the world." name="description"/>
+<link href="/sites/default/files/css/css_TJZwsugn5MpZMPlgKp5GWcAranBYh94dMWt4HIWbq30.css?delta=0&amp;language=en&amp;theme=novomatic&amp;include=eJxtUGtSxiAMvBCWIzEprDQaCENotZ5e7DcddfRHMtnNe8kMI3B9QRzafTRbKBWuYWwoCHqgd04Ijv4WTgskkmchV7diDPSA96aGFJ5ZJjSfUdFJXJQ54fQrGe64wIwy7MZV08xph099byQL7UOjliYYvxOJSTQ_qKq9kPAHHPYQVV8Z4WpiqhH-PzKs1OGqHlpocPRZdCV5snEK1-wadcqd2mb3vm9m2WvbV2HbkJyBetzCzzP9pdsyFeR51ZdEzk4bKI_PD8ab-csvRdMu-ARQvpdO" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/css/css_sSP2a6oGmMbvNo80qDAcpjY4Rx3zAsSl-ZHba1qW80s.css?delta=1&amp;language=en&amp;theme=novomatic&amp;include=eJxtUGtSxiAMvBCWIzEprDQaCENotZ5e7DcddfRHMtnNe8kMI3B9QRzafTRbKBWuYWwoCHqgd04Ijv4WTgskkmchV7diDPSA96aGFJ5ZJjSfUdFJXJQ54fQrGe64wIwy7MZV08xph099byQL7UOjliYYvxOJSTQ_qKq9kPAHHPYQVV8Z4WpiqhH-PzKs1OGqHlpocPRZdCV5snEK1-wadcqd2mb3vm9m2WvbV2HbkJyBetzCzzP9pdsyFeR51ZdEzk4bKI_PD8ab-csvRdMu-ARQvpdO" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/asset_injector/css/admin_theme_override_-231817df87677c02d3dbd8f4fe688087.css?tg0cay" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/css/css_dqf3E0cOqVFWC6fHoRIJFNoPx_b6g3-NigKDgt2s0cM.css?delta=3&amp;language=en&amp;theme=novomatic&amp;include=eJxtUGtSxiAMvBCWIzEprDQaCENotZ5e7DcddfRHMtnNe8kMI3B9QRzafTRbKBWuYWwoCHqgd04Ijv4WTgskkmchV7diDPSA96aGFJ5ZJjSfUdFJXJQ54fQrGe64wIwy7MZV08xph099byQL7UOjliYYvxOJSTQ_qKq9kPAHHPYQVV8Z4WpiqhH-PzKs1OGqHlpocPRZdCV5snEK1-wadcqd2mb3vm9m2WvbV2HbkJyBetzCzzP9pdsyFeR51ZdEzk4bKI_PD8ab-csvRdMu-ARQvpdO" media="all" rel="stylesheet"/>
+</head>
+<body class="site-default layout-one-sidebar layout-sidebar-first noCompliance page-startseite section-startseite path-frontpage page-node-type-startpage" id="en">
+<div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+<div id="pageWrap">
+<div class="novomaticGlobal"> <span class="close"><i class="dkicon icon-x"></i></span>
+<div class="inner">
+<script type="text/javascript">
+    var novomaticGlobalMapPoints = [];
+</script><div class="views-element-container block block-views block-views-blocknovomatic-global-sticky--block-1" id="block-views-block-novomatic-global-sticky-block-1">
+<h2>NOVOMATIC Global</h2>
+<div class="clear">
+<div class="globalLeft">
+<p><p><span style='font-size:11.0pt;mso-bidi-font-size:12.0pt;font-family:"Arial","sans-serif";
+mso-bidi-font-family:"Times New Roman"'>The NOVOMATIC Group has locations in more than 50 countries and exports high-tech gaming equipment to more than 70 states. Search for locations in your country or by business unit using the map or the drop-down menus.</span><span style='font-size:11.0pt;font-family:"Arial","sans-serif"'><o:p></o:p></span></p>
+</p>
+<div class="selAll clear">
+<form accept-charset="UTF-8" action="/en/startseite" class="views-exposed-form bef-exposed-form novomaticGlobalForm" data-bef-auto-submit="" data-bef-auto-submit-delay="500" data-bef-auto-submit-full-form="" data-drupal-selector="views-exposed-form-novomatic-global-sticky-block-1" id="views-exposed-form-novomatic-global-sticky--block-1" method="get">
+<div class="form--inline clearfix">
+<div class="selector nice clear">
+<div class="sel">
+<select class="form-select" data-drupal-selector="edit-op-country" id="edit-op-country--2" name="op_country"><option selected="selected" value="All">All Countries</option><option value="65">Albania</option><option value="67">Argentina</option><option value="69">Australia</option><option value="115">Austria</option><option value="71">Bosnia and Herzegovina</option><option value="164">Canada</option><option value="94">Colombia</option><option value="138594">Ecuador</option><option value="78">Estonia</option><option value="80">France</option><option value="77">Germany</option><option value="84">Great Britain</option><option value="83">Greece</option><option value="140">Hungary</option><option value="89">Italy</option><option value="97">Latvia</option><option value="98">Lithuania</option><option value="99">Luxembourg</option><option value="102">Malta</option><option value="105">Mexico</option><option value="106">Moldova</option><option value="109">Namibia</option><option value="104">North Macedonia</option><option value="116">Panama</option><option value="118">Peru</option><option value="120">Poland</option><option value="122">Romania</option><option value="127">Serbia</option><option value="130">Slovak Republic</option><option value="133">South Africa</option><option value="132">Spain</option><option value="111">The Netherlands</option><option value="262">Ukraine</option><option value="142">USA</option></select>
+</div>
+</div>
+<div class="selector nice clear">
+<div class="sel">
+<select class="form-select" data-drupal-selector="edit-operation" id="edit-operation--2" name="operation"><option selected="selected" value="All">All Business Areas</option><option value="Vertrieb">Vertrieb</option><option value="Sportwetten">Sportwetten</option><option value="Betreiber">Betreiber</option><option value="Operations">Casinos</option><option value="Holding">Holding</option><option value="Technology"></option><option value="Produzent">Produzent (Hardware/Software)</option><option value="Interactive">Interactive</option><option value="Media Technologies">Media Technologies</option><option value="Lottery Solutions">Lottery Solutions</option></select>
+</div>
+</div>
+<button class="button js-form-submit form-submit submitbutton submitbuttonNV" data-bef-auto-submit-click="" data-drupal-selector="edit-submit-novomatic-global-sticky-" id="edit-submit-novomatic-global-sticky-" type="submit" value="Search">Search</button>
+</div>
+</form>
+</div>
+<div id="mapContainer"></div>
+</div>
+<div class="globalRight">
+<!-- NOVOMATIC-GLOBAL... -->
+<h3>82 locations</h3>
+<div class="clear">
+<div class="standort">
+<div about="/en/admiral-entertainment-holding-germany-gmbh" class="node node--type-operations node--view-mode-operations-sticky clearfix" data-history-node-id="3438">
+<p><br/><strong><span class="field field--name-title field--type-string field--label-hidden">ADMIRAL Entertainment Holding Germany GmbH</span>
+</strong></p>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-opreations-adress field--type-text-long field--label-hidden field__item"><p>Theuerbach 30<br/>
+88630 Pfullendorf<br/>
+Germany</p>
+<p>Tel.: +61 2973 980 00<br/>
+Website: <a href="https://www.admiral-games.de">www.admiral-games.de</a><br/>
+E-mail: <a href="mailto:info@admiral-entertainment.de">info@admiral-entertainment.de</a></p>
+</div>
+</div>
+<ul class="more"> <li>
+<div class="imageAligner">
+<div class="field field--name-field-maps-breitengrad field--type-string field--label-hidden field__item">47.92237960752745</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-maps-langengrad field--type-string field--label-hidden field__item">9.239153086764516</div>
+</div>
+</li></ul>
+</div>
+</div>
+<div class="standort">
+<div about="/en/eagle-investment-sha" class="node node--type-operations node--view-mode-operations-sticky clearfix" data-history-node-id="1672">
+<p><br><strong><span class="field field--name-title field--type-string field--label-hidden">Eagle Investment Sh.a.</span>
+</strong></br></p>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-opreations-adress field--type-text-long field--label-hidden field__item"><p>Rruga Murat Toptani Eurocol Business Center, Kati 5-te<br/>
+1001 Tirana<br/>
+Albania</p>
+<p>Tel.: +355 4225 25 21</p>
+</div>
+</div>
+<ul class="more"> <li>
+<div class="imageAligner">
+<div class="field field--name-field-maps-breitengrad field--type-string field--label-hidden field__item">41.3266253</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-maps-langengrad field--type-string field--label-hidden field__item">19.8218411</div>
+</div>
+</li></ul>
+</div>
+</div>
+<div class="standort">
+<div about="/en/lotaria-kombetare-shpk" class="node node--type-operations node--view-mode-operations-sticky clearfix" data-history-node-id="1679">
+<p><br><strong><span class="field field--name-title field--type-string field--label-hidden">Lotaria Kombëtare Sh.p.k.</span>
+</strong></br></p>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-opreations-adress field--type-text-long field--label-hidden field__item"><p>Rruga Murat Toptani Eurocol Business Center, Kati 6-te<br/>
+1001 Tirana<br/>
+Albania</p>
+<p>Tel.: +355 4 24 72 600<br/>
+E-mail: <a href="mailto:info@lotaria.al">info@lotaria.al</a><br/>
+Website: <a href="https://lotaria.al">lotaria.al</a></p>
+</div>
+</div>
+<ul class="more"> <li>
+<div class="imageAligner">
+<div class="field field--name-field-maps-breitengrad field--type-string field--label-hidden field__item">41.3266253</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-maps-langengrad field--type-string field--label-hidden field__item">19.8218411</div>
+</div>
+</li></ul>
+</div>
+</div>
+<div class="standort">
+<div about="/en/novomatic-argentina-limitada-srl" class="node node--type-operations node--view-mode-operations-sticky clearfix" data-history-node-id="805">
+<p><br><strong><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC Argentina Limitada S.R.L.</span>
+</strong></br></p>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-opreations-adress field--type-text-long field--label-hidden field__item"><p>San Antonio 461<br/>
+Buenos Aires CC1276ACD<br/>
+Argentina</p>
+<p>Tel.: +54 11 438 341 31<br/>
+E-Mail: <a href="mailto:info@octavian.com.ar">info@novomatic.com.ar</a><br/>
+Website: <a href="www.octavian.com.ar">www.octavian.com.ar</a></p>
+</div>
+</div>
+<ul class="more"> <li>
+<div class="imageAligner">
+<div class="field field--name-field-maps-breitengrad field--type-string field--label-hidden field__item">-34.6479575</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-maps-langengrad field--type-string field--label-hidden field__item">-58.3752599</div>
+</div>
+</li></ul>
+</div>
+</div>
+</div>
+<div class="pagination clear">
+<ul class="clear">
+<li>
+<span>1</span>
+</li>
+<li>
+<a href="?page=1" rel="nofollow">2</a>
+</li>
+<li>
+<a href="?page=2" rel="nofollow">3</a>
+</li>
+<li>
+<a href="?page=3" rel="nofollow">4</a>
+</li>
+<li>
+<a href="?page=4" rel="nofollow">5</a>
+</li>
+<li><a href="?page=1">next</a></li>
+<li><a href="?page=20" rel="nofollow">....</a></li>
+</ul>
+</div>
+<!-- ...NOVOMATIC-GLOBAL -->
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="headerOut">
+<div class="header" id="header">
+<div class="inner">
+<div class="clearfix region region-header">
+<div class="clearfix site-branding block block-system block-system-branding-block" id="block-novomatic-branding">
+<div id="branding">
+<a class="site-branding__logo" href="/en" rel="home" title="Startseite">
+<img alt="Startseite" src="/sites/default/files/logo.jpg"/>
+</a>
+</div>
+</div>
+</div>
+<span class="smallNav"><i class="dkicon icon-menue"></i></span>
+<span class="RessmallNav"><a href="#resNavigation"><i class="dkicon icon-menue"></i></a></span>
+<div class="search"><i class="dkicon icon-lupe"></i></div>
+<div class="region region-secondary-menu">
+<nav aria-labelledby="block-useraccountmenuloggedout-menu" class="block block-menu navigation menu--user-account-menu-logged-ou" id="block-useraccountmenuloggedout" role="navigation">
+<h2 class="visually-hidden" id="block-useraccountmenuloggedout-menu">User account menu logged out</h2>
+<ul class="tools clear">
+<li class="menu-item log-in">
+<a data-drupal-link-system-path="login" href="/en/login">Log in</a>
+</li>
+</ul>
+</nav>
+<div class="language-switcher-language-url block block-language block-language-blocklanguage-interface" id="block-languageswitcher" role="navigation">
+<ul class="tools clear">
+<li class="langChange">
+<span class="langSelector"><span>EN</span></span>
+<ul>
+<li><a class="language-link" data-drupal-link-system-path="&lt;front&gt;" href="/" hreflang="de">DE</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="search-block-form block block-search container-inline searchBox" data-drupal-selector="search-block-form" id="block-novomatic-search" role="search">
+<form accept-charset="UTF-8" action="/en/search/search-site" class="mainFormSearch" id="search-block-form" method="get">
+<div class="fieldsetRow clear">
+<label class="visually-hidden" for="edit-keys"><span></span>Suche</label>
+<input class="form-autocomplete form-search js-default" data-drupal-selector="edit-keys" data-key="search_block" id="edit-keys" maxlength="128" name="keys" size="15" title="Enter the terms you wish to search for." type="search" value=""/>
+</div>
+<button>
+<i class="dkicon icon-lupe"></i>
+</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<nav aria-labelledby="block-novomatic-main-menu-menu" class="block block-menu navigation menu--main" id="block-novomatic-main-menu" role="navigation">
+<h2 class="visually-hidden" id="block-novomatic-main-menu-menu">Main navigation</h2>
+<div class="clear" id="navigation">
+<div class="inner">
+<ul>
+<li class="menu-item menu-item--expanded item--explore-novomatic">
+<span class="firsthref">Explore NOVOMATIC</span>
+<div class="submenu explorar clear">
+<div class="inside clear">
+<div class="in">
+<div class="left clear">
+<div class="desc">
+<p class="title">NOVOMATIC AG Group</p>
+<p><span>The NOVOMATIC AG Group is one of the largest gaming technology companies in the world with a turnover of about EUR 3.6 billion in 2025. The Group has locations in around 50 countries and exports high-tech gaming equipment to more than 130 states.</span></p>
+</div>
+<div class="nav">
+<ul>
+<li class="menu-item menu-item--expanded item--about-novomatic">
+<a class="subtitle" href="/en/explore-novomatic/about-novomatic">About NOVOMATIC</a>
+<ul>
+<li class="menu-item item--company-structure"><a href="/en/about-novomatic/company-structure">Company Structure</a></li>
+<li class="menu-item item--management"><a href="/en/about-novomatic/management">Management</a></li>
+<li class="menu-item item--history"><a href="/en/explore-novomatic/about-novomatic/history">History</a></li>
+</ul>
+</li>
+<li class="menu-item item--novomatic-global">
+<a href="/en/explore-novomatic/novomatic-global">NOVOMATIC Global</a>
+</li>
+<li class="menu-item menu-item--expanded item--careers">
+<a class="subtitle" href="/en/explore-novomatic/careers">Careers</a>
+<ul>
+<li class="menu-item menu-item--collapsed item--novomatic-as-employer"><a href="/en/explore-novomatic/careers/novomatic-as-an-employer">NOVOMATIC as Employer</a></li>
+<li class="menu-item menu-item--collapsed item--people-at-novomatic"><a href="/en/explore-novomatic/careers/people-at-novomatic">People at NOVOMATIC</a></li>
+<li class="menu-item item--your-application"><a href="/en/careers/your-application">Your Application</a></li>
+<li class="menu-item item--job-vacancies"><a href="https://www.novomatic.com/en/Jobs">Job Vacancies</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded item--corporate-responsibility--sustainability">
+<a class="subtitle" href="/en/explore-novomatic/corporate-responsibility-sustainability">Corporate Responsibility &amp; Sustainability</a>
+<ul>
+<li class="menu-item item--responsible-entertainment"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/responsible-entertainment">Responsible Entertainment</a></li>
+<li class="menu-item item--always-compliant"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/always-compliant">Always Compliant</a></li>
+<li class="menu-item item--enjoy-working-with-us"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/enjoy-working-with-us">Enjoy working with Us</a></li>
+<li class="menu-item item--active-in-the-community"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/active-in-the-community">Active in the Community</a></li>
+<li class="menu-item item--going-green"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/going-green">Going Green</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded item--press">
+<a class="subtitle" href="/en/explore-novomatic/press">Press</a>
+<ul>
+<li class="menu-item item--press-releases"><a href="/en/explore-novomatic/press/press-releases">Press Releases</a></li>
+<li class="menu-item item--events"><a href="/en/explore-novomatic/press/events">Events</a></li>
+<li class="menu-item item--novomatic-magazine"><a href="/en/explore-novomatic/press/novomatic-magazine">NOVOMATIC Magazine</a></li>
+<li class="menu-item item--media-center"><a href="/en/explore-novomatic/press/media-center">Media Center</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="in clear">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-block_1 js-view-dom-id-d7473eabf5f221d22d5d1779b1305422800b63f985e820ef7e88a97c90d90676">
+</div>
+<div class="view view-promotion-site-no-game- view-id-promotion_site_no_game_ view-display-id-block_1 js-view-dom-id-23cc35308ebf30a0928c110be11e6f9e3d3b37d7a6998e093be255a6b933e2e4">
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="menu-item menu-item--expanded item--products">
+<span class="firsthref">Products</span>
+<div class="submenu explorar productsn clear">
+<div class="inside clear">
+<div class="in">
+<div class="left clear">
+<div class="desc">
+<p class="title">Full-service provider</p>
+<p><span>As a globally active full-service provider, NOVOMATIC is active in all segments of the gaming industry, offering a comprehensive omni-channel portfolio of products.</span></p>
+</div>
+<div class="nav">
+<ul>
+<li class="menu-item menu-item--expanded item--cabinets">
+<a class="subtitle" href="/en/products/cabinets">Cabinets</a>
+<ul>
+<li class="menu-item item--slot-machines"><a href="/en/gaming/cabinets/slot-machines">Slot Machines</a></li>
+<li class="menu-item item--electronic-table-cabinets"><a href="/en/gaming/cabinets/electronic-table-cabinets">Electronic Table Cabinets</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded item--games">
+<a class="subtitle" href="/en/products/games">Games</a>
+<ul>
+<li class="menu-item item--game-mixes"><a href="/en/products/gaming/games/game-mixes">Game Mixes</a></li>
+<li class="menu-item item--electronic-table-games"><a href="/en/products/gaming/games/electronic-table-games">Electronic Table Games</a></li>
+<li class="menu-item menu-item--expanded item--jackpots"><a href="/en/products/gaming/games/jackpots">Jackpots</a></li>
+<li class="menu-item item--gaming-platforms"><a href="/en/products/gaming-platforms">Gaming Platforms</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded item--additional-products">
+<a class="subtitle" href="/en/products/additional-products">Additional Products</a>
+<ul>
+<li class="menu-item menu-item--collapsed item--novovision™"><a href="/en/products/additional-products/novovision">NOVOVISION™</a></li>
+<li class="menu-item item--interior-design-solutions"><a href="/en/additional-products/interior-design-solutions">Interior Design Solutions</a></li>
+<li class="menu-item item--igaming"><a href="http://www.greentube.com/">iGaming</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="in clear">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-block_2 js-view-dom-id-14271223e87d98c060669cf66a3d28d6e1c03fe3ce733d76ca900af050484a42">
+<div class="view-content">
+<div class="node download clear node--type-publikationen node--view-mode-downloads clearfix">
+<div class="node__content clear">
+<div class="dlLeft">
+<p><span class="field field--name-title field--type-string field--label-hidden"><span class="field field--name-title field--type-string field--label-hidden">Products 2026 - NOVOMATIC AG</span>
+</span></p>
+<div class="more">
+<a href="/sites/default/files/2026-01/Product%20Catalogue_ICE26.pdf">Download PDF<i class="dkicon icon-pfeil-rechts"></i></a>
+</div>
+</div>
+<div class="dlRight">
+<img alt="" src="/sites/default/files/2026-01/Product%20Catalogue_ICE26_Cover.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="menu-item menu-item--expanded item--support--contact">
+<span class="firsthref">Support &amp; Contact</span>
+<div class="submenu soporte clear">
+<div class="inside clear">
+<div class="in">
+<div class="left clear">
+<div class="desc">
+<p class="title">Producer, operator and partner</p>
+<p><span>NOVOMATIC is a one-stop solution provider covering the entire spectrum of gaming. This enables the company to achieve maximum customer orientation so as to offer its customers and business partners a first-rate service.</span></p>
+</div>
+<div class="nav">
+<ul>
+<li class="menu-item menu-item--expanded item--support">
+<a class="subtitle" href="/en/support-contact/technical-support-0">Support</a>
+<ul>
+<li class="menu-item item--technical-bulletins"><a href="/en/support-contact/support/technical-bulletins">Technical Bulletins</a></li>
+<li class="menu-item menu-item--collapsed item--manuals--ersatzteilkataloge"><a href="/en/manuals-spare-parts-catalogues">Manuals &amp; Ersatzteilkataloge</a></li>
+<li class="menu-item item--sales-bulletins"><a href="/en/support-contact/support/sales-bulletins">Sales Bulletins</a></li>
+<li class="menu-item item--marketing-request"><a href="/en/support/marketing-request">Marketing Request</a></li>
+</ul>
+</li>
+<li class="menu-item item--contact">
+<a href="/en/support-contact/contact">Contact</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="in clear">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-default js-view-dom-id-1fb0aca9cba0d37eb9f5f08997d9613a1daf3f3874eab232ff436ab0832dd1bf">
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="clear" id="resNavigation">
+<div class="inner">
+<div class="block block-block-content block-block-contenta9191657-74cc-4f5e-8232-fa2d7c77ff10" id="block-kontakttopproduktestickyresmenu">
+<div class="content">
+<div id="canvasPanel">
+<div class="clear">
+<div class="nov_logo"><a href="/"><i class="dkicon icon-logo"></i></a></div>
+<div class="hasFlap" id="contact"><span><i class="dkicon icon-mail"></i><em>Contact</em></span></div>
+<div class="hasFlap" id="products"><span><i class="dkicon icon-star"></i><em>Top Products</em></span></div>
+</div>
+</div>
+</div>
+</div>
+<nav aria-labelledby="block-hauptnavigation-3-menu" class="block block-menu navigation menu--main" id="block-hauptnavigation-3">
+<h2 class="visually-hidden" id="block-hauptnavigation-3-menu">Hauptnavigation</h2>
+<ul>
+<li class="menu-item menu-item--expanded item--explore-novomatic">
+<span class="firsthref">Explore NOVOMATIC</span>
+<div class="submenu explorar clear">
+<div class="inside clear">
+<div class="in">
+<div class="left clear">
+<div class="desc">
+<p class="title">NOVOMATIC AG Group</p>
+<p><span>The NOVOMATIC AG Group is one of the largest gaming technology companies in the world with a turnover of about EUR 3.6 billion in 2025. The Group has locations in around 50 countries and exports high-tech gaming equipment to more than 130 states.</span></p>
+</div>
+<div class="nav">
+<ul>
+<li class="menu-item menu-item--expanded item--about-novomatic">
+<a class="subtitle" href="/en/explore-novomatic/about-novomatic">About NOVOMATIC</a>
+<ul>
+<li class="menu-item item--company-structure"><a href="/en/about-novomatic/company-structure">Company Structure</a></li>
+<li class="menu-item item--management"><a href="/en/about-novomatic/management">Management</a></li>
+<li class="menu-item item--history"><a href="/en/explore-novomatic/about-novomatic/history">History</a></li>
+</ul>
+</li>
+<li class="menu-item item--novomatic-global">
+<a href="/en/explore-novomatic/novomatic-global">NOVOMATIC Global</a>
+</li>
+<li class="menu-item menu-item--expanded item--careers">
+<a class="subtitle" href="/en/explore-novomatic/careers">Careers</a>
+<ul>
+<li class="menu-item menu-item--collapsed item--novomatic-as-employer"><a href="/en/explore-novomatic/careers/novomatic-as-an-employer">NOVOMATIC as Employer</a></li>
+<li class="menu-item menu-item--collapsed item--people-at-novomatic"><a href="/en/explore-novomatic/careers/people-at-novomatic">People at NOVOMATIC</a></li>
+<li class="menu-item item--your-application"><a href="/en/careers/your-application">Your Application</a></li>
+<li class="menu-item item--job-vacancies"><a href="https://www.novomatic.com/en/Jobs">Job Vacancies</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded item--corporate-responsibility--sustainability">
+<a class="subtitle" href="/en/explore-novomatic/corporate-responsibility-sustainability">Corporate Responsibility &amp; Sustainability</a>
+<ul>
+<li class="menu-item item--responsible-entertainment"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/responsible-entertainment">Responsible Entertainment</a></li>
+<li class="menu-item item--always-compliant"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/always-compliant">Always Compliant</a></li>
+<li class="menu-item item--enjoy-working-with-us"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/enjoy-working-with-us">Enjoy working with Us</a></li>
+<li class="menu-item item--active-in-the-community"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/active-in-the-community">Active in the Community</a></li>
+<li class="menu-item item--going-green"><a href="/en/explore-novomatic/corporate-responsibility-sustainability/going-green">Going Green</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded item--press">
+<a class="subtitle" href="/en/explore-novomatic/press">Press</a>
+<ul>
+<li class="menu-item item--press-releases"><a href="/en/explore-novomatic/press/press-releases">Press Releases</a></li>
+<li class="menu-item item--events"><a href="/en/explore-novomatic/press/events">Events</a></li>
+<li class="menu-item item--novomatic-magazine"><a href="/en/explore-novomatic/press/novomatic-magazine">NOVOMATIC Magazine</a></li>
+<li class="menu-item item--media-center"><a href="/en/explore-novomatic/press/media-center">Media Center</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="in clear">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-block_1 js-view-dom-id-d4be942e5694d37f62a38855e61c069152ca2ef98a0884164bfad50fac71c5da">
+</div>
+<div class="view view-promotion-site-no-game- view-id-promotion_site_no_game_ view-display-id-block_1 js-view-dom-id-7ac2910ad36d0b8e2a3b4a5b5325ecc92b9a3b7b7e86c8e427f134da1b3905aa">
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="menu-item menu-item--expanded item--products">
+<span class="firsthref">Products</span>
+<div class="submenu explorar productsn clear">
+<div class="inside clear">
+<div class="in">
+<div class="left clear">
+<div class="desc">
+<p class="title">Full-service provider</p>
+<p><span>As a globally active full-service provider, NOVOMATIC is active in all segments of the gaming industry, offering a comprehensive omni-channel portfolio of products.</span></p>
+</div>
+<div class="nav">
+<ul>
+<li class="menu-item menu-item--expanded item--cabinets">
+<a class="subtitle" href="/en/products/cabinets">Cabinets</a>
+<ul>
+<li class="menu-item item--slot-machines"><a href="/en/gaming/cabinets/slot-machines">Slot Machines</a></li>
+<li class="menu-item item--electronic-table-cabinets"><a href="/en/gaming/cabinets/electronic-table-cabinets">Electronic Table Cabinets</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded item--games">
+<a class="subtitle" href="/en/products/games">Games</a>
+<ul>
+<li class="menu-item item--game-mixes"><a href="/en/products/gaming/games/game-mixes">Game Mixes</a></li>
+<li class="menu-item item--electronic-table-games"><a href="/en/products/gaming/games/electronic-table-games">Electronic Table Games</a></li>
+<li class="menu-item menu-item--expanded item--jackpots"><a href="/en/products/gaming/games/jackpots">Jackpots</a></li>
+<li class="menu-item item--gaming-platforms"><a href="/en/products/gaming-platforms">Gaming Platforms</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded item--additional-products">
+<a class="subtitle" href="/en/products/additional-products">Additional Products</a>
+<ul>
+<li class="menu-item menu-item--collapsed item--novovision™"><a href="/en/products/additional-products/novovision">NOVOVISION™</a></li>
+<li class="menu-item item--interior-design-solutions"><a href="/en/additional-products/interior-design-solutions">Interior Design Solutions</a></li>
+<li class="menu-item item--igaming"><a href="http://www.greentube.com/">iGaming</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="in clear">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-block_2 js-view-dom-id-12f0a87619c730416d7557a923f42100aafccbb402ede401b4d6fcad0cd5bef5">
+<div class="view-content">
+<div class="node download clear node--type-publikationen node--view-mode-downloads clearfix">
+<div class="node__content clear">
+<div class="dlLeft">
+<p><span class="field field--name-title field--type-string field--label-hidden"><span class="field field--name-title field--type-string field--label-hidden">Products 2026 - NOVOMATIC AG</span>
+</span></p>
+<div class="more">
+<a href="/sites/default/files/2026-01/Product%20Catalogue_ICE26.pdf">Download PDF<i class="dkicon icon-pfeil-rechts"></i></a>
+</div>
+</div>
+<div class="dlRight">
+<img alt="" src="/sites/default/files/2026-01/Product%20Catalogue_ICE26_Cover.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="menu-item menu-item--expanded item--support--contact">
+<span class="firsthref">Support &amp; Contact</span>
+<div class="submenu soporte clear">
+<div class="inside clear">
+<div class="in">
+<div class="left clear">
+<div class="desc">
+<p class="title">Producer, operator and partner</p>
+<p><span>NOVOMATIC is a one-stop solution provider covering the entire spectrum of gaming. This enables the company to achieve maximum customer orientation so as to offer its customers and business partners a first-rate service.</span></p>
+</div>
+<div class="nav">
+<ul>
+<li class="menu-item menu-item--expanded item--support">
+<a class="subtitle" href="/en/support-contact/technical-support-0">Support</a>
+<ul>
+<li class="menu-item item--technical-bulletins"><a href="/en/support-contact/support/technical-bulletins">Technical Bulletins</a></li>
+<li class="menu-item menu-item--collapsed item--manuals--ersatzteilkataloge"><a href="/en/manuals-spare-parts-catalogues">Manuals &amp; Ersatzteilkataloge</a></li>
+<li class="menu-item item--sales-bulletins"><a href="/en/support-contact/support/sales-bulletins">Sales Bulletins</a></li>
+<li class="menu-item item--marketing-request"><a href="/en/support/marketing-request">Marketing Request</a></li>
+</ul>
+</li>
+<li class="menu-item item--contact">
+<a href="/en/support-contact/contact">Contact</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="in clear">
+<div class="view view-publikationen-menu- view-id-publikationen_menu_ view-display-id-default js-view-dom-id-445a887486cd11ccab30f2604158f03e41f2ce1e143c3c2971865cee60e19e07">
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+</ul>
+</nav>
+<div class="Ressearch">
+<div class="in">
+<form accept-charset="UTF-8" action="/en/search/search-site" class="mainFormSearch" id="search-block-form" method="get">
+<div class="fieldsetRow clear">
+<label class="visually-hidden" for="edit-keys"><span></span>Suche</label>
+<input class="form-autocomplete form-search js-default" data-drupal-selector="edit-keys" data-key="search_block" id="edit-keys" maxlength="128" name="keys" size="15" title="Enter the terms you wish to search for." type="search" value=""/>
+</div>
+<div class="formAction clear">
+<input class="search-form__submit button js-form-submit form-submit submitbutton" data-drupal-selector="edit-submit" id="edit-submit" type="submit" value="Suche"/>
+</div>
+<p class="small">* required Fields</p>
+</form>
+</div>
+</div>
+<nav aria-labelledby="block-useraccountmenuloggedout-2-menu" class="block block-menu navigation menu--user-account-menu-logged-ou" id="block-useraccountmenuloggedout-2" role="navigation">
+<h2 class="visually-hidden" id="block-useraccountmenuloggedout-2-menu">User account menu logged out</h2>
+<ul class="Restools clear">
+<li class="menu-item log-in">
+<a data-drupal-link-system-path="login" href="/en/login">Log in</a>
+</li>
+</ul>
+</nav>
+<ul class="tools clear">
+<li class="langChange">
+<span class="langSelector"><span>EN</span></span>
+<ul>
+<li><a class="language-link" data-drupal-link-system-path="&lt;front&gt;" href="/" hreflang="de">DE</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="highlighted inner">
+<aside class="layout-container section clearfix">
+<div class="region region-highlighted">
+<div class="hidden" data-drupal-messages-fallback=""></div>
+</div>
+</aside>
+</div>
+<div class="alone" id="mainWrap">
+<div class="content" id="content">
+<div class="region region-content">
+<div class="teaser homeTeaser">
+<div id="homeTeaser">
+<div class="paragraph container paragraph--type--teaser-type-titel-text-image- paragraph--view-mode--default">
+<div class="backgroundImage" style="background-image:url(https://www.novomatic.com/sites/default/files/styles/teaser_startpage_/public/2022-11/DSC_0817_0.jpg?itok=gWORSO3r);"></div>
+<div class="textContainer">
+<h2>The No. 1 in Europe</h2>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-slide-text field--type-text-long field--label-hidden field__item"><p>The NOVOMATIC AG Group, with a turnover of more than EUR 3.6 billion in 2025, is one of the largest high-tech gaming technology companies worldwide and Europe's undisputed no. 1 in high-tech gaming technology.</p></div>
+</div>
+<ul>
+<li><a href="/en/explore-novomatic/about-novomatic/company-structure">Read more <i class="dkicon icon-pfeil-rechts"></i></a></li>
+</ul>
+</div>
+</div>
+<div class="paragraph container paragraph--type--teaser-type-titel-text-image- paragraph--view-mode--default">
+<div class="backgroundImage" style="background-image:url(https://www.novomatic.com/sites/default/files/styles/teaser_startpage_/public/2026-01/Novomatic_web_PictureTeaser_ICE26_2000x600.jpg?itok=e6_5xQ-5);"></div>
+<div class="textContainer">
+<h2>Winning Technology</h2>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-slide-text field--type-text-long field--label-hidden field__item"><p>NOVOMATIC's innovative drive has always been at the core of the company's success. This is why R&amp;D plays such a pivotal role within the Group.</p></div>
+</div>
+<ul>
+<li><a href="https://www.novomatic.com/en/products/gaming/games">Read more <i class="dkicon icon-pfeil-rechts"></i></a></li>
+</ul>
+</div>
+</div>
+<div class="paragraph container paragraph--type--teaser-type-titel-text-image- paragraph--view-mode--default">
+<div class="backgroundImage" style="background-image:url(https://www.novomatic.com/sites/default/files/styles/teaser_startpage_/public/2024-02/NOVOMATIC_VIP_X_Galaxy_0.jpg?itok=oKyA2c6E);"></div>
+<div class="textContainer">
+<h2>V.I.P. X</h2>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-slide-text field--type-text-long field--label-hidden field__item"><div>
+<p>Every player deserves to feel like a V.I.P.!</p></div></div>
+</div>
+<ul>
+<li><a href="https://www.novomatic.com/vipx">Read more <i class="dkicon icon-pfeil-rechts"></i></a></li>
+</ul>
+</div>
+</div>
+<div class="paragraph container paragraph--type--teaser-type-titel-text-image- paragraph--view-mode--default">
+<div class="backgroundImage" style="background-image:url(https://www.novomatic.com/sites/default/files/styles/teaser_startpage_/public/2024-02/NOVOMATIC_Roulette_4.jpg?itok=THCp0w8R);"></div>
+<div class="textContainer">
+<h2>NOVOMATIC Roulette Special</h2>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-slide-text field--type-text-long field--label-hidden field__item"><p>Choose the NOVOMATIC ETG setup that suits your gaming floor best!</p>
+</div>
+</div>
+<ul>
+<li><a href="https://www.novomatic.com/en/roulette-special">Read more <i class="dkicon icon-pfeil-rechts"></i></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="block block-core block-page-title-block" id="block-novomatic-page-title">
+<div class="content">
+<h1 class="title page-title"><span class="field field--name-title field--type-string field--label-hidden">Startseite</span>
+</h1>
+</div>
+</div>
+<div class="block block-system block-system-main-block" id="block-novomatic-content">
+<div class="content">
+<div about="/en/startseite" class="node node--type-startpage node--promoted node--view-mode-full clearfix" data-history-node-id="70">
+<div class="startpageProducts">
+<div class="inner">
+<div class="field clear field--name-field-startsite-products-service field--type-entity-reference-revisions field--label-above">
+<h2>Products</h2>
+<div class="field__items">
+<div class="prod">
+<a href="/en/products/cabinets">
+<img alt="" loading="lazy" src="/sites/default/files/2023-03/Icons_Novomatic_website-01.png" typeof="foaf:Image">
+<span class="text">Cabinets</span>
+</img></a>
+</div>
+<div class="prod">
+<a href="/en/products/games">
+<img alt="" loading="lazy" src="/sites/default/files/2023-03/Icons_Novomatic_website-02.png" typeof="foaf:Image">
+<span class="text">Games</span>
+</img></a>
+</div>
+<div class="prod">
+<a href="/en/products/gaming-platforms">
+<img alt="" loading="lazy" src="/sites/default/files/2023-03/Icons_Novomatic_website-03.png" typeof="foaf:Image"/>
+<span class="text">Gaming Platforms</span>
+</a>
+</div>
+<div class="prod">
+<a href="/en/products/gaming/games/jackpots">
+<img alt="" loading="lazy" src="/sites/default/files/2023-03/Icons_Novomatic_website-04_0.png" typeof="foaf:Image"/>
+<span class="text">Jackpots</span>
+</a>
+</div>
+<div class="prod">
+<a href="/en/products/additional-products/novovision">
+<img alt="" loading="lazy" src="/sites/default/files/2024-02/Icons_Novomatic_website-NV.png" typeof="foaf:Image"/>
+<span class="text">Systems</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="facts" id="facts">
+<div class="inner">
+<div class="field clear field--name-field-facts-startsite field--type-entity-reference-revisions field--label-above">
+<h2>Facts &amp; Figures</h2>
+<p class="factsSubline">NOVOMATIC AG Group</p>
+<div class="field__items">
+<div class="fact">
+<div class="paragraph paragraph--type--facts paragraph--view-mode--default">
+<div class="big">
+<small> Around </small>
+<span class="cnt">26,000</span>
+<em></em>
+</div>
+<div class="text">
+    employees worldwide
+    </div>
+<span class="line"></span>
+</div></div>
+<div class="fact">
+<div class="paragraph paragraph--type--facts paragraph--view-mode--default">
+<div class="big">
+<small> More than </small>
+<span class="cnt">3.6</span>
+<em>billion</em>
+</div>
+<div class="text">
+    Euro revenue in 2025
+    </div>
+<span class="line"></span>
+</div></div>
+<div class="fact">
+<div class="paragraph paragraph--type--facts paragraph--view-mode--default">
+<div class="big">
+<small> Subsidiaries in about </small>
+<span class="cnt">50</span>
+<em></em>
+</div>
+<div class="text">
+    countries 
+    </div>
+<span class="line"></span>
+</div></div>
+<div class="fact">
+<div class="paragraph paragraph--type--facts paragraph--view-mode--default">
+<div class="big">
+<small> About </small>
+<span class="cnt">2,000</span>
+<em></em>
+</div>
+<div class="text">
+    gaming facilities worldwide
+    </div>
+<span class="line"></span>
+</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="views-element-container block block-views block-views-blockpressemitteilungen-block-1" id="block-views-block-pressemitteilungen-block-1">
+<div class="content">
+<div class="view view-pressemitteilungen view-id-pressemitteilungen view-display-id-block_1 js-view-dom-id-88b43930b32bbe1ac832e16ac1893208c8b7ef1aa055e32a1f42a42ac2edaac8">
+<div class="view-content">
+<div class="newsSection" id="news">
+<div class="inner clear">
+<h2>News</h2>
+<div class="clear newsListing">
+<div class="left">
+<div about="/en/explore-novomatic/press/press-releases/strong-customer-response-marks-successful-belgrade-future" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4335">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-06/NOVOMATIC_BFG_1.jpg?itok=5ygWHZSG" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-06-03T12:00:00Z">03.06.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/strong-customer-response-marks-successful-belgrade-future"><span class="field field--name-title field--type-string field--label-hidden">Strong customer response marks successful Belgrade Future Gaming 2026 for NOVOMATIC</span>
+</a>
+</h3>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><p><em>High visitor interest, Balkan-focused content and meaningful customer interactions underline </em></p></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div about="/en/explore-novomatic/press/press-releases/novomatic-celebrates-highly-successful-g2e-asia-2026-in" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4333">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-06/NOVOMATIC_G2E%20Macao%20Review_1.jpeg?itok=PhGM22b9" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-06-01T12:00:00Z">01.06.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/novomatic-celebrates-highly-successful-g2e-asia-2026-in"><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC celebrates highly successful G2E Asia 2026 in Macao</span>
+</a>
+</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div about="/en/explore-novomatic/press/press-releases/novomatic-gaming-colombia-drives-the-launch-of-new-xtension" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4332">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-05/NOVOMATIC_SAGSE%20Panama%201.jpg?itok=bWELcCv7" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-05-28T12:00:00Z">28.05.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/novomatic-gaming-colombia-drives-the-launch-of-new-xtension"><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC Gaming Colombia Drives the Launch of new XTENSION LINK™ Volumes at SAGSE Panama 2026</span>
+</a>
+</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div about="/en/explore-novomatic/press/press-releases/novomatic-to-showcase-strong-portfolio-and-regional" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4319">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-05/NOVOMATIC_BFG%20Preview_1_0.png?itok=T-xNm8_l" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-05-13T12:00:00Z">13.05.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/novomatic-to-showcase-strong-portfolio-and-regional"><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC to Showcase Strong Portfolio and Regional Highlights at Belgrade Future Gaming 2026</span>
+</a>
+</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div about="/en/explore-novomatic/press/press-releases/novomatic-to-debut-new-linked-progressive-innovations-and" class="node block node--type-news node--view-mode-news-teaser- clearfix" data-history-node-id="4313">
+<div class="node__content clearfix">
+<div class="image">
+<img alt="" class="image-style-e" loading="lazy" src="/sites/default/files/styles/e/public/2026-04/NOVOMATIC_G2E-Asia-Review_770x495.jpg?itok=EiZFwCZq" typeof="foaf:Image"/>
+</div>
+<div class="text clear">
+<p class="date">
+
+
+    Trade Show
+ - 
+
+
+    <time class="datetime" datetime="2026-04-30T12:00:00Z">30.04.2026</time>
+</p>
+<div class="textInner">
+<h3>
+<a href="/en/explore-novomatic/press/press-releases/novomatic-to-debut-new-linked-progressive-innovations-and"><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC to Debut New Linked Progressive Innovations and Expanded Portfolio at G2E Asia 2026</span>
+</a>
+</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<ul class="button">
+<li><a href="/en/explore-novomatic/press/press-releases">All News</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="region region-startsite-bottom">
+<div class="blockSection homeSection">
+<div class="inner clear">
+<div about="/en/explore-novomatic/careers" class="node block node--type-basic-page-2- node--view-mode-startpage clearfix" data-history-node-id="84">
+<div class="node__content clear">
+<div class="image">
+<a href="/en/explore-novomatic/careers">
+<div class="imageAligner">
+<div class="field field--name-field-field-basic-page-image-sta field--type-image field--label-hidden field__item"> <img alt="" class="image-style-bild-startseite-unten-" loading="lazy" src="/sites/default/files/styles/bild_startseite_unten_/public/2026-03/DSC00609-Bearbeitet%20Kopie.jpg?itok=t1TnJ0-d" typeof="foaf:Image"/>
+</div>
+</div>
+</a>
+</div>
+<div class="text">
+<div class="shei">
+<h3 class="node__title"><span class="field field--name-title field--type-string field--label-hidden">Careers</span>
+</h3>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-field-basic-page-text-star field--type-text-long field--label-hidden field__item"><p>As one of the leading production and service companies in the technology and gaming industry, we are always on the lookout for talented people who want to innovate and shape the future with us.</p>
+</div>
+</div>
+</div>
+<ul>
+<li><a href="/en/explore-novomatic/careers">
+                                                    
+
+
+    Careers at NOVOMATIC
+
+                                                <i class="dkicon icon-pfeil-rechts"></i></a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div about="/en/explore-novomatic/about-novomatic/company-structure" class="node block node--type-page node--view-mode-startpage clearfix" data-history-node-id="73" typeof="schema:WebPage">
+<div class="node__content clear">
+<div class="image">
+<a href="/en/explore-novomatic/about-novomatic/company-structure">
+<div class="imageAligner">
+<div class="field field--name-field-basic-page-image-start field--type-image field--label-hidden field__item"> <img alt="Building of NOVOMATIC Headquater in Gumpoldskirchen" class="image-style-bild-startseite-unten-" loading="lazy" src="/sites/default/files/styles/bild_startseite_unten_/public/2016-09/Start_NOVOMATICGruppe_Boxen_370x211px.jpg?h=79aade67&amp;itok=oROCG2_n" typeof="foaf:Image"/>
+</div>
+</div>
+</a>
+</div>
+<div class="text">
+<div class="shei">
+<h3 class="node__title"><span class="field field--name-title field--type-string field--label-hidden" property="schema:name">Company Structure</span>
+</h3>
+<span class="rdf-meta hidden" content="Company Structure" property="schema:name"></span>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-basic-page-text-start field--type-text-long field--label-hidden field__item"><p><span style='font-family: "Arial","sans-serif"; font-size: 11pt; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: EN-US;'>NOVOMATIC is a full-service provider in the gaming industry through its numerous international subsidiaries, offering a comprehensive omni-channel portfolio of products for partners and customers worldwide. </span></p>
+</div>
+</div>
+</div>
+<ul>
+<li><a href="/en/explore-novomatic/about-novomatic/company-structure">
+                                                    
+
+	More about the NOVOMATIC AG Group
+
+                                                <i class="dkicon icon-pfeil-rechts"></i></a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div about="/en/explore-novomatic/novomatic-global" class="node block node--type-basic-page-2- node--promoted node--view-mode-startpage clearfix" data-history-node-id="4117">
+<div class="node__content clear">
+<div class="image">
+<a href="/en/explore-novomatic/novomatic-global">
+<div class="imageAligner">
+<div class="field field--name-field-field-basic-page-image-sta field--type-image field--label-hidden field__item"> <img alt="" class="image-style-bild-startseite-unten-" loading="lazy" src="/sites/default/files/styles/bild_startseite_unten_/public/2025-09/block_global_0.jpg?itok=eyOYnBdc" typeof="foaf:Image"/>
+</div>
+</div>
+</a>
+</div>
+<div class="text">
+<div class="shei">
+<h3 class="node__title"><span class="field field--name-title field--type-string field--label-hidden">NOVOMATIC Global</span>
+</h3>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-field-basic-page-text-star field--type-text-long field--label-hidden field__item"><p>Founded in 1980, NOVOMATIC has locations in around 50 countries and exports high-tech gaming equipment to more than 130 countries. The Group itself operates about 2,000 of its own electronic casinos and casinos and rents out gaming terminals and video lottery terminals (VLTs).</p>
+</div>
+</div>
+</div>
+<ul>
+<li><a href="/en/explore-novomatic/novomatic-global">
+                                                    
+
+
+    More about the locations
+
+                                                <i class="dkicon icon-pfeil-rechts"></i></a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<div class="inner">
+<span class="gototop">
+<em>Top</em>
+<i class="dkicon icon-pfeil-oben"></i>
+</span>
+<div class="region region-footer-first footerTop clear">
+<div class="block footerLeft block-system block-system-menu-blockfooter" id="block-novomatic-footer">
+<div class="content">
+<div class="block">
+<ul class="clearfix menu">
+<li class="menu-item menu-item--expanded">
+<a aria-current="page" class="is-active" data-drupal-link-system-path="&lt;front&gt;" href="/en">Explore NOVOMATIC</a>
+<ul class="menu">
+<li class="menu-item menu-item--collapsed">
+<a data-drupal-link-system-path="node/72" href="/en/explore-novomatic/about-novomatic">About NOVOMATIC</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="novomatic-global" href="/en/explore-novomatic/novomatic-global">NOVOMATIC Global</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="node/84" href="/en/explore-novomatic/careers">Careers</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="node/3262" href="/en/explore-novomatic/corporate-responsibility-sustainability">Corporate Responsibility &amp; Sustainability</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="presse" href="/en/explore-novomatic/press">Press</a>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded">
+<a aria-current="page" class="is-active" data-drupal-link-system-path="&lt;front&gt;" href="/en">Products</a>
+<ul class="menu">
+<li class="menu-item">
+<a data-drupal-link-system-path="cabinets" href="/en/products/gaming/cabinets">Cabinets</a>
+</li>
+<li class="menu-item">
+<a href="/games">Games</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="gaming-platforms" href="/en/products/gaming-platforms">Gaming Platforms</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="jackpots" href="/en/products/gaming/games/jackpots">Jackpots</a>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item--expanded">
+<a aria-current="page" class="is-active" data-drupal-link-system-path="&lt;front&gt;" href="/en">Support &amp; Contact</a>
+<ul class="menu">
+<li class="menu-item">
+<a data-drupal-link-system-path="node/663" href="/en/support-contact/technical-support">Support</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="kontakt" href="/en/support-contact/contact">Contact</a>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="simplenews-subscriptions-block-fcbecba7-8499-4250-9ca6-4f3acfb47479 simplenews-subscriber-form block footerRight block-simplenews block-simplenews-subscription-block" data-drupal-selector="simplenews-subscriptions-block-fcbecba7-8499-4250-9ca6-4f3acfb47479" id="block-simplenewssubscription-2">
+<div class="socialBlock">
+<h2>Follow us</h2>
+<ul class="clear">
+<li><a href="https://www.facebook.com/NOVOMATIC" rel="noopener noreferrer nofollow" target="_blank"><img alt="Facebook" src="/themes/novomatic/images/social/facebook.png"/></a></li>
+<li><a href="https://at.linkedin.com/company/novomatic" rel="noopener noreferrer nofollow" target="_blank"><img alt="LinkedIn" src="/themes/novomatic/images/social/linkedin.png"/></a></li>
+</ul>
+</div>
+<div style="margin-top: 10px;">
+      NOVOMATIC AG is licensed and regulated in Great Britain by the Gambling Commission under account number <a href="https://registers.gamblingcommission.gov.uk/45352" style="color: #2EA1DD; text-decoration: underline;" target="_blank">45352</a>.
+    </div>
+</div>
+</div>
+<div class="region region-footer-second footerBottom clear">
+<nav aria-labelledby="block-footerbottom-menu" class="block block-menu navigation menu--footer-bottom-" id="block-footerbottom">
+<h2 class="visually-hidden" id="block-footerbottom-menu">Footer (bottom)</h2>
+<ul class="clearfix menu">
+<li class="menu-item">
+<a data-drupal-link-system-path="kontakt" href="/en/support-contact/contact#contactMessage">Contact</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="node/88" href="/en/imprint">Imprint</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="node/3416" href="/en/gtc">GTC</a>
+</li>
+<li class="menu-item">
+<a data-drupal-link-system-path="node/880" href="/en/privacy-statement">Privacy Statement</a>
+</li>
+</ul>
+</nav>
+<p><img alt="NOVOMATIC" src="/themes/novomatic/images/layout/footer_logo.svg"/></p>
+</div>
+</div>
+</div>
+<div id="accessBar">
+<ul>
+<li class="nov_logo"><a href="/"><i class="dkicon icon-logo"></i></a></li>
+<li class="hasFlap" id="contact"><span><i class="dkicon icon-mail"></i><em>Contact</em></span></li>
+<li class="hasFlap" id="products"><span><i class="dkicon icon-star"></i><em>Top Products</em></span></li>
+</ul>
+</div>
+<div class="flap" id="productFlap">
+<div class="views-element-container block block-views block-views-blockgames-sticky--block-1" id="block-views-block-games-sticky-block-1-2">
+<div class="sideboardlayer">
+<h4>Top Products</h4>
+<span class="close"><i class="dkicon icon-x"></i></span>
+<div class="ins">
+<div class="view view-games-sticky- view-id-games_sticky_ view-display-id-block_1 js-view-dom-id-e738fe74f098e6ebb42d3d32054da3a16689858ec550d32fd9f7e415add8e3c9">
+<div class="view-content">
+<div class="section">
+<div about="/en/products/gaming/cabinets/diamond-x-232-332" class="node sideproduct node--type-cabinets node--view-mode-top-products-sticky- clearfix" data-history-node-id="2875">
+<div class="image">
+<a href="/produkte/gaming/cabinets/diamond-x-232-332"><img class="image-style-product-overviews-" loading="lazy" src="/sites/default/files/styles/product_overviews_/public/2022-02/v0v9Z0YQAE7WpKI.jpg?itok=Y7kkp0AB" typeof="foaf:Image"/>
+</a>
+</div>
+<p class="node__title big">
+<a href="/en/products/gaming/cabinets/diamond-x-232-332" rel="bookmark">
+
+  DIAMOND X™ 2.32 / 3.32
+
+</a>
+</p>
+</div>
+<div about="/en/products/gaming/cabinets/panthera-curve-143" class="node sideproduct node--type-cabinets node--view-mode-top-products-sticky- clearfix" data-history-node-id="2716">
+<div class="image">
+<a href="/produkte/gaming/cabinets/panthera-curve-143"><img class="image-style-product-overviews-" loading="lazy" src="/sites/default/files/styles/product_overviews_/public/2021-05/0uzXfmy97d6z4ZQ.jpg?itok=4R9eP4b3" typeof="foaf:Image"/>
+</a>
+</div>
+<p class="node__title big">
+<a href="/en/products/gaming/cabinets/panthera-curve-143" rel="bookmark">
+
+  PANTHERA™ Curve 1.43
+
+</a>
+</p>
+</div>
+<div about="/en/products/gaming/cabinets/panthera-227" class="node sideproduct node--type-cabinets node--view-mode-top-products-sticky- clearfix" data-history-node-id="2714">
+<div class="image">
+<a href="/produkte/gaming/cabinets/panthera-227"><img class="image-style-product-overviews-" loading="lazy" src="/sites/default/files/styles/product_overviews_/public/2021-05/5WYtQNt2lgQsRsx.jpg?itok=qutfJKW6" typeof="foaf:Image"/>
+</a>
+</div>
+<p class="node__title big">
+<a href="/en/products/gaming/cabinets/panthera-227" rel="bookmark">
+
+  PANTHERA™ 2.27
+
+</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flap" id="contactFlap">
+<div class="views-element-container block block-views block-views-blockkontakt-sticky--block-1" id="block-views-block-kontakt-sticky-block-1-3">
+<div class="sideboardlayer">
+<h4>Contacts</h4>
+<span class="close"><i class="dkicon icon-x"></i></span>
+<div class="ins">
+<div class="view view-kontakt-sticky- view-id-kontakt_sticky_ view-display-id-block_1 js-view-dom-id-7d718c3d82c85e3766cc3c1199b76eb898b72e46580ddafea4cea540093b9c66">
+<form accept-charset="UTF-8" action="/en/startseite" class="views-exposed-form bef-exposed-form mainForm" data-drupal-selector="views-exposed-form-kontakt-sticky-block-1" id="views-exposed-form-kontakt-sticky--block-1" method="get">
+<div class="fieldsetContainer">
+<fieldset>
+<div class="fieldsetInner">
+<div class="form--inline clearfix">
+<div class="selector nice countrySelectorNice clear">
+<div class="sel">
+<select class="form-select" data-drupal-selector="edit-country" id="edit-country" name="country"><option selected="selected" value="All">Country</option><option value="67">Argentina</option><option value="68">Armenia</option><option value="249">Aruba</option><option value="115">Austria</option><option value="70">Belgium</option><option value="71">Bosnia and Herzegovina</option><option value="164">Canada</option><option value="94">Colombia</option><option value="75">Costa Rica</option><option value="96">Croatia</option><option value="138593">Cyprus</option><option value="252">Dominican Republic</option><option value="138594">Ecuador</option><option value="78">Estonia</option><option value="79">Finland</option><option value="80">France</option><option value="81">Georgia</option><option value="84">Great Britain</option><option value="83">Greece</option><option value="85">Guatemala</option><option value="140">Hungary</option><option value="234">Iceland</option><option value="87">Ireland</option><option value="89">Italy</option><option value="254">Kazakhstan</option><option value="98">Lithuania</option><option value="99">Luxembourg</option><option value="100">Macao</option><option value="101">Malaysia</option><option value="102">Malta</option><option value="105">Mexico</option><option value="106">Moldova</option><option value="107">Monaco</option><option value="108">Montenegro</option><option value="103">Morocco</option><option value="109">Namibia</option><option value="258">Nicaragua</option><option value="116">Panama</option><option value="117">Paraguay</option><option value="118">Peru</option><option value="119">Philippines</option><option value="121">Portugal</option><option value="186">Republika Srpska</option><option value="122">Romania</option><option value="131">Slovenia</option><option value="133">South Africa</option><option value="132">Spain</option><option value="134">Suriname</option><option value="125">Sweden</option><option value="126">Switzerland</option><option value="135">Tanzania</option><option value="136">Trinidad and Tobago</option><option value="138592">Tunisia</option><option value="141">Uruguay</option><option value="142">USA</option><option value="143">Vietnam</option><option value="203">Worldwide</option></select>
+</div>
+</div>
+<div class="selector nice clear">
+<div class="sel">
+<select class="form-select" data-drupal-selector="edit-bereich" id="edit-bereich" name="bereich"><option selected="selected" value="All">Area</option><option value="241">Corporate Responsibility</option><option value="242">Marketing &amp; Press</option><option value="244">Human Resources</option><option value="246">Product Marketing</option><option value="247">Sales</option><option value="248">Technical Support</option></select>
+</div>
+</div>
+<div class="formAction clear">
+<button class="button js-form-submit form-submit submitButtonNew" data-drupal-selector="edit-submit-kontakt-sticky-" id="edit-submit-kontakt-sticky-" type="submit" value="Anwenden">Anwenden</button>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+</form>
+<div class="view-content" id="contact-sticky-cont">
+<!-- STICKY-CONTACTS... -->
+<h3>Sales</h3>
+<div about="/en/thomas-schmalzer" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2835">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Thomas Schmalzer</span>
+</p>
+<div class="big"><h6>VP Global Sales </h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/chantel-crossley" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1295">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Chantel Crossley</span>
+</p>
+<div class="big"><h6>Managing Director</h6>
+<p>Tel.:  + 27 11 847 9700<br/>
+E-mail: <a href="mailto:sales@novomaticafrica.co.za">sales@novomaticafrica.co.za</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC Africa (PTY)Ltd.<br/>
+Corporate Park North<br/>
+177 Roan Crescent<br/>
+Randjespark, Midrand<br/>
+1685 Gauteng</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">South Africa</div>
+</div>
+</div>
+</div>
+<div about="/en/kathleen-mclaughlin" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="678">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Kathleen McLaughlin</span>
+</p>
+<div class="big"><h6>Vice President of Corporate Sales and Marketing</h6>
+<p>Tel.: + 1 (224) 802 2974<br/>
+E-mail: <a href="mailto:sales@novomaticamericas.com">sales@novomaticamericas.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC Americas Sales LLC<br/>
+900 Corporate Grove Drive<br/>
+Buffalo Grove, IL  60089</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">USA</div>
+</div>
+</div>
+</div>
+<div about="/en/jens-einhaus" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1947">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Jens Einhaus</span>
+</p>
+<div class="big"><h6>Head of Sales &amp; Product Marketing NBS</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:nbs@novomatic.com">nbs@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+NOVOMATIC Biometric Systems<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/priscila-benitez" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2860">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Priscila Benitez</span>
+</p>
+<div class="big"><h6>General Manager</h6>
+<p>Tel.:+ 593 987100954<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC ECUADOR S.A.S.<br/>
+Edif. Trade Building, Torre A<br/>
+Piso 2, Oficina 211<br/>
+Guayaquil</p>
+<p> </p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Ecuador</div>
+</div>
+</div>
+</div>
+<div about="/en/alius-urbonas" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2857">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Alius Urbonas</span>
+</p>
+<div class="big"><h6>Sales &amp; Technical Support</h6>
+<p>Tel.: +37 031577699<br/>
+E-mail: <a href="mailto:support@atech.lt">support@atech.lt</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>AZARTO TECHNIKA UAB<br/>
+Pramones st. 31<br/>
+62175, Alytus</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Lithuania</div>
+</div>
+</div>
+</div>
+<div about="/en/kenan-bajram" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2853">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Kenan Bajram</span>
+</p>
+<div class="big"><h6>Head of Pre- and After-Sales</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/kenan-bajram-0" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2852">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Kenan Bajram</span>
+</p>
+<div class="big"><h6>Head of Direct Sales</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/jordi-pedragosa" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="679">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Jordi Pedragosa</span>
+</p>
+<div class="big"><h6>Sales Director</h6>
+<p>Tel.: + 34 91 877 6262<br/>
+E-mail: <a href="mailto:comercial@novomatic-spain.com">comercial@novomatic-spain.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC Gaming Spain S.A.<br/>
+C/ Galileo Galilei, 28<br/>
+Polígono Industrial "La Garena"<br/>
+28806 Alcalá de Henares (Madrid)</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Spain</div>
+</div>
+</div>
+</div>
+<div about="/en/franco-rota" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="680">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Franco Rota</span>
+</p>
+<div class="big"><h6>Chairman</h6>
+<p>Tel.: + 39 0541 420 611<br/>
+E-mail: <a href="mailto:info@novomatic.it">info@novomatic.it</a></p>
+<p> </p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC Italia S.p.A.<br/>
+Via Galla Placidia, 2<br/>
+Rimini (RN) - cap. 47922</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Italy</div>
+</div>
+</div>
+</div>
+<div about="/en/werner-kearns" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3378">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Werner Kearns </span>
+</p>
+<div class="big"><h6>Sales &amp; Product Marketing NBS</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:nbs@novomatic.com">nbs@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+NOVOMATIC Biometric Systems<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/peter-hauptmann" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3379">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Peter Hauptmann</span>
+</p>
+<div class="big"><h6>Sales &amp; Product Marketing NBS</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:nbs@novomatic.com">nbs@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+NOVOMATIC Biometric Systems<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/jelena-dragojevic-plavsic" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3377">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Jelena Dragojević Plavšić </span>
+</p>
+<div class="big"><h6>Sales Manager</h6>
+<p>Tel.: +387 512 506 10<br/>
+E-mail: <a href="mailto:sales-rs@novomatic.rs.ba">sales-rs@novomatic.rs.ba</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVO RS d.o.o.<br/>
+Petra Kočića 63<br/>
+78 000 Banja Luka</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Republika Srpska</div>
+</div>
+</div>
+</div>
+<div about="/en/aleksandar-anicic" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3376">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Aleksandar Aničić</span>
+</p>
+<div class="big"><h6>Managing Director</h6>
+<p>Tel.: +387 512 506 10<br/>
+E-mail: <a href="mailto:sales-rs@novomatic.rs.ba">sales-rs@novomatic.rs.ba</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVO RS d.o.o.<br/>
+Petra Kočića 63<br/>
+78 000 Banja Luka</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Republika Srpska</div>
+</div>
+</div>
+</div>
+<div about="/en/alexander-saam" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3374">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Alexander Saam</span>
+</p>
+<div class="big"><h6>Sales Manager</h6>
+<p>Tel.: +43 2252 606 0<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/phil-oleary" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3373">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Phil O'Leary</span>
+</p>
+<div class="big"><h6>CEO</h6>
+<p>Tel.: +353 402 32937<br/>
+E-mail: <a href="mailto:sales@euslotsales.com">sales@euslotsales.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>EU Slot Sales<br/>
+9/10 Main Street<br/>
+Arklow, Co. Wicklow</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Ireland</div>
+</div>
+</div>
+</div>
+<div about="/en/adrian-valentin-georgescu-0" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3372">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Adrian Valentin Georgescu</span>
+</p>
+<div class="big"><h6>CEO</h6>
+<p>Tel.: +40 374 159 000<br/>
+E-mail: <a href="mailto:sales@admiralromania.ro">sales@admiralromania.ro</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVO INVESTMENT RO SRL<br/>
+Calea Bucurestilor 275-277<br/>
+075100 Otopeni, Ilfov</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Romania</div>
+</div>
+</div>
+</div>
+<div about="/en/terrence-mushwana" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3366">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Terrence Mushwana</span>
+</p>
+<div class="big"><h6>Regional Sales &amp; Technical Executive</h6>
+<p>Tel.:  + 27 11 847 9700<br/>
+E-mail: <a href="mailto:sales@novomaticafrica.co.za">sales@novomaticafrica.co.za</a></p>
+<p> </p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC Africa (PTY)Ltd.<br/>
+Corporate Park North<br/>
+177 Roan Crescent<br/>
+Randjespark, Midrand<br/>
+1685 Gauteng<br/>
+South Africa</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">South Africa</div>
+</div>
+</div>
+</div>
+<div about="/en/paul-abbott" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3365">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Paul Abbott</span>
+</p>
+<div class="big"><h6>Sales Manager</h6>
+<p>E-mail: <a href="mailto:sales@novomaticgaming.co.uk">sales@novomaticgaming.co.uk</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC GAMING UK LIMITED<br/>
+Novomatic House<br/>
+South Road<br/>
+Bridgend Industrial Estate<br/>
+BRIDGEND<br/>
+CF31 3EB</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Great Britain</div>
+</div>
+</div>
+</div>
+<div about="/en/kevin-temple" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3364">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Kevin Temple</span>
+</p>
+<div class="big"><h6>Director of Sales</h6>
+<p>E-mail: <a href="mailto:sales@novomaticgaming.co.uk">sales@novomaticgaming.co.uk</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC GAMING UK LIMITED<br/>
+Novomatic House<br/>
+South Road<br/>
+Bridgend Industrial Estate<br/>
+BRIDGEND<br/>
+CF31 3EB</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Great Britain</div>
+</div>
+</div>
+</div>
+<div about="/en/martha-holguin" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3363">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Martha Holguin</span>
+</p>
+<div class="big"><h6>Sales Manager</h6>
+<p>Tel.: + 57 1 213 03 88<br/>
+E-mail: <a href="mailto:ventas@novomatic.com.co">ventas@novomatic.com.co</a></p>
+<p> </p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC Gaming Colombia S.A.S.<br/>
+Autopista Norte No. 122-35 Ofic 102.<br/>
+Bogotá D.C.</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Colombia</div>
+</div>
+</div>
+</div>
+<div about="/en/janusz-cieplowski-0" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3362">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Janusz Cieplowski</span>
+</p>
+<div class="big"><h6>Director</h6>
+<p>Tel.: +387 33 771 760<br/>
+E-mail: <a href="mailto:office@novomatic.ba">office@novomatic.ba</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>HTL d.o.o. Sarajevo<br/>
+Želimir Vidović Keli 21<br/>
+71 000 Sarajevo</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Bosnia and Herzegovina</div>
+</div>
+</div>
+</div>
+<div about="/en/joanna-cieplowska" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3361">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Joanna Cieplowska</span>
+</p>
+<div class="big"><h6>Head of the technical department</h6>
+<p>Tel.: +387 33 771 760<br/>
+E-mail: <a href="mailto:office@novomatic.ba">office@novomatic.ba</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>HTL d.o.o. Sarajevo<br/>
+Želimir Vidović Keli 21<br/>
+71 000 Sarajevo</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Bosnia and Herzegovina</div>
+</div>
+</div>
+</div>
+<div about="/en/alexander-peter-0" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3167">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Alexander Peter</span>
+</p>
+<div class="big"><h6>Sales</h6>
+<p>Tel.: +43 664 882 90 720<br/>
+E-mail: <a href="mailto:apeter@novomatic.com">apeter@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>Novomatic Namibia Gaming (PTY) Ltd.<br/>
+Continental Building<br/>
+292 Independence Avenue<br/>
+Windhoek<br/>
+ </p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Namibia</div>
+</div>
+</div>
+</div>
+<div about="/en/markus-engl" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3034">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Markus Engl</span>
+</p>
+<div class="big"><h6>Sales</h6>
+<p>Tel.: +420 730 33 44 55<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>Novomatic Tanzania ltd.<br/>
+Ali Hassan Mwinyi Road 1<br/>
+P.O. Box 14110<br/>
+Dar es Salaam</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Tanzania</div>
+</div>
+</div>
+</div>
+<div about="/en/vedrana-raguz" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2866">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Vedrana Raguž</span>
+</p>
+<div class="big"><h6>Head of Sales Department</h6>
+<p>Tel.: +385 1 2902 127<br/>
+E-mail: <a href="mailto:sales@admiral.hr">sales@admiral.hr</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>INTERIGRE D.O.O.<br/>
+Karlovačka cesta 36b<br/>
+10020 Zagreb</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Croatia</div>
+</div>
+</div>
+</div>
+<div about="/en/enrique-manjarrez" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2863">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Enrique Manjarrez</span>
+</p>
+<div class="big"><h6>Commercial Director</h6>
+<p>Tel.: +52 55 5281 5687<br/>
+E-mail: <a href="mailto:ventas@crown-gaming.mx">ventas@crown-gaming.mx</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>CROWN GAMING MEXICO<br/>
+Monte Elbruz 132-804 Col. Polanco II Sección<br/>
+CDMX 11530</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Mexico</div>
+</div>
+</div>
+</div>
+<div about="/en/jose-meneses" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2862">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">José Meneses</span>
+</p>
+<div class="big"><p>Tel.: + 351 22 941 0045<br/>
+E-mail: <a href="mailto:diverstock@diverstock.com">diverstock@diverstock.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>Diverstock Entertainment LDA<br/>
+Av. Visconde de Barreiros, 358 5°Esq. Traseiras<br/>
+4470 Maia</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Portugal</div>
+</div>
+</div>
+</div>
+<div about="/en/robert-van-roosendaal" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2861">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Robert van Roosendaal</span>
+</p>
+<div class="big"><h6>Sales Manager</h6>
+<p>Tel.: +43 2252 606 0<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/renato-bazzarini" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2858">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Renato Bazzarini</span>
+</p>
+<div class="big"><h6>Chief Commercial Officer</h6>
+<p>Tel.: +32 2 201 11 77<br/>
+E-mail: <a href="mailto:info@gaa.be">info@gaa.be</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>GAA S.A.<br/>
+Avenue des Croix de Guerre 120<br/>
+1120 Brussels</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Belgium</div>
+</div>
+</div>
+</div>
+<div about="/en/martin-bernd" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2856">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Martin Bernd</span>
+</p>
+<div class="big"><h6>Sales Manager</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/jurgen-stelzl" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2855">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Jürgen Stelzl</span>
+</p>
+<div class="big"><h6>Sales Manager</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Worldwide</div>
+</div>
+</div>
+</div>
+<div about="/en/adrian-valentin-georgescu" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2751">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Adrian Valentin Georgescu</span>
+</p>
+<div class="big"><h6>CEO</h6>
+<p>Tel.: +37 322 896 988<br/>
+E-mail: <a href="mailto:office@novoinvestment.md">office@novoinvestment.md</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>Novo Investment MLD S.R.L.<br/>
+17, Mihail Kogalniceanu str.<br/>
+2001 Chisinau</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Moldova</div>
+</div>
+</div>
+</div>
+<div about="/en/patrick-delbauffe" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2693">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Patrick Delbauffe</span>
+</p>
+<div class="big"><h6>Responsable Commerciale</h6>
+<p>Tel.: +33 6 43 97 11 94<br/>
+E-mail: <a href="mailto:sales@novomatic.fr">sales@novomatic.fr</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>Novomatic Services FRA<br/>
+SEGRO Business Park Batiment A<br/>
+7-11 Allée des Carrièrres<br/>
+93150 Le Blanc-Mesnil</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">France</div>
+</div>
+</div>
+</div>
+<div about="/en/michael-barsin" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2023">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Michael Barsin </span>
+</p>
+<div class="big"><h6>Sales Manager South East Asia</h6>
+<p>E-mail: <a href="mailto:sales@novomatic.com">sales@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>Kruger Ltd.<br/>
+Unit A, 2/F Cheung Hing Industrial Building<br/>
+12P Smithfield, Kennedy Town<br/>
+Hong Kong</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">China</div>
+</div>
+</div>
+</div>
+<div about="/en/martin-lypka" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1068">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Martin Lypka</span>
+</p>
+<div class="big"><h6>Director BU Casino &amp; Business Development</h6>
+<p>Tel.: + 39 0541 420 611<br/>
+E-mail: <a href="mailto:info@novomatic.it">info@novomatic.it</a></p>
+<p> </p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC ITALIA S.P.A.<br/>
+Via Galla Placidia, 2<br/>
+Rimini (RN) - cap. 47922</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Italy</div>
+</div>
+</div>
+</div>
+<div about="/en/phil-burke" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1064">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Phil Burke</span>
+</p>
+<div class="big"><h6>Managing Director</h6>
+<p>E-mail: <a href="mailto:sales@novomaticgaming.co.uk">sales@novomaticgaming.co.uk</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC GAMING UK LIMITED<br/>
+Novomatic House<br/>
+South Road<br/>
+Bridgend Industrial Estate<br/>
+BRIDGEND<br/>
+CF31 3EB</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Great Britain</div>
+</div>
+</div>
+</div>
+<div about="/en/marcos-pinto" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="682">
+<div class="text">
+<div class="label">
+                        
+
+                        Sales
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Marcos Pinto</span>
+</p>
+<div class="big"><h6>International Operations Manager</h6>
+<p>Tel.: + 351 22 941 0045<br/>
+E-mail: <a href="mailto:diverstock@diverstock.com">diverstock@diverstock.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>Diverstock Entertainment, Lda.<br/>
+Avenida Visconde Barreiros, 358, 5º Esq. Tras.<br/>
+4470-151 Maia</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Portugal</div>
+</div>
+</div>
+</div>
+<h3>Human Resources</h3>
+<div about="/en/petra-freydorfer" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="697">
+<div class="text">
+<div class="label">
+                        
+
+                        Human Resources
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Petra Freydorfer</span>
+</p>
+<div class="big"><h6>Head of HR Business Partner &amp; Employer Branding</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:careers@novomatic.com">careers@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item quickedit-field" data-quickedit-field-id="node/619/field_contact_adress/de/default">
+<p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<div about="/en/antonio-cvitan" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1640">
+<div class="text">
+<div class="label">
+                        
+
+                        Human Resources
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Antonio Cvitan</span>
+</p>
+<div class="big"><h6>HR Business Partner</h6>
+<p>Tel.: + 43 2252 606 0<br/>
+E-mail: <a href="mailto:careers@novomatic.com">careers@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<div about="/en/denise-eisenberger" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1168">
+<div class="text">
+<div class="label">
+                        
+
+                        Human Resources
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Denise Eisenberger</span>
+</p>
+<div class="big"><h6>Recruiting Apprentices, Head of Learning &amp; Development</h6>
+<p>Tel.: +43 2252 606 0<br/>
+E-mail: <a href="mailto:careers@novomatic.com">careers@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<h3>Marketing &amp; Press</h3>
+<div about="/en/mag-alexandra-lindlbauer" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3004">
+<div class="text">
+<div class="label">
+                        
+
+                        Marketing &amp; Press
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Mag. Alexandra Lindlbauer</span>
+</p>
+<div class="big"><h6>Director of Group Marketing &amp; Communications</h6>
+<p>Tel.: +43 2252 606<br/>
+E-mail: <a href="mailto:communications@novomatic.com">communications@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<h3>Technical Support</h3>
+<div about="/en/nikolaus-seitz" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="2848">
+<div class="text">
+<div class="label">
+                        
+
+                        Technical Support
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Nikolaus Seitz</span>
+</p>
+<div class="big"><p>Tel.: +43 2252 606<br/>
+E-mail: <a href="mailto:support@novomatic.com">support@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<div about="/en/alius-urbonas-0" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="3382">
+<div class="text">
+<div class="label">
+                        
+
+                        Technical Support
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Alius Urbonas</span>
+</p>
+<div class="big"><h6>Sales &amp; Technical Support</h6>
+<p>Tel.: +37 031577699<br/>
+E-mail: <a href="mailto:support@atech.lt">support@atech.lt</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>AZARTO TECHNIKA UAB<br/>
+Pramones st. 31<br/>
+62175, Alytus</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Lithuania</div>
+</div>
+</div>
+</div>
+<div about="/en/marek-kujawinski" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1243">
+<div class="text">
+<div class="label">
+                        
+
+                        Technical Support
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Marek Kujawinski</span>
+</p>
+<div class="big"><h6>UK Casino NOVOMATIC Unity 2</h6>
+<p><strong>E-mail:</strong> <a href="mailto:marek.kujawinski@novomaticgaming.co.uk">Marek.Kujawinski@novomaticgaming.co.uk</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC GAMING UK LIMITED<br/>
+Novomatic House<br/>
+South Road<br/>
+Bridgend Industrial Estate<br/>
+BRIDGEND<br/>
+CF31 3EB</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Great Britain</div>
+</div>
+</div>
+</div>
+<div about="/en/soporte-tecnico-argentina" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1071">
+<div class="text">
+<div class="label">
+                        
+
+                        Technical Support
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Soporte Técnico Argentina</span>
+</p>
+<div class="big"><p>Tel: +54 911 3556 6666<br/>
+E-Mail: <a href="mailto:soporte@novomatic.com.ar">soporte@novomatic.com.ar</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC Argentina S.R.L.<br/>
+Herrera 1855 - Piso 7<br/>
+C1295ACI – C.A. Buenos Aires</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Argentina</div>
+</div>
+</div>
+</div>
+<div about="/en/manuel-mayer" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="689">
+<div class="text">
+<div class="label">
+                        
+
+                        Technical Support
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Manuel Mayer</span>
+</p>
+<div class="big"><p>Tel.: +43 2252 606 300<br/>
+E-mail: <a href="mailto:mamayer@novomatic.com">mamayer</a><a class="ellipsis" href="mailto:dtamas@novomatic.com">@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<div about="/en/marcus-urbanek" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="688">
+<div class="text">
+<div class="label">
+                        
+
+                        Technical Support
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Marcus Urbanek</span>
+</p>
+<div class="big"><p>Tel.: +43 2252 606 300<br/>
+E-mail: <a class="ellipsis" href="mailto:murbanek@novomatic.com">murbanek@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<div about="/en/andreas-turcsanyi" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="687">
+<div class="text">
+<div class="label">
+                        
+
+                        Technical Support
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Andreas Turcsanyi</span>
+</p>
+<div class="big"><p>Tel.: +43 2252 606 300<br/>
+E-mail: <a href="support@novomatic.com">support@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<h3>Corporate Responsibility</h3>
+<div about="/en/mag-christoph-neubauer" class="node block node--type-contacts-person- node--view-mode-default clearfix" data-history-node-id="1007">
+<div class="text">
+<div class="label">
+                        
+
+                        Corporate Responsibility
+
+            
+        </div>
+<p class="big nobottom"><span class="field field--name-title field--type-string field--label-hidden">Mag. Christoph Neubauer</span>
+</p>
+<div class="big"><h6>Head of CR &amp; Sustainability</h6>
+<p>Tel.: +43 2252 606 0<br/>
+E-mail: <a href="mailto:cr@novomatic.com">cr@novomatic.com</a></p>
+</div>
+<div class="imageAligner">
+<div class="clearfix text-formatted field field--name-field-contact-adress field--type-text-long field--label-hidden field__item"><p>NOVOMATIC AG<br/>
+Wiener Strasse 158<br/>
+2352 Gumpoldskirchen</p>
+</div>
+</div>
+<div class="imageAligner">
+<div class="field field--name-field-main-country field--type-entity-reference field--label-hidden field__item">Austria</div>
+</div>
+</div>
+</div>
+<!-- ...STICKY-CONTACTS -->
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<span class="fullOverlay"></span>
+</div>
+</div>
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"en\/","currentPath":"node\/70","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1UVtywyAMvBAxR2Jk2NpKADFITuOeviRp2nSafgDax8AsS6qwwPWIaNJ9VJ0oFa7BVhQEOaN3TgiO_hrHCpTzMoxc3Qwz9IBLE0UKb5wHVE-bSdBtLmz_WRZUdMou5vHI7mdSPOYCVVqgD1wlDU06fOpbozxdr49SWoZ9CVV6ocwfcNhCFDkxws3BVCP8KzLM1OEKmRTx98NVOcsYOfoo1SjaQQc47U_CkmWmfNDYuZm-EGzPXJcn4Xs63C2uUaelU1v1EeiHmbbatjmzrkhOQT2u4Tmuv1U0jbJ4BL624XRXQ7n_4Jnxrv62T3Skyy-iSNoyPgGuZsij","theme":"novomatic","theme_token":null},"ajaxTrustedUrl":{"\/en\/startseite":true,"\/en\/search\/search-site":true},"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022\u003E\n      \u003Cp\u003EWe use Cookies for web statistics, with which we adapt and improve our advertising offer as well as for personalized advertising. For this use, we need your consent, which you can revoke at any time.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy tapping any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":true,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/en","popup_link_new_window":true,"popup_position":false,"fixed_top_position":true,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":0,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true,"unverified_scripts":["\/matomo_tracking_script"]},"views":{"ajax_path":"\/en\/views\/ajax","ajaxViews":{"views_dom_id:7d718c3d82c85e3766cc3c1199b76eb898b72e46580ddafea4cea540093b9c66":{"view_name":"kontakt_sticky_","view_display_id":"block_1","view_args":"","view_path":"\/node\/70","view_base_path":null,"view_dom_id":"7d718c3d82c85e3766cc3c1199b76eb898b72e46580ddafea4cea540093b9c66","pager_element":0},"views_dom_id:2c5443b0c0ea328694d33d7fd3841d57a606c4e9f10e7a6eb24a5be137450292":{"view_name":"novomatic_global_sticky_","view_display_id":"block_1","view_args":"","view_path":"\/node\/70","view_base_path":null,"view_dom_id":"2c5443b0c0ea328694d33d7fd3841d57a606c4e9f10e7a6eb24a5be137450292","pager_element":0}}},"search_autocomplete":{"search_block":{"source":"\/en\/callback\/nodes","selector":"","minChars":3,"maxSuggestions":10,"autoSubmit":true,"autoRedirect":true,"theme":"minimal","filters":["q","title"],"noResult":{"group":{"group_id":"no_results"},"label":"Keine Ergebnisse f\u00fcr [search-phrase] gefunden. Bitte dr\u00fccken Sie ENTER um eine vollst\u00e4ndige Suche auszuf\u00fchren.","value":"[search-phrase]","link":""},"moreResults":{"group":{"group_id":"more_results"},"label":"Alle Ergebnisse f\u00fcr [search-phrase]. ","value":"[search-phrase]","link":""}}},"user":{"uid":0,"permissionsHash":"71fc8109c36a314b5a50f0aa97e87532dcbee06c3322faf7db7c7d145c7dd129"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/sites/default/files/languages/en_BjV7tTAOasP1U10AHVi6QxptfHlIZdE_wEbT7W1mp4E.js?tg0cay"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.9"></script>
+<script src="/core/misc/drupal.js?v=10.6.9"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widget-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/autocomplete-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/menu-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/core/misc/autocomplete.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=10.6.9"></script>
+<script src="/core/misc/debounce.js?v=10.6.9"></script>
+<script src="/modules/contrib/better_exposed_filters/js/auto_submit.js?v=6.x"></script>
+<script src="/modules/contrib/better_exposed_filters/js/better_exposed_filters.js?v=6.x"></script>
+<script src="/core/misc/progress.js?v=10.6.9"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/announce.js?v=10.6.9"></script>
+<script src="/core/misc/message.js?v=10.6.9"></script>
+<script src="/core/misc/ajax.js?v=10.6.9"></script>
+<script src="/themes/contrib/stable/js/ajax.js?v=10.6.9"></script>
+<script src="/core/misc/jquery.tabbable.shim.js?v=10.6.9"></script>
+<script src="/core/misc/position.js?v=10.6.9"></script>
+<script src="/libraries/dompurify/dist/purify.min.js?tg0cay"></script>
+<script src="/modules/contrib/search_autocomplete/js/jquery.autocomplete.js?v=10.6.9"></script>
+<script src="/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?tg0cay"></script>
+<script src="/modules/contrib/matomo/js/matomo.js?tg0cay"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.contact-sticky.js?v=2"></script>
+<script src="/core/misc/displace.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog-deprecation.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog.position.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog.jquery-ui.js?v=10.6.9"></script>
+<script src="/core/misc/dialog/dialog.ajax.js?v=10.6.9"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.waypoints.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.counterup.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.slimscroll.js?v=1"></script>
+<script src="/themes/novomatic/javascript/bxslider/jquery.bxslider.js?v=1"></script>
+<script src="/themes/novomatic/javascript/ilightbox/js/jquery.requestAnimationFrame.js?v=1"></script>
+<script src="/themes/novomatic/javascript/ilightbox/js/jquery.mousewheel.js?v=1"></script>
+<script src="/themes/novomatic/javascript/ilightbox/js/ilightbox.packed.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.mCustomScrollbar.concat.min.js?v=1"></script>
+<script src="/themes/novomatic/javascript/bxslider/plugins/jquery.easing.1.3.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.nice-select.min.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery.mmenu.all.min.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.responsiveTabs.min.js?v=1"></script>
+<script src="/themes/novomatic/javascript/fancybox/jquery.fancybox.pack.js?v=1"></script>
+<script src="/themes/novomatic/javascript/fancybox/helpers/jquery.fancybox-thumbs.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery.easyPaginate.js?v=1"></script>
+<script src="/themes/novomatic/javascript/tabs/responsiveTabs.js?v=1"></script>
+<script src="/themes/novomatic/javascript/splide/splide.js?v=1"></script>
+<script src="/themes/novomatic/javascript/owlcarousel/owl.carousel.min.js?v=1"></script>
+<script src="/themes/novomatic/javascript/gallerySlider.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.scripts.js?v=1"></script>
+<script src="/themes/novomatic/javascript/mediavideo.js?v=1"></script>
+<script src="/themes/novomatic/javascript/customtracking.js?v=1"></script>
+<script src="/themes/novomatic/javascript/searchAdjust.js?v=1"></script>
+<script src="/themes/novomatic/javascript/flickity/dist/flickity.pkgd.min.js?v=1"></script>
+<script src="/themes/novomatic/javascript/flickity-fade/flickity-fade.js?v=1"></script>
+<script src="/themes/novomatic/javascript/contact.js?v=1"></script>
+<script src="/themes/novomatic/javascript/pdfjs/build/pdf.js?v=1"></script>
+<script src="/themes/novomatic/javascript/pdfjs/build/pdf.worker.js?v=1"></script>
+<script src="/themes/novomatic/javascript/accordion.js?v=1"></script>
+<script src="/themes/novomatic/javascript/games.js?v=1"></script>
+<script src="/themes/novomatic/javascript/copyright.js?v=1"></script>
+<script src="/themes/novomatic/javascript/jquery/jquery.novomatic-global.js?v=2"></script>
+<script src="/core/misc/jquery.form.js?v=4.3.0"></script>
+<script src="/core/modules/views/js/base.js?v=10.6.9"></script>
+<script src="/core/modules/views/js/ajax_view.js?v=10.6.9"></script>
+<script>
+        (function ($) {
+            // onload hook
+            $(function () {
+
+                var waypoint = new Waypoint({
+                    element: document.getElementById('facts'),
+                    handler: function (direction) {
+                        $("#facts").addClass("come-in");
+                    },
+                    offset: '100%'
+                });
+
+            });
+
+        })(jQuery);
+    </script>
+</body>
+</html>

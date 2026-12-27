@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport"/>
+<title>GSC News</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, minimum-scale=1.0, maximum-scale=1.0" name="viewport">
+<meta content="telephone=no" name="format-detection"/>
+<meta content="Latest Gambling News Articles from the Isle Of Man Gambling Supervision Commission. " name="description"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="/css/vendor.css" rel="stylesheet" type="text/css"/>
+<link href="/css/style.css" rel="stylesheet" type="text/css"/>
+<link href="/media/su0detdr/gambling-apple-icon-57x57new.png" rel="apple-touch-icon" sizes="57x57"/>
+<link href="/media/su0detdr/gambling-apple-icon-57x57new.png" rel="icon" sizes="57x57" type="image/png"/>
+<meta content="#ffffff" name="msapplication-TileColor"/>
+<meta content="/media/wrwlrhdh/gambling-ms-icon-144x144.png" name="msapplication-TileImage"/>
+<meta content="#ffffff" name="theme-color"/>
+<link href="/css/theme-gambling.css" rel="stylesheet" type="text/css">
+<style>
+   .pagination ul li:after { display: none; } 
+ </style>
+<script data-blockingmode="auto" data-cbid="2334f4bf-2b58-4ef5-9e50-cd1a9f06e953" id="Cookiebot" src="https://consent.cookiebot.com/uc.js" type="text/javascript"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-J8KSGXQTTX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-J8KSGXQTTX');
+</script>
+<script>
+(function() {
+var id = '34f61d50-c131-11eb-a318-0242ac130002';
+var ci_search = document.createElement('script');
+ci_search.type = 'text/javascript';
+ci_search.async = true;
+ci_search.src = 'https://cse.expertrec.com/api/js/ci_common.js?id=' + id;
+var s = document.getElementsByTagName('script')[0];
+s.parentNode.insertBefore(ci_search, s);
+})();
+</script>
+</link></meta></head>
+<body>
+<div id="page">
+<header class="container-fluid header_wrap">
+<div class="row">
+<div class="container">
+<nav class="navbar navbar-expand-lg">
+<div class="logo">
+<a class="navbar-brand" href="/gambling/"> <img class="img-fluid" src="/media/fson2anq/gsc-gambling.svg" width="64"/></a>
+</div>
+<button aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler collapsed" data-target="#navbarNavDropdown" data-toggle="collapse" type="button">
+<span class=""></span> <span class=""></span> <span class=""></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNavDropdown">
+<ul class="navbar-nav">
+<li class="nav-item dropdown">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="javascript:void(0);" id="navbarDropdown" role="button" title="What We Do">
+              What We Do
+              </a>
+<div aria-labelledby="navbarDropdown" class="dropdown-menu">
+<a class="dropdown-item" href="/gsc-isle-of-man/" title="About the GSC Isle of Man">About the GSC</a>
+<a class="dropdown-item" href="/gambling/anti-money-laundering/" title="Anti Money Laundering">AML/CFT</a>
+<a class="dropdown-item" href="/gambling/enforcement/" title="Enforcement">Enforcement </a>
+<a class="dropdown-item" href="/gambling/gsc-gambling-news/" title="GSC Gambling News">GSC News</a>
+<a class="dropdown-item" href="/gambling/webinar-videos/" title="Webinar Videos">GSC Regulatory Videos</a>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="javascript:void(0);" id="navbarDropdown" role="button" title="Protecting Players">
+              Protecting Players
+              </a>
+<div aria-labelledby="navbarDropdown" class="dropdown-menu">
+<a class="dropdown-item" href="/gambling/player-protection-information/" title="Player Protection Information">Player Protection</a>
+<a class="dropdown-item" href="/gambling/responsible-gambling-information/" title="Responsible Gambling Information">Responsible Gambling</a>
+<a class="dropdown-item" href="/gambling/unlicensed-gambling-websites/" title="Unlicensed Gambling Websites">Unlicensed Gambling Websites</a>
+<a class="dropdown-item" href="/gambling/complain-about-a-licence-holder/" title="Complain about a Licence Holder">Complain about a Licence Holder</a>
+<a class="dropdown-item" href="/gsc-isle-of-man/whistleblowing-and-regulatory-concerns/" title="Whistleblowing and Regulatory Concerns">Whistleblowing</a>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="javascript:void(0);" id="navbarDropdown" role="button" title="Forms &amp; Guidance">
+              Forms &amp; Guidance
+              </a>
+<div aria-labelledby="navbarDropdown" class="dropdown-menu">
+<a class="dropdown-item" href="/gambling/licensing/casino-licence/" title="Casino Licence">Casino </a>
+<a class="dropdown-item" href="/gambling/supervision/supervision-forms/" title="Supervision Forms">General Supervision  </a>
+<a class="dropdown-item" href="/gambling/anti-money-laundering/anti-money-laundering-guidance/" title="Anti-Money Laundering Guidance">Anti Money Laundering </a>
+<a class="dropdown-item" href="/gambling/supervision/online-gambling-quarterly-returns/" title="Online Gambling Quarterly Returns">Online Gambling Returns </a>
+<a class="dropdown-item" href="/gambling/licensing/online-gambling-licence/" title="Online Gambling Licence">Online Gambling Applications</a>
+<a class="dropdown-item" href="/gambling/licensing/society-lotteries/" title="Society Lotteries">Society Lotteries, Bingo &amp; Race Nights</a>
+<a class="dropdown-item" href="/gsc-isle-of-man/whistleblowing-and-regulatory-concerns/" title="Whistleblowing and Regulatory Concerns">Whistleblowing &amp; Regulatory Concerns</a>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="javascript:void(0);" id="navbarDropdown" role="button" title="Legislation">
+              Legislation
+              </a>
+<div aria-labelledby="navbarDropdown" class="dropdown-menu">
+<a class="dropdown-item" href="/gambling/primary-gambling-legislation/" title="Primary Gambling Legislation">Primary Legislation</a>
+<a class="dropdown-item" href="/gambling/secondary-gambling-legislation/" title="Secondary Gambling Legislation">Secondary Legislation</a>
+<a class="dropdown-item" href="/gambling/gambling-anti-money-laundering-legislation/" title="Gambling Anti Money Laundering Legislation">AML/CFT Legislation</a>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle" data-toggle="dropdown" href="/gambling/supervision/approved-businesses/" id="navbarDropdown" role="button" title="Approved Businesses">
+              GSC Licence Holders
+              </a>
+<div aria-labelledby="navbarDropdown" class="dropdown-menu">
+<a class="dropdown-item" href="/gambling/supervision/online-gambling-licensee-register/" title="Online Gambling Licensee Register">Online Gambling Licence Holders</a>
+<a class="dropdown-item" href="/gambling/supervision/land-based-licence-holders/" title="Land Based Licence Holders">Land based Licence Holders</a>
+<a class="dropdown-item" href="/gambling/supervision/software-supplier-register/" title="Software Supplier Register">Software Supplier Register</a>
+<a class="dropdown-item" href="/gambling/supervision/approved-businesses/" title="Approved Businesses">Approved Businesses</a>
+<a class="dropdown-item" href="/gambling/supervision/former-online-gambling-licence-holders/" title="Former Online Gambling Licence Holders">Former Licence Holders</a>
+</div>
+</li>
+<li class="nav-item m-hide">
+<a class="nav-link search-link" href="javascript:;"><span class="icon-search"></span></a>
+<div class="search-bar">
+<ci-search></ci-search>
+<!--    <input class="form-control" placeholder="Search" /> -->
+</div>
+</li>
+</ul>
+</div></nav>
+</div>
+</div>
+</header>
+<div class="inner-banner">
+<img alt="An autumnal landscape setting showing trees and a sunset over the Sloc" class="img-fluid" height="303" src="/media/stwl0nuj/sloc52278799820_2436884900_o.jpg?width=1920&amp;height=520&amp;v=1dc54ad9d131584" width="1281"/>
+</div>
+<div class="container-fluid g-leaves">
+<div class="row">
+<div class="container">
+<div class="news-head">
+<!--    <h1>Latest News</h1>
+                <p>Catempor ibusant explacit re om olupta e nam, ficidipis imendam onecus quis ped maNam aut voluptat asint ut eles mostiis doluptatur a cusdam qui tem. Nam eumquia ndebitis pos voluptatur? Quistiisitam fuga. Maximintetur as ipsam re es eumquia tecepro inciae necusam expe doloreperit, ipsum ditatur mintore icipsum solor auditissecte net vit voluptatur mi, volupta si nistemp oriorro vidunturi id endis unt unt accabor epeliquam faccuptaquis doluptat faccuptat.</p>
+                <div class="category_wrap">
+                    <h2>To be coded by developer when content added</h2>
+                    <select class="form-control">
+                        <option>Choose Category</option>
+                        <option>Category 1</option>
+                        <option>Category 2</option>
+                        <option>Category 3</option>
+                    </select>
+                </div> -->
+<div class="news-wrap clearfix">
+<h1>Gambling news articles the GSC </h1>
+<p>You can also find out more about announcements, events and seminars on our Linkedin page, a link to which is at the bottom of the page.</p>
+<div class="row">
+<div class="col-md-4">
+<div class="single-blog">
+<a class="blog-img" href="/gambling/gsc-gambling-news/19-may-2026-isle-of-man-co-authors-landmark-international-guidance/">
+<img class="img-fluid" height="177" src="/media/c5ndvdiz/public-appointments-1.png?width=295&amp;height=170&amp;v=1dce76c3389a73f" width="277"/>
+</a>
+<div class="blog-detail">
+<h2><a href="/gambling/gsc-gambling-news/19-may-2026-isle-of-man-co-authors-landmark-international-guidance/">19 May 2026: Isle of Man co‑authors landmark international guidance </a></h2>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single-blog">
+<a class="blog-img" href="/gambling/gsc-gambling-news/29-april-2026-va-and-vasp-sector-risk-assessment-released/">
+<img class="img-fluid" height="177" src="/media/dysbu2ny/1777454533119.jpg?width=295&amp;height=170&amp;v=1dcd7eab45d36e4" width="277"/>
+</a>
+<div class="blog-detail">
+<h2><a href="/gambling/gsc-gambling-news/29-april-2026-va-and-vasp-sector-risk-assessment-released/">29 April 2026: VA and VASP Sector Risk Assessment Released </a></h2>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single-blog">
+<a class="blog-img" href="/gambling/gsc-gambling-news/28-april-2026-fatf-targeted-report-on-stablecoins-and-unhosted-wallets/">
+<img class="img-fluid" height="177" src="/media/to4ibmft/gambling-thumbnail.png?width=295&amp;height=170&amp;v=1dcbcfb8d9049ee" width="277"/>
+</a>
+<div class="blog-detail">
+<h2><a href="/gambling/gsc-gambling-news/28-april-2026-fatf-targeted-report-on-stablecoins-and-unhosted-wallets/">28 April 2026: FATF Targeted Report on Stablecoins and Unhosted Wallets </a></h2>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single-blog">
+<a class="blog-img" href="/gambling/gsc-gambling-news/20-april-2026-fiu-release-latest-in-monthly-typology-series/">
+<img class="img-fluid" height="177" src="/media/to4ibmft/gambling-thumbnail.png?width=295&amp;height=170&amp;v=1dcbcfb8d9049ee" width="277"/>
+</a>
+<div class="blog-detail">
+<h2><a href="/gambling/gsc-gambling-news/20-april-2026-fiu-release-latest-in-monthly-typology-series/">20 April 2026: FIU release latest in monthly typology series </a></h2>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single-blog">
+<a class="blog-img" href="/gambling/gsc-gambling-news/25-march-2026-pf-typology-dprk-it-workers/">
+<img class="img-fluid" height="177" src="/media/to4ibmft/gambling-thumbnail.png?width=295&amp;height=170&amp;v=1dcbcfb8d9049ee" width="277"/>
+</a>
+<div class="blog-detail">
+<h2><a href="/gambling/gsc-gambling-news/25-march-2026-pf-typology-dprk-it-workers/">25 March 2026: PF Typology - DPRK IT Workers </a></h2>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single-blog">
+<a class="blog-img" href="/gambling/gsc-gambling-news/23-march-2026-civil-penalties-guidance-stakeholder-engagement/">
+<img class="img-fluid" height="177" src="/media/to4ibmft/gambling-thumbnail.png?width=295&amp;height=170&amp;v=1dcbcfb8d9049ee" width="277"/>
+</a>
+<div class="blog-detail">
+<h2><a href="/gambling/gsc-gambling-news/23-march-2026-civil-penalties-guidance-stakeholder-engagement/">23 March 2026: Civil Penalties Guidance Stakeholder Engagement </a></h2>
+</div>
+</div>
+</div>
+<div class="col-12">
+<div class="pagination">
+<div class="pagination-prev"><span class="icon-arrow"></span></div>
+<ul>
+<li class="active"><span>1</span></li>
+<li><a href="?page=2">2</a></li>
+<li><span>...</span></li>
+<li><a href="?page=13">13</a></li>
+</ul>
+<div class="pagination-next">
+<a href="?page=2"><span class="icon-arrow-right"></span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="container-fluid footer_wrap">
+<div class="row">
+<div class="container">
+<div class="row">
+<div class="col-md-2">
+<div class="f-logo">
+<a href="/" title="GSC">
+<img alt="IOM Government Crest" class="img-fluid" src="/media/nfch4hf3/coat_of_arms_of_the_isle_of_man-svg.png"/>
+</a>
+</div>
+</div>
+<div class="col-md-10">
+<div class="row">
+<div class="f-contact col-md-3">
+<div class="footer-text"><h2>Contact Us</h2>
+<p>Ground Floor <br/>St George’s Court <br/>Myrtle Street <br/>Douglas <br/>Isle of Man <br/>IM1 1ED</p>
+<p> T: <a href="tel:+441624694331">+44 1624 694331</a></p>
+<p> <a href="/gsc-isle-of-man/contact-the-gsc/" title="Contact the GSC">Contact Form</a></p></div>
+</div>
+<div class="f-nav col-md-3">
+<h2>Useful Links</h2>
+<ul>
+<li><a href="/gsc-isle-of-man/about-the-gsc/" title="About the GSC">About the GSC</a></li>
+<li><a href="/gambling/licensing/" title="Licensing">Licensing</a></li>
+<li><a href="/gambling/anti-money-laundering/" title="Anti Money Laundering">Anti Money Laundering</a></li>
+<li><a href="/gambling/supervision/" title="Supervision">Supervision</a></li>
+<li><a href="https://www.digitalisleofman.com/igaming/" title="Digital Isle of Man eGaming">Digital Isle of Man eGaming</a></li>
+<li><a href="https://www.gov.im/about-the-government/departments/the-treasury/" title="Isle of Man Treasury">Isle of Man Treasury</a></li>
+<li><a href="https://www.linkedin.com/company/isle-of-man-gambling-supervision-commission/posts/?feedView=all" title="GSC Isle of Man LinkedIn">GSC Isle of Man LinkedIn</a></li>
+</ul>
+</div>
+<div class="f-nav col-md-3">
+<h2>Site links</h2>
+<ul>
+<li><a href="/gambling/gambling-privacy-notice/cookies-and-privacy/" title="Cookie Policy">Cookie Policy</a></li>
+<li><a href="/gambling/gambling-privacy-notice/" title="Gambling Privacy Notice">Gambling Privacy Notice</a></li>
+<li><a href="/gsc-isle-of-man/whistleblowing-and-regulatory-concerns/" title="Whistleblowing">Whistleblowing</a></li>
+<li><a href="/gsc-isle-of-man/complaints-policy/" title="Complaints Policy">Complaints Policy</a></li>
+<li><a href="/gsc-isle-of-man/regulatory-objectives/" title="Regulatory Objectives">Regulatory Objectives</a></li>
+<li><a href="/gsc-isle-of-man/annual-reports/" title="Annual Reports">Annual Reports</a></li>
+<li><a href="/gsc-isle-of-man/international-collaboration/" title="International Collaboration">International Collaboration</a></li>
+</ul>
+</div>
+<div class="f-nav col-md-3">
+<h4>  <a href="https://motiv8.im/" rel="noopener" target="_blank"><img alt="" height="45" src="/media/jjlh3zaw/image.png?rmode=max&amp;width=228&amp;height=45" width="228"/></a></h4>
+<p><a href="https://www.gambleaware.org/" rel="noopener" target="_blank"><img alt="" height="61" src="/media/5wxigz0s/gambleaware_300_aab323.png?rmode=max&amp;width=150&amp;height=61" width="150"/></a></p>
+<p><a href="https://www.gamstop.co.uk/" rel="noopener" target="_blank"><img alt="" height="59" src="/media/rvyawj0d/image.png?rmode=max&amp;width=165&amp;height=59" width="165"/></a></p>
+<p> </p>
+<div class="isle-logo">
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 copyright">
+<p>
+                © Isle of Man  2026 |
+                            <a href="https://www.gov.im/about-this-site/open-government-licence/" style="color:#418587" title="OGL All content is available under the Open Government Licence, unless otherwise stated">OGL All content is available under the Open Government Licence, unless otherwise stated</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<link href="/css/theme-gambling.css" rel="stylesheet" type="text/css">
+</link></div>
+<script src="/scripts/vendor.js" type="text/javascript"></script>
+<script src="/scripts/scripts.js" type="text/javascript"></script>
+<script type="text/javascript">
+            $("ul.accordion").accordion();
+        </script>
+<script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.0.0.min.js"></script>
+<script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.16.0/jquery.validate.min.js"></script>
+<script src="https://ajax.aspnetcdn.com/ajax/mvc/5.2.3/jquery.validate.unobtrusive.min.js"></script>
+</body>
+</html>

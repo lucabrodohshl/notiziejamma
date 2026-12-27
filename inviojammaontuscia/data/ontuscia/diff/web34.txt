@@ -1,0 +1,158 @@
+<p class="mb-4"><strong id="novita-size">20 </strong>notizie trovate in ordine alfabetico</p>
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Chiusura temporanea dell'isola ecologica in località Cornacchiola" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/CHIUSURA-ISOLA-ECOLOGICA.jpg/jcr:content/CHIUSURA%20ISOLA%20ECOLOGICA~2026-06-27-17-31-52-263~cache.jpg" title="Chiusura temporanea dell'isola ecologica in località Cornacchiola"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">27 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">27 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Chiusura-temporanea-dell-isola-ecologica-in-localit--Cornacchiola.html">
+                          Chiusura temporanea dell'isola ecologica in località Cornacchiola
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Si avvisa la cittadinanza che l'isola ecologica situata in Località Cornacchiola resterà temporaneamente chiusa al pubblico nei giorni 29 e 30 giugno e 01 e 02 luglio 2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Chiusura temporanea dell'isola ecologica in località Cornacchiola'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Chiusura-temporanea-dell-isola-ecologica-in-localit--Cornacchiola.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Chiusura temporanea dell'isola ecologica in località Cornacchiola}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Avviso Pubblico: Proposte per la Nuova Illuminazione Pubblica" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/LampioniLed.jpg/jcr:content/LampioniLed~2026-05-28-11-52-04-732~cache.jpg" title="Avviso Pubblico: Proposte per la Nuova Illuminazione Pubblica"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">27 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">27 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Avviso-Pubblico--Proposte-per-la-Nuova-Illuminazione-Pubblica.html">
+                          Avviso Pubblico: Proposte per la Nuova Illuminazione Pubblica
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Il Comune di Canepina informa che è stata presentata una proposta per gestire e migliorare la rete di illuminazione pubblica del paese. Il progetto avverrà tramite un accordo tra pubblico e privato (project financing).
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Avviso Pubblico: Proposte per la Nuova Illuminazione Pubblica'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Avviso-Pubblico--Proposte-per-la-Nuova-Illuminazione-Pubblica.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Avviso Pubblico: Proposte per la Nuova Illuminazione Pubblica}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt=" Avvisi di pagamento Acconto TARI 2026: informazioni e scadenze" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/avvisotari.png/jcr:content/avvisotari~2026-06-24-09-02-25-491~cache.png" title=" Avvisi di pagamento Acconto TARI 2026: informazioni e scadenze"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">24 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">24 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/-Avvisi-di-pagamento-Acconto-TARI-2026--informazioni-e-scadenze.html">
+                           Avvisi di pagamento Acconto TARI 2026: informazioni e scadenze
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Si informa la cittadinanza che sono in fase di spedizione, tramite posta ordinaria, gli avvisi di pagamento relativi all’acconto TARI per l’anno 2026, emessi in conformità alla deliberazione di Giunta Comunale n. 68 del 19/06/2026.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro ' Avvisi di pagamento Acconto TARI 2026: informazioni e scadenze'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/-Avvisi-di-pagamento-Acconto-TARI-2026--informazioni-e-scadenze.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden"> Avvisi di pagamento Acconto TARI 2026: informazioni e scadenze}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Iscrizioni Asilo Nido 2026/2027 – Apertura dal 23 giugno" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/immagini/educazione-e-formazione/asilo.jpg/jcr:content/asilo~2022-12-13-12-10-45-519~cache.jpg" title="Iscrizioni Asilo Nido 2026/2027 – Apertura dal 23 giugno"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">23 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">23 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Iscrizioni-Asilo-Nido-2025-2026---Apertura-dal-30-giugno.html">
+                          Iscrizioni Asilo Nido 2026/2027 – Apertura dal 23 giugno
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Dal 23 giugno al 18 luglio 2026 sono aperte le iscrizioni all’asilo nido. È possibile presentare domanda online con SPID o CIE.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Iscrizioni Asilo Nido 2026/2027 – Apertura dal 23 giugno'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Iscrizioni-Asilo-Nido-2025-2026---Apertura-dal-30-giugno.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Iscrizioni Asilo Nido 2026/2027 – Apertura dal 23 giugno}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+  const total = 20;

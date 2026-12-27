@@ -1,0 +1,71 @@
+<link href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.1.0/dist/cookieconsent.css" rel="stylesheet"/>
+<script src="https://www.comune.bassanoromano.vt.it/wp-content/plugins/cookieconsent-3.1.0/cookieconsent-config.js" type="module"></script>
+                        148 notizie presenti
+<div class="img-responsive-wrapper">
+<div class="img-responsive img-responsive-panoramic">
+<figure class="img-wrapper">
+<img src="https://www.comune.bassanoromano.vt.it/wp-content/uploads/2023/10/asilonido-1-jpg.webp" title="asilonido"/> </figure>
+</div>
+</div>
+<span class="data">16 GIU 26</span>
+<a class="text-decoration-none" href="https://www.comune.bassanoromano.vt.it/notizia/pubblicato-lavviso-pubblico-per-le-iscrizioni-allasilo-nido-lisola-che-non-ce/">
+<h3 class="h5 card-title u-grey-light">Pubblicato l’Avviso pubblico per le iscrizioni all’Asilo Nido “L’Isola che non c’è”</h3>
+							Aperte le iscrizioni al servizio di Asilo Nido “L’isola che non c’è” convenzionato con il Comune di Bassano Romano per l’anno educativo 2026-2027						</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="img-responsive-wrapper">
+<div class="img-responsive img-responsive-panoramic">
+<figure class="img-wrapper">
+<img alt="SIT-Società-Italiana-Trasporti" src="https://www.comune.bassanoromano.vt.it/wp-content/uploads/2023/09/SIT-Societa-Italiana-Trasporti-1-jpg.webp" title="SIT-Società-Italiana-Trasporti"/> </figure>
+</div>
+</div>
+<div class="col-12 order-1 order-md-2">
+<div class="card-body card-img-none rounded-top">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+								AVVISI							</span>
+<span class="data">08 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://www.comune.bassanoromano.vt.it/notizia/nuovi-orari-della-linea-sit-dal-9-giugno-2026/">
+<h3 class="h5 card-title u-grey-light">Nuovi orari della linea SIT dal 9 giugno 2026</h3>
+</a>
+<p class="card-text d-none d-md-block">
+							In allegato i nuovi orari della linea S.I.T. (Società Italiana Trasporti) attivi dal mese dal 9 giugno 2026						</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="img-responsive-wrapper">
+<div class="img-responsive img-responsive-panoramic">
+<figure class="img-wrapper">
+<img src="https://www.comune.bassanoromano.vt.it/wp-content/uploads/2024/05/libri-jpg.webp" title="libri"/> </figure>
+</div>
+</div>
+<div class="col-12 order-1 order-md-2">
+<div class="card-body card-img-none rounded-top">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+								AVVISI							</span>
+<span class="data">08 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://www.comune.bassanoromano.vt.it/notizia/avviso-di-manifestazione-di-interesse-per-laccreditamento-di-cartolibrerie-e-librerie/">
+<h3 class="h5 card-title u-grey-light">Avviso di manifestazione di interesse per l’accreditamento di cartolibrerie e librerie</h3>
+</a>
+<p class="card-text d-none d-md-block">
+							Avviso di manifestazione di interesse per l'accreditamento di cartolibrerie e librerie per la fornitura dei libri di testo agli alunni residenti nel Comune di Bassano Romano iscritti alla scuola primaria						</p>
+							var html = '<div class="c4wp_captcha_field" style="margin-bottom: 10px" data-nonce="4585145deb"><div id="c4wp_captcha_field_0" class="c4wp_captcha_field_div"><input type="hidden" name="g-recaptcha-response" class="c4wp_response" aria-label="do not use" aria-readonly="true" value="" /></div></div>';
+<button data-cc="show-preferencesModal" type="button">Personalizza cookie</button>

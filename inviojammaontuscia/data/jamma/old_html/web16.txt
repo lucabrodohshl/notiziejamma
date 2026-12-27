@@ -1,0 +1,647 @@
+
+<!DOCTYPE html>
+
+<html class="h-100" dir="ltr" lang="es" xml:lang="es">
+<head>
+<meta charset="utf-8"/>
+<script>var _paq = _paq || [];(function(){var u=(("https:" == document.location.protocol) ? "https://consumo.matomo.cloud/" : "https://consumo.matomo.cloud/");_paq.push(["setSiteId", "8"]);_paq.push(["setTrackerUrl", u+"matomo.php"]);_paq.push(["setDoNotTrack", 1]);if (!window.matomo_search_results_active) {_paq.push(["trackPageView"]);}_paq.push(["setIgnoreClasses", ["no-tracking","colorbox"]]);_paq.push(["enableLinkTracking"]);var d=document,g=d.createElement("script"),s=d.getElementsByTagName("script")[0];g.type="text/javascript";g.defer=true;g.async=true;g.src=u+"matomo.js";s.parentNode.insertBefore(g,s);})();</script>
+<link href="http://www.ordenacionjuego.es/novedades" rel="canonical"/>
+<meta content="Drupal 10 (https://www.drupal.org)" name="Generator"/>
+<meta content="width" name="MobileOptimized"/>
+<meta content="true" name="HandheldFriendly"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<style>div#sliding-popup, div#sliding-popup .eu-cookie-withdraw-banner, .eu-cookie-withdraw-tab {background: #154481} div#sliding-popup.eu-cookie-withdraw-wrapper { background: transparent; } #sliding-popup h1, #sliding-popup h2, #sliding-popup h3, #sliding-popup p, #sliding-popup label, #sliding-popup div, .eu-cookie-compliance-more-button, .eu-cookie-compliance-secondary-button, .eu-cookie-withdraw-tab { color: #ffffff;} .eu-cookie-withdraw-tab { border-color: #ffffff;}</style>
+<link href="http://www.ordenacionjuego.es/novedades" hreflang="x-default" rel="alternate"/>
+<link href="http://www.ordenacionjuego.es/novedades" hreflang="es" rel="alternate"/>
+<link href="http://www.ordenacionjuego.es/ca/novedades" hreflang="ca" rel="alternate"/>
+<link href="http://www.ordenacionjuego.es/gl/novedades" hreflang="gl" rel="alternate"/>
+<link href="http://www.ordenacionjuego.es/eu/novedades" hreflang="eu" rel="alternate"/>
+<link href="http://www.ordenacionjuego.es/en/novedades" hreflang="en" rel="alternate"/>
+<link href="/themes/custom/dgoj_theme/favicon.ico" rel="icon" type="image/vnd.microsoft.icon"/>
+<title>Novedades | Dirección General de Ordenación del Juego</title>
+<link href="/core/assets/vendor/jquery.ui/themes/base/core.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/controlgroup.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/checkboxradio.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/resizable.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/button.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/dialog.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/ajax-progress.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/align.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/autocomplete-loading.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/fieldgroup.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/container-inline.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/clearfix.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/details.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/hidden.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/item-list.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/js.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/nowrap.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/position-container.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/progress.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/reset-appearance.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/resize.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/sticky-header.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/system-status-counter.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/system-status-report-counters.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/system-status-report-general-info.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/tabledrag.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/tablesort.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/system/components/tree-child.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/views/views.module.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/modules/ckeditor5/css/ckeditor5.dialog.fix.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/eu_cookie_compliance/css/eu_cookie_compliance.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/assets/vendor/jquery.ui/themes/base/theme.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/micon/bluesky/style.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/micon/dgojico/style.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/micon/fa/style.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/extlink/extlink.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/google_translator/css/element.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/google_translator/css/disclaimer.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/core/themes/stable9/css/core/assets/vendor/normalize-css/normalize.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/action-links.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/breadcrumb.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/container-inline.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/details.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/exposed-filters.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/field.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/form.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/icons.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/inline-form.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/item-list.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/links.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/menu.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/more-link.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/pager.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/tabledrag.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/tableselect.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/tablesort.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/textarea.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/ui-dialog.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/messages.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/contrib/bootstrap5/css/components/dialog.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/custom/dgoj_theme/css/style.css?tfl828" media="all" rel="stylesheet"/>
+<link href="/themes/custom/dgoj_theme/css/stop-juego-landing.css?tfl828" media="all" rel="stylesheet"/>
+</head>
+<body class="path-novedades d-flex flex-column h-100">
+<div class="visually-hidden-focusable skip-link p-3 container">
+<a class="p-2" href="#main-content">
+        Pasar al contenido principal
+      </a>
+</div>
+<div class="dialog-off-canvas-main-canvas d-flex flex-column h-100" data-off-canvas-main-canvas="">
+<header class="dgoj-header">
+<div class="dgoj-nav-branding navbar navbar-expand-lg navbar-light text-light bg-light pb-0">
+<div class="container d-flex justify-content-between align-middle">
+<div class="region region-nav-branding">
+<div class="block block-system block-system-branding-block" id="block-dgoj-theme-branding">
+<div class="navbar-brand d-flex align-items-center">
+<a class="site-logo d-block" href="/" rel="home" title="Inicio">
+<img alt="Inicio" class="img-fluid" src="/themes/custom/dgoj_theme/logo.svg"/>
+</a>
+<div>
+<div class="site-name d-lg-block d-none">
+          Dirección General de Ordenación del Juego
+        </div>
+</div>
+</div>
+</div>
+</div>
+<div class="collapse navbar-collapse justify-content-lg-end justify-content-md-start" id="navbarSupportedContentExtra">
+<div class="region region-nav-additional">
+<div class="block-language-dropdown-blocklanguage-interface block block-google-translator" id="block-dgoj-theme-googletranslator">
+<a class="notranslate google-translator-switch" href="#">Traducir esta página</a>
+</div>
+<div class="block block-dgoj-common block-dgoj-search-block" id="block-dgoj-theme-bloquedebusqueda">
+<a href="/search">Buscar<i aria-hidden="true" class="icon-search-menu-dgoj ms-2 micon dgojico-lupa"></i></a>
+</div>
+<div class="block block-block-content block-block-content26d4b31a-c6b0-45d4-ac46-4fbb11e0a88f" id="block-dgoj-theme-preguntasfrecuentes" style="margin-left:10px">
+<div class="field field--name-field-link field--type-link field--label-hidden"> <div class="field__item"> <a href="/preguntas-frecuentes">FAQ</a>
+</div> </div>
+</div>
+</div>
+</div>
+<button aria-controls="navbarSupportedContent, navbarSupportedContentExtra" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler collapsed" data-bs-target="#navbarSupportedContent, #navbarSupportedContentExtra" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon" tabindex="0"></span>
+</button>
+</div>
+</div>
+<nav class="dgoj-main-menu navbar navbar-expand-lg navbar-light text-light bg-light pt-0">
+<div class="container d-flex">
+<div class="collapse navbar-collapse justify-content-md-end" id="navbarSupportedContent">
+<div class="d-lg-none d-flex justify-content-between w-100 align-middle">
+<div class="w-75 pt-2">
+</div>
+<div class="w-25 d-flex ms-auto justify-content-end">
+<button aria-controls="navbarSupportedContent, navbarSupportedContentExtra" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler collapsed" data-bs-target="#navbarSupportedContent, #navbarSupportedContentExtra" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon" tabindex="0"></span>
+</button>
+</div>
+</div>
+<div class="region region-nav-main">
+<nav aria-labelledby="block-dgoj-theme-main-navigation-menu" class="position-static block block-menu navigation menu--main" id="block-dgoj-theme-main-navigation" role="navigation">
+<span class="visually-hidden" id="block-dgoj-theme-main-navigation-menu">Navegación principal</span>
+<ul class="navbar-nav justify-content-end flex-wrap nav-level-0" data-block="nav_main" data-region="nav_main">
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="" role="button" title="Expand menu Inicio">Inicio</a>
+<ul class="dropdown-menu nav-level-1" data-block="nav_main" data-region="nav_main">
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="&lt;front&gt;" href="/">Inicio</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/3" href="/participantes-juego">Participantes en el juego</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/4" href="/operadores-juego">Operadores de juego</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/5" href="/datos-estudios">Datos, estudios y sanciones</a>
+</li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link is-active" data-drupal-link-system-path="novedades" href="/novedades">Novedades</a>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-drupal-link-system-path="node/100" href="/dgoj" role="button" title="Expand menu La DGOJ">La DGOJ</a>
+<ul class="dropdown-menu nav-level-1" data-block="nav_main" data-region="nav_main">
+<li class="nav-item dropdown">
+<a class="dropdown-item" data-drupal-link-system-path="node/6" href="/dgoj/conocenos" role="button" title="Expand menu Conócenos">Conócenos</a>
+<ul class="sub-menu nav-level-2" data-block="nav_main" data-region="nav_main">
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-query='{"href":"","quienes-somos":"1"}' data-drupal-link-system-path="node/6" href="/dgoj/conocenos?quienes-somos=1&amp;href=#673">Quiénes somos</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-query='{"funciones":"1","href":""}' data-drupal-link-system-path="node/6" href="/dgoj/conocenos?funciones=1&amp;href=#675">Funciones</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-query='{"contacto":"1","href":""}' data-drupal-link-system-path="node/6" href="/dgoj/conocenos?contacto=1&amp;href=#677">Contacto</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-query='{"href":"","juego-y-aps":"1"}' data-drupal-link-system-path="node/6" href="/dgoj/conocenos?juego-y-aps=1&amp;href=#827">El juego y las Administraciones Públicas</a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a class="dropdown-item" data-drupal-link-system-path="node/108" href="/dgoj/organos-colegiados" role="button" title="Expand menu Órganos colegiados">Órganos colegiados</a>
+<ul class="sub-menu nav-level-2" data-block="nav_main" data-region="nav_main">
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/9" href="/dgoj/organos-colegiados/consejo-asesor-juego-seguro">Consejo Asesor de Juego Seguro</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/8" href="/dgoj/organos-colegiados/consejo-politicas-juego">Consejo de Políticas del Juego</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/2108" href="/dgoj/organos-colegiados/confad">CONFAD</a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a class="dropdown-item" data-drupal-link-system-path="node/2168" href="/dgoj/normativa-vigor" role="button" title="Expand menu Normativa en vigor">Normativa en vigor</a>
+<ul class="sub-menu nav-level-2" data-block="nav_main" data-region="nav_main">
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="dgoj/normativa-vigor/buscador" href="/dgoj/normativa-vigor/buscador">Buscador de normativa</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/16" href="/dgoj/normativa-vigor/derechos-obligaciones-participantes-juego">Derechos y obligaciones del participante</a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a class="dropdown-item" data-drupal-link-system-path="node/7" href="/dgoj/convenios-acuerdos" role="button" title="Expand menu Convenios y acuerdos">Convenios y acuerdos</a>
+<ul class="sub-menu nav-level-2" data-block="nav_main" data-region="nav_main">
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="dgoj/convenios-acuerdos/buscador" href="/dgoj/convenios-acuerdos/buscador">Buscador de convenios y acuerdos</a>
+</li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="dgoj/subvenciones" href="/dgoj/subvenciones">Subvenciones</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/99" href="/dgoj/carta-servicios">Carta de Servicios</a>
+</li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-drupal-link-system-path="node/107" href="/servicios-ciudadano" role="button" title="Expand menu Servicios al ciudadano">Servicios al ciudadano</a>
+<ul class="dropdown-menu nav-level-1" data-block="nav_main" data-region="nav_main">
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/19" href="/participantes-juego/juego-autorizado/alerta-suplantacion-identidad">Alerta suplantación de identidad</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/14" href="/participantes-juego/juego-seguro/rgiaj">Autoprohibición al juego</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/2854" href="/portal-jugador">Portal del jugador</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/106" href="/servicios-ciudadano/informacion-tramites-electronicos">Información de los trámites electrónicos</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" href="https://sede.ordenacionjuego.gob.es/es" title="Sede electrónica">Sede electrónica</a>
+</li>
+<li class="nav-item">
+<a class="dropdown-item" data-drupal-link-system-path="node/3040" href="/participantes-juego/juego-autorizado/pacs-servicio-contribuyente-suplantado">PACS: Servicio para el contribuyente suplantado</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</nav>
+<div class="header-flag">
+<div class="header-flag-red"></div>
+<div class="header-flag-yellow"></div>
+<div class="header-flag-red"></div>
+</div>
+</header>
+<main role="main">
+<a id="main-content" tabindex="-1"></a>
+<div class="dgoj-breadcrumb">
+<nav> <div class="region region-breadcrumb">
+<div class="block block-system block-system-breadcrumb-block" id="block-dgoj-theme-breadcrumbs--2">
+<nav aria-label="breadcrumb">
+<span class="visually-hidden" id="system-breadcrumb">Ruta de navegación</span>
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a href="/"><span class="visually-hidden">home</span><i aria-hidden="true" class="micon dgojico-home"></i></a>
+</li>
+<li class="breadcrumb-item">
+                  Novedades
+              </li>
+</ol>
+</nav>
+</div>
+</div>
+</nav>
+</div>
+<div class="container">
+<div class="row g-0">
+<div class="col-12 order-1 order-lg-1">
+<div class="region region-pre-content">
+<div class="hidden" data-drupal-messages-fallback=""></div>
+</div>
+<div class="region region-content">
+<div class="block block-core block-page-title-block" id="block-dgoj-theme-page-title--2">
+<h1>
+<span class="dgoj-title-page">
+    Novedades
+  </span>
+</h1>
+</div>
+<div class="block block-system block-system-main-block" id="block-dgoj-theme-content--2">
+<div class="views-element-container"><div class="dgoj-list dgoj-list-news view view-news view-id-news view-display-id-page_news js-view-dom-id-1a49e0ade523ba52b2d94f6252530373c66ba997e4d6aee2f3b4fb3456a0cac9">
+<div class="view-header">
+      Mostrando 1 - 10 de 360
+    </div>
+<div class="view-content">
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/dgoj-abre-expediente-sancionador-plataformas-polymarket-kalshi-ordena-bloqueo-sus-webs" hreflang="es"><img alt="img juego online" class="img-fluid image-style-dgoj-views" height="166" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/img_juego_online.jpg?itok=5VVwu2Dl" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-05-26T12:00:00Z">26/05/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/dgoj-abre-expediente-sancionador-plataformas-polymarket-kalshi-ordena-bloqueo-sus-webs" hreflang="es">La DGOJ abre expediente sancionador a las plataformas Polymarket y Kalshi y ordena el bloqueo de sus webs</a> </h2>
+<div class="dgoj-list-summary"> <p>Son dos plataformas de predicciones en las que se realizan apuestas y que estarían operando en España sin contar con la habilitación administrativa, incumpliendo así la normativa de juego</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/reguladores-europeos-juego-se-reunen-roma-abordar-nuevos-desafios-regulatorios-juego" hreflang="es"><img alt="Reguladores Europeos" class="img-fluid image-style-dgoj-views" height="167" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/fot1.jpg?itok=aFzuDc1g" title="Reguladores Europeos" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-05-25T12:00:00Z">25/05/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/reguladores-europeos-juego-se-reunen-roma-abordar-nuevos-desafios-regulatorios-juego" hreflang="es">Los Reguladores Europeos del juego se reúnen en Roma para abordar los nuevos desafíos regulatorios del juego online</a> </h2>
+<div class="dgoj-list-summary"> <p class="text-align-justify"><strong>• La DGOJ participa junto a autoridades de seis países europeos en un encuentro centrado en los principales retos del mercado del juego online como: los mercados predictivos, la publicidad y el juego ilegal.</strong></p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=105">Internacional</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/publicada-convocatoria-subvenciones-investigar-trastornos-derivados-actividad-juego-2026" hreflang="es"><img alt="BOE" class="img-fluid image-style-dgoj-views" height="102" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/img_subvenciones2026.png?itok=hFyIXoxd" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-05-20T12:00:00Z">20/05/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/publicada-convocatoria-subvenciones-investigar-trastornos-derivados-actividad-juego-2026" hreflang="es">Publicada la convocatoria de subvenciones para investigar los trastornos derivados de la actividad de juego en 2026</a> </h2>
+<div class="dgoj-list-summary"> <p><strong>El plazo de solicitud estará abierto hasta el 22 de junio y el presupuesto total asciende a 950.620 euros.</strong></p>
+<p>La Dirección General de Ordenación del Juego (DGOJ), perteneciente al Ministerio de Derechos Sociales, Consumo y Agenda 2030, ha convocado las subvenciones para la realización de estudios de investigación sobre los trastornos derivados de la actividad del juego, correspondientes al ejercicio 2026. El extracto de la Orden ha sido publicado en el Boletín Oficial del Estado de 20 de mayo de 2026.</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=102">Convocatorias</a></span><span><a href="novedades?topic=104">DGOJ</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/dgoj-abre-consulta-publica-modificacion-ley-regulacion-juego" hreflang="es"><img alt="imagen móvil con ruleta" class="img-fluid image-style-dgoj-views" height="167" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/img_not_mod_leyJuego_180526.png?itok=-m17oDe5" width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-05-18T12:00:00Z">18/05/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/dgoj-abre-consulta-publica-modificacion-ley-regulacion-juego" hreflang="es">La DGOJ abre a consulta pública la modificación de la Ley de Regulación del Juego</a> </h2>
+<div class="dgoj-list-summary"> <p>La modificación de la norma, que lleva en vigor 15 años, busca ampliar la protección de las personas usuarias y adaptarse mejor a la constante evolución del juego digital.</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=114">Normativa</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<div class="dgoj-site-logo"><img alt="Logo del sitio" class="img-fluid" src="/themes/custom/dgoj_theme/logo.svg" title="Logo del sitio"/>
+</div><div class="dgoj-site-name">Dirección General de Ordenación del Juego</div>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-04-29T12:00:00Z">29/04/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/consumo-sanciona-productora-zona-gemelos-publicitar-operador-juego-ilegal" hreflang="es">Consumo sanciona a la productora de ‘Zona Gemelos’ por publicitar un operador de juego ilegal</a> </h2>
+<div class="dgoj-list-summary"> <p>Make Money Now S.A, la empresa que está detrás de los creadores de contenido conocidos como ‘Zona Gemelos’, ha sido sancionada con 10.000 euros por promocionar un operador de juego sin licencia en España</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=209">Sanciones</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/dgoj-participa-ige-2026-roma-explicar-diseno-su-mecanismo-deteccion-jugadores-conductas" hreflang="es"><img alt="IGE 2026" class="img-fluid image-style-dgoj-views" height="170" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/img_IGE_DG.jpg?itok=VyCnAk5l" title="IGE 2026" width="226"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-04-15T12:00:00Z">15/04/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/dgoj-participa-ige-2026-roma-explicar-diseno-su-mecanismo-deteccion-jugadores-conductas" hreflang="es">La DGOJ participa en IGE 2026 en Roma para explicar el diseño de su mecanismo de detección de jugadores con conductas de riesgo</a> </h2>
+<div class="dgoj-list-summary"> <p>• El director General de Ordenación del Juego ha intervenido en un panel internacional sobre juego responsable y regulación europea.<br/>
+• El encuentro ha reunido a reguladores, instituciones y expertos para analizar los retos del sector del juego</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=105">Internacional</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/consumo-activa-web-gestionar-suplantaciones-identidad-juego-online-durante-campana-renta" hreflang="es"><img alt="PACS: Servicio para el contribuyente suplantado" class="img-fluid image-style-dgoj-views" height="170" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/img_PACS2.png?itok=rAaqEnqV" title="PACS: Servicio para el contribuyente suplantado" width="229"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-04-07T12:00:00Z">07/04/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/consumo-activa-web-gestionar-suplantaciones-identidad-juego-online-durante-campana-renta" hreflang="es">Consumo activa la web para gestionar las suplantaciones de identidad en el juego online durante la campaña de la Renta</a> </h2>
+<div class="dgoj-list-summary"> <p>- El Ministerio de Consumo activa por tercer año consecutivo el protocolo PACS, que busca facilitar los trámites de los contribuyentes afectados por fraudes en el juego online<br/>
+- Más de 8.600 personas denunciaron suplantaciones en 2025, un aumento del 12% respecto al año anterior</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=118">Nacional</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/se-presenta-nuevo-programa-juego-seguro-2026-2030-reunion-consejo-asesor-juego-seguro" hreflang="es"><img alt="reunión Consejo Asesor de Juego Seguro" class="img-fluid image-style-dgoj-views" height="170" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/20260317_reunion_CAJS.jpg?itok=hH8GACPJ" title="Consejo Asesor de Juego Seguro" width="227"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-03-18T12:00:00Z">18/03/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/se-presenta-nuevo-programa-juego-seguro-2026-2030-reunion-consejo-asesor-juego-seguro" hreflang="es">Se presenta el nuevo Programa de Juego Seguro 2026-2030 en la reunión del Consejo Asesor de Juego Seguro</a> </h2>
+<div class="dgoj-list-summary"> <p>El Consejo Asesor de Juego Seguro se ha reunido en pleno este 17 de marzo en la sede de la Dirección General de Ordenación del Juego (DGOJ) en Madrid, en una sesión en la que se han abordado las principales líneas de actuación en materia de protección del jugador y prevención de conductas de riesgo en el ámbito del juego.</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=106">Juego responsable</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/perfil-mujer-jugadora-espana" hreflang="es"><img alt="Perfil mujer jugadora en España" class="img-fluid image-style-dgoj-views" height="150" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/2026_perfil_mujer_jugadora.png?itok=rxJb2oNG" title=" " width="250"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-03-06T12:00:00Z">06/03/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/perfil-mujer-jugadora-espana" hreflang="es">Perfil de la mujer jugadora en España</a> </h2>
+<div class="dgoj-list-summary"> <p>La Dirección General de Ordenación del Juego, dependiente del Ministerio de Derechos Sociales, Consumo y Agenda 2030, ha elaborado un análisis sobre el perfil de la mujer en el juego online de España para estudiar de qué forma impacta el género en este sector, podéis consultar el <a href="http://www.ordenacionjuego.es/sites/default/files/files/news/20260306_Perfil_mujer_jugadora_v1.0.pdf" target="_blank" title="descarga informe">informe completo</a>.</p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=99">Estudios</a></span><span><a href="novedades?topic=106">Juego responsable</a></span> </div>
+</div></div>
+<div class="row views-row"><div class="dgoj-list-image col-lg-3 order-1">
+<a href="/novedades/dgoj-expone-ice-barcelona-2026-sus-prioridades-regulatorias-2026" hreflang="es"><img alt="La DGOJ expone en ICE Barcelona 2026 sus prioridades regulatorias para 2026" class="img-fluid image-style-dgoj-views" height="170" loading="lazy" src="/sites/default/files/styles/dgoj_views/public/images/news/Multimedia.jpg?itok=_rK9LkmL" width="227"/>
+</a>
+</div>
+<div class="dgoj-list-data dgoj-list-data-column col-lg-9 order-2">
+<div class="dgoj-list-date"> <time class="datetime" datetime="2026-01-20T12:00:00Z">20/01/2026</time>
+</div>
+<h2 class="dgoj-list-title"> <a href="/novedades/dgoj-expone-ice-barcelona-2026-sus-prioridades-regulatorias-2026" hreflang="es">La DGOJ expone en ICE Barcelona 2026 sus prioridades regulatorias para 2026</a> </h2>
+<div class="dgoj-list-summary"> <p class="text-align-justify"><strong>Durante la segunda jornada del evento, también se han explicado las principales medidas que la DGOJ implementará, incluyendo el Sistema de Límites Conjuntos de Depósitos, el mecanismo de detección de juego de riesgo y mensajes de alerta.</strong></p> </div>
+<div class="dgoj-list-tags"> <span><a href="novedades?topic=104">DGOJ</a></span><span><a href="novedades?topic=118">Nacional</a></span> </div>
+</div></div>
+</div>
+<nav aria-label="Paginación" aria-labelledby="pagination-heading" class="pager" role="navigation">
+<span class="visually-hidden" id="pagination-heading">Paginación</span>
+<ul class="pagination js-pager__items">
+<li aria-current="page" class="page-item is-active active">
+<a aria-current="page" class="page-link" href="?page=0" title="Página actual">
+<span class="visually-hidden">
+              Página actual
+            </span>1</a>
+</li>
+<li class="page-item">
+<a class="page-link" href="?page=1" title="Ir a la página 2">
+<span class="visually-hidden">
+              Página
+            </span>2</a>
+</li>
+<li class="page-item">
+<a class="page-link" href="?page=2" title="Ir a la página 3">
+<span class="visually-hidden">
+              Página
+            </span>3</a>
+</li>
+<li class="page-item">
+<a class="page-link" href="?page=3" title="Ir a la página 4">
+<span class="visually-hidden">
+              Página
+            </span>4</a>
+</li>
+<li class="page-item">
+<a class="page-link" href="?page=4" title="Ir a la página 5">
+<span class="visually-hidden">
+              Página
+            </span>5</a>
+</li>
+<li class="page-item disabled">
+<span class="page-link">…</span>
+</li>
+<li class="page-item pager__item--next">
+<a class="page-link" href="?page=1" rel="next" title="Ir a la página siguiente">
+<span class="visually-hidden">Siguiente página</span>
+<span aria-hidden="true">Siguiente ›</span>
+</a>
+</li>
+<li class="page-item pager__item--last">
+<a class="page-link" href="?page=35" title="Ir a la última página">
+<span class="visually-hidden">Última página</span>
+<span aria-hidden="true">Última »</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="mt-auto footer-light text-light bg-light">
+<div class="container-pre-footer">
+<div class="region region-pre-footer">
+<div class="block block-block-content block-block-contenta6981196-e2d6-4cec-9e6f-5d4c6949219f d-flex justify-content-center dgoj-banner-image" id="block-dgoj-theme-bannerportaldetransparencia--2">
+<a class="box" href="http://transparencia.gob.es/">
+<div class="field field--name-field-media field--type-entity-reference field--label-hidden"> <div class="field__item"> <article class="media media--type-image media--view-mode-default">
+<div class="field field--name-field-media-image field--type-image field--label-hidden"> <div class="field__item"> <img alt="Logo del Portal de la transparencia" class="img-fluid image-style-dgoj-gallery" height="97" loading="lazy" src="/sites/default/files/styles/dgoj_gallery/public/media/image/lg-portal-transparencia.png?itok=q0fWRs88" title="Portal de la transparencia" width="335"/>
+</div> </div>
+</article>
+</div> </div>
+</a>
+</div>
+<div class="block block-block-content block-block-content6b072ce6-2b17-466f-b242-0db06ac128c6 d-flex justify-content-center dgoj-banner-image" id="block-dgoj-theme-bannerens--2">
+<a class="box" href="https://www.ordenacionjuego.es/cmis/document/alfresco/aad9737e-b86f-467c-bbe1-62e3a3a47e06">
+<div class="field field--name-field-media field--type-entity-reference field--label-hidden"> <div class="field__item"> <article class="media media--type-image media--view-mode-default">
+<div class="field field--name-field-media-image field--type-image field--label-hidden"> <div class="field__item"> <img alt="Logo de la Certificación de Conformidad con el ENS" class="img-fluid image-style-dgoj-gallery" height="225" loading="lazy" src="/sites/default/files/styles/dgoj_gallery/public/media/image/distintivo_ens_certificacion_MEDIA_RD311-2022-2-1.gif?itok=SSsbGF0Z" title="Certificación de Conformidad con el ENS" width="185"/>
+</div> </div>
+</article>
+</div> </div>
+</a>
+</div>
+<div class="block block-block-content block-block-contentd1e600b7-048c-4ea0-be01-34b85a826853 d-flex justify-content-center dgoj-banner-image" id="block-dgoj-theme-bannerlogoprtr--2">
+<a class="box" href="https://planderecuperacion.gob.es/">
+<div class="field field--name-field-media field--type-entity-reference field--label-hidden"> <div class="field__item"> <article class="media media--type-image media--view-mode-default">
+<div class="field field--name-field-media-image field--type-image field--label-hidden"> <div class="field__item"> <img alt="Logo PRTR" class="img-fluid image-style-dgoj-gallery" height="188" loading="lazy" src="/sites/default/files/styles/dgoj_gallery/public/media/image/LogoPRTR.png?itok=5Tex_4Kv" title="Logo PRTR" width="335"/>
+</div> </div>
+</article>
+</div> </div>
+</a>
+</div>
+<div class="block block-block-content block-block-content0e82d928-0168-4ca9-9889-56ac266c57e9 d-flex justify-content-center dgoj-banner-image" id="block-dgoj-theme-banneremblemaue--2">
+<a class="box" href="https://planderecuperacion.gob.es/">
+<div class="field field--name-field-media field--type-entity-reference field--label-hidden"> <div class="field__item"> <article class="media media--type-image media--view-mode-default">
+<div class="field field--name-field-media-image field--type-image field--label-hidden"> <div class="field__item"> <img alt="Emblema UE" class="img-fluid image-style-dgoj-gallery" height="98" loading="lazy" src="/sites/default/files/styles/dgoj_gallery/public/media/image/EmblemaUE.png?itok=TWTctGJA" title="Emblema UE" width="335"/>
+</div> </div>
+</article>
+</div> </div>
+</a>
+</div>
+</div>
+</div>
+<div class="container">
+<div class="region region-nav-footer">
+<nav aria-labelledby="block-dgoj-theme-footer--2-menu" class="block block-menu navigation menu--footer" id="block-dgoj-theme-footer--2" role="navigation">
+<span class="visually-hidden" id="block-dgoj-theme-footer--2-menu">Pie de página</span>
+<ul class="nav navbar-nav" data-block="nav_footer">
+<li class="nav-item">
+<a class="nav-link" href="https://datos.gob.es/es/catalogo?_publisher_display_name_limit=0&amp;publisher_display_name=Ministerio%20de%20Derechos%20Sociales%2C%20Consumo%20y%20Agenda%202030">Datos abiertos</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-drupal-link-system-path="sitemap" href="/sitemap">Mapa web</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-drupal-link-system-path="node/98" href="/aviso-legal">Aviso legal</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-drupal-link-system-path="node/96" href="/declaracion-accesibilidad">Accesibilidad</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-drupal-link-system-path="node/97" href="/politica-cookies">Política de cookies</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/participantes-juego/servicios/denuncias-reclamaciones">Denuncias y reclamaciones</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://sede.ordenacionjuego.gob.es/es/sugerenciasyquejas">Sugerencias y quejas</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://sede.ordenacionjuego.gob.es/es/inf-adicional-proteccion-datos">Protección de datos</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-drupal-link-system-path="cmis/document/alfresco/1997a6f2-a2d1-4ee3-ba9b-59ef1e65cece" href="/cmis/document/alfresco/1997a6f2-a2d1-4ee3-ba9b-59ef1e65cece">Esquema Nacional de Seguridad</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="container">
+<div class="region region-footer">
+<div class="block block-dgoj-common block-dgoj-site-footer-block" id="block-dgoj-theme-sitefooter--2">
+<img alt="Dirección General de Ordenación del Juego" class="img-fluid" src="/modules/custom/dgoj_common/images/logo_ministerio_footer.svg"/>
+<div><p><strong>Dirección General de Ordenación del Juego</strong></p><p>C/ Atocha, 3 MADRID 28012</p><p>Teléfono: 91.571.40.80</p><p>Correo: info@ordenacionjuego.gob.es</p></div>
+</div>
+<div class="footer-rrss block block-block-content block-block-contente03e5fd5-96e6-47d9-8894-efa5423ff452 d-flex justify-content-center dgoj-pill-icon-left" id="block-dgoj-theme-redessocialesinstagram--2">
+<a class="box" href="https://eur03.safelinks.protection.outlook.com/?url=https%3A//www.instagram.com/dgojgob/&amp;data=05%7C02%7Craul.perezcalvo%40entelgy.com%7Cee4cffb71a2246f7a62208dd5013e5c4%7C0dde42e55611482fb5bfc67228a199cd%7C0%7C0%7C638754768565839560%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=hABuBnzhPf8oxJAz0RzP9hAYJxqxzIPz1rDAF/XCJos%3D&amp;reserved=0">
+<div class="field field--name-field-micon field--type-string-micon field--label-hidden"> <div class="field__item"> <i aria-hidden="true" class="micon fa-instagram"></i>
+</div> </div>
+<div class="field field--name-field-title field--type-string field--label-hidden"> <div class="field__item dgoj-banner-title">         Instagram
+      </div> </div>
+</a>
+</div>
+<div class="footer-rrss block block-block-content block-block-content5691b2b8-e1bd-4a24-a800-7d023f74934e d-flex justify-content-center dgoj-pill-icon-left" id="block-dgoj-theme-redessocialesfacebook--2">
+<a class="box" href="https://www.facebook.com/profile.php?id=61572602618311">
+<div class="field field--name-field-micon field--type-string-micon field--label-hidden"> <div class="field__item"> <i aria-hidden="true" class="micon fa-facebook-square"></i>
+</div> </div>
+<div class="field field--name-field-title field--type-string field--label-hidden"> <div class="field__item dgoj-banner-title">         Facebook
+      </div> </div>
+</a>
+</div>
+<div class="footer-rrss block block-block-content block-block-content6b69b87c-f2d3-40a7-b29b-d4c169c508b7 d-flex justify-content-center dgoj-pill-icon-left" id="block-dgoj-theme-redessocialesyoutube--2">
+<a class="box" href="https://www.youtube.com/channel/UCy11WgZhzKyPJ-jbF_x58_A">
+<div class="field field--name-field-micon field--type-string-micon field--label-hidden"> <div class="field__item"> <i aria-hidden="true" class="micon fa-youtube-play"></i>
+</div> </div>
+<div class="field field--name-field-title field--type-string field--label-hidden"> <div class="field__item dgoj-banner-title">         Youtube
+      </div> </div>
+</a>
+</div>
+<div class="footer-rrss block block-block-content block-block-content3c74a483-c0fb-413d-97cf-ef2cea600e57 d-flex justify-content-center dgoj-pill-icon-left" id="block-dgoj-theme-redessocialesbluesky--2">
+<a class="box" href="https://bsky.app/profile/dgojgob.bsky.social">
+<div class="field field--name-field-micon field--type-string-micon field--label-hidden"> <div class="field__item"> <i aria-hidden="true" class="micon bluesky-Bluesky_logo_black"></i>
+</div> </div>
+<div class="field field--name-field-title field--type-string field--label-hidden"> <div class="field__item dgoj-banner-title">         Bluesky
+      </div> </div>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<div class="GoTop">
+<div class="img-elevator"></div>
+</div>
+</div>
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"novedades","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"es"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackMailto":true,"trackColorbox":true},"data":{"extlink":{"extTarget":true,"extTargetNoOverride":true,"extNofollow":false,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"ext","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"","extInclude":"","extCssExclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","mailtoClass":"0","mailtoLabel":"(link sends email)","extUseFontAwesome":false,"extIconPlacement":"append","extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","whitelistedDomains":[]}},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Cp\u003EEste sitio web est\u00e1 gestionado por la Direcci\u00f3n General de Ordenaci\u00f3n del Juego y utiliza cookies propias y\/o de terceros para mejorar su experiencia de navegaci\u00f3n. Estas cookies no almacenan dato personal alguno, ni ning\u00fan tipo de informaci\u00f3n que pueda identificarle.\u003C\/p\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EM\u00e1s informaci\u00f3n\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button button button--small\u0022\u003EAceptar cookies\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button button button--small button--primary\u0022\u003ENo, gracias\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EM\u00e1s informaci\u00f3n\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button button button--small\u0022\u003EAceptar cookies\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button button button--small button--primary\u0022\u003ENo, gracias\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/politica-cookies","popup_link_new_window":false,"popup_position":false,"fixed_top_position":true,"popup_language":"es","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":0,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button  button button--small button--primary\u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":" button button--small button--primary","olivero_secondary_button_classes":" button button--small","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true},"googleTranslatorDisclaimer":{"selector":".google-translator-switch","displayMode":"SIMPLE","disclaimerTitle":"Cl\u00e1usula de exenci\u00f3n de responsabilidad por traducci\u00f3n autom\u00e1tica","disclaimer":"La traducci\u00f3n de esta p\u00e1gina corre a cargo del servicio externo Google Translate. En caso de litigio, prevalecer\u00e1 el contenido en el idioma original.","acceptText":"Aceptar","dontAcceptText":"No aceptar","element":"\u003Cspan id=\u0022google_translator_element\u0022\u003E\u003C\/span\u003E\n\u003Cscript src=\u0022\/\/translate.google.com\/translate_a\/element.js?cb=Drupal.behaviors.googleTranslatorElement.init\u0022\u003E\u003C\/script\u003E\n"},"googleTranslatorElement":{"id":"google_translator_element","langcode":"es","languages":"eu,ca,en,gl,es","displayMode":"SIMPLE"},"user":{"uid":0,"permissionsHash":"7ad2245f3cbd41f15860a41eac08011fdd541e660af635a04d6d7b53c0980eb5"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/sites/default/files/languages/es_NQ89ZklohCSqtKcW8fA4Z16aaUwD-UWM3f7sYk5AB5w.js?tfl828"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.2.4"></script>
+<script src="/core/misc/drupal.js?v=10.2.4"></script>
+<script src="/core/misc/drupal.init.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/form-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/ie-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/safe-active-element-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/safe-blur-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widget-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.2.0"></script>
+<script src="/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=10.2.4"></script>
+<script src="/modules/contrib/matomo/js/matomo.js?v=10.2.4"></script>
+<script src="/themes/contrib/bootstrap5/dist/bootstrap/5.3.2/dist/js/bootstrap.bundle.js?v=5.3.2"></script>
+<script src="/themes/custom/dgoj_theme/js/doubletaptogo.min.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/simplebar.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/jquery.zoom.min.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/main.js?tfl828"></script>
+<script src="/themes/custom/dgoj_theme/js/stop-juego-landing.js?tfl828"></script>
+<script src="/modules/contrib/extlink/extlink.js?v=10.2.4"></script>
+<script src="/core/assets/vendor/js-cookie/js.cookie.min.js?v=3.0.5"></script>
+<script defer="" src="/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?v=10.2.4"></script>
+<script src="/core/misc/debounce.js?v=10.2.4"></script>
+<script src="/core/misc/displace.js?v=10.2.4"></script>
+<script src="/core/misc/jquery.tabbable.shim.js?v=10.2.4"></script>
+<script src="/core/misc/position.js?v=10.2.4"></script>
+<script src="/core/misc/dialog/dialog.js?v=10.2.4"></script>
+<script src="/core/misc/dialog/dialog.position.js?v=10.2.4"></script>
+<script src="/core/misc/dialog/dialog.jquery-ui.js?v=10.2.4"></script>
+<script src="/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=10.2.4"></script>
+<script src="/modules/contrib/google_translator/js/init.js?v=2.x"></script>
+<script src="/modules/contrib/google_translator/js/disclaimer.js?v=2.x"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<link href="/aspx/read.aspx?AppIdt=globalcss&amp;ItmIdts=0,5770,12266,12265,5771,15689,15683,15685,15682,15680,15679,15681,15678,15674,15673,6328,9680,10968,6233,5800,5810&amp;VldIdts=0,5811,6233,6604,6017,10939,10968,5813,10893,9887,9882,9973,6259,10397,5769,5770&amp;VarIdt=16" rel="stylesheet"/>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15689" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15689">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/wwft-aanwijzing-toto-online/">Wwft-aanwijzing voor TOTO Online</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15689" id="item_15689">
+<div class="iprox-content iprox-date date">24 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) geeft TOTO Online B.V. (hierna TOTO Online) een aanwijzing voor het overtreden van de Wet ter voorkoming van witwassen en financieren van terrorisme, de Wwft. TOTO Online biedt in Nederland online kansspelen aan onder de merknamen TOTO en Winnitt.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15683" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15683">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/kansspelautoriteit-optimaliseert/">Kansspelautoriteit optimaliseert organisatiestructuur</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15683" id="item_15683">
+<div class="iprox-content iprox-date date">22 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>Per 1 januari 2026 krijgt de Kansspelautoriteit (Ksa) een vernieuwde Raad van Bestuur (RvB). De Ksa stapt over naar een bestuursmodel met één fulltime voorzitter en twee parttime bestuursleden. Daarnaast worden de verschillende afdelingen ondergebracht in drie directies. Deze wijziging sluit aan bij de gewijzigde strategie van de Ksa, met meer aandacht voor spelersbescherming, digitalisering en datagedreven toezicht en maakt van de Ksa een moderne, wendbare organisatie die toezicht houdt op een snel veranderende kansspelmarkt.</p>
+<p>Voorzitter Michel Groothuizen blijft in functie. De procedure voor de werving en benoeming van de twee nieuwe bestuursleden is in een vergevorderd stadium; hierover wordt later meer bekendgemaakt.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15685" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15685">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/ksa-beboet-leovegas-nakomen-zorgplicht/">Ksa beboet LeoVegas voor niet nakomen zorgplicht</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15685" id="item_15685">
+<div class="iprox-content iprox-date date">22 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) legt LeoVegas een boete op omdat het bedrijf spelers onvoldoende beschermt. Kansspelbedrijven hebben een zorgplicht en moeten spelers zoveel mogelijk beschermen tegen onmatig spelen en een kansspelverslaving. LeoVegas heeft zich wat de Ksa betreft tijdens de periode van oktober 2023 tot en met mei 2024 onvoldoende aan die zorgplicht gehouden en krijgt daarvoor een boete van €500.000.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-blok grid_8 rol-entry type-entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15682" data-layout='{"columns":8,"padding":10,"DimSiz":640}'>
+<div class="grid-element">
+<div class="grid-edge" data-id="Itm_15682">
+<div class="grid-title">
+<h2><a class="siteLink" href="https://kansspelautoriteit.nl/nieuws/2025/december/ksa-geeft-vbet-waarschuwing/">Ksa geeft Vbet waarschuwing voor tekortkomingen Wwft</a></h2>
+</div>
+<div class="grid-inside">
+<div class="entry ipx-pt-artikel entry-has-metadata" data-ipx-id="15682" id="item_15682">
+<div class="iprox-content iprox-date date">22 december 2025</div>
+<div class="iprox-content iprox-rich-content summary">
+<p>De Kansspelautoriteit (Ksa) geeft SCGO Limited, in Nederland actief onder de naam Vbet, een waarschuwing voor tekortkomingen op het gebied van de Wet ter voorkoming van witwassen en financieren van terrorisme, de Wwft.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

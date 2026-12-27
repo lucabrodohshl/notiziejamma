@@ -1,0 +1,123 @@
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-229 form-item-field-global-tr-mot-cles-target-id-229">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-229" id="edit-field-global-tr-mot-cles-target-id-229" name="field_global_tr_mot_cles_target_id[229]" type="checkbox" value="229"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-229 form-item-field-global-tr-mot-cles-target-id-229 form-check-label" for="edit-field-global-tr-mot-cles-target-id-229">
+        #Médiateur
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-208 form-item-field-global-tr-mot-cles-target-id-208">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-208" id="edit-field-global-tr-mot-cles-target-id-208" name="field_global_tr_mot_cles_target_id[208]" type="checkbox" value="208"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-208 form-item-field-global-tr-mot-cles-target-id-208 form-check-label" for="edit-field-global-tr-mot-cles-target-id-208">
+        #Moins de 18 ans
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-224 form-item-field-global-tr-mot-cles-target-id-224">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-224" id="edit-field-global-tr-mot-cles-target-id-224" name="field_global_tr_mot_cles_target_id[224]" type="checkbox" value="224"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-224 form-item-field-global-tr-mot-cles-target-id-224 form-check-label" for="edit-field-global-tr-mot-cles-target-id-224">
+        #Point Zoom
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-214 form-item-field-global-tr-mot-cles-target-id-214">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-214" id="edit-field-global-tr-mot-cles-target-id-214" name="field_global_tr_mot_cles_target_id[214]" type="checkbox" value="214"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-214 form-item-field-global-tr-mot-cles-target-id-214 form-check-label" for="edit-field-global-tr-mot-cles-target-id-214">
+        #Poker
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-227 form-item-field-global-tr-mot-cles-target-id-227">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-227" id="edit-field-global-tr-mot-cles-target-id-227" name="field_global_tr_mot_cles_target_id[227]" type="checkbox" value="227"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-227 form-item-field-global-tr-mot-cles-target-id-227 form-check-label" for="edit-field-global-tr-mot-cles-target-id-227">
+        #Les avis
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-226 form-item-field-global-tr-mot-cles-target-id-226">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-226" id="edit-field-global-tr-mot-cles-target-id-226" name="field_global_tr_mot_cles_target_id[226]" type="checkbox" value="226"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-226 form-item-field-global-tr-mot-cles-target-id-226 form-check-label" for="edit-field-global-tr-mot-cles-target-id-226">
+        #Rapport d'activité
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-215 form-item-field-global-tr-mot-cles-target-id-215">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-215" id="edit-field-global-tr-mot-cles-target-id-215" name="field_global_tr_mot_cles_target_id[215]" type="checkbox" value="215"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-215 form-item-field-global-tr-mot-cles-target-id-215 form-check-label" for="edit-field-global-tr-mot-cles-target-id-215">
+        #Les litiges
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-200 form-item-field-global-tr-mot-cles-target-id-200">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-200" id="edit-field-global-tr-mot-cles-target-id-200" name="field_global_tr_mot_cles_target_id[200]" type="checkbox" value="200"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-200 form-item-field-global-tr-mot-cles-target-id-200 form-check-label" for="edit-field-global-tr-mot-cles-target-id-200">
+        #Les opérateurs
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-213 form-item-field-global-tr-mot-cles-target-id-213">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-213" id="edit-field-global-tr-mot-cles-target-id-213" name="field_global_tr_mot_cles_target_id[213]" type="checkbox" value="213"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-213 form-item-field-global-tr-mot-cles-target-id-213 form-check-label" for="edit-field-global-tr-mot-cles-target-id-213">
+        #Sport
+      </label>
+</div>
+<div class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-199 form-item-field-global-tr-mot-cles-target-id-199">
+<input class="form-checkbox form-check-input" data-drupal-selector="edit-field-global-tr-mot-cles-target-id-199" id="edit-field-global-tr-mot-cles-target-id-199" name="field_global_tr_mot_cles_target_id[199]" type="checkbox" value="199"/>
+<label class="js-form-item js-form-type-checkbox checkbox form-check js-form-item-field-global-tr-mot-cles-target-id-199 form-item-field-global-tr-mot-cles-target-id-199 form-check-label" for="edit-field-global-tr-mot-cles-target-id-199">
+        #Les textes
+      </label>
+</div>
+<input autocomplete="off" class="form-control" data-drupal-selector="form-1faoma1-cc2aittfe2ny55lfvowotabztdfugpqurqu" name="form_build_id" type="hidden" value="form-1fAOMA1-cC2AItTFe2NY55LfVOwOtaBzTDfUgPQUrqU">
+<img alt="ZONE A RISQUES" class="image-style-image-960x510" height="510" loading="lazy" src="/sites/default/files/styles/image_960x510/public/2026-06/zar.png?itok=VOHRL9Ag" typeof="foaf:Image" width="608"/>
+</figure>
+<div class="bloc-carrousel-item-content">
+<div class="bloc-carrousel-item-desc">
+<div>
+<h2 class="bloc-carrousel-item-title">« Zone à risques » : la nouvelle campagne de l’Autorité nationale des jeux sur les risques d’addiction aux paris sportifs</h2>
+<p class="bloc-carrousel-item-date">Actualité, 03/06/2026</p>
+<div class="bloc-carrousel-item-text">elon l’étude de Toluna – Harris Interactive[1] commandée par l’ANJ à l’occasion de la prochaine Coupe du Monde de football, 41% des Français qui comptent suivre la compétition ont l’intention de parier. Autre enseignement, plus d’un tiers des…</div>
+</div>
+</div>
+<p class="bloc-carrousel-item-link">
+<a href="  /zone-risques-la-nouvelle-campagne-de-lautorite-nationale-des-jeux-2026">En savoir plus</a>
+</p>
+</div>
+</div>
+</div>
+<div class="paragraph paragraph--type--contenu-carrousel paragraph--view-mode--default simple-carousel-item">
+<div class="bloc-carrousel-item">
+<figure class="bloc-carrousel-item-visuel">
+<img alt="Guide RGPD" class="image-style-image-960x510" height="510" loading="lazy" src="/sites/default/files/styles/image_960x510/public/2026-05/iStock-1397398956.jpg?itok=wMwHXXQc" typeof="foaf:Image" width="907"/>
+</figure>
+<div class="bloc-carrousel-item-content">
+<div class="bloc-carrousel-item-desc">
+<div>
+<h2 class="bloc-carrousel-item-title">Protection des données personnelles et jeux d’argent : un guide de bonnes pratiques pour accompagner la conformité des opérateurs de jeux</h2>
+<p class="bloc-carrousel-item-date">Actualité, 26/05/2026</p>
+<div class="bloc-carrousel-item-text">Afin d’accompagner les opérateurs dans la mise en œuvre de leurs obligations en matière de traitement des données personnelles des joueurs en tenant compte du cadre spécifique des jeux d’argent et de hasard, l’Autorité nationale des jeux (ANJ)…</div>
+</div>
+</div>
+<p class="bloc-carrousel-item-link">
+<a href="  /protection-des-donnees-personnelles-et-jeux-dargent-un-guide-de-bonnes-pratiques-pour-accompagner">Lire la suite</a>
+</p>
+</div>
+</div>
+</div>
+<div class="paragraph paragraph--type--contenu-carrousel paragraph--view-mode--default simple-carousel-item">
+<div class="bloc-carrousel-item">
+<figure class="bloc-carrousel-item-visuel">
+<img alt="algo anj" class="image-style-image-960x510" height="495" loading="lazy" src="/sites/default/files/styles/image_960x510/public/2026-05/iStock-1010594226.jpg?itok=fekGSc8e" typeof="foaf:Image" width="706"/>
+</figure>
+<div class="bloc-carrousel-item-content">
+<div class="bloc-carrousel-item-desc">
+<div>
+<h2 class="bloc-carrousel-item-title">L’algorithme développé par l’ANJ révèle un nombre de joueurs excessifs inquiétant et en croissance</h2>
+<p class="bloc-carrousel-item-date">Actualité, 13/05/2026</p>
+<div class="bloc-carrousel-item-text">A l’occasion de la présentation de son algorithme permettant d’estimer la part du jeu excessif dans le jeu en ligne et sur compte, l’ANJ dresse un état des lieux de l’identification des joueurs excessifs, qui constituait une priorité centrale de son…</div>
+</div>
+</div>
+<p class="bloc-carrousel-item-link">
+<a href="  /lalgorithme-developpe-par-lanj-revele-un-nombre-de-joueurs-excessifs-inquietant-et-en-croissance">En savoir plus</a>
+</p>
+</div>
+</div>
+</div>
+<div class="paragraph paragraph--type--contenu-carrousel paragraph--view-mode--default simple-carousel-item">
+<div class="bloc-carrousel-item">
+<figure class="bloc-carrousel-item-visuel">
+<h3 class="bloc-a-la-une-item-title">Collège du 19 mai 2026</h3>
+<p class="bloc-a-la-une-item-date">Actualité, 26/05/2026</p>
+<p>Le collège de l'ANJ s'est réuni le 19 mai 2026. Il a pris des décisions portant sur : </p><ul><li>des autorisations de jeux sous droits exclusifs,</li><li>l'adoption du guide relatif aux traitements des données personnelles pour le secteur des jeux d'argent et de hasard</li><li>l'adoption de la formule <span>de l'algorithme d’identification des joueurs excessifs ou pathologiques développé à partir des données du support matériel d'archivage de l'ANJ,</span></li><li><span>l'abrogation d'un agrément de paris sportifs en ligne,</span></li><li>la délivrance d'un agrément de paris sportifs en ligne, de paris hippiques en ligne et de poker en ligne,</li><li>le renouvellement d'un agrément de paris sportifs en ligne,</li><li><span>une modification de la liste de supports de paris autorisés.</span></li></ul>
+<a href="  /node/3989">
+                <span class="sr-only">Collège du 19 mai 2026</span>

@@ -1,0 +1,51 @@
+var twb = {"nonce":"31ce480753","ajax_url":"https://comune.gallese.vt.it/wp-admin/admin-ajax.php","plugin_url":"https://comune.gallese.vt.it/wp-content/plugins/photo-gallery/booster","href":"https://comune.gallese.vt.it/wp-admin/admin.php?page=twbbwg_photo-gallery"};
+var twb = {"nonce":"31ce480753","ajax_url":"https://comune.gallese.vt.it/wp-admin/admin-ajax.php","plugin_url":"https://comune.gallese.vt.it/wp-content/plugins/photo-gallery/booster","href":"https://comune.gallese.vt.it/wp-admin/admin.php?page=twbbwg_photo-gallery"};
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="consiglio comunale original webp" class="rounded-top img-fluid img-responsive" src="https://comune.gallese.vt.it/wp-content/uploads/2024/07/consiglio-comunale-original_webp.webp" title="consiglio-comunale-original_webp"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        NOTIZIE                    </span>
+<span class="data">14 GIU 2026</span>
+</div>
+<a class="text-decoration-none" href="https://comune.gallese.vt.it/novita/convocazione-consiglio-comunale-del-17-06-2026/">
+<h3 class="h5 card-title u-grey-light">Convocazione Consiglio Comunale del 17/06/2026</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Convocazione Consiglio Comunale del 17/06/2026                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+                        94 notizie trovate in ordine di pubblicazione
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="consiglio comunale original webp" class="rounded-top img-fluid img-responsive" src="https://comune.gallese.vt.it/wp-content/uploads/2024/07/consiglio-comunale-original_webp.webp" title="consiglio-comunale-original_webp"/> </div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                        NOTIZIE                    </span>
+<span class="data">14 GIU 2026</span>
+</div>
+<a class="text-decoration-none" href="https://comune.gallese.vt.it/novita/convocazione-consiglio-comunale-del-17-06-2026/">
+<h3 class="h5 card-title u-grey-light">Convocazione Consiglio Comunale del 17/06/2026</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                        Convocazione Consiglio Comunale del 17/06/2026                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

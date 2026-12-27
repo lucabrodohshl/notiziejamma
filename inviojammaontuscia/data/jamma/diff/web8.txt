@@ -1,0 +1,20 @@
+<link href="/sites/default/files/css/css_knKRBJXGjnk8pEZTJpsHn1G-XMG_VDvPv4jfYd6bi_o.css?delta=0&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJx9UluS4yAMvBAOR6IEKLYqArmE2FnP6QfnWbOJ9w-6W42QGsgDhZklArt0wUwmGiAl0UxS_fN0OqtUw5pdErkQhnS9Wogso079DZ7u8HSHh1rRZ-0r8CmrrLGbSf0Fk2GZmJo57OHpXlYmqAn9JzBEUHT415jq5eFzvzqGTfporBPn0ZgtipiEQ8Nk4ydv_Jd8YDO1JH9QNy91r3aSkMXCCjkz-r2VQVQ7RYbv7T_sGMPUEDQtxyJFyEl7iYeSs2iZClSYMU9nYjxULlBi13mM_khBZbgcsgx17kMwtS-ytLz79GZSQrNtDHv-h1yVRiQe3A0MT-_2eqZ9IPcI3HLzIveUQFuigGa3CvNj2ft52tfd3G26AVYK0E2uKUFDf4C7JomAQxlhh3C18O_QyRYsQ7u1kU4foeEPvSY_0A" media="all" rel="stylesheet"/>
+<input autocomplete="off" class="form-control" data-drupal-selector="form-8kyfwd-pl1hidvzkl22jbxgl7qsu8uffjtrkgh-xtco" name="form_build_id" type="hidden" value="form-8Kyfwd-pl1HidvZkl22JbxgL7QsU8UFfjtRKGH-xTCo"/>
+<div class="paddle-component paddle-component--list-block news-item short"> <div class="paddle-component--body-section"><ul class="list-unstyled"><li id="paddle_components_list_block_865"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="865" role="presentation">
+<span>
+<a href="/nl/wk-voetbal-2026" rel="bookmark">WK voetbal 2026</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-05-20T12:00:00Z">Woensdag 20/05/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_864"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="864" role="presentation">
+<script data-cookieconsent="ignore" src="/sites/default/files/js/js_Nn_V2EIkxmwSU24i2XJvVXD8d-JJ78pMlwPisrVAXHg.js?scope=footer&amp;delta=1&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJxtkWGOhCAMhS-EkuyFmgodp7FSAnV2vf066uia9R997yt9FGSPDL1oh-LCQJFNC2AIWiJr8sepfRRNRim6oDowQVhLg0506St-k5tdbnZ5oQv5WKaM0saiuZvMNDma4LhnzMKYAvk78ZaEEU1HvW3YPUc_JpyGz-y9dHvnDmkgUYOMMQr59yWalvTtmr6phCU83ebC4dYTrDdmwhf3aMvOtiWcSCH_P66-qBSOVC-cYOon7Kmp32zhuSzyr1tJKNhXs_wO1codC9t8IYxHgqwyP1jk6miGMyJErllwdttbATMDTqZrQLL3qFv9Fx8A4LU"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tg2bdr"></script>
+<script data-cookieconsent="ignore" src="/sites/default/files/js/js_jAJd9ncy7OR1tAT-AlRW_y80TbpJHdk2CFP0y525M8s.js?scope=footer&amp;delta=3&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJxtkWGOhCAMhS-EkuyFmgodp7FSAnV2vf066uia9R997yt9FGSPDL1oh-LCQJFNC2AIWiJr8sepfRRNRim6oDowQVhLg0506St-k5tdbnZ5oQv5WKaM0saiuZvMNDma4LhnzMKYAvk78ZaEEU1HvW3YPUc_JpyGz-y9dHvnDmkgUYOMMQr59yWalvTtmr6phCU83ebC4dYTrDdmwhf3aMvOtiWcSCH_P66-qBSOVC-cYOon7Kmp32zhuSzyr1tJKNhXs_wO1codC9t8IYxHgqwyP1jk6miGMyJErllwdttbATMDTqZrQLL3qFv9Fx8A4LU"></script>

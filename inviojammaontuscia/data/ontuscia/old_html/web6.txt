@@ -1,0 +1,2 @@
+<body onload="window.open('https://www.comune.montefiascone.vt.it/homepage.html');">
+</body>

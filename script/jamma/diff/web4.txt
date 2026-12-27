@@ -1,0 +1,44 @@
+<body class="wp-singular page-template page-template-template-news page-template-template-news-php page page-id-46 page-parent wp-theme-massgaming chrome">
+<div class="block"> <span class="news-date">January 2026</span>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/wp-content/uploads/26-001meetingnotification.pdf" target="_blank">MGC Press Release: The Massachusetts Gaming Commission to Hold Public Meeting on January 8, 2026</a></h3>
+<ul>
+<li class="pdf"><a href="https://massgaming.com/wp-content/uploads/26-001meetingnotification.pdf" target="_blank">pdf</a></li> <li>January 06, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/press-releases/" rel="tag">Press Releases</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-open-meeting-january-8-2026/">MGC Open Meeting – January 8, 2025</a></h3>
+<ul>
+<li>January 06, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-agenda-setting-meeting-january-7-2026/">MGC Agenda Setting Meeting – January 7, 2026</a></h3>
+<ul>
+<li>January 05, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+</div> <div class="block"> <span class="news-date">December 2025</span>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://igaming.org/sports-news/massachusetts-regulators-reject-draftkings-bid-to-900k-void-parlays/" target="_blank">iGaming: Massachusetts Regulators Reject DraftKings Bid to $900K+ Void Parlays</a></h3>
+<ul>
+<li class="pub"><a href="https://igaming.org/sports-news/massachusetts-regulators-reject-draftkings-bid-to-900k-void-parlays/" target="_blank">iGaming</a></li> <li>December 25, 2025</li>
+<li><a href="https://massgaming.com/news-events/article-type/mgc-in-the-news/" rel="tag">MGC in the News</a></li>
+</ul>
+</div>
+</div>
+<div class="gf_browser_chrome gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework" data-form-index="0" data-form-theme="legacy" id="gform_wrapper_7"><div class="gform_anchor" id="gf_7" tabindex="-1"></div><form action="/news-events/#gf_7" data-formid="7" enctype="multipart/form-data" id="gform_7" method="post" novalidate="" target="gform_ajax_frame_7">
+</div></li><li class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible" data-js-reload="field_7_4" id="field_7_4"><label class="gfield_label gform-field-label" for="input_7_4">Email</label><div class="ginput_container"><input autocomplete="new-password" id="input_7_4" name="input_4" type="text" value=""/></div><div class="gfield_description" id="gfield_description_7_4">This field is for validation purposes and should be left unchanged.</div></li></ul></div>
+<p class="akismet-fields-container" data-prefix="ak_" style="display: none !important;"><label>Δ<textarea cols="45" maxlength="100" name="ak_hp_textarea" rows="8"></textarea></label><input id="ak_js_1" name="ak_js" type="hidden" value="96"/><script>document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p></form>
+<div class="copyright">©2026 Massachusetts Gaming Commission. All rights reserved.</div>
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"5893ecf120bbf4efaebccb192a3c7ecf"},"ajax":{"ajaxurl":"https:\/\/massgaming.com\/wp-admin\/admin-ajax.php","ajax_submission_nonce":"de5a609036","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again."}}}},"hmr_dev":"","public_path":"https:\/\/massgaming.com\/wp-content\/plugins\/gravityforms\/assets\/js\/dist\/","config_nonce":"0dd80b5122"};

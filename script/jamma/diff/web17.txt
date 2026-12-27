@@ -1,0 +1,9 @@
+<a class="text text-top" href="https://mailchi.mp/gamblingcommission/ebulletinjune2017-7923493" rel="noopener noreferrer" target="_blank">
+<p class="gc-card__description govuk-!-margin-bottom-2">
+<i class="far fa-clock"></i> 7 days ago</p>
+<p class="gc-card__description gcweb-heading-m gcweb-heading-m-nomargin">e-bulletin 22 December - Gambling Commission newsletter</p>
+                (opens in new tab)
+              </a>
+</li>
+<li class="gcweb-card">
+<i class="far fa-clock"></i> 21 days ago</p>

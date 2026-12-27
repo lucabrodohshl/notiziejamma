@@ -1,0 +1,1836 @@
+
+<!DOCTYPE html>
+
+<!--[if IE 8]><html class="no-js ie89 ie8" xml:lang="it" lang="it"><![endif]-->
+<!--[if IE 9]><html class="no-js ie89 ie9" xml:lang="it" lang="it"><![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!-->
+<html class="no-js" lang="it" xml:lang="it">
+<!--<![endif]-->
+<head>
+<script>
+    window['ga-disable-MEASUREMENT_ID'] = true;
+  </script>
+<!-- HTMLHEADER START -->
+<title>Comune di Calcata - Novità</title>
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="Le novità del tuo Comune" name="description"/>
+<meta content="" name="keywords"/>
+<!-- facebook -->
+<meta content="article" property="og:type">
+<meta content="" property="article:publisher">
+<meta content="Novità" property="og:title">
+<meta content="Le novità del tuo Comune" property="og:description">
+<meta content="http://www.comune.calcata.vt.it/home/novita.html" property="og:url">
+<meta content="http://www.comune.calcata.vt.it/dam/jcr:b239104e-91bd-43fa-8b72-9d46e1e32e1e/Calcata.jpeg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="2024-09-09T08:58:34.756+02:00" property="article:published_time"/>
+<meta content="2026-02-03T11:15:51.150+01:00" property="article:modified_time"/>
+<!-- facebook -->
+<!-- twitter -->
+<meta content="summary" name="twitter:card"/>
+<meta content="Novità" name="twitter:title"/>
+<meta content="http://www.comune.calcata.vt.it/home/novita.html" name="twitter:url"/>
+<!-- twitter -->
+<!-- THEME_COLOR definito come meta e nel manifest.json -->
+<meta content="#FFFFFF" name="theme-color"/>
+<link href="/.resources/kibernetes/webresources/manifest.json" rel="manifest"/>
+<link href="/.imaging/mte/kibernetes/stemma/dam/icons/loghi-statici/Stemma-Calcata.png/jcr:content/Logo%20Calcata~2024-02-14-14-40-25-997~cache.webp" rel="apple-touch-icon"/>
+<!-- CSS definiti nella pagina HIGH priority -->
+<!-- -->
+<!-- CSS definiti nel tema del sito -->
+<link fetchpriority="high" href="/.resources/kibernetes/webresources/css/kibernetes-bootstrap-italia.min~2026-03-23-10-23-49-782~cache.css" rel="stylesheet"/>
+<link as="style" fetchpriority="low" href="/.resources/kibernetes/webresources/css/style.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/custom/resources/custom~2022-12-07-11-02-31-000~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/custom/resources/istance~2022-08-24-15-36-46-000~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/kibernetes/webresources/libs/Oct8ne/Oct8ne~2024-01-17-10-12-13-345~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" onload="this.rel='stylesheet'" rel="preload"/>
+<!-- -->
+<!-- CSS definiti nella pagina LOW priority -->
+<!-- -->
+<!-- JS definiti nel tema del sito -->
+<!-- -->
+<!-- JS definiti nella pagina -->
+<!-- -->
+<link href="/dam/icons/favicon.ico" rel="shortcut icon" type="image/ico">
+<style media="screen, print">
+/* titillium-web-300 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 300;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-300italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 300;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-regular - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-700 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-600 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 600;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-600italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 600;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* Lora:400,700 */
+/* lora-regular - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-700 - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-italic - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* Roboto+Mono:400,700 */
+/* roboto-mono-regular - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-700 - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-italic - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+</style>
+<!-- HTMLHEADER END -->
+</link></meta></meta></meta></meta></meta></head>
+<body class="" id="ente_generico">
+<section aria-live="polite" class="kib-cookiebar cookiebar fade neutral-1-bg d-none" style="display:none" tabindex="-1">
+<p class="white-color">
+    Questo sito utilizza cookie tecnici necessari e funzionali alla navigazione. Per assicurare agli utenti la migliore esperienza di navigazione, potremmo utilizzare cookie analytics per monitorare l’utilizzo del nostro sito con Google Analytics.<br/>Se clicchi su "Rifiuta" non verranno installati cookie diversi da quelli tecnici. Cliccando su "Accetta" esprimi il tuo consenso all'uso di cookie per tutte le predette finalità.
+      <br/>Potrai sempre modificare la scelta fatta cliccando su <a class="font-weight-bold link-underline text-white" href="/home/info/cookies.html">Preferenze cookie</a>.
+      <br/>Per maggiori informazioni consulta <a class="font-weight-bold link-underline text-white" href="/home/info/privacy-policy.html">l'informativa sulla privacy</a>.
+  </p>
+<div class="cookiebar-buttons">
+<button class="cookiebar-btn border border-white ms-0 w-100" href="#" onclick="cookieBar.cookieRefused();">
+<svg class="icon icon-white">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close"></use>
+</svg>Rifiuta <span class="sr-only">i cookie</span>
+</button>
+<button class="cookiebar-btn cookiebar-confirm border border-white ms-0 mt-2 w-100" onclick="cookieBar.cookieAccepted();">
+<svg class="icon icon-white">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-check"></use>
+</svg>Accetta <span class="sr-only">i cookie</span>
+</button>
+</div>
+</section>
+<script>
+  var cookieBar;
+  window.addEventListener('load', function() {
+    const ga = '';
+    const wai = '40135';
+    const at = '';
+    cookieBar = kibernetes.manageCookieBar('section.kib-cookiebar',ga,wai,at);
+  });
+</script>
+<div class="skiplink">
+<a class="visually-hidden-focusable" href="#main">Vai al contenuto</a>
+<a class="visually-hidden-focusable" href="#menu">accedi al menu</a>
+<a class="visually-hidden-focusable" href="#footer">footer.enter</a>
+</div>
+<!-- HEADER AREA START -->
+<header class="it-header-wrapper it-header-sticky" data-bs-position-type="fixed" data-bs-sticky-class-name="is-sticky" data-bs-target="#header-nav-wrapper" data-bs-toggle="sticky">
+<!-- HEADER_BANNER START -->
+<div class="it-header-slim-wrapper" id="header-slim">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<a class="d-none d-lg-block navbar-brand" href="https://www.regione.lazio.it/" title="Regione Lazio">
+              Regione Lazio
+            </a>
+<div class="nav-mobile">
+<nav>
+<a aria-controls="menu-principale" aria-expanded="false" class="it-opener d-lg-none" data-toggle="collapse" href="#menu-principale" role="button">
+<span>
+                    Regione Lazio
+                  </span>
+</a>
+</nav>
+</div>
+<div class="header-slim-right-zone">
+<a class="btn btn-primary btn-icon btn-full d-none" data-element="personal-area-login" data-focus-mouse="false" href="https://servizi.comune.calcata.vt.it/Account/Profile" id="loginLink" title="Accedi all'area personale">
+<span aria-hidden="true" class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-user"></use>
+</svg>
+</span>
+<span class="d-none d-lg-block" id="nomeUtente">Accedi all'area personale</span>
+<style>
+                   #divMegamenu {
+                     z-index: 4;
+                   }
+                   #userMenu {
+                     background: #f5f6f7;
+                     padding-top: 9px;
+                     margin: -8px -0px -8px -6px;
+                   }
+                   #userMenu a.list-item:hover {
+                     text-decoration: underline !important;
+                     color: inherit !important;
+                   }
+                 </style>
+<script>
+                    function logoutUser() {
+                      window.sessionStorage.removeItem('mvInfo');
+                      window.location.href = "https://servizi.comune.calcata.vt.it/Account/Logout";
+                    }
+                    window.addEventListener('load',function() {
+                      var ll = document.getElementById("loginLink");
+                      var mi = window.sessionStorage.getItem('mvInfo');
+                      if (mi) {
+                        var mvInfo = JSON.parse(mi);
+                        var nu = document.getElementById("nomeUtente");
+                        nu.textContent = mvInfo.nomeUtente;
+
+                        var p = ll.parentElement;
+
+                        var link = document.createElement("link");
+                        link.type = 'text/css';
+                        link.rel = 'stylesheet';
+                        link.href = mvInfo.mainCss.replace("http://","https://");
+                        //p.appendChild( link );
+
+                        var div = document.createElement("div");
+                        div.innerHTML = atob(mvInfo.menuUtente);
+                        divMU = div.firstChild;
+                        divMU.classList.remove("d-none");
+                        divMU.querySelectorAll('div.avatar img').forEach(n => {
+                          n.src = "https://servizi.comune.calcata.vt.it/img/SPID/spid-ico-circle-bb.svg";
+                        });
+                        divMU.querySelectorAll('use[href*="/bootstrap-italia/dist/svg/sprites.svg#"]').forEach(n => {
+                           var x = n.getAttribute("href").replace("\/bootstrap-italia\/dist\/svg\/sprites\.svg#", "/.resources/kibernetes/webresources/svg/sprites.svg#");
+                           n.setAttribute("href",x);
+                        });
+                        divMU.querySelectorAll('a[href*="/"]').forEach(n => {
+                          n.href = n.href.replace(n.origin, "https://servizi.comune.calcata.vt.it");
+                        });
+
+                        p.appendChild( divMU );
+                      } else {
+                        ll.classList.remove("d-none");
+                      }
+                    });
+                  </script>
+</a>
+<div id="loginMegaMenu"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- HEADER_BANNER END -->
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper theme-light" id="header-center">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="/home.html">
+<img alt="Comune di Calcata" fetchpriority="high" height="82px" src="/.imaging/mte/kibernetes/stemma/dam/icons/loghi-statici/Stemma-Calcata.png/jcr:content/Logo%20Calcata~2024-02-14-14-40-25-997~cache.webp" width="82px"/>
+<div class="it-brand-text">
+<h2 class="no_toc">Comune di Calcata</h2>
+<h3 class="no_toc d-none d-md-block"></h3>
+</div>
+</a>
+</div>
+<div class="it-right-zone">
+<div class="it-socials d-none d-md-flex">
+<span>Seguici su</span>
+<ul>
+<li class="">
+<a aria-label="Facebook" class="" href="https://www.facebook.com/comunecalcatainforma/" target="_blank" title="Facebook">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-facebook"></use>
+</svg>
+</a>
+</li>
+<li class="">
+<a aria-label="Youtube" class="" href="https://www.youtube.com/user/ComuneDiCalcata" target="_blank" title="Youtube">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-youtube"></use>
+</svg>
+</a>
+</li>
+</ul>
+</div>
+<div class="it-search-wrapper">
+<span class="d-none d-md-block">Cerca</span>
+<button aria-label="Cerca nel sito" class="search-link" data-bs-target="#header-modal-search" data-bs-toggle="modal" data-focus-mouse="false" type="button">
+<span class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper" id="header-nav-wrapper">
+<div class="container" id="menu">
+<div class="row">
+<div class="col-12">
+<!-- AREA_HEADER_MENU START -->
+<nav aria-label="Navigazione principale" class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav1" aria-expanded="false" aria-label="Mostra/Nasconde la navigazione" class="custom-navbar-toggler" data-bs-target="#nav1" data-bs-toggle="navbarcollapsible" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav1" style="display: none;">
+<div class="overlay" style="display: none;"></div>
+<div class="close-div">
+<button class="btn close-menu" type="button">
+<span class="visually-hidden">Chiudi</span>
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+<div class="menu-wrapper">
+<ul class="navbar-nav" data-element="main-navigation">
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="management" href="/home/amministrazione.html">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="news" href="/home/novita.html">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="all-services" href="/home/servizi.html">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="live" href="/home/vivere.html">
+<span>Vivere il Comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-secondary">
+<li class="nav-item">
+<a class="nav-link" href="/home/info/argomenti/001.html">
+            Accesso all'informazione
+          </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-element="all-topics" href="/home/info/argomenti.html">
+<span class="font-weight-bold">Tutti gli argomenti...</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-nav-auth d-sm-none">
+<li class="nav-item">
+<a class="nav-link" data-element="personal-area-login" data-focus-mouse="false" href="https://servizi.comune.calcata.vt.it/Account/Profile" target="_blank" title="Accedi all'area personale">
+<span>Accedi all'area personale</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<!-- AREA_HEADER_MENU END -->
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- HEADER AREA END -->
+<main id="main">
+<!-- AREA_BREADCRUMBS START -->
+<div class="container">
+<div class="row">
+<div class="col-12 col-lg-10">
+<div class="cmp-breadcrumbs" role="navigation">
+<nav aria-label="breadcrumb" class="breadcrumb-container">
+<ol class="breadcrumb p-0" data-element="breadcrumb">
+<li class="breadcrumb-item"><a href="/home.html">Home</a><span class="separator">/</span></li>
+<li class="breadcrumb-item active">Novità</li>
+</ol>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<!-- AREA_BREADCRUMBS END -->
+<!-- EVIDENCE AREA START -->
+<div class="section py-0" id="areaEvidence">
+<div class="section-content">
+<div class="container">
+<div class="row">
+<div class="col-12">
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- EVIDENCE AREA END -->
+<!-- NOVITA CNT AREA START -->
+<!-- CONTENT AREA START -->
+<div class="container mb-30">
+<div class="row">
+<div class="col-lg-8 px-lg-4 py-lg-2">
+<!-- CONTENT_INTRO_LEFT AREA START -->
+<h1 data-element="page-name">Novità</h1>
+<p>Le novità del tuo Comune</p>
+<!-- CONTENT_INTRO_LEFT AREA END -->
+</div>
+<div class="col-lg-3 offset-lg-1">
+<!-- CONTENT_INTRO_RIGHT AREA START -->
+<!-- SOCIAL AREA START -->
+<div class="row">
+<div class="col-4 dropdown d-inline">
+<button aria-expanded="false" aria-haspopup="true" class="btn btn-dropdown dropdown-toggle text-decoration-underline d-inline-flex align-items-center fs-0" data-bs-target="dropdown-actions" data-bs-toggle="dropdown" id="shareActions" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-share"></use>
+</svg>
+<small>Condividi</small>
+</button>
+<div aria-labelledby="shareActions" class="dropdown-menu shadow-lg" id="dropdown-actions" style="position: absolute; transform: translate3d(0px, -210px, 0px); top: 0px; left: 0px; will-change: transform;" x-placement="top-start">
+<div class="link-list-wrapper">
+<ul class="link-list">
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="facebook" onclick="kibernetes.share(document.location.href,document.title,'facebook');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-facebook"></use>
+</svg>facebook
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="twitter" onclick="kibernetes.share(document.location.href,document.title,'twitter');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-twitter"></use>
+</svg>twitter
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="linkedin" onclick="kibernetes.share(document.location.href,document.title,'linkedin');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-linkedin"></use>
+</svg>linkedin
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="whatsapp" onclick="kibernetes.share(document.location.href,document.title,'whatsapp');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-whatsapp"></use>
+</svg>whatsapp
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="telegram" onclick="kibernetes.share(document.location.href,document.title,'telegram');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-telegram"></use>
+</svg>telegram
+    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-8 dropdown d-inline">
+<button aria-expanded="false" aria-haspopup="true" class="btn btn-dropdown dropdown-toggle text-decoration-underline d-inline-flex align-items-center fs-0" data-bs-target="dropdown-actions" data-bs-toggle="dropdown" id="execActions" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-more-items"></use>
+</svg>
+<small>Azioni</small>
+</button>
+<div aria-labelledby="execActions" class="dropdown-menu shadow-lg" id="dropdown-actions" style="position: absolute; transform: translate3d(0px, -210px, 0px); top: 0px; left: 0px; will-change: transform;" x-placement="top-start">
+<div class="link-list-wrapper">
+<ul class="link-list addthis_share_toolbox addthis_toolbox addthis_default_style addthis_32x32_style">
+<li class="">
+<a class="text-capitalize text-decoration-none ps-2" data-service="print" onclick="window.print();return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-print"></use>
+</svg>Stampa
+      </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- SOCIAL AREA END -->
+<!-- CONTENT_INTRO_RIGHT AREA END -->
+</div>
+</div>
+</div>
+<!-- NOVITA IN EVIDENZA START -->
+<div class="bg-grey-card pb-30 novitaInEvidenza">
+<div class="container">
+<h2 class="title-xxlarge mb-4 mt-5 mb-lg-10">In evidenza</h2>
+<div class="row g-4">
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="ZTL" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/amministrazione/Aree/Immagini-Uffici/polizia-municipale.jpg/jcr:content/polizia%20municipale~2024-03-18-10-37-29-645~cache.jpg" title="ZTL"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">29 agosto 2023</span>
+<span class="data d-md-none d-sm-inline-block">29 ago 2023</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/ztl.html">
+                          ZTL
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Informazioni sulla ZTL del centro storico di Calcata
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'ZTL'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/ztl.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">ZTL}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Talete" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/nuove/acqua.jpg/jcr:content/acqua~2024-02-07-12-09-44-055~cache.jpg" title="Talete"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">21 ottobre 2022</span>
+<span class="data d-md-none d-sm-inline-block">21 ott 2022</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/talete---variazione-giorno-e-orario-mese-febbraio-2024.html">
+                          Talete
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Informazioni Sportello URP Talete
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Talete'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/talete---variazione-giorno-e-orario-mese-febbraio-2024.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Talete}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+</div>
+</div>
+</div>
+<!-- NOVITA IN EVIDENZA END -->
+<!-- NOVITA TUTTE START -->
+<div class="container novitaTutte">
+<h2 class="title-xxlarge mb-4 mt-5 mb-lg-10">
+    Esplora tutte le novità
+  </h2>
+<form class="cmp-input-search" method="GET">
+<div class="form-group autocomplete-wrapper mb-0">
+<div class="input-group">
+<label class="visually-hidden" for="novita-keywords">inserisci il testo da cercare</label>
+<input class="form-control" data-focus-mouse="false" id="novita-keywords" name="q" placeholder="inserisci il testo da cercare" type="search" value=""/>
+<div class="input-group-append">
+<button class="btn btn-primary" id="button-3" type="submit">Cerca</button>
+</div>
+<span aria-hidden="true" class="autocomplete-icon">
+<svg class="icon icon-sm icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+</div>
+<p class="mb-4"><strong id="novita-size">43 </strong>notizie trovate in ordine alfabetico</p>
+</div>
+</form>
+<div class="row g-4 novita-elenco">
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Ufficio Tributi Comunali " class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADICAIAAABJdyC1AAAGuklEQVR4Xu3RUXIjNxZFwbf/VWln44hRGA3dAkDIIbcf7cwv1sFFscWuD4A3URkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArirDf97//pQH3/RT7/mduv2bu/173tG/7DesDG0sf+hljKPd4OObmzz4pp96z854/05euLC7u+t/t5/63vGeH3nbPyv+lpd/zuXsXVSGNpY/9DLOfTe43Hzsv+K7fuo9O+P9O3nhwu7urv9lly+8nB2MN4TcvY/8S179LZezd1EZ2lj+0Mt46LObzZv6u/+0H3//j79waXzL/EW/4Xt/j+ef9l9QGdpY/n8s46HPbjZv6u/+0378/T/+wqXf8y3/lH/3X7dTGdpY/n9EHI9PzytPY7Oczaez3P3Ee/Lsm87vmU+XyxGXp/MgxrvNLo7Hpeet59G9b92dvir389Hn6fw5Nr+uPeL8OD5/Pob5dLf5eLw/TLdPs7dTGdpY/tARx+PT88rT2Cxn8+mQoz8dBtPt7eZT7q6d3zB9wxeHwXR7PRiem+lexvG49Lz1PLp3eXf6ki9eDj7FZtx6xvH4tLwV5k0s8+D/pqun2dupDG0sf+hlPPTZzebjONsdPctnXI6fR4flpfMbxuk8WI6fs+jj6FB+XdvEQw+Xs6XLuzF73nqe7j6Px2Ucj6M8N59lfB4lNuceLmfvojK0sfyhl/HQZzebj/1s13d2+2Vfxnvn6+fT2W657BFvNi97uJwt3dxdbiLefx6Py3izWdptdj1czt5FZWhj+UMv46HPbjYf+9mu7+z2y76M987Xz6ez3XLZI95sXvZwOVu6ubvcRLz/PB6X8WYTMcybeRY9XM7eRWVoY/lDL+Ohz242H/vZru/s9su+jPfO18+ns91y2SPebF72cDlburm73ES8/zwel/FmM5en6d6XZfRwOXsXlaGN5Q+9jIc+u9l87Ge7vrPbL/sy3jtfP5/Odstlj3izednD5Wzp5u5yE/H+83hcxp/avOzhcvYuKkMbyx96GQ99drP52M92fWe3X/ZlvHe+fj6d7ZbLHvFm87KHy9nOy+vLQcT7z+NxGX9q87KHy9m7qAxtjB96/NbPMuz67GbzcZztjp7lMy7Hz6PD8tL5DefT2W45+jg6lMOt51H0cDnbGdfnNywfR4nHUW4+j8e5jBiPy/jcjDLHOIoeLmfvojJ0Mn7rkLu7/5XDZhztvFyeT4fzbHzLd53fcHm6c95cvmqe7ZaHo9nXN72Ql//03cH583hcisG4soyjPE33tuNdD19f804qQzP5S29+6/Ppp8NmHO2cx4ejML3my3juf8H5PZenO/Mm9vmux+n8OUzDL5usD19fc+XlGw6nc9x9nsvo8+fn40387PPnp2n7axPx6es73kllAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF1VBoCuKgNAV5UBoKvKANBVZQDoqjIAdFUZALqqDABdVQaArioDQFeVAaCrygDQVWUA6KoyAHRVGQC6qgwAXVUGgK4qA0BXlQGgq8oA0FVlAOiqMgB0VRkAuqoMAF39AZMTfRuUQMpbAAAAAElFTkSuQmCC" title="Ufficio Tributi Comunali "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">23 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">23 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/comunicazione-chiusura-Tributi.html">
+                          Ufficio Tributi Comunali 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Comunicazione chiusura Ufficio lunedì 29 giugno e lunedì 6 luglio 2026. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Ufficio Tributi Comunali '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/comunicazione-chiusura-Tributi.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Ufficio Tributi Comunali }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Ufficio Anagrafe, Protocollo e Stato Civile. " class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Ufficio Anagrafe, Protocollo e Stato Civile. "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">18 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">18 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/chiusura-giugno-2026.html">
+                          Ufficio Anagrafe, Protocollo e Stato Civile. 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Comunicazione chiusura Ufficio dal 26/06/2026 al 30/06/2026 ( compresi). 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Ufficio Anagrafe, Protocollo e Stato Civile. '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/chiusura-giugno-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Ufficio Anagrafe, Protocollo e Stato Civile. }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Asl Viterbo - Avviso Pubblico" class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Asl Viterbo - Avviso Pubblico"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">18 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">18 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Contributi-parrucca-.html">
+                          Asl Viterbo - Avviso Pubblico
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Contributi per l'acquisto della parrucca finalizzati ad alleviare il disagio psicologico derivante da patologie che comportano alopecia (DGR 964/2025). 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Asl Viterbo - Avviso Pubblico'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Contributi-parrucca-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Asl Viterbo - Avviso Pubblico}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Ordinanza Sindacale n. 15/2026. " class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Ordinanza Sindacale n. 15/2026. "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">03 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">03 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Ordinanza-talete-2026.html">
+                          Ordinanza Sindacale n. 15/2026. 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Ordinanza Sindacale - divieto di utilizzo dell'acqua del pubblico acquedotto per uso improprio. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Ordinanza Sindacale n. 15/2026. '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Ordinanza-talete-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Ordinanza Sindacale n. 15/2026. }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Ordinanza Sindacale n. 16/2026." class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Ordinanza Sindacale n. 16/2026."/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">03 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">03 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Antincendio-boschivo-2026.html">
+                          Ordinanza Sindacale n. 16/2026.
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Ordinanza Sindacale - Applicazione delle misure di prevenzione rischio incendi boschivi in vista del periodo di massima pericolosità. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Ordinanza Sindacale n. 16/2026.'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Antincendio-boschivo-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Ordinanza Sindacale n. 16/2026.}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Ordinanza n. 17/2026 - Pulizia del verde." class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Ordinanza n. 17/2026 - Pulizia del verde."/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">03 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">03 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Pulizia-verde-2026.html">
+                          Ordinanza n. 17/2026 - Pulizia del verde.
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Pulizia terreni e taglio siepi e bordi stradali su proprietà private. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Ordinanza n. 17/2026 - Pulizia del verde.'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Pulizia-verde-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Ordinanza n. 17/2026 - Pulizia del verde.}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Scadenza della carta d’identità rilasciata su modello cartaceo. " class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Scadenza della carta d’identità rilasciata su modello cartaceo. "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">17 febbraio 2026</span>
+<span class="data d-md-none d-sm-inline-block">17 feb 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/scadenza-carte-d-identit--cartacee.html">
+                          Scadenza della carta d’identità rilasciata su modello cartaceo. 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          A partire dalla data del 3 agosto 2026 le carte d'identità cartacee cessano di essere valide. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Scadenza della carta d’identità rilasciata su modello cartaceo. '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/scadenza-carte-d-identit--cartacee.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Scadenza della carta d’identità rilasciata su modello cartaceo. }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Avviso agli esercenti di Bar e Ristoranti" class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Avviso agli esercenti di Bar e Ristoranti"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">30 gennaio 2026</span>
+<span class="data d-md-none d-sm-inline-block">30 gen 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Avviso-Bar-e-Ristoranti.html">
+                          Avviso agli esercenti di Bar e Ristoranti
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Nuova direttiva del Ministro dell’Interno e relativa comunicazione della Prefettura di Viterbo
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Avviso agli esercenti di Bar e Ristoranti'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Avviso-Bar-e-Ristoranti.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Avviso agli esercenti di Bar e Ristoranti}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Comunicazione nuovo Conto Corrente Servizio di Tesoreria Comune di Calcata. " class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Comunicazione nuovo Conto Corrente Servizio di Tesoreria Comune di Calcata. "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">07 gennaio 2025</span>
+<span class="data d-md-none d-sm-inline-block">07 gen 2025</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/conto-di-tesoreria.html">
+                          Comunicazione nuovo Conto Corrente Servizio di Tesoreria Comune di Calcata. 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Dal mese di gennaio sarà attivo il nuovo conto di Tesoreria. 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Comunicazione nuovo Conto Corrente Servizio di Tesoreria Comune di Calcata. '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/conto-di-tesoreria.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Comunicazione nuovo Conto Corrente Servizio di Tesoreria Comune di Calcata. }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Avviso prova scritta." class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADICAIAAABJdyC1AAAF/klEQVR4Xu3UUW7cSBZE0dj/qrSzGaA15qSDWSzaULtfU+d8STcjKcAknA+Af4l0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdKBL/KfH/qAfy3v9B+XDs91fG1/5oP7k3+LP8M7/celw3MdX9uf+eD+5N/iz3j7Tt8OPu5teCUdnuv4UHwr/E3ufGB3NrySDs91fCi+Ff4mdz6wOxteSYeHOr6S7edyJ97ZrOV8tOrRjVmf3bDeXZ60edR6dGd2Pt3267g9va+f8uI5PTrN1r7dHHF7uh2s7m9eLdfTby4dHqo/gRefyEW8s1nL+ehi8+lXN2/15cXN5W8MjrKNRynLpVv6/g+/MeuzHy4Gy+39YHV/czE7Bt9cOjzU+ta3X0B9GfXrNm43h1enF71+XWevbl07bh0Xz+Wi18/r6Xl8jq8266+f5Ty79urK+W/90mzt51ufsWbl7eDj3ebcr/ffTTo81PrKt6+/Pov6dRu3m8Or01d9td1s47XtlfvxsD09xyrnwdbN2erOlTubT1+4fDv4uLdZ/er+2dLhieqVb7+Ar9ocXp0effVq8zZe2165Hw/b03Osch5ULzW70Df/8mpT/ewLl28HHzc2x6D07ltKhyfqN//Ddnb+eXVn8+nzdDs4jsp5sFzax2vbK/fjYXt6Ec8/H45bZ7W81pd/OA+WS3tfuHw7+Hi3OU7PevotpcMT9Zv/4e2sBjc3n94OPl4/rX69iNe2V+7Hw/b0Ol6fvo33HdfrOfXrhS9cvh18XG62R9v4baXDE9Urf/UFHP3V4Obm09vBqsbbu9t4bXvlfjxsT6/j9enb+BvqOfcf+4XLt4OPy832aBsv+rOlwxPVe71408fR9vTTnc3H679yLp+xxlXOgzuOW8fFc6m+xlUNLvbH0fn03Jdtjy9sx+fnnMvR69ft7Ozt8u3g43JzPjrKGuuo+rOlw+Ns3+s2rv18dLjYrEdb15s7j1o3b/Xlxatl9cNy9Se9u/z3qdPS09f65uLmcrtZ42G5tPd2vA7ebvpgsTzjp2X1Z0uHx9m+121c+/nocLFZj7YuZj8/6X/eDq6td5cnbR51cbRanvFy+XZTg/Xn+5Zn/F+P/tKj0+xV/7Tc23u7r8HbTfX15+2s+rOlAw/yPb9pHiwdeBD/YfEw6cCD+A+Lh0kHHsR/WDxMOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADBVOgBMlQ4AU6UDwFTpADDVfwGyWJ7T4U/gWwAAAABJRU5ErkJggg==" title="Avviso prova scritta."/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">09 ottobre 2024</span>
+<span class="data d-md-none d-sm-inline-block">09 ott 2024</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/prova-scritta.html">
+                          Avviso prova scritta.
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Concorso pubblico per titoli, esami e prova psico attitudinale per l'assunzione a tempo parziale (18 ore settimanali) e indeterminato di n. 1 posto di funzionario di polizia locale - area dei funzionari (ex. Cat. D) 
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Avviso prova scritta.'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/prova-scritta.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Avviso prova scritta.}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="AVVISO PUBBLICO " class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADICAIAAABJdyC1AAAFmklEQVR4Xu3UUY7jOBZE0dj/qmpnNR/GaNghSpazncAb4Jw/XQadQIHd+QPwfyIdAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCodAKZKB4Cp0gFgqnQAmCod+NzfxdXRTXyyWcvZcm8zW08Pbwf31uur7eYmHp+rdf/ppnpZfqD19DTu43/9b8gPpAOfu3m4217xyWYtZ283x+BqVoO3+v7ivFnudTw+y/ZK2W7WeLbcbk9m95v1lF+SDnzu/tWe+8/K4XV0Pj36enRe1qY+HzrfOsoR63Mbz5tvlXs3++NoPd1+HqU++T3pwOeO97p9snW0XT7ZHK5Ob3p9vi1vbf9WxZ9tvlXu3exvjg7nwbnwG9KBDx3v+3A12H5u43ZzuDq96qvtZhvvba9U/NnmW+Xe1f6qr7abbeTr0oEPHS/16slW386ebA5Xp0c/Hx22g228t71S8Webb5V7V/urvtputpGvSwc+tD7T7ZOtp1yf27jdHG5Oj6OrzbZv473zlaMcsT638fgs2ytlu1njjav9VV9tN9vI16UDH1qf6dWT/dbm5XV6NThOV+fT5cY+3juunJ03y72Ox2fZXinbzRpvXO2v+mq72Ua+Lh34RD3Tq1d73vzzvPvV5uV1ejP4c/qP/NyX7T7eO66U7eYmnjffKveu9ld9td1sI1+XDnzieKbl7awGDzcvbweH5ccu/wdxFe89ubLdVPzVzY2r/VVfbTfbyNelA584nml5O6vBw83L28Gqxtu723jvyZXtpuKvbm5c7a/6arvZRr4uHfhEPdOrV3v0q8HDzcvV4Fxescbnu+fy1vlnz7abir+6uXGzvzk6nAfnwm9IBz5Rz/T1uX24x9H29OXJ5s/1XznHY7n2KufBE09uHZtjdlOe3Ppoc+9mfxytp9vPo9QnvycdeGz7TLdx7eejw/1mPS0PB4c+Pg3eenhx+Qv/8Hbw93ubv89mx+Zmdr9ZT/kl6cBj25e6jWs/Hx3uN+tpud8sv/E/bwf3nt9d/s7mSp/917c2L09my4/tx338r/8N+YF0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKp0AJgqHQCmSgeAqdIBYKr/AFg/iuT9sU4hAAAAAElFTkSuQmCC" title="AVVISO PUBBLICO "/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">30 settembre 2024</span>
+<span class="data d-md-none d-sm-inline-block">30 set 2024</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/consorzio-t.i.ne.ri-avviso-pubblico.html">
+                          AVVISO PUBBLICO 
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Avviso pubblico per la realizzazione del programma supporto nel primo anno di vita del bambino
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'AVVISO PUBBLICO '" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/consorzio-t.i.ne.ri-avviso-pubblico.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">AVVISO PUBBLICO }</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Avviso pubblico - misure di sostegno alla natalità annualità 2024" class="rounded-top img-fluid img-responsive" src="data:image/jpg;base64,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" title="Avviso pubblico - misure di sostegno alla natalità annualità 2024"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">16 agosto 2024</span>
+<span class="data d-md-none d-sm-inline-block">16 ago 2024</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Avviso-pubblico---misure-di-sostegno-alla-natalita--annualita--2024.html">
+                          Avviso pubblico - misure di sostegno alla natalità annualità 2024
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          L'avviso è rivolto ai nuclei familiari in cui è presente un minore di 36 mesi o nei quali avverrà una nascita entro il 31.12.2024.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Avviso pubblico - misure di sostegno alla natalità annualità 2024'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Avviso-pubblico---misure-di-sostegno-alla-natalita--annualita--2024.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Avviso pubblico - misure di sostegno alla natalità annualità 2024}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+</div>
+<div class="row pb-30 justify-content-end">
+<button class="col-xl-4 col-lg-6 btn btn-outline-primary pt-15 pb-15 pl-90 pr-90 mb-30 mt-3 mb-lg-50 full-mb text-button" data-element="load-other-cards" data-focus-mouse="false" id="novita-altre" type="button">
+<span class="">Carica altre novità</span>
+</button>
+</div>
+</div>
+<script>
+  const url = "/.rest/kibernetes/v1/novita/rendered";
+  const query = "";
+  const tipo = "";
+  const total = 43;
+  const actual = 12;
+  const pageSize = 12;
+
+  var pager;
+
+  function getFilters() {
+    const query = document.querySelector('input[name="q"]').value;
+
+    var p = {
+      q: query,
+      tipo: tipo
+    };
+    return p;
+  }
+
+  window.addEventListener('load', function() {
+    const elenco = kibernetes.createObject({selector:'div.novita-elenco'} );
+    btnAltri = kibernetes.createObject({ selector: 'button#novita-altre'});
+
+    pager = kibernetes.createPager( url, elenco, total, pageSize );
+
+    btnAltri.addEventListener( "click", function() {
+      const filters = getFilters();
+      pager.nextPage( filters );
+    });
+
+    elenco.addEventListener( "kib.pagination.lastPageLoaded", function() {
+      btnAltri.hide();
+    }, false);
+  });
+</script>
+<!-- NOVITA TUTTE END -->
+<!-- NOVITA CATEGORIE START -->
+<div class="container mb-30 novitaCategorie">
+<h2 class="title-xxlarge mb-4 mt-5 mb-lg-10">Esplora per categoria</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="/home/novita.html?q=&amp;categoria=003">
+<h3 class="card-title t-primary title-xlarge">
+                  Avvisi
+                </h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CATEGORIE END -->
+<!-- NOVITA CNT AREA END -->
+<!-- FEEDBACK AREA START -->
+<script>
+  window.addEventListener('load', (event) => {
+    kibernetes.createValutazioni({
+    	answer: "",
+    	rating: 0,
+    	page: "/home/novita.html",
+    	urlPageRating: "/.rest/kibernetes/v1/valutazioni"
+    });
+  });
+</script>
+<div class="bg-primary" id="areaFeedback">
+<div class="container">
+<div class="row d-flex justify-content-center bg-primary">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-lg-80 pb-lg-80" id="">
+<div class="card shadow card-wrapper" data-element="feedback">
+<div class="cmp-rating__card-first">
+<div class="card-header border-0">
+<h2 class="title-medium-2-semi-bold mb-0" data-element="feedback-title">
+                  Quanto sono chiare le informazioni su questa pagina?
+                </h2>
+</div>
+<div class="card-body">
+<fieldset class="rating">
+<label class="visually-hidden" for="domanda">Domanda</label>
+<input aria-describedby="altro_lbl" class="visually-hidden" id="domanda" name="domanda" type="text"/>
+<legend class="visually-hidden">Valuta da 1 a 5 stelle la pagina</legend>
+<input id="star5a" name="ratingStar" type="radio" value="5"/>
+<label class="full rating-star" data-element="feedback-rate-5" for="star5a">
+<svg aria-labelledby="first-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="first-star">Valuta 5 stelle su 5</span>
+</label>
+<input id="star4a" name="ratingStar" type="radio" value="4"/>
+<label class="full rating-star" data-element="feedback-rate-4" for="star4a">
+<svg aria-labelledby="second-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="second-star">Valuta 4 stelle su 5</span>
+</label>
+<input id="star3a" name="ratingStar" type="radio" value="3"/>
+<label class="full rating-star" data-element="feedback-rate-3" for="star3a">
+<svg aria-labelledby="third-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="third-star">Valuta 3 stelle su 5</span>
+</label>
+<input id="star2a" name="ratingStar" type="radio" value="2"/>
+<label class="full rating-star" data-element="feedback-rate-2" for="star2a">
+<svg aria-labelledby="fourth-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="fourth-star">Valuta 2 stelle su 5</span>
+</label>
+<input id="star1a" name="ratingStar" type="radio" value="1"/>
+<label class="full rating-star" data-element="feedback-rate-1" for="star1a">
+<svg aria-labelledby="fifth-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="fifth-star">Valuta 1 stelle su 5</span>
+</label>
+</fieldset>
+</div>
+</div>
+<div class="cmp-rating__card-second d-none" data-step="3">
+<div class="card-header border-0 mb-0">
+<h2 class="title-medium-2-bold mb-0" id="rating-feedback">Grazie, il tuo parere ci aiuterà a migliorare il servizio !</h2>
+</div>
+</div>
+<div class="form-rating d-none">
+<div class="d-none" data-step="1">
+<div class="cmp-steps-rating high-rating d-none">
+<fieldset class="question" data-element="feedback-rating-positive">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                          Quali sono stati gli aspetti che hai preferito?
+                        </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-1" name="answer" type="radio" value="4"/>
+<label data-element="feedback-rating-answer" for="radio-high-1">Le indicazioni erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-2" name="answer" type="radio" value="5"/>
+<label data-element="feedback-rating-answer" for="radio-high-2">Le indicazioni erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-3" name="answer" type="radio" value="6"/>
+<label data-element="feedback-rating-answer" for="radio-high-3">Capivo sempre che stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-4" name="answer" type="radio" value="7"/>
+<label data-element="feedback-rating-answer" for="radio-high-4">Non ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-5" name="answer" type="radio" value="7"/>
+<label for="radio-high-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+<div class="cmp-steps-rating low-rating d-none">
+<fieldset class="question" data-element="feedback-rating-negative">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                          Dove hai incontrato le maggiori difficoltà?
+                        </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-1" name="answer" type="radio" value="0"/>
+<label data-element="feedback-rating-answer" for="radio-low-1">A volte le indicazioni non erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-2" name="answer" type="radio" value="1"/>
+<label data-element="feedback-rating-answer" for="radio-low-2">A volte le indicazioni non erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-3" name="answer" type="radio" value="2"/>
+<label data-element="feedback-rating-answer" for="radio-low-3">A volte non capivo se stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-4" name="answer" type="radio" value="3"/>
+<label data-element="feedback-rating-answer" for="radio-low-4">Ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-5" name="answer" type="radio" value="3"/>
+<label for="radio-low-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-none" data-step="2">
+<div class="cmp-steps-rating">
+<fieldset>
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow mb-5">
+<legend class="d-block d-lg-inline">
+                          Vuoi aggiungere altri dettagli?
+                        </legend>
+<span class="step">2/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="form-group">
+<label for="altro">Dettaglio</label>
+<input aria-describedby="altro_lbl" class="form-control" data-element="feedback-input-text" id="altro" maxlength="200" name="altro" type="text"/>
+<small class="form-text" id="altro_lbl">Inserire massimo 200 caratteri</small>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow">
+<button class="btn btn-outline-primary fw-bold me-4 btn-back" type="button">Indietro</button>
+<button class="btn btn-primary fw-bold btn-next" form="rating" type="submit">Avanti</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- FEEDBACK AREA END -->
+<!-- CONTATTA AREA START -->
+<div class="bg-grey-card shadow-contacts">
+<div class="container">
+<div class="row d-flex justify-content-center p-contacts">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" href="/home/FAQ.html">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="https://servizi.comune.calcata.vt.it/ServiziOnLine/Assistenza/Assistenza.aspx">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" href="tel:(+39) 0761.587021">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il numero</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://servizi.comune.calcata.vt.it/ServiziOnLine/Appuntamenti/Appuntamento.aspx">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota appuntamento</span>
+</a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in Città</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" data-element="report-inefficiency" href="https://servizi.comune.calcata.vt.it/ServiziOnLine/Segnalazioni/NuovaSegnalazione">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CONTATTA AREA END -->
+</main>
+<footer class="it-footer" id="footer">
+<!-- FOOTER AREA START -->
+<div class="it-footer-main">
+<div class="container">
+<!-- FOOTER_LOGO AREA START -->
+<div class="row">
+<div class="col-12 footer-items-wrapper logo-wrapper">
+<a aria-label="Unione Europea (Collegamento esterno - Apre su nuova scheda)" class="footerLogo-0-2-82 footer-logo" href="https://ec.europa.eu/info/index_it" rel="noreferrer" target="_blank">
+<img alt="Unione Europea" height="56px" loading="lazy" src="/dam/jcr:44ed0014-9d11-4efd-be05-de00d8435c93/logo-eu-inverted.svg" width="178px"/>
+</a>
+<div class="it-brand-wrapper">
+<a href="/home.html">
+<img alt="Comune di Calcata" loading="lazy" src="/.imaging/mte/kibernetes/stemmaFooter/dam/icons/loghi-statici/Stemma-Calcata.png/jcr:content/Logo%20Calcata~2024-02-14-14-40-25-997~cache.webp"/>
+<div class="it-brand-text">
+<h2 class="no_toc">Comune di Calcata</h2>
+<h3 class="no_toc d-none d-md-block"></h3>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- FOOTER_LOGO AREA END -->
+<!-- FOOTER_AGID AREA START -->
+<div class="row mv">
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Amministrazione</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/amministrazione/organi_politici.html">Organi di governo</a>
+</li>
+<li>
+<a href="/home/amministrazione/aree_amministrative.html">Aree amministrative</a>
+</li>
+<li>
+<a href="/home/amministrazione/uffici.html">Uffici</a>
+</li>
+<li>
+<a href="/home/amministrazione/politici.html">Politici</a>
+</li>
+<li>
+<a href="/home/amministrazione/personale.html">Personale Amministrativo</a>
+</li>
+<li>
+<a href="/home/amministrazione/documenti.html">Documenti e Dati</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6 footer-items-wrapper">
+<h3 class="footer-heading-title">Categorie di servizio</h3>
+<div class="row">
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/105">Catasto e urbanistica</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/106">Anagrafe e stato civile</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/113">Autorizzazioni</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/108">Giustizia e sicurezza pubblica</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/101">Educazione e formazione</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/111">Ambiente</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/109">Tributi, finanze e contravvenzioni</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/114">Appalti pubblici</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/112">Imprese e commercio</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Novità</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/novita.html?categoria=/TipiNotizia/003">Avvisi</a>
+</li>
+</ul>
+<h3 class="footer-heading-title">Vivere il comune</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/vivere/luoghi.html">Luoghi</a>
+</li>
+<li>
+<a href="/home/vivere/eventi.html">Eventi</a>
+</li>
+</ul>
+</div>
+</div>
+<!-- FOOTER_AGID AREA END -->
+<!-- FOOTER_CONTACTS AREA START -->
+<div class="row pt-30 pb-30 mv">
+<div class="col-md-9 footer-items-wrapper">
+<h3 class="footer-heading-title">Contatti</h3>
+<div class="row">
+<!-- FOOTER RECAPITO_COMPONENT START -->
+<div class="col-md-4 footer-items-wrapper">
+<p class="footer-info mb-0">Piazza Risorgimento, 1, 01030 - Calcata (VT)</p>
+<ul class="footer-list link-list clearfix">
+<li class="footer-info">Tel. <a href="tel:0761587021" style="display: inline;" title="tel:0761587021">0761587021</a></li>
+<li class="footer-info">Fax <a href="fax:0761587771" style="display: inline;" title="0761587771">0761587771</a></li>
+<li class="footer-info">E-mail <a href="mailto:amministrazione@comunecalcata.it" style="display: inline;" title="amministrazione@comunecalcata.it">amministrazione@comunecalcata.it</a></li>
+<li class="footer-info">PEC <a href="mailto:protocollo@pec.comunecalcata.it" style="display: inline;" title="protocollo@pec.comunecalcata.it">protocollo@pec.comunecalcata.it</a></li>
+</ul>
+<div>Codice Fiscale / P.IVA 00236190567</div>
+</div>
+<!-- FOOTER RECAPITO_COMPONENT END -->
+<!-- FOOTER SPECIAL START -->
+<div class="col-md-4 footer-items-wrapper">
+<ul class="footer-list link-list clearfix">
+<li>
+<a class="list-item" data-element="faq" href="/home/FAQ.html">
+<span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="https://servizi.comune.calcata.vt.it/ServiziOnLine/Assistenza/Assistenza.aspx">
+<span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://servizi.comune.calcata.vt.it/ServiziOnLine/Appuntamenti/Appuntamento.aspx">
+<span>Prenota appuntamento</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="report-inefficiency" href="https://servizi.comune.calcata.vt.it/ServiziOnLine/Segnalazioni/NuovaSegnalazione">
+<span>Segnala disservizio</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- FOOTER SPECIAL END -->
+<!-- FOOTERLINKS COMPONENT START -->
+<div class="col-md-4 footer-items-wrapper">
+<ul class="footer-list">
+<li>
+<a href="https://servizi.comune.calcata.vt.it/ServiziOnLine/Istanze/landingIstanza?Id=2" title="Amministrazione trasparente">Amministrazione trasparente</a>
+</li>
+<li>
+<a data-element="privacy-policy-link" href="/home/info/privacy-policy.html" title="Informativa privacy">Informativa privacy</a>
+</li>
+<li>
+<a data-element="legal-notes" href="/home/info/note-legali.html" title="Note legali">Note legali</a>
+</li>
+<li>
+<a data-element="accessibility-link" href="https://form.agid.gov.it/c_b388/Sito_web_istituzionale_–_Comune_di_Calcata/dichiarazione" title="Dichiarazione di accessibilità">Dichiarazione di accessibilità</a>
+</li>
+<li>
+<a href="/home/Area-riservata.html" title="Area riservata">Area riservata</a>
+</li>
+<li>
+<a href="/home/info/Miglioramento.html" title="Piano di Miglioramento del sito">Piano di Miglioramento del sito</a>
+</li>
+</ul>
+</div>
+<!-- FOOTERLINKS COMPONENT END -->
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Seguici su</h3>
+<div class="row">
+<!-- FOOTER_SOCIAL COMPONENT START -->
+<div class="col-12 footer-items-wrapper">
+<ul class="list-inline text-left social">
+</ul>
+</div>
+<!-- FOOTER_SOCIAL COMPONENT END -->
+<!-- FOOTER_IMAGE COMPONENT START -->
+<div class="image-responsive">
+<div class="image-wrapper">
+<a href="https://designers.italia.it/" title="https://designers.italia.it/">
+<img alt="Logo AGID Agenzia per l'Italia Digitale" class="" height="50" loading="lazy" src="/dam/jcr:9d0e542f-1181-4860-8869-963023b4b88b/Logo%20AGID%20Agenzia%20per%20l&amp;%23039;Italia%20Digitale.svg" style="max-width: 100%" title="Linee guida di design per la PA" width="400"/>
+</a>
+<div class="text-left">
+        https://designers.italia.it/
+      </div>
+</div>
+</div>
+<!-- FOOTER_IMAGE COMPONENT END -->
+</div>
+</div>
+</div>
+<!-- FOOTER_CONTACTS AREA END -->
+</div>
+</div>
+<div class="it-footer-small-prints clearfix">
+<div class="container">
+<!-- FOOTER_LEGAL AREA START -->
+<!--<h3 class="sr-only">Sezione Link Utili</h3>-->
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row">
+<li class="list-inline-item">
+<a class="page" href="/home/info/sitemap.html" title="Mappa del sito">Mappa del sito <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/cookies.html" title="Preferenze cookie">Preferenze cookie <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/siti-tematici.html" title="Elenco Siti Tematici">Elenco Siti Tematici <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/credits.html" title="Credits">Credits <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" data-element="privacy-policy-link" href="/home/info/privacy-policy.html" title="Privacy">Privacy <span class="Icon-link"></span></a>
+</li>
+</ul>
+<!-- FOOTER_LEGAL AREA END -->
+</div>
+</div>
+<!-- FOOTER AREA END -->
+</footer>
+<!-- RICERCA MODALE START -->
+<div aria-hidden="true" aria-labelledby="header-modal-search-title" class="modal fade search-modal bs-is-fixed" data-focus-mouse="false" id="header-modal-search" role="dialog" tabindex="-1">
+<div class="modal-dialog modal-dialog-lg m-0" role="document">
+<div class="modal-content perfect-scrollbar">
+<div class="modal-body">
+<form action="/home/info/risultati-ricerca.html" method="get">
+<div class="container">
+<div class="row variable-gutters">
+<div class="col">
+<div class="modal-title">
+<button aria-label="Chiudi" class="search-link d-md-none" data-bs-target="#header-modal-search" data-bs-toggle="modal" type="button">
+<svg class="icon icon-md">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-left-circle"></use>
+</svg>
+</button>
+<h2 id="header-modal-search-title">Cerca</h2>
+<button aria-label="Chiudi" class="search-link d-none d-md-block" data-bs-target="#header-modal-search" data-bs-toggle="modal" data-focus-mouse="false" type="button">
+<svg class="icon icon-md">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+<div class="form-group autocomplete-wrapper">
+<label class="visually-hidden" for="searchPhrase">Cerca</label>
+<span aria-hidden="true" class="autocomplete-icon">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+<input class="autocomplete ps-5" data-focus-mouse="false" id="searchPhrase" name="searchPhrase" placeholder="cerca" type="search"/>
+<button class="btn btn-primary" type="submit">
+<span class="">Cerca</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</form>
+</div>
+<div class="modal-footer">
+</div>
+</div>
+</div>
+</div>
+<!-- RICERCA MODALE END -->
+<!-- SCRIPTS AT END START -->
+<script async="" defer="" src="/.resources/kibernetes/webresources/js/bootstrap-italia.bundle.min~1985-10-26-08-15-00-000~cache.js"></script>
+<script async="" defer="" src="/.resources/kibernetes/webresources/js/kibernetes-bundle.min~2023-04-14-14-19-22-000~cache.js"></script>
+<!-- SCRIPTS AT END END -->
+<!-- START Modal -->
+<!-- END Modal -->
+<a aria-label="Torna su" class="back-to-top" data-bs-toggle="backtotop" href="#" id="torna">
+<svg class="icon icon-light">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-up"></use>
+</svg>
+</a>
+</body>
+</html>

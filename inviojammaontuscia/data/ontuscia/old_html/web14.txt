@@ -1,0 +1,2314 @@
+
+<!DOCTYPE html>
+
+<!--[if IE 8]><html class="no-js ie89 ie8" xml:lang="it" lang="it"><![endif]-->
+<!--[if IE 9]><html class="no-js ie89 ie9" xml:lang="it" lang="it"><![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!-->
+<html class="no-js" lang="it" xml:lang="it">
+<!--<![endif]-->
+<head>
+<script>
+    window['ga-disable-MEASUREMENT_ID'] = true;
+  </script>
+<!-- HTMLHEADER START -->
+<title>Comune di Fabrica di Roma - Novità</title>
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="Le novità del tuo Comune" name="description"/>
+<meta content="" name="keywords"/>
+<!-- facebook -->
+<meta content="article" property="og:type">
+<meta content="" property="article:publisher">
+<meta content="Novità" property="og:title">
+<meta content="Le novità del tuo Comune" property="og:description">
+<meta content="http://www.comune.fabricadiroma.vt.it/home/novita.html" property="og:url">
+<meta content="http://www.comune.fabricadiroma.vt.it/dam/jcr:b239104e-91bd-43fa-8b72-9d46e1e32e1e/Fabrica%20di%20Roma.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="2025-07-23T11:31:29.216+02:00" property="article:published_time"/>
+<meta content="2026-02-06T10:38:26.473+01:00" property="article:modified_time"/>
+<!-- facebook -->
+<!-- twitter -->
+<meta content="summary" name="twitter:card"/>
+<meta content="Novità" name="twitter:title"/>
+<meta content="http://www.comune.fabricadiroma.vt.it/home/novita.html" name="twitter:url"/>
+<!-- twitter -->
+<!-- THEME_COLOR definito come meta e nel manifest.json -->
+<meta content="#FFFFFF" name="theme-color"/>
+<link href="/.resources/kibernetes/webresources/manifest.json" rel="manifest"/>
+<link href="/.imaging/mte/kibernetes/stemma/dam/icons/loghi-statici/Logo-Fabrica-di-Roma.webp/jcr:content/Logo%20Fabrica%20di%20Roma~2024-01-08-15-19-28-261~cache.webp" rel="apple-touch-icon"/>
+<!-- CSS definiti nella pagina HIGH priority -->
+<!-- -->
+<!-- CSS definiti nel tema del sito -->
+<link fetchpriority="high" href="/.resources/kibernetes/webresources/css/kibernetes-bootstrap-italia.min~2026-03-23-15-04-36-730~cache.css" rel="stylesheet"/>
+<link as="style" fetchpriority="low" href="/.resources/kibernetes/webresources/css/style.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/custom/resources/custom~2022-12-07-11-02-31-000~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/custom/resources/istance~2022-08-24-15-36-46-000~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="/.resources/kibernetes/webresources/libs/Oct8ne/Oct8ne~2024-01-17-10-12-13-345~cache.css" onload="this.rel='stylesheet'" rel="preload"/>
+<link as="style" fetchpriority="low" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" onload="this.rel='stylesheet'" rel="preload"/>
+<!-- -->
+<!-- CSS definiti nella pagina LOW priority -->
+<!-- -->
+<!-- JS definiti nel tema del sito -->
+<!-- -->
+<!-- JS definiti nella pagina -->
+<!-- -->
+<link href="/dam/icons/favicon.ico" rel="shortcut icon" type="image/ico">
+<style media="screen, print">
+/* titillium-web-300 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 300;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-300italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 300;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-300italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-regular - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-regular.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-700 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-700italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-600 - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: normal;
+font-weight: 600;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* titillium-web-600italic - latin-ext_latin */
+@font-face {
+font-family: 'Titillium Web';
+font-style: italic;
+font-weight: 600;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Titillium_Web/titillium-web-v10-latin-ext_latin-600italic.svg#TitilliumWeb') format('svg'); /* Legacy iOS */
+}
+/* Lora:400,700 */
+/* lora-regular - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-regular.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-700 - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-italic - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-italic.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* lora-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Lora';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Lora/lora-v20-latin-ext_latin-700italic.svg#Lora') format('svg'); /* Legacy iOS */
+}
+/* Roboto+Mono:400,700 */
+/* roboto-mono-regular - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-regular.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-700 - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-italic - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: italic;
+font-weight: 400;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-italic.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+/* roboto-mono-700italic - latin-ext_latin */
+@font-face {
+font-family: 'Roboto Mono';
+font-style: italic;
+font-weight: 700;
+font-display: swap;
+src: url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.eot'); /* IE9 Compat Modes */
+src: local(''),
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.woff2') format('woff2'), /* Super Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.woff') format('woff'), /* Modern Browsers */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.ttf') format('truetype'), /* Safari, Android, iOS */
+url('/.resources/kibernetes/webresources/fonts/Roboto_Mono/roboto-mono-v13-latin-ext_latin-700italic.svg#RobotoMono') format('svg'); /* Legacy iOS */
+}
+</style>
+<!-- HTMLHEADER END -->
+</link></meta></meta></meta></meta></meta></head>
+<body class="" id="ente_generico">
+<section aria-live="polite" class="kib-cookiebar cookiebar fade neutral-1-bg d-none" style="display:none" tabindex="-1">
+<p class="white-color">
+    Questo sito utilizza cookie tecnici necessari e funzionali alla navigazione. Per assicurare agli utenti la migliore esperienza di navigazione, potremmo utilizzare cookie analytics per monitorare l’utilizzo del nostro sito con Google Analytics.<br/>Se clicchi su "Rifiuta" non verranno installati cookie diversi da quelli tecnici. Cliccando su "Accetta" esprimi il tuo consenso all'uso di cookie per tutte le predette finalità.
+      <br/>Potrai sempre modificare la scelta fatta cliccando su <a class="font-weight-bold link-underline text-white" href="/home/info/cookies.html">Preferenze cookie</a>.
+      <br/>Per maggiori informazioni consulta <a class="font-weight-bold link-underline text-white" href="/home/info/informativa-privacy.html">l'informativa sulla privacy</a>.
+  </p>
+<div class="cookiebar-buttons">
+<button class="cookiebar-btn border border-white ms-0 w-100" href="#" onclick="cookieBar.cookieRefused();">
+<svg class="icon icon-white">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close"></use>
+</svg>Rifiuta <span class="sr-only">i cookie</span>
+</button>
+<button class="cookiebar-btn cookiebar-confirm border border-white ms-0 mt-2 w-100" onclick="cookieBar.cookieAccepted();">
+<svg class="icon icon-white">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-check"></use>
+</svg>Accetta <span class="sr-only">i cookie</span>
+</button>
+</div>
+</section>
+<script>
+  var cookieBar;
+  window.addEventListener('load', function() {
+    const ga = '';
+    const wai = 'Kj0dmkx3nL';
+    const at = '';
+    cookieBar = kibernetes.manageCookieBar('section.kib-cookiebar',ga,wai,at);
+  });
+</script>
+<div class="skiplink">
+<a class="visually-hidden-focusable" href="#main">Vai al contenuto</a>
+<a class="visually-hidden-focusable" href="#menu">accedi al menu</a>
+<a class="visually-hidden-focusable" href="#footer">footer.enter</a>
+</div>
+<!-- HEADER AREA START -->
+<header class="it-header-wrapper it-header-sticky" data-bs-position-type="fixed" data-bs-sticky-class-name="is-sticky" data-bs-target="#header-nav-wrapper" data-bs-toggle="sticky">
+<!-- HEADER_BANNER START -->
+<div class="it-header-slim-wrapper" id="header-slim">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<a class="d-none d-lg-block navbar-brand" href="https://www.regione.lazio.it/" title="Regione Lazio">
+              Regione Lazio
+            </a>
+<div class="nav-mobile">
+<nav>
+<a aria-controls="menu-principale" aria-expanded="false" class="it-opener d-lg-none" data-toggle="collapse" href="#menu-principale" role="button">
+<span>
+                    Regione Lazio
+                  </span>
+</a>
+</nav>
+</div>
+<div class="header-slim-right-zone">
+<a class="btn btn-primary btn-icon btn-full d-none" data-element="personal-area-login" data-focus-mouse="false" href="https://servizi.comune.fabricadiroma.vt.it/Account/Profile" id="loginLink" title="Accedi all'area personale">
+<span aria-hidden="true" class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-user"></use>
+</svg>
+</span>
+<span class="d-none d-lg-block" id="nomeUtente">Accedi all'area personale</span>
+<style>
+                   #divMegamenu {
+                     z-index: 4;
+                   }
+                   #userMenu {
+                     background: #f5f6f7;
+                     padding-top: 9px;
+                     margin: -8px -0px -8px -6px;
+                   }
+                   #userMenu a.list-item:hover {
+                     text-decoration: underline !important;
+                     color: inherit !important;
+                   }
+                 </style>
+<script>
+                    function logoutUser() {
+                      window.sessionStorage.removeItem('mvInfo');
+                      window.location.href = "https://servizi.comune.fabricadiroma.vt.it/Account/Logout";
+                    }
+                    window.addEventListener('load',function() {
+                      var ll = document.getElementById("loginLink");
+                      var mi = window.sessionStorage.getItem('mvInfo');
+                      if (mi) {
+                        var mvInfo = JSON.parse(mi);
+                        var nu = document.getElementById("nomeUtente");
+                        nu.textContent = mvInfo.nomeUtente;
+
+                        var p = ll.parentElement;
+
+                        var link = document.createElement("link");
+                        link.type = 'text/css';
+                        link.rel = 'stylesheet';
+                        link.href = mvInfo.mainCss.replace("http://","https://");
+                        //p.appendChild( link );
+
+                        var div = document.createElement("div");
+                        div.innerHTML = atob(mvInfo.menuUtente);
+                        divMU = div.firstChild;
+                        divMU.classList.remove("d-none");
+                        divMU.querySelectorAll('div.avatar img').forEach(n => {
+                          n.src = "https://servizi.comune.fabricadiroma.vt.it/img/SPID/spid-ico-circle-bb.svg";
+                        });
+                        divMU.querySelectorAll('use[href*="/bootstrap-italia/dist/svg/sprites.svg#"]').forEach(n => {
+                           var x = n.getAttribute("href").replace("\/bootstrap-italia\/dist\/svg\/sprites\.svg#", "/.resources/kibernetes/webresources/svg/sprites.svg#");
+                           n.setAttribute("href",x);
+                        });
+                        divMU.querySelectorAll('a[href*="/"]').forEach(n => {
+                          n.href = n.href.replace(n.origin, "https://servizi.comune.fabricadiroma.vt.it");
+                        });
+
+                        p.appendChild( divMU );
+                      } else {
+                        ll.classList.remove("d-none");
+                      }
+                    });
+                  </script>
+</a>
+<div id="loginMegaMenu"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- HEADER_BANNER END -->
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper theme-light" id="header-center">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="/home.html">
+<img alt="Comune di Fabrica di Roma" fetchpriority="high" height="82px" src="/.imaging/mte/kibernetes/stemma/dam/icons/loghi-statici/Logo-Fabrica-di-Roma.webp/jcr:content/Logo%20Fabrica%20di%20Roma~2024-01-08-15-19-28-261~cache.webp" width="82px"/>
+<div class="it-brand-text">
+<h2 class="no_toc">Comune di Fabrica di Roma</h2>
+<h3 class="no_toc d-none d-md-block"></h3>
+</div>
+</a>
+</div>
+<div class="it-right-zone">
+<div class="it-socials d-none d-md-flex">
+<span>Seguici su</span>
+<ul>
+<li class="">
+<a aria-label="Facebook" class="" href="https://www.facebook.com/comunedifabricadiroma/" target="_blank" title="Facebook">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-facebook"></use>
+</svg>
+</a>
+</li>
+<li class="">
+<a aria-label="Whatsapp" class="" href="https://www.whatsapp.com/channel/0029Va9Cxei0gcfJeYq0Cw1p?fbclid=IwAR33fcO6VVNduCDTBj9xp2H-ZuWc-xp2ihO7OmCMvntGEQetYeIPD1opHiw" target="_blank" title="Whatsapp">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-whatsapp"></use>
+</svg>
+</a>
+</li>
+<li class="">
+<a aria-label="Youtube" class="" href="https://www.youtube.com/channel/UC7--b89mwD60FC0zh6AfgUA" target="_blank" title="Youtube">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-youtube"></use>
+</svg>
+</a>
+</li>
+</ul>
+</div>
+<div class="it-search-wrapper">
+<span class="d-none d-md-block">Cerca</span>
+<button aria-label="Cerca nel sito" class="search-link" data-bs-target="#header-modal-search" data-bs-toggle="modal" data-focus-mouse="false" type="button">
+<span class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper" id="header-nav-wrapper">
+<div class="container" id="menu">
+<div class="row">
+<div class="col-12">
+<!-- AREA_HEADER_MENU START -->
+<nav aria-label="Navigazione principale" class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav1" aria-expanded="false" aria-label="Mostra/Nasconde la navigazione" class="custom-navbar-toggler" data-bs-target="#nav1" data-bs-toggle="navbarcollapsible" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav1" style="display: none;">
+<div class="overlay" style="display: none;"></div>
+<div class="close-div">
+<button class="btn close-menu" type="button">
+<span class="visually-hidden">Chiudi</span>
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+<div class="menu-wrapper">
+<ul class="navbar-nav" data-element="main-navigation">
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="management" href="/home/amministrazione.html">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="news" href="/home/novita.html">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="all-services" href="/home/servizi.html">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" class="nav-link" data-element="live" href="/home/vivere.html">
+<span>Vivere il Comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-secondary">
+<li class="nav-item">
+<a class="nav-link" href="/home/info/argomenti/001.html">
+            Accesso all'informazione
+          </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-element="all-topics" href="/home/info/argomenti.html">
+<span class="font-weight-bold">Tutti gli argomenti...</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-nav-auth d-sm-none">
+<li class="nav-item">
+<a class="nav-link" data-element="personal-area-login" data-focus-mouse="false" href="https://servizi.comune.fabricadiroma.vt.it/Account/Profile" target="_blank" title="Accedi all'area personale">
+<span>Accedi all'area personale</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<!-- AREA_HEADER_MENU END -->
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- HEADER AREA END -->
+<main id="main">
+<!-- AREA_BREADCRUMBS START -->
+<div class="container">
+<div class="row">
+<div class="col-12 col-lg-10">
+<div class="cmp-breadcrumbs" role="navigation">
+<nav aria-label="breadcrumb" class="breadcrumb-container">
+<ol class="breadcrumb p-0" data-element="breadcrumb">
+<li class="breadcrumb-item"><a href="/home.html">Home</a><span class="separator">/</span></li>
+<li class="breadcrumb-item active">Novità</li>
+</ol>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<!-- AREA_BREADCRUMBS END -->
+<!-- EVIDENCE AREA START -->
+<div class="section py-0" id="areaEvidence">
+<div class="section-content">
+<div class="container">
+<div class="row">
+<div class="col-12">
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- EVIDENCE AREA END -->
+<!-- NOVITA CNT AREA START -->
+<!-- CONTENT AREA START -->
+<div class="container mb-30">
+<div class="row">
+<div class="col-lg-8 px-lg-4 py-lg-2">
+<!-- CONTENT_INTRO_LEFT AREA START -->
+<h1 data-element="page-name">Novità</h1>
+<p>Le novità del tuo Comune</p>
+<!-- CONTENT_INTRO_LEFT AREA END -->
+</div>
+<div class="col-lg-3 offset-lg-1">
+<!-- CONTENT_INTRO_RIGHT AREA START -->
+<!-- SOCIAL AREA START -->
+<div class="row">
+<div class="col-4 dropdown d-inline">
+<button aria-expanded="false" aria-haspopup="true" class="btn btn-dropdown dropdown-toggle text-decoration-underline d-inline-flex align-items-center fs-0" data-bs-target="dropdown-actions" data-bs-toggle="dropdown" id="shareActions" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-share"></use>
+</svg>
+<small>Condividi</small>
+</button>
+<div aria-labelledby="shareActions" class="dropdown-menu shadow-lg" id="dropdown-actions" style="position: absolute; transform: translate3d(0px, -210px, 0px); top: 0px; left: 0px; will-change: transform;" x-placement="top-start">
+<div class="link-list-wrapper">
+<ul class="link-list">
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="facebook" onclick="kibernetes.share(document.location.href,document.title,'facebook');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-facebook"></use>
+</svg>facebook
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="twitter" onclick="kibernetes.share(document.location.href,document.title,'twitter');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-twitter"></use>
+</svg>twitter
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="linkedin" onclick="kibernetes.share(document.location.href,document.title,'linkedin');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-linkedin"></use>
+</svg>linkedin
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="whatsapp" onclick="kibernetes.share(document.location.href,document.title,'whatsapp');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-whatsapp"></use>
+</svg>whatsapp
+    </a>
+</li>
+<li class="home">
+<a class="text-capitalize text-decoration-none ps-2" data-service="telegram" onclick="kibernetes.share(document.location.href,document.title,'telegram');return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-telegram"></use>
+</svg>telegram
+    </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-8 dropdown d-inline">
+<button aria-expanded="false" aria-haspopup="true" class="btn btn-dropdown dropdown-toggle text-decoration-underline d-inline-flex align-items-center fs-0" data-bs-target="dropdown-actions" data-bs-toggle="dropdown" id="execActions" type="button">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-more-items"></use>
+</svg>
+<small>Azioni</small>
+</button>
+<div aria-labelledby="execActions" class="dropdown-menu shadow-lg" id="dropdown-actions" style="position: absolute; transform: translate3d(0px, -210px, 0px); top: 0px; left: 0px; will-change: transform;" x-placement="top-start">
+<div class="link-list-wrapper">
+<ul class="link-list addthis_share_toolbox addthis_toolbox addthis_default_style addthis_32x32_style">
+<li class="">
+<a class="text-capitalize text-decoration-none ps-2" data-service="print" onclick="window.print();return null;">
+<svg class="icon icon-sm me-2">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-print"></use>
+</svg>Stampa
+      </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- SOCIAL AREA END -->
+<!-- CONTENT_INTRO_RIGHT AREA END -->
+</div>
+</div>
+</div>
+<!-- NOVITA IN EVIDENZA START -->
+<div class="bg-grey-card pb-30 novitaInEvidenza">
+<div class="container">
+<h2 class="title-xxlarge mb-4 mt-5 mb-lg-10">In evidenza</h2>
+<div class="row g-4">
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="APERTURE STRAORDINARIE PER RILASCIO C.I.E. SU PRENOTAZIONE" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2026/Febbraio/images.png/jcr:content/images~2026-02-06-09-07-05-576~cache.png" title="APERTURE STRAORDINARIE PER RILASCIO C.I.E. SU PRENOTAZIONE"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">30 aprile 2026</span>
+<span class="data d-md-none d-sm-inline-block">30 apr 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/APERTURE-STRAORDINARIE-PER-RILASCIO-C.I.E.-SU-PRENOTAZIONE.html">
+                          APERTURE STRAORDINARIE PER RILASCIO C.I.E. SU PRENOTAZIONE
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Dal giorno 04 agosto 2026, le carte di identità in formato cartaceo non avranno più valore
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'APERTURE STRAORDINARIE PER RILASCIO C.I.E. SU PRENOTAZIONE'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/APERTURE-STRAORDINARIE-PER-RILASCIO-C.I.E.-SU-PRENOTAZIONE.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">APERTURE STRAORDINARIE PER RILASCIO C.I.E. SU PRENOTAZIONE}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Acquisto della cittadinanza italiana di straniero nato in Italia" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2026/Marzo/download.jpg/jcr:content/download~2026-03-10-11-02-47-505~cache.jpg" title="Acquisto della cittadinanza italiana di straniero nato in Italia"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">10 marzo 2026</span>
+<span class="data d-md-none d-sm-inline-block">10 mar 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Acquisto-della-cittadinanza-italiana-di-straniero-nato-in-Italia.html">
+                          Acquisto della cittadinanza italiana di straniero nato in Italia
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Istanza per rendere dichiarazione di voler acquistare la cittadinanza italiana da parte dello straniero nato in Italia e che vi ha risieduto legalmente senza interruzioni fino al raggiungimento della maggiore età
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Acquisto della cittadinanza italiana di straniero nato in Italia'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Acquisto-della-cittadinanza-italiana-di-straniero-nato-in-Italia.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Acquisto della cittadinanza italiana di straniero nato in Italia}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Riapertura ai visitatori dell'Abbazia di Santa Maria in Falleri" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2025/Marzo/Screenshot-2025-03-18-092459.png/jcr:content/Screenshot%202025-03-18%20092459~2025-03-18-08-25-58-303~cache.png" title="Riapertura ai visitatori dell'Abbazia di Santa Maria in Falleri"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">04 marzo 2026</span>
+<span class="data d-md-none d-sm-inline-block">04 mar 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Riapertura-ai-visitatori-dell-Abbazia-di-Santa-Maria-in-Falleri.html">
+                          Riapertura ai visitatori dell'Abbazia di Santa Maria in Falleri
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Da sabato 25 Aprile 2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Riapertura ai visitatori dell'Abbazia di Santa Maria in Falleri'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Riapertura-ai-visitatori-dell-Abbazia-di-Santa-Maria-in-Falleri.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Riapertura ai visitatori dell'Abbazia di Santa Maria in Falleri}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Nuovo Orario Ufficio Anagrafe" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2024/Dicembre/img-223069-O-29-1376-0-0-bea5731c37ebe48c5a7c234ec18a4867.jpg/jcr:content/img-223069-O-29-1376-0-0-bea5731c37ebe48c5a7c234ec18a4867~2024-12-12-11-38-09-068~cache.jpg" title="Nuovo Orario Ufficio Anagrafe"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">16 gennaio 2026</span>
+<span class="data d-md-none d-sm-inline-block">16 gen 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Orario-Ufficio-Anagrafe-dal-primo-gennaio-2025.html">
+                          Nuovo Orario Ufficio Anagrafe
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Nuova organizzazione orario apertura Ufficio Anagrafe
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Nuovo Orario Ufficio Anagrafe'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Orario-Ufficio-Anagrafe-dal-primo-gennaio-2025.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Nuovo Orario Ufficio Anagrafe}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Bando per l'assegnazione dei contributi per la fornitura gratuita di libri di testo a.s. 2025/2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/immagini/educazione-e-formazione/scuola.2.jpg/jcr:content/scuola.2~2022-12-13-12-10-45-519~cache.jpg" title="Bando per l'assegnazione dei contributi per la fornitura gratuita di libri di testo a.s. 2025/2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">18 luglio 2025</span>
+<span class="data d-md-none d-sm-inline-block">18 lug 2025</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/bando-assegnazione-contributi-fornitura-gratuita-libri-di-testo-as-2023-2024.html">
+                          Bando per l'assegnazione dei contributi per la fornitura gratuita di libri di testo a.s. 2025/2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Bando per l'assegnazione dei contributi per la fornitura gratuita, totale o parziale, di libri di testo, dizionari, libri di lettura scolastici, sussidi didattici digitali e notebook.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Bando per l'assegnazione dei contributi per la fornitura gratuita di libri di testo a.s. 2025/2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/bando-assegnazione-contributi-fornitura-gratuita-libri-di-testo-as-2023-2024.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Bando per l'assegnazione dei contributi per la fornitura gratuita di libri di testo a.s. 2025/2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Informazioni su Bandi, Avvisi Pubblici e Graduatorie aggiornate del Consorzio Tineri" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/immagini/educazione-e-formazione/istockphoto-1254709312-612x612.png/jcr:content/istockphoto-1254709312-612x612~2024-06-04-09-33-44-947~cache.png" title="Informazioni su Bandi, Avvisi Pubblici e Graduatorie aggiornate del Consorzio Tineri"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">28 maggio 2025</span>
+<span class="data d-md-none d-sm-inline-block">28 mag 2025</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Informazioni-su-Bandi--Avvisi-Pubblici-e-Graduatorie-aggiornate-del-Consorzio-Tineri.html">
+                          Informazioni su Bandi, Avvisi Pubblici e Graduatorie aggiornate del Consorzio Tineri
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Link al sito del Distretto Sociale VT5 con tutte le info
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Informazioni su Bandi, Avvisi Pubblici e Graduatorie aggiornate del Consorzio Tineri'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Informazioni-su-Bandi--Avvisi-Pubblici-e-Graduatorie-aggiornate-del-Consorzio-Tineri.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Informazioni su Bandi, Avvisi Pubblici e Graduatorie aggiornate del Consorzio Tineri}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Contatti utili per informazioni, segnalazioni di guasti o disservizi" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2025/Maggio/numeri_utili-1024x514.jpg/jcr:content/numeri_utili-1024x514~2025-05-09-10-30-52-598~cache.jpg" title="Contatti utili per informazioni, segnalazioni di guasti o disservizi"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">09 maggio 2025</span>
+<span class="data d-md-none d-sm-inline-block">09 mag 2025</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Contatti-utili-per-informazioni--segnalazioni-dl-guasti-o-disservizi.html">
+                          Contatti utili per informazioni, segnalazioni di guasti o disservizi
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                           sui servizi IDRICI, RACCOLTA RIFIUTI, PUBBLICA ILLUMINAZIONE
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Contatti utili per informazioni, segnalazioni di guasti o disservizi'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Contatti-utili-per-informazioni--segnalazioni-dl-guasti-o-disservizi.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Contatti utili per informazioni, segnalazioni di guasti o disservizi}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Chiusura temporanea Ufficio postale - Servizio navetta gratuito per Corchiano" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2025/Aprile/Screenshot-2025-04-17-115209.png/jcr:content/Screenshot%202025-04-17%20115209~2025-04-17-09-52-44-104~cache.png" title="Chiusura temporanea Ufficio postale - Servizio navetta gratuito per Corchiano"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">17 aprile 2025</span>
+<span class="data d-md-none d-sm-inline-block">17 apr 2025</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Chiusura-temporanea-ufficio-postale---Servizio-navetta-gratuito-per-Corchiano.html">
+                          Chiusura temporanea Ufficio postale - Servizio navetta gratuito per Corchiano
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Venerdì 2 e Sabato 3 Maggio 2025
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Chiusura temporanea Ufficio postale - Servizio navetta gratuito per Corchiano'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Chiusura-temporanea-ufficio-postale---Servizio-navetta-gratuito-per-Corchiano.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Chiusura temporanea Ufficio postale - Servizio navetta gratuito per Corchiano}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Avviso inerente il servizio idrico del Comune di Fabrica di Roma" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2025/Aprile/logo_bianco.png/jcr:content/logo_bianco~2025-04-14-09-33-39-812~cache.png" title="Avviso inerente il servizio idrico del Comune di Fabrica di Roma"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">14 aprile 2025</span>
+<span class="data d-md-none d-sm-inline-block">14 apr 2025</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Avviso-inerente-il-servizio-idrico-del-Comune-di-Fabrica-di-Roma.html">
+                          Avviso inerente il servizio idrico del Comune di Fabrica di Roma
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Si rende noto che a partire dall' 01/11/2024 la gestione del servizio idrico del Comune di Fabrica di
+Roma è stato trasferito alla TALETE S.p.A., quale Gestore Unico del Servizio Idrico Integrato (SII) dei Comuni dell'ATO 1 Lazio Nord Viterbo
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Avviso inerente il servizio idrico del Comune di Fabrica di Roma'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Avviso-inerente-il-servizio-idrico-del-Comune-di-Fabrica-di-Roma.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Avviso inerente il servizio idrico del Comune di Fabrica di Roma}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="La Corte dei Conti approva il piano di riequilibrio finanziario del Comune di Fabrica di Roma" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2024/Luglio/Screenshot-2024-07-05-103154.png/jcr:content/Screenshot%202024-07-05%20103154~2024-07-05-08-32-47-280~cache.png" title="La Corte dei Conti approva il piano di riequilibrio finanziario del Comune di Fabrica di Roma"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">05 luglio 2024</span>
+<span class="data d-md-none d-sm-inline-block">05 lug 2024</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/La-Corte-dei-Conti-approva-il-piano-di-riequilibrio-finanziario-del-Comune-di-Fabrica-di-Roma.html">
+                          La Corte dei Conti approva il piano di riequilibrio finanziario del Comune di Fabrica di Roma
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Deliberazione dell'Adunanza del 4 luglio 2024 della Sezione Regionale di controllo per il Lazio
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'La Corte dei Conti approva il piano di riequilibrio finanziario del Comune di Fabrica di Roma'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/La-Corte-dei-Conti-approva-il-piano-di-riequilibrio-finanziario-del-Comune-di-Fabrica-di-Roma.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">La Corte dei Conti approva il piano di riequilibrio finanziario del Comune di Fabrica di Roma}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Regolamento disciplinante il Servizio di Assistenza educativa scolastica ed extra-scolastica" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/immagini/salute--benessere-e-assistenza/Regolamento-disciplinante-il-servizio-di-assistenza-educativa-scolastica-ed-extra-scolastica.jpg/jcr:content/Regolamento%20disciplinante%20il%20servizio%20di%20assistenza%20educativa%20scolastica%20ed%20extra-scolastica~2024-05-30-08-31-08-319~cache.jpg" title="Regolamento disciplinante il Servizio di Assistenza educativa scolastica ed extra-scolastica"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">30 maggio 2024</span>
+<span class="data d-md-none d-sm-inline-block">30 mag 2024</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Regolamento-disciplinante-il-Servizio-di-Assistenza-educativa-scolastica-ed-extra-scolastica.html">
+                          Regolamento disciplinante il Servizio di Assistenza educativa scolastica ed extra-scolastica
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Il servizio di assistenza Educativa è rivolto a bambini e ragazzi portatori di Bisogni Educativi Speciali
+frequentanti le scuole per l’infanzia, le scuole primarie e secondarie di primo grado
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Regolamento disciplinante il Servizio di Assistenza educativa scolastica ed extra-scolastica'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Regolamento-disciplinante-il-Servizio-di-Assistenza-educativa-scolastica-ed-extra-scolastica.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Regolamento disciplinante il Servizio di Assistenza educativa scolastica ed extra-scolastica}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Fabrica Festival – Canale WhatsApp ufficiale!" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/nuove/Whatsapp.jpg/jcr:content/Whatsapp~2024-01-31-16-01-53-449~cache.jpg" title="Fabrica Festival – Canale WhatsApp ufficiale!"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">21 febbraio 2024</span>
+<span class="data d-md-none d-sm-inline-block">21 feb 2024</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Fabrica-Festival---Canale-WhatsApp-ufficiale.html">
+                          Fabrica Festival – Canale WhatsApp ufficiale!
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Unisciti al nostro esclusivo Canale WhatsApp e fai parte di una community vibrante e coinvolgente!
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Fabrica Festival – Canale WhatsApp ufficiale!'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Fabrica-Festival---Canale-WhatsApp-ufficiale.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Fabrica Festival – Canale WhatsApp ufficiale!}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Attivato il canale WhatsApp per ampliare la diffusione delle comunicazioni ai cittadini" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/nuove/Whatsapp.jpg/jcr:content/Whatsapp~2024-01-31-16-01-53-449~cache.jpg" title="Attivato il canale WhatsApp per ampliare la diffusione delle comunicazioni ai cittadini"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">08 gennaio 2024</span>
+<span class="data d-md-none d-sm-inline-block">08 gen 2024</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/canale-whatsapp-per-comunicazioni.html">
+                          Attivato il canale WhatsApp per ampliare la diffusione delle comunicazioni ai cittadini
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Il Comune di Fabrica di Roma ha attivato il canale WhatsApp per ampliare la diffusione delle comunicazioni ai cittadini.
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Attivato il canale WhatsApp per ampliare la diffusione delle comunicazioni ai cittadini'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/canale-whatsapp-per-comunicazioni.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Attivato il canale WhatsApp per ampliare la diffusione delle comunicazioni ai cittadini}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+</div>
+</div>
+</div>
+<!-- NOVITA IN EVIDENZA END -->
+<!-- NOVITA TUTTE START -->
+<div class="container novitaTutte">
+<h2 class="title-xxlarge mb-4 mt-5 mb-lg-10">
+    Esplora tutte le novità
+  </h2>
+<form class="cmp-input-search" method="GET">
+<div class="form-group autocomplete-wrapper mb-0">
+<div class="input-group">
+<label class="visually-hidden" for="novita-keywords">inserisci il testo da cercare</label>
+<input class="form-control" data-focus-mouse="false" id="novita-keywords" name="q" placeholder="inserisci il testo da cercare" type="search" value=""/>
+<div class="input-group-append">
+<button class="btn btn-primary" id="button-3" type="submit">Cerca</button>
+</div>
+<span aria-hidden="true" class="autocomplete-icon">
+<svg class="icon icon-sm icon-primary">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+</div>
+<p class="mb-4"><strong id="novita-size">187 </strong>notizie trovate in ordine alfabetico</p>
+</div>
+</form>
+<div class="row g-4 novita-elenco">
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="GLI EVENTI DI GIUGNO E LUGLIO 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2026/Giugno/eventi-viterbo.jpg/jcr:content/eventi-viterbo~2026-06-23-10-30-30-049~cache.jpg" title="GLI EVENTI DI GIUGNO E LUGLIO 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">23 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">23 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/GLI-EVENTI-DI-GIUGNO-E-LUGLIO-2026.html">
+                          GLI EVENTI DI GIUGNO E LUGLIO 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          I PROSSIMI EVENTI PATROCINATI DAL COMUNE!!
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'GLI EVENTI DI GIUGNO E LUGLIO 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/GLI-EVENTI-DI-GIUGNO-E-LUGLIO-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">GLI EVENTI DI GIUGNO E LUGLIO 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Solstizio d'estate presso l'Abbazia Santa Maria in Falleri" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2026/Giugno/images.jpg/jcr:content/images~2026-06-17-10-40-24-798~cache.jpg" title="Solstizio d'estate presso l'Abbazia Santa Maria in Falleri"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">17 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">17 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Solstizio-d-estate-presso-l-Abbazia-Santa-Maria-in-Falleri.html">
+                          Solstizio d'estate presso l'Abbazia Santa Maria in Falleri
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                           Luci e storia in un luogo unico!! Domenica 21 Giugno 2026 ore 5:10
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Solstizio d'estate presso l'Abbazia Santa Maria in Falleri'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Solstizio-d-estate-presso-l-Abbazia-Santa-Maria-in-Falleri.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Solstizio d'estate presso l'Abbazia Santa Maria in Falleri}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="AVVISO DISINFESTAZIONE ZANZARE" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2025/Giugno/disinfestazione_reference.jpg/jcr:content/disinfestazione_reference~2025-06-18-07-22-14-364~cache.jpg" title="AVVISO DISINFESTAZIONE ZANZARE"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">17 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">17 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/AVVISO-DISINFESTAZIONE.html">
+                          AVVISO DISINFESTAZIONE ZANZARE
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Giovedì 25 GIUGNO 2026 dalle ore 02:00 alle ore 06:00 (notte fra il 24 e il 25 giugno)
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'AVVISO DISINFESTAZIONE ZANZARE'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/AVVISO-DISINFESTAZIONE.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">AVVISO DISINFESTAZIONE ZANZARE}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2025/Giugno/images.jpeg/jcr:content/images~2025-06-19-17-34-23-735~cache.jpeg" title="MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">12 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">12 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/MISURE-DI-PREVENZIONE-IN-VISTA-DEL-PERIODO-DI-MASSIMA-PERICOLOSIT--PER-GLI-INCENDI-BOSCHIVI.html">
+                          MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          ORDINANZA SINDACALE Numero Registro Generale 67 del 12-06-2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/MISURE-DI-PREVENZIONE-IN-VISTA-DEL-PERIODO-DI-MASSIMA-PERICOLOSIT--PER-GLI-INCENDI-BOSCHIVI.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">MISURE DI PREVENZIONE IN VISTA DEL PERIODO DI MASSIMA PERICOLOSITÀ PER GLI INCENDI BOSCHIVI}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Nuove aliquote IMU in vigore dall'anno 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2026/Giugno/download.jpg/jcr:content/download~2026-06-08-08-54-00-745~cache.jpg" title="Nuove aliquote IMU in vigore dall'anno 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">08 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">08 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Nuove-aliquote-IMU-in-vigore-dall-anno-2026.html">
+                          Nuove aliquote IMU in vigore dall'anno 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Scadenza pagamento 16/06/2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Nuove aliquote IMU in vigore dall'anno 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Nuove-aliquote-IMU-in-vigore-dall-anno-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Nuove aliquote IMU in vigore dall'anno 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img "="" alt="ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2026/Giugno/Acqua-non-potabile_001_001.JPG/jcr:content/Acqua%20non%20potabile_001_001~2026-06-08-19-30-24-994~cache.JPG" title="ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">08 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">08 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/ORDINANZA-SINDACALE---NON-POTABILITA--DELL-ACQUA-PUBBLICA-PER-LAVORI-DI-MANUTENZIONE-IMPIANTI--RETE-QUARTACCIO-.html">
+                          ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO"
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          ORDINANZA n. 63 del 08-06-2026
+
+                      </p>
+<div class="it-card-footer">
+<a '"="" aria-label="Leggi altro 'ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/ORDINANZA-SINDACALE---NON-POTABILITA--DELL-ACQUA-PUBBLICA-PER-LAVORI-DI-MANUTENZIONE-IMPIANTI--RETE-QUARTACCIO-.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">ORDINANZA SINDACALE - NON POTABILITA' DELL'ACQUA PUBBLICA PER LAVORI DI MANUTENZIONE IMPIANTI “RETE QUARTACCIO"}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="2 Giugno 2026 Festa della Repubblica" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2026/Giugno/download.jpg/jcr:content/download~2026-06-01-10-32-22-056~cache.jpg" title="2 Giugno 2026 Festa della Repubblica"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">01 giugno 2026</span>
+<span class="data d-md-none d-sm-inline-block">01 giu 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/2-Giugno-2024-Festa-della-Repubblica.html">
+                          2 Giugno 2026 Festa della Repubblica
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Tutta la cittadinanza e le associazioni sono invitate a partecipare
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro '2 Giugno 2026 Festa della Repubblica'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/2-Giugno-2024-Festa-della-Repubblica.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">2 Giugno 2026 Festa della Repubblica}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="DOMANDA DI PRE-ISCRIZIONE ALL’ASILO NIDO COMUNALE" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/avvisi/2026/Maggio/asili-nido-1.jpg/jcr:content/asili-nido-1~2026-05-29-08-08-09-229~cache.jpg" title="DOMANDA DI PRE-ISCRIZIONE ALL’ASILO NIDO COMUNALE"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">29 maggio 2026</span>
+<span class="data d-md-none d-sm-inline-block">29 mag 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/DOMANDA-DI-PRE---ISCRIZIONE-ALL-ASILO-NIDO-COMUNALE.html">
+                          DOMANDA DI PRE-ISCRIZIONE ALL’ASILO NIDO COMUNALE
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          Valida dal 01 giugno 2026 al 15 giugno 2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'DOMANDA DI PRE-ISCRIZIONE ALL’ASILO NIDO COMUNALE'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/DOMANDA-DI-PRE---ISCRIZIONE-ALL-ASILO-NIDO-COMUNALE.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">DOMANDA DI PRE-ISCRIZIONE ALL’ASILO NIDO COMUNALE}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="AVVISO ai proprietari dei fondi situati a Iato o in prossimità di strade aperte al pubblico transito veicolare..." class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/immagini/giustizia-e-sicurezza-pubblica/download.jpg/jcr:content/download~2024-05-10-07-18-06-321~cache.jpg" title="AVVISO ai proprietari dei fondi situati a Iato o in prossimità di strade aperte al pubblico transito veicolare..."/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">27 maggio 2026</span>
+<span class="data d-md-none d-sm-inline-block">27 mag 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/AVVISO-Secondo-quanto-previsto-dal-vigente-Regolamento-di-Polizia-Urbana.html">
+                          AVVISO ai proprietari dei fondi situati a Iato o in prossimità di strade aperte al pubblico transito veicolare...
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          è fatto obbligo di provvedere alla pulizia di fronde e rami in modo da non pregiudicare la sicurezza della circolazione
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'AVVISO ai proprietari dei fondi situati a Iato o in prossimità di strade aperte al pubblico transito veicolare...'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/AVVISO-Secondo-quanto-previsto-dal-vigente-Regolamento-di-Polizia-Urbana.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">AVVISO ai proprietari dei fondi situati a Iato o in prossimità di strade aperte al pubblico transito veicolare...}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="EVENTI GIUGNO 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/home/novita/notizie/2026/Maggio/Screenshot-2026-05-26-125206.png/jcr:content/Screenshot%202026-05-26%20125206~2026-05-26-10-53-15-838~cache.png" title="EVENTI GIUGNO 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Notizia</span>
+<span class="data d-none d-md-inline-block">26 maggio 2026</span>
+<span class="data d-md-none d-sm-inline-block">26 mag 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/EVENTI-GIUGNO-2026.html">
+                          EVENTI GIUGNO 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          GLI EVENTI PATROCINATI DAL COMUNE AL MOMENTO IN PROGRAMMA PER IL MESE DI GIUGNO 2026
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'EVENTI GIUGNO 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/EVENTI-GIUGNO-2026.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">EVENTI GIUGNO 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Variazioni del calendario della raccolta rifiuti settimana dall'1 al 6 giugno 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/nuove/Rifiuti.jpg/jcr:content/Rifiuti~2024-01-08-15-05-42-730~cache.jpg" title="Variazioni del calendario della raccolta rifiuti settimana dall'1 al 6 giugno 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">26 maggio 2026</span>
+<span class="data d-md-none d-sm-inline-block">26 mag 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/variazioni-calendario-raccolta-rifiuti-festivita.html">
+                          Variazioni del calendario della raccolta rifiuti settimana dall'1 al 6 giugno 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          In occasione della festività del 2 giugno
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Variazioni del calendario della raccolta rifiuti settimana dall'1 al 6 giugno 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/variazioni-calendario-raccolta-rifiuti-festivita.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Variazioni del calendario della raccolta rifiuti settimana dall'1 al 6 giugno 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+<!-- NOVITA CARD START -->
+<div class="col-md-6 col-xl-4 mb-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-2 g-md-0 flex-md-column">
+<div class="col-4 order-2 order-md-1">
+<img alt="Convocazione del Consiglio Comunale del 28 maggio 2026" class="rounded-top img-fluid img-responsive" src="/.imaging/mte/kibernetes/category/dam/icons/immagini/immagini-generiche/download.jpg/jcr:content/download~2024-05-14-08-49-20-127~cache.jpg" title="Convocazione del Consiglio Comunale del 28 maggio 2026"/>
+</div>
+<div class="col-8 order-1 order-md-2">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="pe-1">Avviso</span>
+<span class="data d-none d-md-inline-block">26 maggio 2026</span>
+<span class="data d-md-none d-sm-inline-block">26 mag 2026</span>
+</div>
+<h3 class="cmp-list-card-img__body-title">
+<a class="text-decoration-none" data-element="news-link" href="/notizie/Convocazione-del-Consiglio-Comunale-del-30-dicembre-2024.html">
+                          Convocazione del Consiglio Comunale del 28 maggio 2026
+                        </a>
+</h3>
+<p class="card-text d-none d-md-block">
+                          E' convocato il Consiglio Comunale, in sessione straordinaria, in data 28 maggio 2026, in adunanza pubblica ed in prima convocazione alle ore 18.15, in seconda convocazione in data 1 giugno 2026 alle ore 18,15
+                      </p>
+<div class="it-card-footer">
+<a aria-label="Leggi altro 'Convocazione del Consiglio Comunale del 28 maggio 2026'" class="read-more t-primary text-uppercase cmp-list-card-img__body-link" href="/notizie/Convocazione-del-Consiglio-Comunale-del-30-dicembre-2024.html">
+<span class="text">Leggi altro</span>
+<span class="visually-hidden">Convocazione del Consiglio Comunale del 28 maggio 2026}</span>
+<svg class="icon icon-primary icon-xs ml-10">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-right">
+</use></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CARD END -->
+</div>
+<div class="row pb-30 justify-content-end">
+<button class="col-xl-4 col-lg-6 btn btn-outline-primary pt-15 pb-15 pl-90 pr-90 mb-30 mt-3 mb-lg-50 full-mb text-button" data-element="load-other-cards" data-focus-mouse="false" id="novita-altre" type="button">
+<span class="">Carica altre novità</span>
+</button>
+</div>
+</div>
+<script>
+  const url = "/.rest/kibernetes/v1/novita/rendered";
+  const query = "";
+  const tipo = "";
+  const total = 187;
+  const actual = 12;
+  const pageSize = 12;
+
+  var pager;
+
+  function getFilters() {
+    const query = document.querySelector('input[name="q"]').value;
+
+    var p = {
+      q: query,
+      tipo: tipo
+    };
+    return p;
+  }
+
+  window.addEventListener('load', function() {
+    const elenco = kibernetes.createObject({selector:'div.novita-elenco'} );
+    btnAltri = kibernetes.createObject({ selector: 'button#novita-altre'});
+
+    pager = kibernetes.createPager( url, elenco, total, pageSize );
+
+    btnAltri.addEventListener( "click", function() {
+      const filters = getFilters();
+      pager.nextPage( filters );
+    });
+
+    elenco.addEventListener( "kib.pagination.lastPageLoaded", function() {
+      btnAltri.hide();
+    }, false);
+  });
+</script>
+<!-- NOVITA TUTTE END -->
+<!-- NOVITA CATEGORIE START -->
+<div class="container mb-30 novitaCategorie">
+<h2 class="title-xxlarge mb-4 mt-5 mb-lg-10">Esplora per categoria</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="/home/novita.html?q=&amp;categoria=001">
+<h3 class="card-title t-primary title-xlarge">
+                  Notizie
+                </h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="/home/novita.html?q=&amp;categoria=003">
+<h3 class="card-title t-primary title-xlarge">
+                  Avvisi
+                </h3>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- NOVITA CATEGORIE END -->
+<!-- NOVITA CNT AREA END -->
+<!-- FEEDBACK AREA START -->
+<script>
+  window.addEventListener('load', (event) => {
+    kibernetes.createValutazioni({
+    	answer: "",
+    	rating: 0,
+    	page: "/home/novita.html",
+    	urlPageRating: "/.rest/kibernetes/v1/valutazioni"
+    });
+  });
+</script>
+<div class="bg-primary" id="areaFeedback">
+<div class="container">
+<div class="row d-flex justify-content-center bg-primary">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-lg-80 pb-lg-80" id="">
+<div class="card shadow card-wrapper" data-element="feedback">
+<div class="cmp-rating__card-first">
+<div class="card-header border-0">
+<h2 class="title-medium-2-semi-bold mb-0" data-element="feedback-title">
+                  Quanto sono chiare le informazioni su questa pagina?
+                </h2>
+</div>
+<div class="card-body">
+<fieldset class="rating">
+<label class="visually-hidden" for="domanda">Domanda</label>
+<input aria-describedby="altro_lbl" class="visually-hidden" id="domanda" name="domanda" type="text"/>
+<legend class="visually-hidden">Valuta da 1 a 5 stelle la pagina</legend>
+<input id="star5a" name="ratingStar" type="radio" value="5"/>
+<label class="full rating-star" data-element="feedback-rate-5" for="star5a">
+<svg aria-labelledby="first-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="first-star">Valuta 5 stelle su 5</span>
+</label>
+<input id="star4a" name="ratingStar" type="radio" value="4"/>
+<label class="full rating-star" data-element="feedback-rate-4" for="star4a">
+<svg aria-labelledby="second-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="second-star">Valuta 4 stelle su 5</span>
+</label>
+<input id="star3a" name="ratingStar" type="radio" value="3"/>
+<label class="full rating-star" data-element="feedback-rate-3" for="star3a">
+<svg aria-labelledby="third-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="third-star">Valuta 3 stelle su 5</span>
+</label>
+<input id="star2a" name="ratingStar" type="radio" value="2"/>
+<label class="full rating-star" data-element="feedback-rate-2" for="star2a">
+<svg aria-labelledby="fourth-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="fourth-star">Valuta 2 stelle su 5</span>
+</label>
+<input id="star1a" name="ratingStar" type="radio" value="1"/>
+<label class="full rating-star" data-element="feedback-rate-1" for="star1a">
+<svg aria-labelledby="fifth-star" class="icon icon-sm" role="img">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-star-full"></use>
+</svg>
+<span class="visually-hidden" id="fifth-star">Valuta 1 stelle su 5</span>
+</label>
+</fieldset>
+</div>
+</div>
+<div class="cmp-rating__card-second d-none" data-step="3">
+<div class="card-header border-0 mb-0">
+<h2 class="title-medium-2-bold mb-0" id="rating-feedback">Grazie, il tuo parere ci aiuterà a migliorare il servizio !</h2>
+</div>
+</div>
+<div class="form-rating d-none">
+<div class="d-none" data-step="1">
+<div class="cmp-steps-rating high-rating d-none">
+<fieldset class="question" data-element="feedback-rating-positive">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                          Quali sono stati gli aspetti che hai preferito?
+                        </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-1" name="answer" type="radio" value="4"/>
+<label data-element="feedback-rating-answer" for="radio-high-1">Le indicazioni erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-2" name="answer" type="radio" value="5"/>
+<label data-element="feedback-rating-answer" for="radio-high-2">Le indicazioni erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-3" name="answer" type="radio" value="6"/>
+<label data-element="feedback-rating-answer" for="radio-high-3">Capivo sempre che stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-4" name="answer" type="radio" value="7"/>
+<label data-element="feedback-rating-answer" for="radio-high-4">Non ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-high-5" name="answer" type="radio" value="7"/>
+<label for="radio-high-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+<div class="cmp-steps-rating low-rating d-none">
+<fieldset class="question" data-element="feedback-rating-negative">
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                          Dove hai incontrato le maggiori difficoltà?
+                        </legend>
+<span class="step">1/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-1" name="answer" type="radio" value="0"/>
+<label data-element="feedback-rating-answer" for="radio-low-1">A volte le indicazioni non erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-2" name="answer" type="radio" value="1"/>
+<label data-element="feedback-rating-answer" for="radio-low-2">A volte le indicazioni non erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-3" name="answer" type="radio" value="2"/>
+<label data-element="feedback-rating-answer" for="radio-low-3">A volte non capivo se stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-4" name="answer" type="radio" value="3"/>
+<label data-element="feedback-rating-answer" for="radio-low-4">Ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-low-5" name="answer" type="radio" value="3"/>
+<label for="radio-low-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-none" data-step="2">
+<div class="cmp-steps-rating">
+<fieldset>
+<div class="iscrizioni-header w-100">
+<h3 class="step-title d-flex align-items-center justify-content-between drop-shadow mb-5">
+<legend class="d-block d-lg-inline">
+                          Vuoi aggiungere altri dettagli?
+                        </legend>
+<span class="step">2/2</span>
+</h3>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="form-group">
+<label for="altro">Dettaglio</label>
+<input aria-describedby="altro_lbl" class="form-control" data-element="feedback-input-text" id="altro" maxlength="200" name="altro" type="text"/>
+<small class="form-text" id="altro_lbl">Inserire massimo 200 caratteri</small>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow">
+<button class="btn btn-outline-primary fw-bold me-4 btn-back" type="button">Indietro</button>
+<button class="btn btn-primary fw-bold btn-next" form="rating" type="submit">Avanti</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- FEEDBACK AREA END -->
+<!-- CONTATTA AREA START -->
+<div class="bg-grey-card shadow-contacts">
+<div class="container">
+<div class="row d-flex justify-content-center p-contacts">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" href="/home/FAQ.html">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Assistenza/Assistenza.aspx">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" href="tel:0761.569001">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il numero</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Appuntamenti/Appuntamento.aspx">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota appuntamento</span>
+</a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in Città</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" data-element="report-inefficiency" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Segnalazioni/NuovaSegnalazione">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/.resources/kibernetes/webresources/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CONTATTA AREA END -->
+</main>
+<footer class="it-footer" id="footer">
+<!-- FOOTER AREA START -->
+<div class="it-footer-main">
+<div class="container">
+<!-- FOOTER_LOGO AREA START -->
+<div class="row">
+<div class="col-12 footer-items-wrapper logo-wrapper">
+<a aria-label="Unione Europea (Collegamento esterno - Apre su nuova scheda)" class="footerLogo-0-2-82 footer-logo" href="https://ec.europa.eu/info/index_it" rel="noreferrer" target="_blank">
+<img alt="Unione Europea" height="56px" loading="lazy" src="/dam/jcr:44ed0014-9d11-4efd-be05-de00d8435c93/logo-eu-inverted.svg" width="178px"/>
+</a>
+<div class="it-brand-wrapper">
+<a href="/home.html">
+<img alt="Comune di Fabrica di Roma" loading="lazy" src="/.imaging/mte/kibernetes/stemmaFooter/dam/icons/loghi-statici/Logo-Fabrica-di-Roma.webp/jcr:content/Logo%20Fabrica%20di%20Roma~2024-01-08-15-19-28-261~cache.webp"/>
+<div class="it-brand-text">
+<h2 class="no_toc">Comune di Fabrica di Roma</h2>
+<h3 class="no_toc d-none d-md-block"></h3>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- FOOTER_LOGO AREA END -->
+<!-- FOOTER_AGID AREA START -->
+<div class="row mv">
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Amministrazione</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/amministrazione/organi_politici.html">Organi di governo</a>
+</li>
+<li>
+<a href="/home/amministrazione/aree_amministrative.html">Aree amministrative</a>
+</li>
+<li>
+<a href="/home/amministrazione/uffici.html">Uffici</a>
+</li>
+<li>
+<a href="/home/amministrazione/politici.html">Politici</a>
+</li>
+<li>
+<a href="/home/amministrazione/personale.html">Personale Amministrativo</a>
+</li>
+<li>
+<a href="/home/amministrazione/documenti.html">Documenti e Dati</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6 footer-items-wrapper">
+<h3 class="footer-heading-title">Categorie di servizio</h3>
+<div class="row">
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/105">Catasto e urbanistica</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/103">Vita lavorativa</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/106">Anagrafe e stato civile</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/113">Autorizzazioni</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/108">Giustizia e sicurezza pubblica</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/111">Ambiente</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/109">Tributi, finanze e contravvenzioni</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/114">Appalti pubblici</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/102">Salute, benessere e assistenza</a>
+</li>
+<li>
+<a href="/home/servizi.html?categoria=/Servizi/112">Imprese e commercio</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Novità</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/novita.html?categoria=/TipiNotizia/001">Notizie</a>
+</li>
+<li>
+<a href="/home/novita.html?categoria=/TipiNotizia/003">Avvisi</a>
+</li>
+</ul>
+<h3 class="footer-heading-title">Vivere il comune</h3>
+<ul class="footer-list">
+<li>
+<a href="/home/vivere/luoghi.html">Luoghi</a>
+</li>
+<li>
+<a href="/home/vivere/eventi.html">Eventi</a>
+</li>
+</ul>
+</div>
+</div>
+<!-- FOOTER_AGID AREA END -->
+<!-- FOOTER_CONTACTS AREA START -->
+<div class="row pt-30 pb-30 mv">
+<div class="col-md-9 footer-items-wrapper">
+<h3 class="footer-heading-title">Contatti</h3>
+<div class="row">
+<!-- FOOTER RECAPITO_COMPONENT START -->
+<div class="col-md-4 footer-items-wrapper">
+<p class="footer-info mb-0">Via A. Cencelli, 20, 01034, Fabrica di Roma (VT)</p>
+<ul class="footer-list link-list clearfix">
+<li class="footer-info">Tel. <a href="tel:0761569001569936567530" style="display: inline;" title="tel:0761 569001/569936/567530">0761 569001/569936/567530</a></li>
+<li class="footer-info">Fax <a href="fax:0761569935" style="display: inline;" title="0761 569935">0761 569935</a></li>
+<li class="footer-info">PEC <a href="mailto:comunedifabricadiroma@legalmail.it" style="display: inline;" title="comunedifabricadiroma@legalmail.it">comunedifabricadiroma@legalmail.it</a></li>
+</ul>
+<div>CF./P.IVA 00222350563     dpo@comune.fabriadiroma.vt.it</div>
+</div>
+<!-- FOOTER RECAPITO_COMPONENT END -->
+<!-- FOOTER SPECIAL START -->
+<div class="col-md-4 footer-items-wrapper">
+<ul class="footer-list link-list clearfix">
+<li>
+<a class="list-item" data-element="faq" href="/home/FAQ.html">
+<span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Assistenza/Assistenza.aspx">
+<span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="appointment-booking" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Appuntamenti/Appuntamento.aspx">
+<span>Prenota appuntamento</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="report-inefficiency" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Segnalazioni/NuovaSegnalazione">
+<span>Segnala disservizio</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- FOOTER SPECIAL END -->
+<!-- FOOTERLINKS COMPONENT START -->
+<div class="col-md-4 footer-items-wrapper">
+<ul class="footer-list">
+<li>
+<a href="https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201630" title="Amministrazione trasparente">Amministrazione trasparente</a>
+</li>
+<li>
+<a data-element="privacy-policy-link" href="/home/info/informativa-privacy.html" title="Informativa privacy">Informativa privacy</a>
+</li>
+<li>
+<a data-element="legal-notes" href="/home/info/note-legali.html" title="Note legali">Note legali</a>
+</li>
+<li>
+<a data-element="accessibility-link" href="https://form.agid.gov.it/view/7b5b05d0-f8a1-11ee-8297-f7302ca0b86e" title="Dichiarazione di accessibilità">Dichiarazione di accessibilità</a>
+</li>
+<li>
+<a href="/home/Area-riservata.html" title="Area riservata">Area riservata</a>
+</li>
+<li>
+<a href="/home/info/Miglioramento.html" title="Piano di Miglioramento dei Servizi">Piano di Miglioramento dei Servizi</a>
+</li>
+</ul>
+</div>
+<!-- FOOTERLINKS COMPONENT END -->
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Seguici su</h3>
+<div class="row">
+<!-- FOOTER_SOCIAL COMPONENT START -->
+<div class="col-12 footer-items-wrapper">
+<ul class="list-inline text-left social">
+</ul>
+</div>
+<!-- FOOTER_SOCIAL COMPONENT END -->
+<!-- FOOTER_IMAGE COMPONENT START -->
+<div class="image-responsive">
+<div class="image-wrapper">
+<a href="https://designers.italia.it/" title="https://designers.italia.it/">
+<img alt="Logo AGID Agenzia per l'Italia Digitale" class="" height="50" loading="lazy" src="/dam/jcr:9d0e542f-1181-4860-8869-963023b4b88b/Logo%20AGID%20Agenzia%20per%20l&amp;%23039;Italia%20Digitale.svg" style="max-width: 100%" title="Linee guida di design per la PA" width="400"/>
+</a>
+<div class="text-left">
+        https://designers.italia.it/
+      </div>
+</div>
+</div>
+<!-- FOOTER_IMAGE COMPONENT END -->
+</div>
+</div>
+</div>
+<!-- FOOTER_CONTACTS AREA END -->
+</div>
+</div>
+<div class="it-footer-small-prints clearfix">
+<div class="container">
+<!-- FOOTER_LEGAL AREA START -->
+<!--<h3 class="sr-only">Sezione Link Utili</h3>-->
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row">
+<li class="list-inline-item">
+<a class="page" href="/home/info/sitemap.html" title="Mappa del sito">Mappa del sito <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/cookies.html" title="Preferenze cookie">Preferenze cookie <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/siti-tematici.html" title="Elenco Siti Tematici">Elenco Siti Tematici <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" href="/home/info/credits.html" title="Credits">Credits <span class="Icon-link"></span></a>
+</li>
+<li class="list-inline-item">
+<a class="page" data-element="privacy-policy-link" href="/home/info/informativa-privacy.html" title="Informativa Privacy">Informativa Privacy <span class="Icon-link"></span></a>
+</li>
+</ul>
+<!-- FOOTER_LEGAL AREA END -->
+</div>
+</div>
+<!-- FOOTER AREA END -->
+</footer>
+<!-- RICERCA MODALE START -->
+<div aria-hidden="true" aria-labelledby="header-modal-search-title" class="modal fade search-modal bs-is-fixed" data-focus-mouse="false" id="header-modal-search" role="dialog" tabindex="-1">
+<div class="modal-dialog modal-dialog-lg m-0" role="document">
+<div class="modal-content perfect-scrollbar">
+<div class="modal-body">
+<form action="/home/info/risultati-ricerca.html" method="get">
+<div class="container">
+<div class="row variable-gutters">
+<div class="col">
+<div class="modal-title">
+<button aria-label="Chiudi" class="search-link d-md-none" data-bs-target="#header-modal-search" data-bs-toggle="modal" type="button">
+<svg class="icon icon-md">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-left-circle"></use>
+</svg>
+</button>
+<h2 id="header-modal-search-title">Cerca</h2>
+<button aria-label="Chiudi" class="search-link d-none d-md-block" data-bs-target="#header-modal-search" data-bs-toggle="modal" data-focus-mouse="false" type="button">
+<svg class="icon icon-md">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+<div class="form-group autocomplete-wrapper">
+<label class="visually-hidden" for="searchPhrase">Cerca</label>
+<span aria-hidden="true" class="autocomplete-icon">
+<svg class="icon">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-search"></use>
+</svg>
+</span>
+<input class="autocomplete ps-5" data-focus-mouse="false" id="searchPhrase" name="searchPhrase" placeholder="cerca" type="search"/>
+<button class="btn btn-primary" type="submit">
+<span class="">Cerca</span>
+</button>
+</div>
+</div>
+</div>
+<div class="row variable-gutters">
+<div class="col-lg-5">
+<div class="searches-list-wrapper">
+<h6 class="other-link-title">FORSE STAVI CERCANDO</h6>
+<ul class="searches-list" role="list">
+<li role="listitem">
+<a aria-label="Richiedere l'accesso agli atti" class="" data-focus-mouse="false" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Istanze/landingIstanza?Id=3" title="Richiedere l'accesso agli atti">Richiedere l'accesso agli atti</a>
+</li>
+<li role="listitem">
+<a aria-label="Richiedere una pubblicazione di matrimonio" class="" data-focus-mouse="false" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Istanze/landingIstanza?Id=4" title="Richiedere una pubblicazione di matrimonio">Richiedere una pubblicazione di matrimonio</a>
+</li>
+<li role="listitem">
+<a aria-label="Presentare domanda per assegno di maternità" class="" data-focus-mouse="false" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Istanze/landingIstanza?Id=1" title="Presentare domanda per assegno di maternità">Presentare domanda per assegno di maternità</a>
+</li>
+<li role="listitem">
+<a aria-label="Presentare domanda per bonus economici" class="" data-focus-mouse="false" href="https://servizi.comune.fabricadiroma.vt.it/ServiziOnLine/Istanze/landingIstanza?Id=2" title="Presentare domanda per bonus economici">Presentare domanda per bonus economici</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</form>
+</div>
+<div class="modal-footer">
+</div>
+</div>
+</div>
+</div>
+<!-- RICERCA MODALE END -->
+<!-- SCRIPTS AT END START -->
+<script async="" defer="" src="/.resources/kibernetes/webresources/js/bootstrap-italia.bundle.min~1985-10-26-08-15-00-000~cache.js"></script>
+<script async="" defer="" src="/.resources/kibernetes/webresources/js/kibernetes-bundle.min~2023-04-14-14-19-22-000~cache.js"></script>
+<!-- SCRIPTS AT END END -->
+<!-- START Modal -->
+<!-- END Modal -->
+<a aria-label="Torna su" class="back-to-top" data-bs-toggle="backtotop" href="#" id="torna">
+<svg class="icon icon-light">
+<use xlink:href="/.resources/kibernetes/webresources/svg/sprites.svg#it-arrow-up"></use>
+</svg>
+</a>
+</body>
+</html>

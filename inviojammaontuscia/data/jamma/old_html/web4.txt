@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=Edge"/><meta name="MSSmartTagsPreventParsing" content="true" /><![endif]-->
+<meta content="true" name="MSSmartTagsPreventParsing"/>
+<meta content="IE=Edge" http-equiv="X-UA-Compatible"/>
+<script type="text/javascript">
+/* <![CDATA[ */
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+/* ]]> */
+</script>
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport"/>
+<title>News - Massachusetts Gaming Commission</title>
+<link href="https://massgaming.com/ui/css/style.css?v=063357" media="all" rel="stylesheet" type="text/css"/>
+<link href="https://massgaming.com/ui/css/style-responsive.css" media="all" rel="stylesheet" type="text/css"/>
+<!--[if lte IE 8]><link type="text/css" rel="stylesheet" media="all" href="https://massgaming.com/ui/css/style-ie.css" /><![endif]-->
+<link href="https://massgaming.com/authors.txt" rel="author" type="text/plain"/>
+<link href="https://massgaming.com/favicon.ico" rel="shortcut icon" type="image/x-icon"/>
+<script src="https://massgaming.com/ui/js/modernizr.js" type="text/javascript"></script>
+<script src="https://massgaming.com/ui/js/detectizr.js" type="text/javascript"></script>
+<script src="https://massgaming.com/ui/js/jquery.js" type="text/javascript"></script>
+<script src="https://massgaming.com/ui/js/svgxuse.js" type="text/javascript"></script>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<!-- This site is optimized with the Yoast SEO plugin v17.4 - https://yoast.com/wordpress/plugins/seo/ -->
+<link href="https://massgaming.com/news-events/" rel="canonical"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="article" property="og:type"/>
+<meta content="News - Massachusetts Gaming Commission" property="og:title"/>
+<meta content="https://massgaming.com/news-events/" property="og:url"/>
+<meta content="Massachusetts Gaming Commission" property="og:site_name"/>
+<meta content="2022-02-08T20:50:15+00:00" property="article:modified_time"/>
+<meta content="https://massgaming.com/wp-content/uploads/IMG_5881.jpg" property="og:image"/>
+<meta content="1500" property="og:image:width"/>
+<meta content="954" property="og:image:height"/>
+<script class="yoast-schema-graph" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://massgaming.com/#website","url":"https://massgaming.com/","name":"Massachusetts Gaming Commission","description":"Official Website of the Massachusetts Gaming Commission","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://massgaming.com/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"},{"@type":"ImageObject","@id":"https://massgaming.com/news-events/#primaryimage","inLanguage":"en-US","url":"https://massgaming.com/wp-content/uploads/IMG_5881.jpg","contentUrl":"https://massgaming.com/wp-content/uploads/IMG_5881.jpg","width":1500,"height":954},{"@type":"WebPage","@id":"https://massgaming.com/news-events/#webpage","url":"https://massgaming.com/news-events/","name":"News - Massachusetts Gaming Commission","isPartOf":{"@id":"https://massgaming.com/#website"},"primaryImageOfPage":{"@id":"https://massgaming.com/news-events/#primaryimage"},"datePublished":"2013-01-14T21:24:51+00:00","dateModified":"2022-02-08T20:50:15+00:00","breadcrumb":{"@id":"https://massgaming.com/news-events/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://massgaming.com/news-events/"]}]},{"@type":"BreadcrumbList","@id":"https://massgaming.com/news-events/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://massgaming.com/"},{"@type":"ListItem","position":2,"name":"News"}]}]}</script>
+<!-- / Yoast SEO plugin. -->
+<link href="//www.googletagmanager.com" rel="dns-prefetch"/>
+<link href="https://massgaming.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmassgaming.com%2Fnews-events%2F" rel="alternate" title="oEmbed (JSON)" type="application/json+oembed"/>
+<link href="https://massgaming.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmassgaming.com%2Fnews-events%2F&amp;format=xml" rel="alternate" title="oEmbed (XML)" type="text/xml+oembed"/>
+<style id="wp-img-auto-sizes-contain-inline-css" type="text/css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link href="https://massgaming.com/wp-content/plugins/cssable-countdown/includes/css/ccw-default.css?ver=1.1" id="cssable-countdown-style-default-css" media="all" rel="stylesheet" type="text/css"/>
+<link href="https://massgaming.com/wp-content/plugins/cssable-countdown/includes/css/ccw-list.css?ver=1.1" id="cssable-countdown-style-list-css" media="all" rel="stylesheet" type="text/css"/>
+<link href="https://massgaming.com/wp-content/plugins/cssable-countdown/includes/css/ccw-text.css?ver=1.1" id="cssable-countdown-style-text-css" media="all" rel="stylesheet" type="text/css"/>
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link href="https://massgaming.com/wp-includes/css/dist/block-library/style.min.css?ver=6.9.4" id="wp-block-library-css" media="all" rel="stylesheet" type="text/css"/>
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link href="https://massgaming.com/wp-content/plugins/simple-sitemap/lib/assets/css/simple-sitemap.css?ver=6.9.4" id="simple-sitemap-css-css" media="all" rel="stylesheet" type="text/css"/>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link href="https://massgaming.com/wp-content/plugins/events-manager/includes/css/events_manager.css?ver=5.99912" id="events-manager-css" media="all" rel="stylesheet" type="text/css"/>
+<link href="https://massgaming.com/wp-content/plugins/jquery-collapse-o-matic/css/light_style.css?ver=1.6" id="collapseomatic-css-css" media="all" rel="stylesheet" type="text/css"/>
+<link href="https://massgaming.com/wp-content/plugins/tablepress/css/build/default.css?ver=3.2.6" id="tablepress-default-css" media="all" rel="stylesheet" type="text/css"/>
+<script id="jquery-core-js" src="https://massgaming.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" type="text/javascript"></script>
+<script id="jquery-migrate-js" src="https://massgaming.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" type="text/javascript"></script>
+<script id="kw-countdown-js" src="https://massgaming.com/wp-content/plugins/cssable-countdown/js/kw-jquery.countdown-1.6.3.js?ver=1.0" type="text/javascript"></script>
+<script id="wp-dom-ready-js" src="https://massgaming.com/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381" type="text/javascript"></script>
+<script id="wp-hooks-js" src="https://massgaming.com/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1" type="text/javascript"></script>
+<script id="wp-i18n-js" src="https://massgaming.com/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375" type="text/javascript"></script>
+<script id="wp-i18n-js-after" type="text/javascript">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+/* ]]> */
+</script>
+<script id="wp-a11y-js" src="https://massgaming.com/wp-includes/js/dist/a11y.min.js?ver=cb460b4676c94bd228ed" type="text/javascript"></script>
+<script defer="defer" id="gform_json-js" src="https://massgaming.com/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=2.9.7.1" type="text/javascript"></script>
+<script id="gform_gravityforms-js-extra" type="text/javascript">
+/* <![CDATA[ */
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https://massgaming.com/wp-content/plugins/gravityforms","number_formats":[],"spinnerUrl":"https://massgaming.com/wp-content/plugins/gravityforms/images/spinner.svg","version_hash":"5893ecf120bbf4efaebccb192a3c7ecf","strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+var gform_i18n = {"datepicker":{"days":{"monday":"Mo","tuesday":"Tu","wednesday":"We","thursday":"Th","friday":"Fr","saturday":"Sa","sunday":"Su"},"months":{"january":"January","february":"February","march":"March","april":"April","may":"May","june":"June","july":"July","august":"August","september":"September","october":"October","november":"November","december":"December"},"firstDay":0,"iconText":"Select date"}};
+var gf_legacy_multi = {"1":"1"};
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled"},"vars":{"images_url":"https://massgaming.com/wp-content/plugins/gravityforms/images"}};
+//# sourceURL=gform_gravityforms-js-extra
+/* ]]> */
+</script>
+<script id="gform_gravityforms-js-before" type="text/javascript">
+/* <![CDATA[ */
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+//# sourceURL=gform_gravityforms-js-before
+/* ]]> */
+</script>
+<script defer="defer" id="gform_gravityforms-js" src="https://massgaming.com/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=2.9.7.1" type="text/javascript"></script>
+<script defer="defer" id="gform_gravityforms_utils-js" src="https://massgaming.com/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=a8f8e72876ba5bc3f797026fe4225946" type="text/javascript"></script>
+<script id="jquery-ui-core-js" src="https://massgaming.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-mouse-js" src="https://massgaming.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-sortable-js" src="https://massgaming.com/wp-includes/js/jquery/ui/sortable.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-datepicker-js" src="https://massgaming.com/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-datepicker-js-after" type="text/javascript">
+/* <![CDATA[ */
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"MM d, yy","firstDay":0,"isRTL":false});});
+//# sourceURL=jquery-ui-datepicker-js-after
+/* ]]> */
+</script>
+<script id="jquery-ui-menu-js" src="https://massgaming.com/wp-includes/js/jquery/ui/menu.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-autocomplete-js" src="https://massgaming.com/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-resizable-js" src="https://massgaming.com/wp-includes/js/jquery/ui/resizable.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-draggable-js" src="https://massgaming.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-controlgroup-js" src="https://massgaming.com/wp-includes/js/jquery/ui/controlgroup.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-checkboxradio-js" src="https://massgaming.com/wp-includes/js/jquery/ui/checkboxradio.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-button-js" src="https://massgaming.com/wp-includes/js/jquery/ui/button.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="jquery-ui-dialog-js" src="https://massgaming.com/wp-includes/js/jquery/ui/dialog.min.js?ver=1.13.3" type="text/javascript"></script>
+<script id="events-manager-js-extra" type="text/javascript">
+/* <![CDATA[ */
+var EM = {"ajaxurl":"https://massgaming.com/wp-admin/admin-ajax.php","locationajaxurl":"https://massgaming.com/wp-admin/admin-ajax.php?action=locations_search","firstDay":"0","locale":"en","dateFormat":"mm/dd/yy","ui_css":"https://massgaming.com/wp-content/plugins/events-manager/includes/css/jquery-ui.min.css","show24hours":"0","is_ssl":"1","txt_search":"Search","txt_searching":"Searching...","txt_loading":"Loading...","event_detach_warning":"Are you sure you want to detach this event? By doing so, this event will be independent of the recurring set of events.","delete_recurrence_warning":"Are you sure you want to delete all recurrences of this event? All events will be moved to trash."};
+//# sourceURL=events-manager-js-extra
+/* ]]> */
+</script>
+<script id="events-manager-js" src="https://massgaming.com/wp-content/plugins/events-manager/includes/js/events-manager.js?ver=5.99912" type="text/javascript"></script>
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+<!-- Google Analytics snippet added by Site Kit -->
+<script async="" id="google_gtagjs-js" src="https://www.googletagmanager.com/gtag/js?id=GT-K5MMR7CN" type="text/javascript"></script>
+<script id="google_gtagjs-js-after" type="text/javascript">
+/* <![CDATA[ */
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["massgaming.com"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-K5MMR7CN");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit" } ); }; 
+//# sourceURL=google_gtagjs-js-after
+/* ]]> */
+</script>
+<link href="https://massgaming.com/wp-json/" rel="https://api.w.org/"/><link href="https://massgaming.com/wp-json/wp/v2/pages/46" rel="alternate" title="JSON" type="application/json"/><link href="https://massgaming.com/?p=46" rel="shortlink"/>
+<meta content="Site Kit by Google 1.167.0" name="generator"/> <script type="text/javascript">
+ 
+      var _gaq = _gaq || [];
+      _gaq.push(['_setAccount', 'UA-38341874-1']);
+      _gaq.push(['_trackPageview']);
+     
+      (function() {
+        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+      })();
+     
+    </script>
+<!--[if lte IE 8]>
+    <script type="text/javascript">
+      
+      jQuery(function($){
+      
+        $('.game-block:nth-child(4n)').css('margin-right','0px');
+      
+      });
+     
+    </script>
+    <![endif]-->
+<!-- Meta Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '27129852126634675');
+    fbq('track', 'PageView');
+    </script>
+<noscript><img height="1" src="https://www.facebook.com/tr?id=27129852126634675&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body class="wp-singular page-template page-template-template-news page-template-template-news-php page page-id-46 page-parent wp-theme-massgaming chrome">
+<!--[if lte IE 7]><iframe src="https://massgaming.com/unsupported.html" frameborder="0" scrolling="no" id="no_ie6"></iframe><![endif]-->
+<div id="bgcover"></div>
+<a class="skipnav" href="#content-holder">Skip to main content</a>
+<header class="header-container">
+<nav id="main-nav">
+<div id="header">
+<h1 id="logo"><a aria-label="Go back to home page" href="https://massgaming.com/"><svg class="mgclogo"><use xlink:href="https://massgaming.com/ui/svg/icon-sprite.svg#mgc-mainlogo"></use></svg></a></h1>
+</div>
+<div class="nav-top">
+<div class="nav-container">
+<div class="links">
+<ul class="" id="menu-top-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-161" id="menu-item-161"><a href="https://massgaming.com/problem-gambling/">Problem Gambling</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-160" id="menu-item-160"><a href="https://massgaming.com/jobs/">MGC Jobs</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36530" id="menu-item-36530"><a href="https://massgaming.com/massachusetts-gaming-commission-internships/">Internships</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-159" id="menu-item-159"><a href="https://massgaming.com/contact/">Contact</a></li>
+</ul> </div>
+<div class="social-icons">
+<ul>
+<!-- -->
+<li><a class="social-youtube" href="http://www.youtube.com/user/MassGamingCommission" target="_blank"></a></li> <li><a class="social-twitter" href="https://twitter.com/MassGamingComm" target="_blank"></a></li> <li><a class="social-facebook" href="http://www.facebook.com/MAGamingComm" target="_blank"></a></li> <!--<li class="linkedin"><a href="http://www.linkedin.com/company/2678152?trk=tyah" target="_blank">linkedin</a></li>-->
+<!--<li class="share"><span class='st_sharethis_custom'></span></li>-->
+</ul>
+</div>
+<form action="https://massgaming.com" class="searchbox" method="GET" name="Search form">
+<input class="required" id="s" name="s" type="text" value="Search..."/>
+<input type="submit"/>
+</form>
+</div>
+</div>
+<div class="nav-bottom">
+<div class="nav-container desktoponly">
+<ul class="" id="menu-main-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-109" id="menu-item-109"><a href="https://massgaming.com/about/">About</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-110" id="menu-item-110"><a href="https://massgaming.com/about/expanded-gaming-act/">Expanded Gaming Act</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30474" id="menu-item-30474"><a href="https://massgaming.com/about/sports-wagering-in-massachusetts/">Sports Wagering in Massachusetts</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-40168" id="menu-item-40168"><a href="https://massgaming.com/about/daily-fantasy-sports-or-fantasy-contests-in-massachusetts/">Daily Fantasy Sports or Fantasy Contests in Massachusetts</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11206" id="menu-item-11206"><a href="https://massgaming.com/about/careers/">Careers in Expanded Gaming</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11761" id="menu-item-11761"><a href="https://massgaming.com/about/vendors-suppliers/">Vendor and Supplier Opportunities</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20407" id="menu-item-20407"><a href="https://massgaming.com/about/commitment-responsible-gaming/">Responsible Gaming</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-21210" id="menu-item-21210"><a href="https://massgaming.com/about/voluntary-self-exclusion/">Voluntary Self-Exclusion</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-114" id="menu-item-114"><a href="https://massgaming.com/about/diversity/">Diversity</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27600" id="menu-item-27600"><a href="https://massgaming.com/about/gaming-policy-advisory-committee/">Gaming Policy Advisory Committee</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17748" id="menu-item-17748"><a href="https://massgaming.com/about/community-mitigation-fund/">Community Mitigation Fund</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30226" id="menu-item-30226"><a href="https://massgaming.com/about/host-surrounding-communities/">Host &amp; Surrounding Communities</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26611" id="menu-item-26611"><a href="https://massgaming.com/about/research-agenda/">Research Agenda</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30959" id="menu-item-30959"><a href="https://massgaming.com/news-events/requests-for-public-comments/">Requests for Public Comments</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11785" id="menu-item-11785"><a href="https://massgaming.com/about/frequently-asked-questions/">Frequently Asked Questions</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-128" id="menu-item-128"><a href="https://massgaming.com/about/tribal-gaming/">Tribal Gaming</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-130" id="menu-item-130"><a href="https://massgaming.com/the-commission/">The Commission</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34835" id="menu-item-34835"><a href="https://massgaming.com/the-commission/meet-the-commissioners/jordan-maynard/">Meet The Commissioners</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-133" id="menu-item-133"><a href="https://massgaming.com/the-commission/executive-staff/">Executive Staff</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18028" id="menu-item-18028"><a href="https://massgaming.com/the-commission/inside-mgc/">Inside MGC</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-132" id="menu-item-132"><a href="https://massgaming.com/the-commission/mission-values/">Mission &amp; Values</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1668" id="menu-item-1668"><a href="https://massgaming.com/the-commission/budget/">Budget</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137" id="menu-item-137"><a href="https://massgaming.com/the-commission/request-a-speaker/">Request a Speaker</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-46 current_page_item menu-item-has-children menu-item-20406" id="menu-item-20406"><a aria-current="page" href="https://massgaming.com/news-events/">News</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20405" id="menu-item-20405"><a href="https://massgaming.com/blog/">Blog</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-151" id="menu-item-151"><a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/">Meeting Notifications &amp; Agendas</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-150" id="menu-item-150"><a href="https://massgaming.com/news-events/article-type/meeting-archives/">Meeting Archives</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-1655" id="menu-item-1655"><a href="https://massgaming.com/news-events/article-type/mgc-in-the-news/">MGC in the News</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-153" id="menu-item-153"><a href="https://massgaming.com/news-events/article-type/press-releases/">Press Releases</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-154" id="menu-item-154"><a href="https://massgaming.com/news-events/article-type/reports-publications/">Reports &amp; Publications</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-199" id="menu-item-199"><a href="https://massgaming.com/news-events/community-calendar/">Calendar</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1406" id="menu-item-1406"><a href="https://massgaming.com/news-events/live-stream-and-video/">Live Streaming Video</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-139" id="menu-item-139"><a href="https://massgaming.com/licensing/">Licensing</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33414" id="menu-item-33414"><a href="https://massgaming.com/licensing/mgc-licensees/">MGC Licensees</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13046" id="menu-item-13046"><a href="https://massgaming.com/licensing/employee-licensing-and-registration/">Employee Licensing and Registration</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13047" id="menu-item-13047"><a href="https://massgaming.com/licensing/vendor-licensing-and-registration/">Vendor Licensing and Registration</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16513" id="menu-item-16513"><a href="https://massgaming.com/licensing/employee-reporting-obligations/">Employee Reporting Obligations</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18424" id="menu-item-18424"><a href="https://massgaming.com/licensing/horse-racing-licenses/">Horse Racing Licenses</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-11383" id="menu-item-11383"><a href="https://massgaming.com/regulations/">Regulations &amp; Compliance</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-142" id="menu-item-142"><a href="https://massgaming.com/regulations/mgcregulations/">MGC Regulations</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20419" id="menu-item-20419"><a href="https://massgaming.com/regulations/table-games-rules/">Table Games Rules</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-147" id="menu-item-147"><a href="https://massgaming.com/regulations/proposed-rulemaking/">Proposed Rulemaking</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15356" id="menu-item-15356"><a href="https://massgaming.com/regulations/fairdeal/">Fair Deal</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13283" id="menu-item-13283"><a href="https://massgaming.com/regulations/compliance-information-for-slot-machines-and-electronic-gaming-devices-egd/">Compliance Information for Electronic Gaming Devices</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19303" id="menu-item-19303"><a href="https://massgaming.com/regulations/exclusion-list/">Involuntary Exclusion List</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13284" id="menu-item-13284"><a href="https://massgaming.com/regulations/revenue/">Revenue</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23117" id="menu-item-23117"><a href="https://massgaming.com/regulations/hearings/">Hearings and Appeals</a></li>
+</ul>
+</li>
+<li class="mobileonly menu-item menu-item-type-post_type menu-item-object-page menu-item-20248" id="menu-item-20248"><a href="https://massgaming.com/problem-gambling/">Problem Gambling</a></li>
+<li class="mobileonly menu-item menu-item-type-post_type menu-item-object-page menu-item-20251" id="menu-item-20251"><a href="https://massgaming.com/jobs/" title="MGC Jobs">Job Opportunities at MGC</a></li>
+<li class="mobileonly menu-item menu-item-type-post_type menu-item-object-page menu-item-20253" id="menu-item-20253"><a href="https://massgaming.com/contact/">Contact</a></li>
+</ul> </div>
+<div class="nav-container mobileonly"><a class="open-menu" href="#">☰</a></div>
+</div>
+</nav>
+</header>
+<div id="content-holder"><div id="content">
+<div class="left-sidebar">
+<h2>News</h2>
+<ul class="st-accordion" id="menu-main-menu-1"> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20405"><a href="https://massgaming.com/blog/">Blog<span></span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-151"><a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/">Meeting Notifications &amp; Agendas<span></span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-150"><a href="https://massgaming.com/news-events/article-type/meeting-archives/">Meeting Archives<span></span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-1655"><a href="https://massgaming.com/news-events/article-type/mgc-in-the-news/">MGC in the News<span></span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-153"><a href="https://massgaming.com/news-events/article-type/press-releases/">Press Releases<span></span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-article-type menu-item-154"><a href="https://massgaming.com/news-events/article-type/reports-publications/">Reports &amp; Publications<span></span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-199"><a href="https://massgaming.com/news-events/community-calendar/">Calendar<span></span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1406"><a href="https://massgaming.com/news-events/live-stream-and-video/">Live Streaming Video<span></span></a></li>
+</ul></div> <div class="container main-container">
+<div class="breadcrumb">
+<ul>
+<!-- Breadcrumb NavXT 6.6.0 -->
+<li class="home"><a href="https://massgaming.com">Massachusetts Gaming Commission</a></li>
+<li class="post post-page current-item">News</li>
+</ul>
+<span class="main-title">All News &amp; Events</span> </div>
+<div class="block"> <span class="news-date">May 2026</span>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-agenda-setting-meeting-may-27-2026/">MGC Agenda Setting Meeting – May 27, 2026</a></h3>
+<ul>
+<li>May 22, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/wp-content/uploads/26-021GGR.pdf" target="_blank">MGC Press Release: The Massachusetts Gaming Commission Releases April 2026 Casino and Sports Wagering Revenue</a></h3>
+<ul>
+<li class="pdf"><a href="https://massgaming.com/wp-content/uploads/26-021GGR.pdf" target="_blank">pdf</a></li> <li>May 20, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/press-releases/" rel="tag">Press Releases</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-open-meeting-may-21-2026/">MGC Open Meeting – May 21, 2026</a></h3>
+<ul>
+<li>May 19, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-agenda-setting-meeting-may-13-2026/">MGC Agenda Setting Meeting – May 13, 2026</a></h3>
+<ul>
+<li>May 11, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/gaming-policy-advisory-committee-meeting-may-12-2026/">Gaming Policy Advisory Committee Meeting – May 12, 2026</a></h3>
+<ul>
+<li>May 08, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-open-meeting-may-7-2026/">MGC Open Meeting – May 7, 2026</a></h3>
+<ul>
+<li>May 05, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+</div> <div class="block"> <span class="news-date">April 2026</span>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/wp-content/uploads/26-016noticeofintent.pdf" target="_blank">MGC Press Release: The Massachusetts Gaming Commission to Reopen Sports Wagering Licensing Process</a></h3>
+<ul>
+<li class="pdf"><a href="https://massgaming.com/wp-content/uploads/26-016noticeofintent.pdf" target="_blank">pdf</a></li> <li>April 30, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/press-releases/" rel="tag">Press Releases</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-agenda-setting-meeting-april-29-2026/">MGC Agenda Setting Meeting – April 29, 2026</a></h3>
+<ul>
+<li>April 27, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/wp-content/uploads/26-010GGR.pdf" target="_blank">MGC Press Release: The Massachusetts Gaming Commission Releases March 2026 Casino and Sports Wagering Revenue</a></h3>
+<ul>
+<li class="pdf"><a href="https://massgaming.com/wp-content/uploads/26-010GGR.pdf" target="_blank">pdf</a></li> <li>April 21, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/press-releases/" rel="tag">Press Releases</a></li>
+</ul>
+</div>
+</div>
+<div class="news-block">
+<div class="news-inner-block">
+<h3><a href="https://massgaming.com/news-events/article/mgc-open-meeting-april-23-2026/">MGC Open Meeting – April 23, 2026</a></h3>
+<ul>
+<li>April 21, 2026</li>
+<li><a href="https://massgaming.com/news-events/article-type/meeting-archives/" rel="tag">Meeting Archives</a>, <a href="https://massgaming.com/news-events/article-type/meeting-notifications-agendas/" rel="tag">Meeting Notifications &amp; Agendas</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="pagination"><ul class="page-numbers">
+<li><span aria-current="page" class="page-numbers current">1</span></li>
+<li><a class="page-numbers" href="https://massgaming.com/news-events/page/2/">2</a></li>
+<li><a class="page-numbers" href="https://massgaming.com/news-events/page/3/">3</a></li>
+<li><span class="page-numbers dots">…</span></li>
+<li><a class="page-numbers" href="https://massgaming.com/news-events/page/492/">492</a></li>
+<li><a class="page-numbers" href="https://massgaming.com/news-events/page/493/">493</a></li>
+<li><a class="page-numbers" href="https://massgaming.com/news-events/page/494/">494</a></li>
+<li><a class="next page-numbers" href="https://massgaming.com/news-events/page/2/">Older »</a></li>
+</ul>
+</div> </div>
+<div class="right-sidebar">
+<h2>RELATED CONTENT</h2>
+<div class="content-block">
+<h3 id="heading-81">Massachusetts Gaming Commission</h3>
+                      101 Federal St., 12th Floor
+
+Boston, MA 02110
+
+TEL: 617.979.8400
+
+FAX: 617.725.0258                      <a aria-labelledby="heading-81 link-81" class="more" href="https://massgaming.com" id="link-81" target="_blank">www.massgaming.com</a> </div>
+<div class="content-block">
+<h3 id="heading-996">Media Inquiries</h3>
+                      Thomas Mills
+
+Communications Division Chief
+
+617.979.8408                      <a aria-labelledby="heading-996 link-996" class="more" href="mailto:thomas.mills@massgaming.gov" id="link-996" target="_blank">EMAIL</a> </div>
+<div class="content-block">
+<h3 id="heading-795">Request a Speaker</h3>
+                      A designated speaker from the Commission welcomes the opportunity to share with interested organizations information and updates related to matters of expanded gaming including the licensing process, the increased economic and job opportunities, community mitigation issues and the overall mission of MGC.                      <a aria-labelledby="heading-795 link-795" class="more" href="http://massgaming.com/the-commission/request-a-speaker/" id="link-795" target="_blank">Request a Speaker</a> </div>
+</div>
+</div>
+</div>
+<div id="footerform">
+<div class="content-contain">
+<div class="sectiontitle">Stay Updated</div>
+<div class="sectiondesc">Sign up to receive the latest gaming news and updates!</div>
+<div class="footerformcontents">
+<div class="gf_browser_chrome gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework" data-form-index="0" data-form-theme="legacy" id="gform_wrapper_7"><div class="gform_anchor" id="gf_7" tabindex="-1"></div><form action="/news-events/#gf_7" data-formid="7" enctype="multipart/form-data" id="gform_7" method="post" name="stay updated" novalidate="" target="gform_ajax_frame_7">
+<div class="gform-body gform_body"><ul class="gform_fields top_label form_sublabel_below description_below validation_below" id="gform_fields_7"><li class="gfield gfield--type-text gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-js-reload="field_7_1" id="field_7_1"><label class="gfield_label gform-field-label" for="input_7_1">First Name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class="ginput_container ginput_container_text"><input aria-invalid="false" aria-required="true" class="medium" id="input_7_1" name="input_1" type="text" value=""/></div></li><li class="gfield gfield--type-text gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-js-reload="field_7_2" id="field_7_2"><label class="gfield_label gform-field-label" for="input_7_2">Last Name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class="ginput_container ginput_container_text"><input aria-invalid="false" aria-required="true" class="medium" id="input_7_2" name="input_2" type="text" value=""/></div></li><li class="gfield gfield--type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-js-reload="field_7_3" id="field_7_3"><label class="gfield_label gform-field-label" for="input_7_3">Email Address<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class="ginput_container ginput_container_email">
+<input aria-invalid="false" aria-required="true" class="medium" id="input_7_3" name="input_3" type="email" value=""/>
+</div></li><li class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible" data-js-reload="field_7_4" id="field_7_4"><label class="gfield_label gform-field-label" for="input_7_4">Email</label><div class="ginput_container"><input autocomplete="new-password" id="input_7_4" name="input_4" type="text" value=""/></div><div class="gfield_description" id="gfield_description_7_4">This field is for validation purposes and should be left unchanged.</div></li></ul></div>
+<div class="gform-footer gform_footer top_label"> <input class="gform_button button" data-submission-type="submit" id="gform_submit_button_7" onclick="gform.submission.handleButtonClick(this);" type="submit" value="Sign Up"/> <input name="gform_ajax" type="hidden" value="form_id=7&amp;title=&amp;description=&amp;tabindex=30&amp;theme=legacy&amp;styles=[]&amp;hash=2ad2108c6849367787f9613c78b7c08d"/>
+<input class="gform_hidden" data-js="gform_submission_method_7" name="gform_submission_method" type="hidden" value="iframe"/>
+<input class="gform_hidden" data-js="gform_theme_7" id="gform_theme_7" name="gform_theme" type="hidden" value="legacy"/>
+<input class="gform_hidden" data-js="gform_style_settings_7" id="gform_style_settings_7" name="gform_style_settings" type="hidden" value="[]"/>
+<input class="gform_hidden" name="is_submit_7" type="hidden" value="1"/>
+<input class="gform_hidden" name="gform_submit" type="hidden" value="7"/>
+<input class="gform_hidden" name="gform_unique_id" type="hidden" value=""/>
+<input class="gform_hidden" name="state_7" type="hidden" value="WyJbXSIsIjkzOTA5OWVlZmQzNTc0YjVjMTA1ZTEwZGUyMDE0NTgzIl0="/>
+<input autocomplete="off" class="gform_hidden" id="gform_target_page_number_7" name="gform_target_page_number_7" type="hidden" value="0"/>
+<input autocomplete="off" class="gform_hidden" id="gform_source_page_number_7" name="gform_source_page_number_7" type="hidden" value="1"/>
+<input name="gform_field_values" type="hidden" value=""/>
+</div>
+<p class="akismet-fields-container" data-prefix="ak_" style="display: none !important;"><label>Δ<textarea cols="45" maxlength="100" name="ak_hp_textarea" rows="8"></textarea></label><input id="ak_js_1" name="ak_js" type="hidden" value="25"/><script>document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p></form>
+</div>
+<iframe id="gform_ajax_frame_7" name="gform_ajax_frame_7" src="about:blank" style="display:none;width:0px;height:0px;" title="This iframe contains the logic required to handle Ajax powered Gravity Forms."></iframe>
+<script type="text/javascript">
+/* <![CDATA[ */
+ gform.initializeOnLoaded( function() {gformInitSpinner( 7, 'https://massgaming.com/wp-content/plugins/gravityforms/images/spinner.svg', true );jQuery('#gform_ajax_frame_7').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_7');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_7').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){jQuery('#gform_wrapper_7').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_7').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_7').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */ jQuery(document).scrollTop(jQuery('#gform_wrapper_7').offset().top - mt); }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_7').val();gformInitSpinner( 7, 'https://massgaming.com/wp-content/plugins/gravityforms/images/spinner.svg', true );jQuery(document).trigger('gform_page_loaded', [7, current_page]);window['gf_submitting_7'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_7').replaceWith(confirmation_content);jQuery(document).scrollTop(jQuery('#gf_7').offset().top - mt);jQuery(document).trigger('gform_confirmation_loaded', [7]);window['gf_submitting_7'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_7').text());}else{jQuery('#gform_7').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger("gform_pre_post_render", [{ formId: "7", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);                if (event && event.defaultPrevented) {                return;         }        const gformWrapperDiv = document.getElementById( "gform_wrapper_7" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_7";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_7" );        let postRenderFired = false;                function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 7, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} ); 
+/* ]]> */
+</script>
+</div>
+</div>
+</div>
+<div class="footer-container">
+<div class="footer-top">
+<div class="footer-center">
+<span class="footer-locations"> <p><a href="https://massgaming.com/about/expanded-gaming-act/casino-gaming/">Casino Gaming</a> / <a href="https://massgaming.com/about/horse-racing/">Horse Racing</a> / <a href="https://massgaming.com/about/sports-wagering-in-massachusetts/">Sports Wagering</a></p>
+</span>
+</div>
+</div>
+<footer id="footer">
+<div class="footer-section">
+<div class="address-section"> <span class="address-title">Massachusetts Gaming Commission</span>
+<div class="address"> <p>101 Federal St., 12th Floor<br/>
+Boston, MA 02110</p>
+</div>
+<div class="address"> <p><span class="number">TEL:</span> 617.979.8400<br/>
+<a href="mailto:mgccomments@massgaming.gov">mgccomments@massgaming.gov</a></p>
+</div>
+</div>
+<div class="logo-section"> <span class="logo-1"><svg class="mgclogo-footer"><use xlink:href="https://massgaming.com/ui/svg/icon-sprite.svg#mgc-mainlogo"></use></svg></span> <span class="logo-2"><img class="malogo-footer" src="https://massgaming.com/ui/svg/ma-seal.svg"/></span> </div>
+<div class="slogan"> Our mission is to regulate the legal casino, horse racing, and sports wagering industries in the Commonwealth with integrity &amp; transparency.<br/>
+<br/>
+Please note that the Commission is currently working to ensure that our website is ADA-compliant. Should you require any additional information or assistance, please email mgccomments@massgaming.gov.<br/>
+<br/>
+</div>
+</div>
+<div class="copyright-container clearfix">
+<div class="copyright">©2026 Massachusetts Gaming Commission. All rights reserved.</div>
+<div class="designby"><a href="http://www.jumpingjackrabbit.com" target="_blank">Design</a> by <a href="http://www.jumpingjackrabbit.com" target="_blank">Jackrabbit</a></div>
+</div>
+</footer>
+</div>
+<script src="https://massgaming.com/ui/js/jquery.plugins.js" type="text/javascript"></script>
+<script src="https://massgaming.com/ui/js/jquery.init.js" type="text/javascript"></script>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/massgaming/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script defer="defer" id="gform_gravityforms_theme_vendors-js" src="https://massgaming.com/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=639b4ac21c17c9dc304b05db4a3d3293" type="text/javascript"></script>
+<script id="gform_gravityforms_theme-js-extra" type="text/javascript">
+/* <![CDATA[ */
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"5893ecf120bbf4efaebccb192a3c7ecf"},"ajax":{"ajaxurl":"https://massgaming.com/wp-admin/admin-ajax.php","ajax_submission_nonce":"3a12d1b987","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again."}}}},"hmr_dev":"","public_path":"https://massgaming.com/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"aa718a38e1"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+/* ]]> */
+</script>
+<script defer="defer" id="gform_gravityforms_theme-js" src="https://massgaming.com/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=df7d94fe9fc1f64aa683997d87531853" type="text/javascript"></script>
+<script id="collapseomatic-js-js-before" type="text/javascript">
+/* <![CDATA[ */
+const com_options = {"colomatduration":"fast","colomatslideEffect":"slideFade","colomatpauseInit":"","colomattouchstart":""}
+//# sourceURL=collapseomatic-js-js-before
+/* ]]> */
+</script>
+<script id="collapseomatic-js-js" src="https://massgaming.com/wp-content/plugins/jquery-collapse-o-matic/js/collapse.js?ver=1.7.0" type="text/javascript"></script>
+<script defer="" id="akismet-frontend-js" src="https://massgaming.com/wp-content/plugins/akismet/_inc/akismet-frontend.js?ver=1764780235" type="text/javascript"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://massgaming.com/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://massgaming.com/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+<script type="text/javascript">
+/* <![CDATA[ */
+ gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 7) {} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } ); 
+/* ]]> */
+</script>
+<script type="text/javascript">
+/* <![CDATA[ */
+ gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "7", currentPage: "1", abort: function() { this.preventDefault(); } }]);                if (event && event.defaultPrevented) {                return;         }        const gformWrapperDiv = document.getElementById( "gform_wrapper_7" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_7";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_7" );        let postRenderFired = false;                function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 7, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } ); 
+/* ]]> */
+</script>
+</body>
+</html>

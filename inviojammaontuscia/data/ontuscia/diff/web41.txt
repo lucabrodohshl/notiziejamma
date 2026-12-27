@@ -1,0 +1,41 @@
+#pmpayForm > button{
+display:none;
+}
+
+
+<span class="data fw-normal">17 Giu 2026</span>
+<a class="text-decoration-none" href="https://comune.corchiano.vt.it/novita/avviso-di-convocazione-assemblea-generale-consorzio-strade-vicinali/">
+                Avviso di convocazione assemblea generale Consorzio Strade Vicinali              </h3>
+              I Sig.ri consorziati sono invitati ad intervenire all'assemblea generale del Consorzio Strade Vicinali del comune di Corchiano che si terrà presso la sala consiliare del comune di Corchiano in Piazza del Bersagliere n° 1.            </p>
+<img class="img-fluid" src="https://comune.corchiano.vt.it/wp-content/uploads/2026/06/convocazione-consiglio.jpg" title="convocazione-consiglio"> </img></div>
+<p class="card-title text-paragraph-medium u-grey-light p-3">Avviso pubblico per la nomina di scrutatore per il referendum popolare del 22-23 marzo 2026</p>
+<p class="text-paragraph-card u-grey-light m-0 p-3" style="margin-bottom: 40px!important;">L’Amministrazione Comunale rende noto alla cittadinanza che, in occasione del Referendum popolare del 22-23 Marzo 2026, la nomina degli scrutatori avverrà tra coloro che, già iscritti all’Albo, avranno manifestato la propria disponibilità.</p>
+<a aria-label="Vai alla pagina Avviso pubblico per la nomina di scrutatore per il referendum popolare del 22-23 marzo 2026" class="read-more ps-3" href="https://comune.corchiano.vt.it/novita/avviso-pubblico-per-la-nomina-di-scrutatore-per-il-referendum-popolare-del-22-23-marzo-2026/" title="Vai alla pagina Avviso pubblico per la nomina di scrutatore per il referendum popolare del 22-23 marzo 2026">
+<h3 class="mb-0 text-center home-carousel-title">Giugno/Luglio 2026</h3>
+<h4 class="card-title pb-4 mb-10">29<span>Lun</span></h4>
+<h4 class="card-title pb-4 mb-10">30<span>Mar</span></h4>
+<h4 class="card-title pb-4 mb-10">01<span>Mer</span></h4>
+<h4 class="card-title pb-4 mb-10">02<span>Gio</span></h4>
+<h4 class="card-title pb-4 mb-10">03<span>Ven</span></h4>
+<h4 class="card-title pb-4 mb-10">04<span>Sab</span></h4>
+<h4 class="card-title pb-4 mb-10">05<span>Dom</span></h4>
+</div>
+</a>
+<a class="card card-teaser card-bg-warning rounded mt-0 p-3" href="https://www.riscotel.it/calcoloimu/?ANNO=2026&amp;comune=C988" target="_blank">
+<div class="avatar size-lg me-3">
+<img alt="tasse imposte" src="https://comune.corchiano.vt.it/wp-content/uploads/2025/08/tasse-imposte.png" title="tasse-imposte"/> </div>
+<div class="card-body">
+<h3 class="card-title text-white sito-tematico">
+            Calcolo IMU 2026        </h3>
+<p class="card-text text-sans-serif text-white">
+            Il calcolo IMU 2026 definisce la quota della tassa municipale per seconde case e immobili di lusso, basandosi sulla rendita catastale e sulle aliquote deliberate dal Comune.        </p>
+</div>
+</a>
+<a class="card card-teaser card-bg-dark rounded mt-0 p-3" href="https://comune.corchiano.vt.it/pagamento-mensa-scolastica/" target="_blank">
+<div class="avatar size-lg me-3">
+<img alt="cibo" src="https://comune.corchiano.vt.it/wp-content/uploads/2025/08/cibo.png" title="cibo"/> </div>
+<div class="card-body">
+<h3 class="card-title text-white sito-tematico">
+            Acquisto buoni pasto mensa scolastica        </h3>
+<p class="card-text text-sans-serif text-white">
+            Sezione per acquistare i buoni pasto della mensa scolastica. È possibile pagare comodamente e in totale sicurezza tramite la piattaforma digitale PagoPA.        </p>

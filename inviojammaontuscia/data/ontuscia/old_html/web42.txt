@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="it">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<meta content="w5GRXx8DW0O3ex2dvzqK0HFP8ThUksoSJxDsoj8D" name="csrf-token"/>
+<title>Notizie - Comune di Faleria</title>
+<link href="/bootstrap-italia/dist/css/bootstrap-italia.min.css" rel="stylesheet"/>
+<link href="/css/agid.css?id=8e7e936f4bacc1509d74" rel="stylesheet"/>
+<link href="/css/ionicons/ionicons.min.css" rel="stylesheet"/>
+<link href="https://www.comune.faleria.vt.it/it/news" rel="canonical">
+<style>
+        
+        .background-theme-lighter {
+            background-color: rgba(12,108,156,0.1);
+        }
+    
+        :root {
+            --pui-cstm-primary: hsl(200deg,86%,33%);
+            --pui-cstm-primary-rgb: 12, 108, 156;
+            --pui-cstm-primary-hover: hsl(200deg, 86%, 43%);
+            --pui-cstm-primary-active: hsl(200deg, 86%, 46%);
+            --pui-cstm-primary-text-color: hsl(0deg, 0%, 100%);
+            --pui-cstm-secondary: hsl(200deg, 86%, 33%);
+            --pui-cstm-secondary-rgb: 12, 108, 156;
+            --pui-cstm-secondary-hover: hsl(200deg, 86%, 43%);
+            --pui-cstm-secondary-active: hsl(200deg, 86%, 46%);
+            --pui-cstm-secondary-text-color: hsl(0deg, 0%, 100%);
+        }
+    
+        .button-transparent {
+            box-shadow: inset 0 0 0 2px #0c6c9c;
+            color: #0c6c9c;
+        }
+
+        .text-button-transparent {
+            color: #0c6c9c;
+        }
+
+        .icon-button-transparent {
+            fill: #0c6c9c !important;
+        }
+
+        .button-fill-header {
+            background-color: #0c6c9c;
+        }
+
+        .button-transparent:hover {
+            box-shadow: inset 0 0 0 2px #0a618c;
+            color: #0a618c;
+        }
+
+        .button-fill-header:hover {
+            background-color: #0a618c;
+        }
+
+        .pagination-menu .page-link[aria-current] {
+            color: #0c6c9c !important;
+            border: 1px solid #0c6c9c !important;
+        }
+
+        .pagination-menu .page-link:hover {
+            color: #0a618c !important;
+        }
+
+        .pagination-menu .page-link .icon-primary {
+            fill: #0c6c9c !important;
+        }
+    
+        .responsive-table thead th {
+            background-color: #0c6c9c;
+            border: 1px solid #084b6d;
+        }
+
+        .responsive-table thead th {
+            background-color: #0c6c9c;
+            border: 1px solid #084b6d;
+        }
+
+        @media (min-width: 480px) {
+            .responsive-table tbody th[scope=row] {
+                border-left: 1px solid #084b6d;
+                border-bottom: 1px solid #084b6d;
+            }
+
+            .responsive-table tbody td {
+                border-left: 1px solid #084b6d;
+                border-bottom: 1px solid #084b6d;
+                border-right: 1px solid #084b6d;
+            }
+
+            .responsive-table tbody td:last-of-type {
+                border-right: 1px solid #084b6d;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .responsive-table tbody th[scope=row] {
+                background-color:#0c6c9c;
+            }
+        }
+    #footer-feedback {
+        background-color: #0c6c9c;
+    }#footer-banner {
+        background-color: #0c6c9c;
+    }.link-list-wrapper ul li a.list-item.active {
+        background: #0c6c9c;
+    }.it-header-slim-wrapper {
+            background-color: #084b6d;
+        }
+        .it-header-slim-wrapper .it-header-slim-wrapper-content .it-header-slim-right-zone button {
+            background-color: #084b6d;
+        }
+        .btn-personal {
+            background-color: #084b6d!important;
+            border-color: #084b6d!important;
+        }
+        .btn-personal:hover {
+            background-color: #084b6d!important;
+            border-color: #084b6d!important;
+        }
+        .btn-personal:active {
+            background-color: #084b6d!important;
+            border-color: #084b6d!important;
+        }
+        .btn-personal:focus {
+            background-color: #084b6d!important;
+            border-color: #084b6d!important;
+            box-shadow: none !important;
+        }.it-header-slim-wrapper .it-header-slim-wrapper-content .it-header-slim-right-zone button:hover {
+            background-color: #07405d;
+        }.it-header-center-wrapper {
+            background-color: #0c6c9c;
+        }@media (min-width: 992px) {
+            .it-header-navbar-wrapper {
+                background-color: #0c6c9c;
+            }
+        }.page-father-button {
+            background-color: #0c6c9c;
+        }
+    .navbar-alerts-link-active{
+        background-color: #0c6c9c;
+    }
+    .btn-custom {
+        background-color:#0c6c9c;
+    }
+    .btn-custom:focus {
+        box-shadow: inset 0 1px 0 rgb(255 255 255 / 15%), 0 1px 1px rgb(0 0 0 / 8%), 0 0 0 0.2rem rgba(12,108,156,0.5);
+    }
+    .btn-custom:not(:disabled):not(.disabled).active,
+    .btn-custom:not(:disabled):not(.disabled):active,
+    .btn-custom:hover {
+        background-color:#084b6d;
+    }
+    .btn-custom:not(:disabled):not(.disabled).active:focus,
+    .btn-custom:not(:disabled):not(.disabled):active:focus {
+        box-shadow: inset 0 3px 5px rgb(0 0 0 / 13%), 0 0 0 0.2rem rgba(12,108,156,0.5);
+    }/*custom  css events*/
+        .events-bar {
+            background-color: #0c6c9c!important;
+        }
+        .event__detail {
+            background-color: #084b6d!important;
+        }
+        .event--selected {
+            background-color: #084b6d;
+        }
+        .event:active, .event:focus, .event:hover {
+            background-color: #084b6d;
+        }
+        .it-calendar-wrapper .it-header-block-title {
+            background-color: #0c6c9c;
+        }
+    
+        .btn-registry {
+            background-color: #0c6c9c;
+        }
+        .btn-registry:hover {
+            background-color: #0a618c;
+        }
+        .btn-custom {
+            background-color: #0c6c9c;
+        }
+        .btn-custom:hover {
+            background-color: #0a618c;
+        }
+    
+    #progressbar .active {
+        color: #0c6c9c;
+    }
+
+    #progressbar li.active:before,
+    #progressbar li.active:after {
+        background: #0c6c9c;
+    }
+
+    .progress-bar {
+        background-color: #0c6c9c;
+    }
+
+    .funkyradio input:checked ~ label:before,
+    .funkyradio input:checked ~ label:before {
+        background-color: #0c6c9c;
+    }
+
+    .funkyradio input:empty ~ label:before,
+    .funkyradio input:empty ~ label:before {
+        background-color: #0c6c9c;
+    }
+
+    #msform .action-button {
+        background: #0c6c9c;
+    }
+
+    #msform .action-button:hover,
+    #msform .action-button:focus {
+        background-color: #0a618c;
+    }
+
+    #msform input:focus,
+    #msform textarea:focus {
+        border: 1px solid #0c6c9c;
+    }
+    
+    #left-menu .pnrr_separator .bg {
+        background-color: #0c6c9c;
+    }
+    .theme-color {
+        background-color: #0c6c9c !important;
+    }
+    .time-events {
+        background-color: #0c6c9c !important;
+    }
+        .btn-primary {
+            border: 2px solid #0c6c9c;
+        }
+        .btn-primary:hover {
+            border: 2px solid #0a618c;
+        }
+        .back-to-top {
+            background-color: #0c6c9c;
+        }
+        .it-header-center-wrapper .h2.no_toc {
+            background-color: #0c6c9c;
+        }
+    
+        .link-list-wrapper ul li a span {
+            color: #0c6c9c;
+        }
+    
+   .accordion.accordion-background-active .accordion-header .accordion-button[aria-expanded=true] {
+        background-color: #0c6c9c;
+    }
+    </style>
+<meta content="Sito ufficiale Comune di Faleria" name="description"/>
+<meta content="Notizie" property="og:title">
+<meta content="it_IT" property="og:locale">
+<meta content="" property="og:description">
+<meta content="website" property="og:type"/>
+<meta content="https://www.comune.faleria.vt.it/it/news" property="og:url"/>
+<meta content="https://faleria-api.municipiumapp.it/s3/720x960/s3/2691/sito/stemma.jpg" property="og:image"/>
+<link href="https://faleria-api.municipiumapp.it/s3/150x150/s3/2691/sito/stemma.jpg" id="favicon" rel="icon" type="image/png"/>
+<link href="https://faleria-api.municipiumapp.it/s3/150x150/s3/2691/sito/stemma.jpg" rel="apple-touch-icon"/>
+<!-- Attenzione a buttare script lato API -->
+<script charset="UTF-8" src="//cdn.cookie-script.com/s/d09994a76c474e956f69fac012798899.js" type="text/javascript"></script>
+<script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"GovernmentOrganization","@id":"https://www.comune.faleria.vt.it#organization","name":"","url":"https://www.comune.faleria.vt.it","telephone":"+39 0761/58981","email":"","address":{"@type":"PostalAddress","streetAddress":"Piazza G. Garibaldi, 1 01030 - Faleria (VT)","addressLocality":"Faleria","addressCountry":"IT"}}
+        </script>
+</meta></meta></meta></link></meta></head>
+<body class="">
+<script>
+            window.APP_DATA =
+            {"favicon":{"i1440x1920":"\/s3\/1440x1920\/s3\/2691\/sito\/favicon.jpg","i1334x750":"\/s3\/1334x750\/s3\/2691\/sito\/favicon.jpg","thumb":"\/s3\/2691\/sito\/favicon.jpg","i720x960":"\/s3\/720x960\/s3\/2691\/sito\/favicon.jpg","site_gallery":"\/s3\/640x480\/s3\/2691\/sito\/favicon.jpg","base_url":"http:\/\/municipium-images-production.s3-website-eu-west-1.amazonaws.com","alt":null,"url":"\/s3\/2691\/sito\/favicon.jpg","i150x150":"\/s3\/150x150\/s3\/2691\/sito\/favicon.jpg","site_banner":"\/s3\/640x320\/s3\/2691\/sito\/favicon.jpg","i2048x1536":"\/s3\/2048x1536\/s3\/2691\/sito\/favicon.jpg","i1920x1280":"\/s3\/1920x1280\/s3\/2691\/sito\/favicon.jpg","cloud":"s3","i450x450":"\/s3\/450x450\/s3\/2691\/sito\/favicon.jpg","default":"\/s3\/2691\/sito\/favicon.jpg","i1136x640":"\/s3\/1136x640\/s3\/2691\/sito\/favicon.jpg","i1280x1920":"\/s3\/1280x1920\/s3\/2691\/sito\/favicon.jpg","i300x300":"\/s3\/300x300\/s3\/2691\/sito\/favicon.jpg","i320":"\/s3\/320x0\/s3\/2691\/sito\/favicon.jpg","name":null,"i320x240":"\/s3\/320x240\/s3\/2691\/sito\/favicon.jpg","i640":"\/s3\/640x0\/s3\/2691\/sito\/favicon.jpg","site_640_480_limit":"\/s3\/640x480\/s3\/2691\/sito\/favicon.jpg","i1280":"\/s3\/1280x0\/s3\/2691\/sito\/favicon.jpg"},"favicon_inserted":false};
+            window.environment = "production";
+        </script>
+<a class="sr-only" href="#main-content">Salta al contenuto principale</a>
+<div class="loading" id="loading-layer">
+<div class="loading__icon loading__icon--ripple">
+<div></div>
+<div></div>
+</div>
+</div>
+<header class="it-header-wrapper it-header-sticky" data-bs-position-type="fixed" data-bs-sticky-class-name="is-sticky" data-bs-target="#header-nav-wrapper" data-bs-toggle="sticky">
+<div class="it-header-slim-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content pl-0">
+<a class="d-lg-block navbar-brand" href="https://www.regione.lazio.it/" target="_blank">
+                                                    Regione Lazio
+                                            </a>
+<div class="it-header-slim-right-zone">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="/">
+<span class="municipality__squared">
+<img alt="logo" src="//faleria-api.municipiumapp.it/s3/150x150/s3/2691/sito/stemma.jpg"/>
+</span>
+<div class="ml-2 it-brand-text">
+<span class="h2 no_toc">Comune di Faleria</span>
+</div>
+</a>
+</div>
+<div class="it-right-zone">
+<div class="it-search-wrapper">
+<span class="d-none d-md-block">Cerca</span>
+<a aria-label="Cerca" class="search-link rounded-icon" data-bs-target="#searchModal" data-bs-toggle="modal" href="#">
+<svg aria-label="Cerca" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-search"></use>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper" id="header-nav-wrapper">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-12">
+<nav class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" class="custom-navbar-toggler" data-bs-target="#nav10" data-bs-toggle="navbarcollapsible" type="button">
+<svg aria-label="Menù" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav10">
+<div class="overlay"></div>
+<div class="menu-wrapper">
+<div class="close-div" style="padding:0px">
+<button class="btn close-menu" title="Chiudi menù" type="button">
+<svg aria-label="Chiudi menù" class="icon icon-close">
+<use xlink:href="/svg/agid.svg#close"></use>
+</svg>
+</button>
+</div>
+<div class="navbar-logo mobile-only">
+<div class="row align-items-center">
+<div class="col-4">
+<span class="municipality__logo pl-3">
+<img alt="logo" src="//faleria-api.municipiumapp.it/s3/2691/sito/stemma.jpg"/>
+</span>
+</div>
+<div class="col-6">
+<span class="navbar-municipality">Comune di Faleria</span>
+</div>
+<div class="col-2">
+</div>
+</div>
+</div>
+<ul class="navbar-nav" data-element="main-navigation" id="main-navigation">
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="" href="https://www.comune.faleria.vt.it/it/menu/l-amministrazione-comunale" target="">
+<span>L'Amministrazione Comunale</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="" href="https://www.comune.faleria.vt.it/it/menu/gli-uffici" target="">
+<span>Gli Uffici</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="" href="https://www.comune.faleria.vt.it/it/menu/vivere-la-citt-" target="">
+<span>Vivere la città</span>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link nav-link-menu" data-element="" href="https://www.ecologiacitti.it/calendario-di-faleria/" target="_blank">
+<span>Raccolta differenziata</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-nav-auth mobile-only">
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main id="main-content">
+<section class="container-fluid container-municipium-agid px-4 my-4" id="breadcrumb">
+<div class="row">
+<div class="col px-lg-4">
+<nav aria-label="breadcrumb" class="breadcrumb-container">
+<ol class="breadcrumb" data-element="breadcrumb">
+<li class="breadcrumb-item">
+<a href="https://www.comune.faleria.vt.it/it">Home</a>
+<span class="separator">&gt;</span>
+</li>
+<li class="breadcrumb-item">
+                            Notizie
+                        </li>
+</ol>
+</nav>
+</div>
+</div>
+</section>
+<section class="container-fluid container-municipium-agid px-4 mt-4" id="page">
+<div class="row">
+<div class="col-lg-10 py-lg-2">
+<div>
+<h1 class="text--left to-read">
+                    Notizie
+        
+    </h1>
+</div>
+<div>
+<div class="row">
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="Progetto C.A.R.E. – Cura, Ascolto, Resilienza, Equilibrio - Calendari incontri di gruppo INCONTRI LUGLIO-DICEMBRE 2026" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/1.png" title="Progetto C.A.R.E. – Cura, Ascolto, Resilienza, Equilibrio - Calendari incontri di gruppo INCONTRI LUGLIO-DICEMBRE 2026"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        24 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/progetto-c-a-r-e-cura-ascolto-resilienza-equilibrio-calendari-incontri-di-gruppo-incontri-luglio-dicembre-2026">
+<h1 class="h5 card-title">
+                        Progetto C.A.R.E. – Cura, Ascolto, Resilienza, Equilibrio - Calendari incontri di gruppo INCONTRI LUGLIO-DICEMBRE 2026
+                    </h1>
+</a>
+<p class="card-text">
+                                            CON LA PRESENTE SI RENDE NOTO ALLA CITTADINANZA CHE SONO STATI PROGRAMMATI NUOVI INCONTRI RELATIVI AL PROGETTO C.A.R.E. -  Cura, Ascolto, Resilienza, ...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146768"><span class="chip chip-simple chip-primary"><span class="chip-label">Pari opportunità</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146765"><span class="chip chip-simple chip-primary"><span class="chip-label">Sociale</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/progetto-c-a-r-e-cura-ascolto-resilienza-equilibrio-calendari-incontri-di-gruppo-incontri-luglio-dicembre-2026">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO CHIUSURA AL PUBBLICO UFFICIO TECNICO" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/avviso-chiusura.jpg" title="AVVISO CHIUSURA AL PUBBLICO UFFICIO TECNICO"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        23 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-chiusura-al-pubblico-ufficio-tecnico">
+<h1 class="h5 card-title">
+                        AVVISO CHIUSURA AL PUBBLICO UFFICIO TECNICO
+                    </h1>
+</a>
+<p class="card-text">
+                                            SI AVVISA LA CITTADINANZA CHE, NELLA SETTIMANA DAL 22 AL 29 GIUGNO L'UFFICIO TECNICO RESTERA' CHIUSO AL PUBBLICO.  
+ 
+AD ECCEZIONE DI MERCOLEDI 24 GIU...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-chiusura-al-pubblico-ufficio-tecnico">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO PUBBLICO ISCRIZIONI NIDO COMUNALE A.E. 2026/2027" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/asilo-nido.jpg" title="AVVISO PUBBLICO ISCRIZIONI NIDO COMUNALE A.E. 2026/2027"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        22 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-pubblico-iscrizioni-nido-comunale-a-e-2026-2027">
+<h1 class="h5 card-title">
+                        AVVISO PUBBLICO ISCRIZIONI NIDO COMUNALE A.E. 2026/2027
+                    </h1>
+</a>
+<p class="card-text">
+                                            SI AVVISA LA CITTADINANZA CHE SONO APERTI I TERMINI PER PRESENTARE DOMANDA DI ISCRIZIONE ALL'ASILO NIDO COMUNALE DI FALERIA PER I MINORI DI ETA' COMPR...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146765"><span class="chip chip-simple chip-primary"><span class="chip-label">Sociale</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-pubblico-iscrizioni-nido-comunale-a-e-2026-2027">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO SOLLECITO PAGAMENTI SERVIZI SCOLASTICI A.S. 2025-26" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/oip-_1_-3.jpg" title="AVVISO SOLLECITO PAGAMENTI SERVIZI SCOLASTICI A.S. 2025-26"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        19 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-sollecito-pagamenti-servizi-scolastici-a-s-2025-26">
+<h1 class="h5 card-title">
+                        AVVISO SOLLECITO PAGAMENTI SERVIZI SCOLASTICI A.S. 2025-26
+                    </h1>
+</a>
+<p class="card-text">
+                                            CON LA PRESENTE SI AVVISA LA CITTADINANZA CHE, SULLA BASE DI CONTROLLI D'UFFICIO, È STATO RILEVATO CHE NUMEROSI UTENTI AD OGGI DEVONO ANCORA PAGARE IL...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146761"><span class="chip chip-simple chip-primary"><span class="chip-label">Giovani</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-sollecito-pagamenti-servizi-scolastici-a-s-2025-26">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO SPORTELLO TERRITORIALE TALETE MESE DI GIUGNO 2026" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/talete.png" title="AVVISO SPORTELLO TERRITORIALE TALETE MESE DI GIUGNO 2026"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        18 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-sportello-territoriale-talete-mese-di-giugno-2026">
+<h1 class="h5 card-title">
+                        AVVISO SPORTELLO TERRITORIALE TALETE MESE DI GIUGNO 2026
+                    </h1>
+</a>
+<p class="card-text">
+                                            Si informa la cittadinanza che lo sportello Talete nel mese di aprile si svolgerà in data mercoledì 24.06.2026 nella fascia oraria 09.00 – 12.45...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146767"><span class="chip chip-simple chip-primary"><span class="chip-label">Ambiente</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-sportello-territoriale-talete-mese-di-giugno-2026">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="SOSPENSIONE TEMPORANEA PRELIEVI IN ITINERANZA PUNTO PRELIEVO DI FALERIA" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/1713957627021_prelievo_sangue.jpg" title="SOSPENSIONE TEMPORANEA PRELIEVI IN ITINERANZA PUNTO PRELIEVO DI FALERIA"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        18 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/comunicazione-sospensione-temporanea-prelievi-in-itineranza-asl">
+<h1 class="h5 card-title">
+                        SOSPENSIONE TEMPORANEA PRELIEVI IN ITINERANZA PUNTO PRELIEVO DI FALERIA
+                    </h1>
+</a>
+<p class="card-text">
+                                            Si comunica che, come da nota ASL n.52992 pervenuta al protocollo dell'Ente in data 18 Giugno 2026, in occasione del periodo estivo,il servizio relati...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146771"><span class="chip chip-simple chip-primary"><span class="chip-label">Salute</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/comunicazione-sospensione-temporanea-prelievi-in-itineranza-asl">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="CHIARIMENTO AVVISO CENTRI ESTIVI MINORI 2026 - CERTIFICATO MEDICO" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/centri-estivi.jpg" title="CHIARIMENTO AVVISO CENTRI ESTIVI MINORI 2026 - CERTIFICATO MEDICO"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        18 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/chiarimento-avviso-centri-estivi-minori-2026-certificato-medico">
+<h1 class="h5 card-title">
+                        CHIARIMENTO AVVISO CENTRI ESTIVI MINORI 2026 - CERTIFICATO MEDICO
+                    </h1>
+</a>
+<p class="card-text">
+                                            CON IL PRESENTE AVVISO SI CHIARISCE CHE, IN LUOGO DEL CERTIFICATO DI SANA E ROBUSTA COSTITUZIONE, RISULTA POSSIBILE ALLEGARE ALL'ISTANZA DI ISCRIZIONE...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146761"><span class="chip chip-simple chip-primary"><span class="chip-label">Giovani</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146765"><span class="chip chip-simple chip-primary"><span class="chip-label">Sociale</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146763"><span class="chip chip-simple chip-primary"><span class="chip-label">Sport</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/chiarimento-avviso-centri-estivi-minori-2026-certificato-medico">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO PUBBLICO CENTRI ESTIVI MINORI DI ETA' COMPRESA TRA GLI 8 E I 14 ANNI " class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/centri-estivi.jpg" title="AVVISO PUBBLICO CENTRI ESTIVI MINORI DI ETA' COMPRESA TRA GLI 8 E I 14 ANNI "/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        12 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-pubblico-centri-estivi-minori-di-eta-compresa-tra-gli-8-e-i-14-anni">
+<h1 class="h5 card-title">
+                        AVVISO PUBBLICO CENTRI ESTIVI MINORI DI ETA' COMPRESA TRA GLI 8 E I 14 ANNI 
+                    </h1>
+</a>
+<p class="card-text">
+                                            AVVISO PUBBLICO ISCRIZIONE AL CENTRO ESTIVO PER MINORI 2026: IN ALLEGATO AVVISO PUBBLICO CENTRI ESTIVI 2026 RIVOLTO AI MINORI DI ETA' COMPRESA TRA GLI...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146761"><span class="chip chip-simple chip-primary"><span class="chip-label">Giovani</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146765"><span class="chip chip-simple chip-primary"><span class="chip-label">Sociale</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146763"><span class="chip chip-simple chip-primary"><span class="chip-label">Sport</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-pubblico-centri-estivi-minori-di-eta-compresa-tra-gli-8-e-i-14-anni">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO PUBBLICO CENTRI ESTIVI PER DI FASCIA DI ETÀ COMPRESA TRA I 3 E GLI 11 ANNI " class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/centri-estivi-minori.jpg" title="AVVISO PUBBLICO CENTRI ESTIVI PER DI FASCIA DI ETÀ COMPRESA TRA I 3 E GLI 11 ANNI "/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        11 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-pubblico-centri-estivi-per-di-fascia-di-eta-compresa-tra-i-3-e-gli-11-anni">
+<h1 class="h5 card-title">
+                        AVVISO PUBBLICO CENTRI ESTIVI PER DI FASCIA DI ETÀ COMPRESA TRA I 3 E GLI 11 ANNI 
+                    </h1>
+</a>
+<p class="card-text">
+                                            AVVISO PUBBLICO ISCRIZIONE AL CENTRO ESTIVO PER MINORI 2026: IN ALLEGATO AVVISO PUBBLICO CENTRI ESTIVI 2026 RIVOLTO AI MINORI DI ETA' COMPRESA TRA I 3...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146761"><span class="chip chip-simple chip-primary"><span class="chip-label">Giovani</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146765"><span class="chip chip-simple chip-primary"><span class="chip-label">Sociale</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146763"><span class="chip chip-simple chip-primary"><span class="chip-label">Sport</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-pubblico-centri-estivi-per-di-fascia-di-eta-compresa-tra-i-3-e-gli-11-anni">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt='AVVISO DI RICERCA FIGURE PROFESSIONALI PROGETTO "SPAZIO SVILUPPO"' class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/foto.jpg" title='AVVISO DI RICERCA FIGURE PROFESSIONALI PROGETTO "SPAZIO SVILUPPO"'/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        10 giugno 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-di-ricerca-figure-professionali-progetto-spazio-sviluppo">
+<h1 class="h5 card-title">
+                        AVVISO DI RICERCA FIGURE PROFESSIONALI PROGETTO "SPAZIO SVILUPPO"
+                    </h1>
+</a>
+<p class="card-text">
+                                            Progetto “SPAZIO SVILUPPO” – Comune di Faleria
+Nell'ambito del progetto “SPAZIO SVILUPPO”, di prossima attivazione nel C...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146769"><span class="chip chip-simple chip-primary"><span class="chip-label">Commercio</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146761"><span class="chip chip-simple chip-primary"><span class="chip-label">Giovani</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146765"><span class="chip chip-simple chip-primary"><span class="chip-label">Sociale</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146770"><span class="chip chip-simple chip-primary"><span class="chip-label">Turismo</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-di-ricerca-figure-professionali-progetto-spazio-sviluppo">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="ORDINANZA LIMITAZIONE USO ACQUA POTABILE DURANTE I PERIODI ESTIVI" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/acqua.jpg" title="ORDINANZA LIMITAZIONE USO ACQUA POTABILE DURANTE I PERIODI ESTIVI"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        27 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/ordinanza-limitazione-uso-acqua-potabile-durante-i-periodi-estivi-2000712">
+<h1 class="h5 card-title">
+                        ORDINANZA LIMITAZIONE USO ACQUA POTABILE DURANTE I PERIODI ESTIVI
+                    </h1>
+</a>
+<p class="card-text">
+                                            ORDINANZA LIMITAZIONE USO ACQUA POTABILE DURANTE I PERIODI ESTIVI: A far data dall'adozione della presente Ordinanza e fino al 15 Settembre 2026, i pr...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146767"><span class="chip chip-simple chip-primary"><span class="chip-label">Ambiente</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/ordinanza-limitazione-uso-acqua-potabile-durante-i-periodi-estivi-2000712">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt='ORDINANZA SINDACALE "Obbligo di esecuzione di sfalcio, taglio erba, pulizia dei canali di scolo, pulizia e manutenzione dei terreni e delle aree incolte sul territorio comunale."' class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/oip-_1_-2.jpg" title='ORDINANZA SINDACALE "Obbligo di esecuzione di sfalcio, taglio erba, pulizia dei canali di scolo, pulizia e manutenzione dei terreni e delle aree incolte sul territorio comunale."'/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        20 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/ordinanza-sindacale-obbligo-di-esecuzione-di-sfalcio-taglio-erba-pulizia-dei-canali-di-scolo-pulizia-e-manutenzione-dei-terreni-e-delle-aree-incolte-sul-territorio-comunale">
+<h1 class="h5 card-title">
+                        ORDINANZA SINDACALE "Obbligo di esecuzione di sfalcio, taglio erba, pulizia dei canali di scolo, pulizia e manutenzione dei terreni e delle aree incolte sul territorio comunale."
+                    </h1>
+</a>
+<p class="card-text">
+                                            SI PREGA LA CITTADINANZA DI CONSULTARE L'ORDINANZA SINDACALE n. 9 REG. GEN. 27 DEL 20.05.2026 IN ALLEGATO ALLA PRESENTE NOTIZIA AVENTE AD OGGETTO "Obb...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146767"><span class="chip chip-simple chip-primary"><span class="chip-label">Ambiente</span></span></a> <a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/ordinanza-sindacale-obbligo-di-esecuzione-di-sfalcio-taglio-erba-pulizia-dei-canali-di-scolo-pulizia-e-manutenzione-dei-terreni-e-delle-aree-incolte-sul-territorio-comunale">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO SPORTELLO TERRITORIALE TALETE MESE DI MAGGIO 2026" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/talete.png" title="AVVISO SPORTELLO TERRITORIALE TALETE MESE DI MAGGIO 2026"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        5 maggio 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-sportello-territoriale-talete-mese-di-maggio-2026">
+<h1 class="h5 card-title">
+                        AVVISO SPORTELLO TERRITORIALE TALETE MESE DI MAGGIO 2026
+                    </h1>
+</a>
+<p class="card-text">
+                                            Si informa la cittadinanza che lo sportello Talete nel mese di aprile si svolgerà in data mercoledì 27.05.2026 nella fascia oraria 09.00 – 12.45...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-sportello-territoriale-talete-mese-di-maggio-2026">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO PER LA RACCOLTA PORTA A PORTA DURANTE LA FESTIVITA' DEL 1° MAGGIO 2026" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/det-art22-2022-l-importanza-della-raccolta-differenziata-nell-ambito-del-ristoro.png" title="AVVISO PER LA RACCOLTA PORTA A PORTA DURANTE LA FESTIVITA' DEL 1° MAGGIO 2026"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        30 aprile 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-per-la-raccolta-porta-a-porta-durante-la-festivita-del-1-maggio-2026">
+<h1 class="h5 card-title">
+                        AVVISO PER LA RACCOLTA PORTA A PORTA DURANTE LA FESTIVITA' DEL 1° MAGGIO 2026
+                    </h1>
+</a>
+<p class="card-text">
+                                            SI AVVISA LA CITTADINANZA CHE IN OCCASIONE DELLA FESTIVITA' DEL 1° MAGGIO, IL SERVIZIO DI RACCOLTA PORTA A PORTA NON VERRA' SVOLTO.
+IL RITIRO DELL...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-per-la-raccolta-porta-a-porta-durante-la-festivita-del-1-maggio-2026">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="col-md-4 news-block">
+<article class="card-wrapper card-space">
+<div class="card card-big rounded shadow card-img">
+<div class="img-responsive-wrapper">
+<div class="img-responsive">
+<figure class="img-wrapper mb-0">
+<img alt="AVVISO SPORTELLO TERRITORIALE TALETE MESE APRILE 2026" class="img-object-fit-contain" src="//faleria-api.municipiumapp.it/s3/2691/media/talete.png" title="AVVISO SPORTELLO TERRITORIALE TALETE MESE APRILE 2026"/>
+</figure>
+</div>
+</div>
+<div class="card-body">
+<span class="h5 card-pretitle">
+                        17 aprile 2026
+                    </span>
+<a class="link-detail" href="https://www.comune.faleria.vt.it/it/news/avviso-sportello-territoriale-talete-mese-aprile-2026">
+<h1 class="h5 card-title">
+                        AVVISO SPORTELLO TERRITORIALE TALETE MESE APRILE 2026
+                    </h1>
+</a>
+<p class="card-text">
+                                            Si informa la cittadinanza che lo sportello Talete nel mese di aprile si svolgerà in data mercoledì 22.04.2026 nella fascia oraria 09.00 – 12.45...
+                                    </p>
+<div>
+<a class="link-categories" href="https://www.comune.faleria.vt.it/it/news-category/146760"><span class="chip chip-simple chip-primary"><span class="chip-label">Comune</span></span></a>
+</div>
+<a class="read-more" href="https://www.comune.faleria.vt.it/it/news/avviso-sportello-territoriale-talete-mese-aprile-2026">
+<span class="text">Leggi di più</span>
+<svg aria-label="Freccia destra" class="icon" role="img">
+<use xlink:href="/svg/agid.svg#it-arrow-right"></use>
+</svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="row">
+<div class="col">
+<nav aria-label="" class="pagination-wrapper justify-content-center">
+<ul class="pagination" role="navigation">
+<li class="page-item disabled">
+<a aria-hidden="true" class="page-link" href="#" tabindex="-1">
+<svg class="icon icon-primary"><use xlink:href="/svg/agid.svg#it-chevron-left"></use></svg>
+<span class="sr-only">Pagina precedente</span>
+</a>
+</li>
+<li class="page-item active">
+<a class="page-link" href="https://www.comune.faleria.vt.it/it/news?page=1">1</a>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.faleria.vt.it/it/news?page=2">2</a>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.faleria.vt.it/it/news?page=3">3</a>
+</li>
+<li aria-disabled="true" class="page-item disabled"><span class="page-link">...</span></li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.faleria.vt.it/it/news?page=7">7</a>
+</li>
+<li class="page-item">
+<a class="page-link" href="https://www.comune.faleria.vt.it/it/news?page=2">
+<span class="sr-only">Successiva »</span>
+<svg class="icon icon-primary"><use xlink:href="/svg/agid.svg#it-chevron-right"></use></svg>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<div class="col-lg-2 pt-5 pt-lg-2 sidebar">
+<div class="link-list-wrapper">
+<ul class="link-list link-list-municipium">
+<li>
+<h3 id="heading-senza-link">
+                Categorie
+            </h3>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146767">
+                    Ambiente  (5)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146769">
+                    Commercio  (1)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146760">
+                    Comune  (72)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146758">
+                    Cultura  (1)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146764">
+                    Edilizia  (3)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146761">
+                    Giovani  (10)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146768">
+                    Pari opportunità  (10)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146759">
+                    Protezione Civile  (1)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146771">
+                    Salute  (6)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146765">
+                    Sociale  (33)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146763">
+                    Sport  (3)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146770">
+                    Turismo  (3)                 </a>
+</li>
+<li>
+<a class="list-item" href="https://www.comune.faleria.vt.it/it/news-category/146762">
+                    Viabilità  (10)                 </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<section id="box-evaluate">
+<div class="theme-color">
+<div class="container">
+<div class="row d-flex justify-content-center border-container theme-color">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-lg-80 pb-lg-80" id="">
+<div class="card shadow card-wrapper card-evaluate" data-element="feedback">
+<div class="cmp-rating__card-first flex flex-direction-column align-items-center">
+<div class="card-header border-0">
+<h2 class="title-evaluate" data-element="feedback-title">Quanto sono chiare le informazioni su questa pagina?</h2>
+</div>
+<input name="type" type="hidden" value="news-list"/>
+<input name="path" type="hidden" value="it/news"/>
+<input name="lang" type="hidden" value="it"/>
+<input name="typeEvaluateId" type="hidden" value=""/>
+<div class="card-body">
+<fieldset class="rating rating-evaluate">
+<legend style="display:none">Valuta il Servizio</legend>
+<input id="star5a" name="ratingA" type="radio" value="5"/>
+<label class="full rating-star active" data-element="feedback-rate-5" for="star5a">
+<svg aria-label="star5" aria-labelledby="star5a" class="icon icon-sm" id="it-star-full-1" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star4a" name="ratingA" type="radio" value="4"/>
+<label class="full rating-star active" data-element="feedback-rate-4" for="star4a">
+<svg aria-label="star4" aria-labelledby="star4a" class="icon icon-sm" id="it-star-full-2" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star3a" name="ratingA" type="radio" value="3"/>
+<label class="full rating-star active" data-element="feedback-rate-3" for="star3a">
+<svg aria-label="star3" aria-labelledby="star3a" class="icon icon-sm" id="it-star-full-3" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star2a" name="ratingA" type="radio" value="2"/>
+<label class="full rating-star active" data-element="feedback-rate-2" for="star2a">
+<svg aria-label="star2" aria-labelledby="star2a" class="icon icon-sm" id="it-star-full-4" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+<input id="star1a" name="ratingA" type="radio" value="1"/>
+<label class="full rating-star active" data-element="feedback-rate-1" for="star1a">
+<svg aria-label="star1" aria-labelledby="star1a" class="icon icon-sm" id="it-star-full-5" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.7L9.5 9.2H1.6L8 13.9l-2.4 7.6 6.4-4.7 6.4 4.7-2.4-7.6 6.4-4.7h-7.9L12 1.7z"></path>
+<path d="M0 0h24v24H0z" fill="none"></path>
+</svg>
+</label>
+</fieldset>
+</div>
+</div>
+<div class="cmp-rating__card-second d-none" data-step="3">
+<div class="card-header border-0 mb-0">
+<h1 class="title-medium-2-bold mb-0 h4" id="rating-feedback">Grazie, il tuo parere ci aiuterà a migliorare il servizio!</h1>
+</div>
+</div>
+<div class="form-rating">
+<div data-step="1">
+<div class="cmp-steps-rating">
+<fieldset class="fieldset-rating-one d-none" data-element="feedback-rating-positive">
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">Quali sono stati gli aspetti che hai preferito?</legend>
+<h1 class="step step-first h6">1/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-1" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-1">Le indicazioni erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-2" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-2">Le indicazioni erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-3" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-3">Capivo sempre che stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-4" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-4">Non ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-5" name="rating1" type="radio"/>
+<label data-element="feedback-rating-answer" for="radio-5">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+<fieldset class="fieldset-rating-two d-none" data-element="feedback-rating-negative">
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow">
+<legend class="d-block d-lg-inline" data-element="feedback-rating-question">
+                                                        Dove hai incontrato le maggiori difficoltà?
+                                                    </legend>
+<h1 class="step step-first h6">1/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="cmp-radio-list">
+<div class="card card-teaser shadow-rating">
+<div class="card-body">
+<div class="form-check m-0">
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-6" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-6">A volte le indicazioni non erano chiare</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-7" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-7">A volte le indicazioni non erano complete</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-8" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-8">A volte non capivo se stavo procedendo correttamente</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-9" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-9">Ho avuto problemi tecnici</label>
+</div>
+<div class="radio-body border-bottom border-light cmp-radio-list__item">
+<input id="radio-10" name="rating2" type="radio"/>
+<label class="active" data-element="feedback-rating-answer" for="radio-10">Altro</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="second-fieldset d-none" data-step="2">
+<div class="cmp-steps-rating">
+<fieldset>
+<div class="iscrizioni-header w-100">
+<div class="step-title d-flex align-items-center justify-content-between drop-shadow mb-3">
+<legend class="d-block d-lg-inline">
+                                                        Vuoi aggiungere altri dettagli?
+                                                    </legend>
+<h1 class="step h6">2/2</h1>
+</div>
+</div>
+<div class="cmp-steps-rating__body">
+<div class="form-group evaluate-form-group">
+<label class="" for="formGroupExampleInputWithHelp">Dettaglio</label>
+<input aria-describedby="formGroupExampleInputWithHelpDescription" autocomplete='feedback-input-text"' class="form-control" data-element="feedback-input-text" id="formGroupExampleInputWithHelp" maxlength="200" type="text"/>
+<small class="form-text" id="formGroupExampleInputWithHelpDescription">
+                                                        Inserire massimo 200 caratteri</small>
+<div class="frc-captcha mt-4" data-sitekey="MQEFVR26C37UVFOK"></div>
+<small class="form-text d-none" id="captcha-mandatory">È necessario verificare che tu non sia un robot</small>
+</div>
+</div>
+</fieldset>
+</div>
+</div>
+<div class="d-flex flex-nowrap pt-4 w-100 justify-content-center button-shadow d-none container-button-evaluate">
+<button class="btn btn-outline-primary fw-bold me-4 btn-back" type="button">precedente</button>
+<button class="btn btn-primary fw-bold btn-next" form="rating" type="submit">successivo</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="bd-example">
+<a aria-hidden="true" aria-label="Torna su" class="back-to-top back-to-top-show" data-bs-toggle="backtotop" href="#top" id="example" tabindex="-1">
+<svg aria-label="Torna su" class="icon icon-light"><use href="/bootstrap-italia/dist/svg/sprites.svg#it-arrow-up"></use></svg>
+</a>
+</div>
+<footer class="it-footer">
+<div class="it-footer-main">
+<div class="container-fluid container-municipium-agid">
+<div class="footer-part-container">
+<div class="row clearfix align-items-center">
+<div class="col-sm-4">
+<div class="it-brand-wrapper">
+<a href="/">
+<span class="municipality__squared">
+<img alt="logo" src="//faleria-api.municipiumapp.it/s3/150x150/s3/2691/sito/stemma.jpg"/>
+</span>
+<div class="ml-2 it-brand-text">
+<span class="h2 no_toc">Comune di Faleria</span>
+</div>
+</a>
+</div>
+</div>
+<div class="col-sm-3">
+</div>
+</div>
+</div>
+<div class="py-4 footer-part-container">
+<div class="row">
+<div class="col-md-6 col-12 pb-2">
+<h4>
+    Sede Comunale
+</h4>
+<p>
+<p>Piazza G. Garibaldi, 1<br/>01030 - Faleria (VT)<br/>P.IVA 00236180568</p>
+<p>Iban: IT72Z0622073030000002100008 </p>
+<p>Ccp 11639010 – Tesoreria Comune di Faleria</p>
+</p>
+</div>
+<div class="col-md-6 col-12 pb-2">
+<h4>
+    Recapiti e Contatti - Accesso Diretto
+</h4>
+<p>
+<p>+39 0761/58981</p>
+<p><u>Posta elettronica certificata (PEC):</u><br/><a href="mailto:protocollo@pec.comunedifaleria.it">protocollo@pec.comunedifaleria.it</a></p>
+<div><a href="https://trasparenza.comune.faleria.vt.it/zf/index.php/trasparenza/index/index?servizio" rel="noopener" target="_blank">Amministrazione trasparente</a></div>
+<div><a href="http://albopretorio.comune.faleria.vt.it/mc/mc_p_ricerca.php?servizio=1&amp;authSystem=&amp;serviceProvider=&amp;authLevel=&amp;idp=&amp;serviceIndex=" rel="noopener" target="_blank">Albo Pretorio</a></div>
+<div><a href="https://webmail-it.webapps.net/" rel="noopener" target="_blank">WebMail</a><br/><a href="https://form.agid.gov.it/view/b6f29150-8e30-11f0-9833-2d975663d9c3" rel="noopener" target="_blank">Dichiarazione di accessibilità</a></div>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-footer-small-prints clearfix">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-6">
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row flex-wrap-wrap">
+<li class="list-inline-item">
+<a href="https://www.comune.faleria.vt.it/it/feeds" title="Feed Rss">
+                    RSS
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.faleria.vt.it/it/accessibility" title="Accessibilità">
+                    Accessibilità
+                </a>
+</li>
+<li class="list-inline-item">
+<a data-element="privacy-policy-link" href="https://www.comune.faleria.vt.it/it/privacy" title="Privacy">
+                    Privacy
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.faleria.vt.it/it/cookie" title="Cookie">
+                    Cookie
+                </a>
+</li>
+<li class="list-inline-item">
+<a href="https://www.comune.faleria.vt.it/it/sitemap" title="Mappa del sito">
+                    Mappa del sito
+                </a>
+</li>
+</ul>
+</div>
+<div class="col-6">
+<ul class="it-footer-small-prints-list list-inline mb-0 d-flex flex-column flex-md-row justify-content-flex-end">
+<li class="list-inline-item">
+<div id="footer-copy">
+                                                                        Copyright © 2026 • Comune di Faleria • Powered by <a href="http://www.municipiumapp.it">Municipium</a> • <a href="https://cloud.municipiumapp.it/admin">Accesso redazione</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<div aria-hidden="false" aria-labelledby="searchModalTitle" class="modal fade" id="searchModal" role="dialog" tabindex="-1">
+<div class="modal-dialog" role="document">
+<div class="modal-content py-4">
+<form action="https://www.comune.faleria.vt.it/it/search" id="ricerca" method="post">
+<input name="_token" type="hidden" value="w5GRXx8DW0O3ex2dvzqK0HFP8ThUksoSJxDsoj8D"/> <input name="type" type="hidden" value=""/>
+<div class="modal-header-fullsrc">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-11">
+<h1 class="modal-title" id="searchModalTitle">
+<span>Cerca</span>
+</h1>
+</div>
+<div class="col-1">
+<button aria-label="Chiudi" class="close" data-bs-dismiss="modal" type="button">
+<svg aria-label="Chiudi" class="search_icon" style="fill:black">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-close"></use>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="modal-body-search">
+<div class="container-fluid container-municipium-agid">
+<div class="row">
+<div class="col-lg-12 col-md-12 col-sm-12">
+<div class="form-group mt-5">
+<label class="active" for="input-search">
+                                        Inserisci i termini di ricerca
+                                    </label>
+<input autocomplete="off" id="input-search" name="search" type="text" value=""/>
+</div>
+<p>
+                                    Seleziona il tipo di contenuti in cui vuoi cercare
+                                </p>
+<div class="search-types">
+<button class="search-type btn btn-default btn-xs btn-outline-primary" data-type="" type="button">
+                                            Tutto
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="news" type="button">
+                                            Notizie
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="events" type="button">
+                                            Eventi
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="point_of_interests" type="button">
+                                            Punti di interesse
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="site_pages" type="button">
+                                            Pagine
+                                        </button>
+<button class="search-type btn btn-default btn-xs btn-outline-secondary" data-type="garbages" type="button">
+                                            Rifiuti
+                                        </button>
+</div>
+<div class="mt-5">
+<button class="btn btn-primary btn-lg btn-icon" type="submit">
+<svg aria-label="cerca nel sito" class="icon icon-white">
+<use xlink:href="/svg/agid.svg#it-search"></use>
+</svg>
+<span>cerca nel sito</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+<script src="/js/agid-home.js?id=768ce8b4217fb16b2539"></script>
+<script src="/js/all-agid-home.js?id=98c31f6098758e4cdb1e"></script>
+<script src="/js/agid.js?id=b769351908ea0a524f9a"></script>
+<script src="/js/all-agid.js?id=85c2d801798c5e190aa9"></script>
+<script src="/js/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<script src="https://apis.maggioli.cloud/rest/captcha/v2/widget.module.min.js?version=1.1" type="module"></script>
+</body>
+</html>

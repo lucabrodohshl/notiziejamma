@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<!-- SEO -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+                        Novità
+ | Comune di Arlena di Castro
+            </title>
+<link href="https://mycity.s3.sbg.io.cloud.ovh.net/3569211/170976-0fe1207eac4136bd3b2094c07f71debe-1559290582-removebg-preview.png" rel="icon" type="image/png"/>
+<meta content="#3257A0" name="theme-color"/>
+<link href="/manifest.json" rel="manifest"/>
+<link href="" rel="apple-touch-icon"/>
+<script nonce="aRuEu7Jonc7mg7ldcG25sjqu8RFaRK1r">
+        if ("serviceWorker" in navigator) navigator.serviceWorker.register("/service-worker.js");
+    </script>
+<!-- CSRF Token -->
+<meta content="z0jXvr6nprFSnOhfeZEubduSq81x4sKtxahBDHCR" name="csrf-token"/>
+<!-- IE -->
+<script crossorigin="anonymous" defer="" integrity="sha384-1VSQy5k+QwdaUkm5HnEi7c51pl417Wh8qB0FK/9YT1nYBm9yJtOGe271k0a1Oi2C" src="//cdnjs.cloudflare.com/polyfill/v2/polyfill.min.js"></script>
+<!-- Layout Scripts -->
+<script defer="" src="/js/manifest.js?id=5f57a76db7bef139dd5f68a2f43efbca"></script>
+<script async="" src="/js/vendor.js?id=51393c43603619bb4dc3428991cdd7b4"></script>
+<script async="" src="/js/frontend/agid4/layout.js?id=d291dae4549c61050249e7ddf768e6b5"></script>
+<!-- Fonts Preload -->
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/lora/Lora-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/lora/Lora-Italic.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/lora/Lora-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/roboto_mono/RobotoMono-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/roboto_mono/RobotoMono-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/roboto_mono/RobotoMono-Thin.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/titillium_web/TitilliumWeb-Bold.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/titillium_web/TitilliumWeb-Light.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/titillium_web/TitilliumWeb-Regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="https://comune.arlenadicastro.vt.it/fonts/titillium_web/TitilliumWeb-SemiBold.ttf" rel="preload" type="font/ttf"/>
+<!-- Bootstrap Italia -->
+<!--<script src="/js/frontend/agid4/bootstrap-italia.bundle.js?id=2c640d3aff624839d6081a339bc89d57" async></script>-->
+<script async="" nonce="aRuEu7Jonc7mg7ldcG25sjqu8RFaRK1r" src="https://comune.arlenadicastro.vt.it/bootstrap-italia/dist/js/bootstrap-italia.bundle.min.js"></script>
+<link as="style" href="/css/frontend-agid4/bootstrap-italia/prussia/bootstrap-italia.min.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="/css/frontend-agid4/bootstrap-italia/prussia/bootstrap-italia.min.css" rel="stylesheet"/></noscript>
+<link as="style" href="/css/frontend-agid4/themes/prussia.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="/css/frontend-agid4/themes/prussia.css" rel="stylesheet"/></noscript>
+<!-- Fonts & Icons -->
+<link as="style" href="https://comune.arlenadicastro.vt.it/fontastic/styles.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://comune.arlenadicastro.vt.it/fontastic/styles.css" rel="stylesheet"/></noscript>
+<link as="style" href="https://comune.arlenadicastro.vt.it/fonts/fabicon/fabicon.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://comune.arlenadicastro.vt.it/fonts/fabicon/fabicon.css" rel="stylesheet"/></noscript>
+<link as="style" href="https://comune.arlenadicastro.vt.it/fonts/fabicon/lightgallery.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript><link href="https://comune.arlenadicastro.vt.it/fonts/fabicon/lightgallery.css" rel="stylesheet"/></noscript>
+<link as="style" crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.0.10/css/all.css" integrity="sha384-+d0P83n9kaQMCwj8F4RJB66tzIwOKmrdb46+porD/OvrJ+37WqIM7UoBtwHO6Nlg" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript>
+<link crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.0.10/css/all.css" integrity="sha384-+d0P83n9kaQMCwj8F4RJB66tzIwOKmrdb46+porD/OvrJ+37WqIM7UoBtwHO6Nlg" rel="stylesheet"/>
+</noscript>
+<!-- SPID -->
+<link href="https://comune.arlenadicastro.vt.it/vendor/spid-auth/css/agid-spid-enter.min.1.0.0.css" rel="stylesheet" type="text/css"/>
+<!-- Smart App Banners -->
+<!-- Smart App Banner IOs -->
+<meta content="app-id=6752567096, app-argument=myarlenadicastro://" name="apple-itunes-app"/>
+<!-- Android -->
+<!-- Cookiebar & Web Analytics -->
+<!-- Translation Plugin -->
+<!-- Stacks -->
+</head>
+<body class="titillium arlena-di-castro">
+<div id="app">
+<!-- Cookie Banner -->
+<div class="cookiealert bg-primary d-none pt-2 px-0" id="cookie-bar" style="display: block;">
+<div class="d-flex justify-content-end">
+<span class="declinecookies2 icon icon-cross clickable text-white"></span>
+</div>
+<div class="text-center px-3">
+<p class="mb-3">
+                        Questo sito utilizza cookie tecnici e statistici anonimizzati. La chiusura del banner mediante
+                        selezione dell'apposito comando contraddistinto dalla X o tramite il pulsante "Continua la
+                        navigazione" comporta la continuazione della navigazione in assenza di cookie o altri strumenti
+                        di tracciamento diversi da quelli sopracitati.
+                        <br/><a class="cookiebar-btn" href="https://comune.arlenadicastro.vt.it/informativa-cookie">COOKIE POLICY</a>
+</p>
+<button aria-label="Close" class="btn btn-sm btn-outline-secondary acceptcookies">
+                        Continua la navigazione
+                    </button>
+</div>
+</div>
+<header class="it-header-wrapper it-header-sticky">
+<div class="it-header-slim-wrapper d-print-none">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<a aria-label="Vai al portale Lazio - link esterno - apertura nuova scheda" class="navbar-brand" href="http://www.regione.lazio.it" target="_blank" title="Vai al portale Lazio">Regione
+                                    Lazio</a>
+<div class="it-header-slim-right-zone">
+<a class="btn btn-primary btn-icon btn-full" data-element="personal-area-login" href="/login" title="Accedi">
+<span aria-hidden="true" class="rounded-icon">
+<svg class="icon icon-primary">
+<use xlink:href="/bootstrap-italia/dist/svg/sprites.svg#it-user">
+</use>
+</svg>
+</span>
+<span class="d-none d-lg-block">Accedi all'area personale</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="https://comune.arlenadicastro.vt.it/home" tabindex="-1" title="Vai alla Homepage">
+<img alt="Comune di Arlena di Castro" class="img-fluid stemma" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/3569210/170976-0fe1207eac4136bd3b2094c07f71debe-1559290582-removebg-preview.png"/>
+<div class="it-brand-text">
+<div class="no_toc it-brand-title">Comune di Arlena di Castro</div>
+</div>
+</a>
+</div>
+<div class="it-right-zone d-print-none">
+<search-widget advanced-search-url="https://comune.arlenadicastro.vt.it/ricerca-avanzata" modules="[]" scenario-id="1741" search-url="https://comune.arlenadicastro.vt.it/api/v1/scenarios/1741/search" theme="agid4">
+</search-widget>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-header-navbar-wrapper d-print-none" id="header-nav-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<nav aria-label="Navigazione principale" class="navbar navbar-expand-lg has-megamenu">
+<button aria-controls="nav10" aria-expanded="false" aria-label="Mostra/Nascondi la navigazione" class="custom-navbar-toggler" data-bs-target="#nav10" data-bs-toggle="navbarcollapsible" type="button">
+<svg class="icon">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav10">
+<div class="overlay" style="display: none;"></div>
+<div class="close-div">
+<button class="btn close-menu" type="button">
+<span class="visually-hidden text-white">Nascondi la navigazione</span>
+<svg class="icon">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-close-big">
+</use>
+</svg>
+</button>
+</div>
+<div class="menu-wrapper d-flex flex-column">
+<a aria-label="homepage" class="logo-hamburger border-bottom" href="https://comune.arlenadicastro.vt.it/home">
+<img alt="Comune di Arlena di Castro" class="img-fluid stemma" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/3569210/170976-0fe1207eac4136bd3b2094c07f71debe-1559290582-removebg-preview.png"/>
+<div class="it-brand-text">
+<div class="it-brand-title">Comune di Arlena di Castro</div>
+</div>
+</a>
+<div class="menu-wrapper-nav">
+<ul class="navbar-nav main_menu" data-element="main-navigation">
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="management" href="https://comune.arlenadicastro.vt.it/amministrazione" role="button" title="Vai alla pagina: Amministrazione">
+<span>Amministrazione</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link active" data-element="news" href="https://comune.arlenadicastro.vt.it/novita" role="button" title="Vai alla pagina: Novità">
+<span>Novità</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="all-services" href="https://comune.arlenadicastro.vt.it/servizi" role="button" title="Vai alla pagina: Servizi">
+<span>Servizi</span>
+</a>
+</li>
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link" data-element="live" href="https://comune.arlenadicastro.vt.it/vivere-il-comune" role="button" title="Vai alla pagina: Vivere il comune">
+<span>Vivere il comune</span>
+</a>
+</li>
+</ul>
+<ul class="navbar-nav navbar-secondary">
+<li class="nav-item">
+<a class="nav-link" href="https://comune.arlenadicastro.vt.it/argomenti/argomento-dettaglio/2334999" title="Vai alla pagina: Accesso all'informazione">Accesso all'informazione</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://comune.arlenadicastro.vt.it/argomenti/argomento-dettaglio/2335000" title="Vai alla pagina: Acqua">Acqua</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="https://comune.arlenadicastro.vt.it/argomenti/argomento-dettaglio/2335004" title="Vai alla pagina: Assistenza agli invalidi">Assistenza agli invalidi</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-element="all-topics" href="/argomenti" title="Vai alla pagina: Tutti gli argomenti"><span class="fw-bold">Tutti gli
+                                                                    argomenti...</span></a>
+</li>
+</ul>
+<ul class="navbar-nav main_menu d-lg-none">
+</ul>
+</div>
+<div class="mobile-login nav-item d-lg-none px-4 py-2 border-top">
+<a class="btn btn-success" href="/login" title="login">Accedi </a>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Top -->
+<div class="container" id="breadcrumbs-container">
+<div class="row justify-content-center">
+<div class="col-12 col-lg-10">
+<div class="cmp-breadcrumbs" role="navigation">
+<nav class="breadcrumb-container">
+<ol class="breadcrumb p-0" data-element="breadcrumb">
+<li class="breadcrumb-item">
+<a href="https://comune.arlenadicastro.vt.it/home" title="Vai alla pagina: Home Page">Home Page</a><span class="separator">/</span>
+</li>
+<li class="breadcrumb-item">
+<span>Novità</span>
+</li>
+</ol>
+</nav>
+</div>
+</div>
+</div>
+</div>
+<div class="container" id="main-container">
+<div class="row justify-content-center">
+<div class="col-12 col-lg-10">
+<div class="cmp-heading pb-3 pb-lg-4">
+<div class="row">
+<div class="col-lg-8">
+<div class="categoryicon-top d-flex" style="">
+<h1 class="title-xxxlarge d-flex" data-element="page-name">Novità</h1>
+</div>
+<!-- Nome alternativo luogo -->
+<p class="subtitle-small mb-2">Tutte le novità comunali per i cittadini per restare aggiornati.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Highlights -->
+<!-- Highlights -->
+<!-- Sezione "Esplora Info" -->
+<section>
+<div class="bg-grey-card">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<h2 class="title-xxlarge text-secondary mb-4 mt-5 mb-lg-10">Esplora tutte le
+                                Novità</h2>
+</div>
+<div class="col-12 pt-3 pb-lg-50">
+<explore-info :contents="[{&quot;id&quot;:3562111,&quot;scenario_id&quot;:1741,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:142956,&quot;title&quot;:&quot;Norme in materia di tutela delle minoranze linguistiche  storiche - Anno 2026&quot;,&quot;permalink&quot;:&quot;norme-materia-tutela-minoranze-linguistiche&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-04-08T09:47:00.000000Z&quot;,&quot;unpublish_date&quot;:&quot;2026-12-31T10:50:00.000000Z&quot;,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;\&quot;norme in materia di tutela delle minoranze linguistiche  storiche\&quot; - Anno 2026&quot;,&quot;body&quot;:null,&quot;created_by&quot;:157646,&quot;updated_by&quot;:157646,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-04-08T09:47:28.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-04-08T09:52:12.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:2334976,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:null,&quot;unhighlighed_app&quot;:null,&quot;highlighed_site&quot;:null,&quot;unhighlighed_site&quot;:null,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.arlenadicastro.vt.it\/notizie\/3562111\/norme-materia-tutela-minoranze-linguistiche&quot;,&quot;abstract_ellipsized&quot;:&quot;\&quot;norme in materia di tutela delle minoranze linguistiche  storiche\&quot; - Anno 2026&quot;,&quot;formatted_date&quot;:&quot;08\/04\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:2334976,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3530398,&quot;scenario_id&quot;:1741,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:131652,&quot;title&quot;:&quot;AVVISO PAGAMENTO BORSE DI STUDIO 2024\/2025&quot;,&quot;permalink&quot;:&quot;avviso-pagamento-borse-studio-2024-2025&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-01-24T07:08:00.000000Z&quot;,&quot;unpublish_date&quot;:null,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;AVVISO PAGAMENTO BORSE DI STUDIO 2024\/2025&quot;,&quot;body&quot;:null,&quot;created_by&quot;:157646,&quot;updated_by&quot;:157646,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-01-24T07:08:06.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-01-24T07:10:13.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:2334976,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:&quot;2026-01-24T00:00:00.000000Z&quot;,&quot;unhighlighed_app&quot;:&quot;2026-02-28T00:00:00.000000Z&quot;,&quot;highlighed_site&quot;:null,&quot;unhighlighed_site&quot;:null,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4901430\/conversions\/borse-di-studio-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4901430\/borse-di-studio.jpg&quot;,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4901430\/borse-di-studio.jpg&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.arlenadicastro.vt.it\/notizie\/3530398\/avviso-pagamento-borse-studio-2024-2025&quot;,&quot;abstract_ellipsized&quot;:&quot;AVVISO PAGAMENTO BORSE DI STUDIO 2024\/2025&quot;,&quot;formatted_date&quot;:&quot;24\/01\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:2334976,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;1&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3525603,&quot;scenario_id&quot;:1741,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:130041,&quot;title&quot;:&quot;TRIBUTI: CALENDARIO SPORTELLO 2026&quot;,&quot;permalink&quot;:&quot;tributi-calendario-sportello-2026&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2026-01-13T10:55:00.000000Z&quot;,&quot;unpublish_date&quot;:&quot;2026-12-31T10:55:00.000000Z&quot;,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;Si comunicano le date dello sportello tributi attivo presso gli uffici comunali&quot;,&quot;body&quot;:null,&quot;created_by&quot;:157646,&quot;updated_by&quot;:157646,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2026-01-13T10:57:08.000000Z&quot;,&quot;updated_at&quot;:&quot;2026-01-13T10:57:28.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:2334976,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:null,&quot;unhighlighed_app&quot;:null,&quot;highlighed_site&quot;:null,&quot;unhighlighed_site&quot;:null,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:1,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4887272\/conversions\/tributi-finanziario-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4887272\/tributi-finanziario.jpg&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.arlenadicastro.vt.it\/notizie\/3525603\/tributi-calendario-sportello-2026&quot;,&quot;abstract_ellipsized&quot;:&quot;Si comunicano le date dello sportello tributi attivo presso gli uffici comunali&quot;,&quot;formatted_date&quot;:&quot;13\/01\/2026&quot;,&quot;parent&quot;:{&quot;id&quot;:2334976,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3520242,&quot;scenario_id&quot;:1741,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:127964,&quot;title&quot;:&quot;VARIAZIONE GIORNO SPORTELLO TALETE&quot;,&quot;permalink&quot;:&quot;variazione-sportello-talete&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2025-12-27T09:46:00.000000Z&quot;,&quot;unpublish_date&quot;:null,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;A causa di problematiche organizzative si avvisa che lo sportello \&quot;Talete\&quot; previsto per il giorno 02.01.2026 verr\u00e0 posticipato al giorno 29.01.2026&quot;,&quot;body&quot;:null,&quot;created_by&quot;:157646,&quot;updated_by&quot;:157646,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2025-12-27T09:46:11.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-12-27T09:58:32.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:2334976,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:null,&quot;unhighlighed_app&quot;:null,&quot;highlighed_site&quot;:null,&quot;unhighlighed_site&quot;:null,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:1,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4871810\/conversions\/download-(1)-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4871810\/download-(1).png&quot;,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4871810\/download-(1).png&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.arlenadicastro.vt.it\/notizie\/3520242\/variazione-sportello-talete&quot;,&quot;abstract_ellipsized&quot;:&quot;A causa di problematiche organizzative si avvisa che lo sportello \&quot;Talete\&quot; previsto per il giorno 02.01.2026 verr\u00e0 posticipato al giorno 29.01.2026&quot;,&quot;formatted_date&quot;:&quot;27\/12\/2025&quot;,&quot;parent&quot;:{&quot;id&quot;:2334976,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:&quot;2026-01-31 10:45:00&quot;,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3514681,&quot;scenario_id&quot;:1741,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:127042,&quot;title&quot;:&quot;AVVISO PUBBLICO \u201cRADICI DI FUTURO\u201d PER LA CONCESSIONE DI BENEFICI ECONOMICI UNA TANTUM A SOSTEGNO DELLA NATALIT\u00c0 E DELLA GENITORIALIT\u00c0 NEI PICCOLISSIMI COMUNI DEL LAZIO - DGR 913\/2025 \u2013 DET. G14299\/2025&quot;,&quot;permalink&quot;:&quot;avviso-pubblico-radici-futuro-concessione&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2025-12-18T08:41:00.000000Z&quot;,&quot;unpublish_date&quot;:null,&quot;cloned_from&quot;:null,&quot;abstract&quot;:null,&quot;body&quot;:null,&quot;created_by&quot;:157646,&quot;updated_by&quot;:157646,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2025-12-18T08:41:58.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-12-18T08:45:17.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:2334976,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:null,&quot;unhighlighed_app&quot;:null,&quot;highlighed_site&quot;:null,&quot;unhighlighed_site&quot;:null,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:1,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4864466\/conversions\/Nascita-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4864466\/Nascita.webp&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.arlenadicastro.vt.it\/notizie\/3514681\/avviso-pubblico-radici-futuro-concessione&quot;,&quot;abstract_ellipsized&quot;:null,&quot;formatted_date&quot;:&quot;18\/12\/2025&quot;,&quot;parent&quot;:{&quot;id&quot;:2334976,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:&quot;2026-01-06 09:40:00&quot;,&quot;read_time_minutes&quot;:null}},{&quot;id&quot;:3482677,&quot;scenario_id&quot;:1741,&quot;infoable_type&quot;:&quot;App\\Models\\Cms2\\CmsNewsInfoable&quot;,&quot;infoable_id&quot;:118753,&quot;title&quot;:&quot;AVVISO IMPORTANTE - CESSAZIONE DELLA VALIDITA' DELLA CARTA D'IDENTITA' SU FORMATO CARTACEO  DAL 03.08.2026&quot;,&quot;permalink&quot;:&quot;avviso-importante-cessazione-validita-carta-d&quot;,&quot;version_number&quot;:&quot;&quot;,&quot;app_visibility&quot;:false,&quot;site_visibility&quot;:true,&quot;turist_visibility&quot;:false,&quot;drafting_status&quot;:null,&quot;publish_date&quot;:&quot;2025-10-24T08:45:00.000000Z&quot;,&quot;unpublish_date&quot;:&quot;2026-08-31T08:45:00.000000Z&quot;,&quot;cloned_from&quot;:null,&quot;abstract&quot;:&quot;DAL 03.08.2026, INDIPENDENTEMENTE DALLA SCADENZA RIPORTATA SUL RETRO, LA CARTA D'IDENTITA' SU FORMATO CARTACEO CESSERA' DI ESSERE VALIDA&quot;,&quot;body&quot;:null,&quot;created_by&quot;:157646,&quot;updated_by&quot;:157646,&quot;deleted_by&quot;:null,&quot;created_at&quot;:&quot;2025-10-24T08:45:11.000000Z&quot;,&quot;updated_at&quot;:&quot;2025-10-24T08:45:46.000000Z&quot;,&quot;deleted_at&quot;:null,&quot;parent_id&quot;:2334976,&quot;order&quot;:0,&quot;icon&quot;:null,&quot;highlighed_app&quot;:null,&quot;unhighlighed_app&quot;:null,&quot;highlighed_site&quot;:null,&quot;unhighlighed_site&quot;:null,&quot;highlighed_turist&quot;:null,&quot;unhighlighed_turist&quot;:null,&quot;evidence_site&quot;:0,&quot;uncompleted&quot;:0,&quot;imported_by&quot;:null,&quot;order_highlighed_site&quot;:0,&quot;order_highlighed_app&quot;:0,&quot;order_highlighed_turist&quot;:0,&quot;pinned&quot;:0,&quot;scenario&quot;:null,&quot;image_thumb_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4791592\/conversions\/download-thumb.jpg&quot;,&quot;image_thumb_only_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4791592\/download.jpeg&quot;,&quot;image_url&quot;:&quot;https:\/\/mycity.s3.sbg.io.cloud.ovh.net\/4791592\/download.jpeg&quot;,&quot;info_alias&quot;:&quot;cms-news&quot;,&quot;info_alias_translation&quot;:&quot;Notizia&quot;,&quot;info_icon_class&quot;:&quot;cms-notizie&quot;,&quot;share_url&quot;:&quot;https:\/\/comune.arlenadicastro.vt.it\/notizie\/3482677\/avviso-importante-cessazione-validita-carta-d&quot;,&quot;abstract_ellipsized&quot;:&quot;DAL 03.08.2026, INDIPENDENTEMENTE DALLA SCADENZA RIPORTATA SUL RETRO, LA CARTA D'IDENTITA' SU FORMATO CARTACEO CESSERA' DI ESSERE VALIDA&quot;,&quot;formatted_date&quot;:&quot;24\/10\/2025&quot;,&quot;parent&quot;:{&quot;id&quot;:2334976,&quot;title&quot;:&quot;Novit\u00e0&quot;,&quot;image_thumb_url&quot;:null,&quot;image_thumb_only_url&quot;:null,&quot;image_url&quot;:null,&quot;info_alias&quot;:&quot;infos&quot;,&quot;info_alias_translation&quot;:&quot;infos.infos&quot;,&quot;info_icon_class&quot;:&quot;cms-info&quot;,&quot;share_url&quot;:null,&quot;scenario&quot;:null},&quot;infoable&quot;:{&quot;news_type&quot;:&quot;3&quot;,&quot;number_press_release&quot;:null,&quot;expiration_date&quot;:null,&quot;read_time_minutes&quot;:null}}]" load-url="https://comune.arlenadicastro.vt.it/menu/2334976/carica" menu-name="novità" menu-type="0" sort-name="cronologico" total="15"></explore-info>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sezione "Esplora per Categoria" -->
+<!-- Chiamo drettamente contents perchè voglio i menu e non altri tipi di info -->
+<!-- Sezione "Esplora per Categoria" -->
+<div class="py-5">
+<div class="container">
+<h2 class="title-xxlarge mb-4 text-secondary">Esplora per Tipo</h2>
+<div class="row g-4">
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="https://comune.arlenadicastro.vt.it/novita/1-news" title="Notizie">
+<h3 class="card-title t-primary title-xlarge">
+                                            Notizie
+                                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                                        Gli ultimi aggiornamenti riguardanti gli avvenimenti e la vita culturale.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="https://comune.arlenadicastro.vt.it/novita/2-comunicato-stampa" title="Comunicati">
+<h3 class="card-title t-primary title-xlarge">
+                                            Comunicati
+                                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                                        Le comunicazioni ufficiali degli organi politici e degli uffici amministrativi.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="cmp-card-simple card-wrapper pb-0 rounded border border-light">
+<div class="card shadow-sm rounded">
+<div class="card-body">
+<a class="text-decoration-none" data-element="news-category-link" href="https://comune.arlenadicastro.vt.it/novita/3-avviso" title="Avvisi">
+<h3 class="card-title t-primary title-xlarge">
+                                            Avvisi
+                                        </h3>
+</a>
+<p class="titillium text-paragraph mb-0 description">
+                                        Bandi di gara, avvisi di concorso e tutte le opportunità per cittadini e imprese.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Review -->
+<div class="bg-primary pt-3 pb-3">
+<div class="container mt-4 d-md-flex align-items-center">
+<div class="d-md-flex align-items-center mb-3 mb-md-0">
+<div class="d-flex align-items-center mb-3 mb-md-0">
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: gold;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+<div class="rating-star me-1">
+<svg class="icon icon-sm" style="fill: lightgray;">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-star-full"></use>
+</svg>
+</div>
+</div>
+<span class="ms-md-3 text-white fw-bold" style="font-size: 1.25rem;">1.0</span>
+<span class="ms-3 text-white">1 utente ha valutato questa pagina</span>
+</div>
+<a class="ms-auto text-white fw-bold" href="https://comune.arlenadicastro.vt.it/valutazioni">Vedi tutte le valutazioni</a>
+</div>
+<div class="container">
+<div class="row d-flex justify-content-center bg-primary">
+<div class="col-12 col-lg-6">
+<div class="cmp-rating pt-5 pb-lg-80" id="rating-card">
+<review-section model-id="2334976" model-type="App\Models\Menu" post-url="https://comune.arlenadicastro.vt.it/api/internals/frontend/scenarios/1741/review/store" review-type="page">
+</review-section>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom -->
+<div class="d-flex justify-content-center p-contacts bg-grey-card">
+<div class="col-12 col-lg-6">
+<div class="cmp-contacts">
+<div class="card w-100">
+<div class="card-body">
+<h2 class="title-medium-2-semi-bold">Contatta il comune</h2>
+<ul class="contact-list p-0">
+<li>
+<a class="list-item" data-element="faq" href="/faq" title="Leggi le domande frequenti">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-help-circle"></use>
+</svg><span>Leggi le domande frequenti</span>
+</a>
+</li>
+<li>
+<a class="list-item" data-element="contacts" href="/richiesta-assistenza" title="Richiedi assistenza">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-mail"></use>
+</svg><span>Richiedi assistenza</span>
+</a>
+</li>
+<li>
+<a class="list-item" href="tel:0761430951">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-hearing"></use>
+</svg><span>Chiama il numero 0761430951</span>
+</a>
+</li>
+<li>
+<a data-element="appointment-booking" href="/agenda-smart" title="Prenota appuntamento">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-calendar"></use>
+</svg><span>Prenota appuntamento</span>
+</a>
+</li>
+</ul>
+<h2 class="title-medium-2-semi-bold mt-4">Problemi in città</h2>
+<ul class="contact-list p-0">
+<li>
+<a data-element="report-inefficiency" href="/segnalazioni/segnalazione-disservizio/crea" title="Segnala un disservizio">
+<svg aria-hidden="true" class="icon icon-primary icon-sm">
+<use href="/bootstrap-italia/dist/svg/sprites.svg#it-map-marker-circle"></use>
+</svg><span>Segnala disservizio </span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<a aria-hidden="true" class="back-to-top shadow" data-attribute="back-to-top" href="#" id="example" title="Vai al inizio">
+<span class="icon icon-arrow-up-light"></span>
+</a>
+<footer class="it-footer" id="footer">
+<div class="it-footer-main">
+<div class="container">
+<div class="row">
+<div class="col-12 footer-items-wrapper logo-wrapper">
+<a class="ue-logo inactiveLink">
+<img alt="logo Unione Europea" height="56" loading="lazy" src="https://italia.github.io/design-comuni-pagine-statiche/assets/images/logo-eu-inverted.svg" width="178"/>
+</a>
+<div class="it-brand-wrapper">
+<a href="https://comune.arlenadicastro.vt.it/home" title="Vai alla Homepage">
+<img alt="Stemma" class="icon" loading="lazy" src="https://mycity.s3.sbg.io.cloud.ovh.net/3569210/170976-0fe1207eac4136bd3b2094c07f71debe-1559290582-removebg-preview.png"/>
+<div class="it-brand-text">
+<h2 class="no_toc">
+                                            Comune di Arlena di Castro
+                                        </h2>
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Amministrazione</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.arlenadicastro.vt.it/organi-di-governo" title="Vai a: Organi di governo">Organi di governo</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/aree-amministrative" title="Vai a: Aree amministrative">Aree amministrative</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/uffici" title="Vai a: Uffici">Uffici</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/enti-e-fondazioni" title="Vai a: Enti e fondazioni">Enti e fondazioni</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/politici" title="Vai a: Politici">Politici</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/personale-amministrativo" title="Vai a: Personale amministrativo">Personale amministrativo</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/documenti-e-dati" title="Vai a: Documenti e dati">Documenti e dati</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6 footer-items-wrapper">
+<h3 class="footer-heading-title">Servizi</h3>
+<div class="row">
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="https://comune.arlenadicastro.vt.it/anagrafe-e-stato-civile" title="Vai a: Anagrafe e stato civile">Anagrafe e stato civile</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/cultura-e-tempo-libero" title="Vai a: Cultura e tempo libero">Cultura e tempo libero</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/vita-lavorativa" title="Vai a: Vita lavorativa">Vita lavorativa</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/imprese-e-commercio" title="Vai a: Imprese e commercio">Imprese e commercio</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/appalti-pubblici" title="Vai a: Appalti pubblici">Appalti pubblici</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/catasto-e-urbanistica" title="Vai a: Catasto e urbanistica">Catasto e urbanistica</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/turismo" title="Vai a: Turismo">Turismo</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/mobilita-e-trasporti" title="Vai a: Mobilità e trasporti">Mobilità e trasporti</a>
+</li>
+</ul>
+</div>
+<div class="col-md-6">
+<ul class="footer-list">
+<li>
+<a href="https://comune.arlenadicastro.vt.it/educazione-e-formazione" title="Vai a: Educazione e formazione">Educazione e formazione</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/giustizia-e-sicurezza-pubblica" title="Vai a: Giustizia e sicurezza pubblica">Giustizia e sicurezza pubblica</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/tributi-finanze-e-contravvenzioni" title="Vai a: Tributi, finanze e contravvenzioni">Tributi, finanze e contravvenzioni</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/ambiente" title="Vai a: Ambiente">Ambiente</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/salute-benessere-e-assistenza" title="Vai a: Salute, benessere e assistenza">Salute, benessere e assistenza</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/autorizzazioni" title="Vai a: Autorizzazioni">Autorizzazioni</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/agricoltura-e-pesca" title="Vai a: Agricoltura e pesca">Agricoltura e pesca</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 footer-items-wrapper">
+<h3 class="footer-heading-title">Novità</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.arlenadicastro.vt.it/novita/1-news" title="Vai a: Notizie">
+                                                Notizie
+                                            </a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/novita/2-comunicato-stampa" title="Vai a: Comunicati">
+                                                Comunicati
+                                            </a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/novita/3-avviso" title="Vai a: Avvisi">
+                                                Avvisi
+                                            </a>
+</li>
+</ul>
+<h3 class="footer-heading-title">Vivere il comune</h3>
+<ul class="footer-list">
+<li>
+<a href="https://comune.arlenadicastro.vt.it/luoghi" title="Vai a: Luoghi">Luoghi</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/eventi" title="Vai a: Eventi">Eventi</a>
+</li>
+</ul>
+</div>
+<div class="col-md-9 mt-md-4 footer-items-wrapper">
+<h3 class="footer-heading-title">Contatti</h3>
+<div class="row">
+<div class="col-md-4">
+<div class="footer-info">
+<address>
+                                                                                                                                        Codice fiscale: 00224490565<br/>
+                                                                                                                                        P.IVA: 00224490565<br/>
+</address>
+                                                                                    Tel: 0761430951<br/>
+                                                                                                                            Fax: 0761430609<br/>
+                                                                                                                            Email: <a href="mailto:comune.arlena@virgilio.it" title="Scrivi a: comune.arlena@virgilio.it">comune.arlena@virgilio.it</a><br/>
+                                                                                                                                                                            PEC: <a href="mailto:amministrazione@pec.comune.arlenadicastro.vt.it" title="Scrivi a: amministrazione@pec.comune.arlenadicastro.vt.it">amministrazione@pec.comune.arlenadicastro.vt.it</a><br/>
+</div>
+</div>
+<div class="col-md-4">
+<ul class="footer-list">
+<li>
+<a data-element="faq" href="/faq" title="Leggi le FAQ">Leggi le FAQ</a>
+</li>
+<li>
+<a href="/agenda-smart" title="Prenotazione appuntamento">Prenotazione appuntamento</a>
+</li>
+<li>
+<a data-element="report-inefficiency" href="/segnalazioni/segnalazione-disservizio/crea" title="Segnalazione disservizio">Segnalazione disservizio</a>
+</li>
+<li>
+<a href="/richiesta-assistenza" title="Richiesta d'assistenza">Richiesta d'assistenza</a>
+</li>
+</ul>
+</div>
+<div class="col-md-4">
+<ul class="footer-list">
+<li>
+<a href="https://www.halleyweb.com/c056002/zf/index.php/trasparenza" target='"_blank"' title="Amministrazione trasparente">Amministrazione
+                                                        trasparente</a>
+</li>
+<!-- -->
+<li>
+<a data-element="privacy-policy-link" href="/privacy" title="Informativa privacy">Informativa privacy</a>
+</li>
+<li>
+<a data-element="legal-notes" href="https://comune.arlenadicastro.vt.it/note-legali" title="Note legali">Note legali</a>
+</li>
+<li>
+<a data-element="accessibility-link" href="https://form.agid.gov.it/view/6e48ec40-e2a8-11ee-9fd6-d9f421ce6baf" target='"_blank"' title="Dichiarazione di accessibilità">Dichiarazione di
+                                                        accessibilità</a>
+</li>
+<li>
+<a href="https://comune.arlenadicastro.vt.it/piano-miglioramento" title="Piano di miglioramento del sito">Piano di miglioramento del sito e dei servizi
+                                                </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-3 mt-md-4 footer-items-wrapper">
+</div>
+</div>
+<div class="row">
+<div class="col-12 footer-items-wrapper">
+<div class="footer-bottom d-flex justify-content-between">
+<a href="https://comune.arlenadicastro.vt.it/mappa-del-sito" title="Mappa del sito">Mappa del sito</a>
+<p><span class="fs-5 align-middle">©</span> <a href="https://www.mycity.it/" target="_parent" title="Sito MyCity">MyCity</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script nonce="aRuEu7Jonc7mg7ldcG25sjqu8RFaRK1r">
+        function showS() {
+            var a = document.querySelector("#search-display");
+            a.dispatchEvent(new Event('change'));
+        }
+    </script>
+<script src="https://maps.googleapis.com/maps/api/js?libraries=places&amp;key=AIzaSyCMQe6lO-x3pMPVNe9OqOsZxbytUfKO1JA&amp;loading=async"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+
+.table-responsive {
+  overflow-x: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: fixed;
+}
+
+td {
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+
+
+
+                        124 notizie trovate in ordine di pubblicazione
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-0 flex-column">
+<div class="col-12">
+<img alt="Banner Avviso pubblco Comune di Viterbo con logo e scritta Avviso pubblco" class="rounded-top img-fluid img-responsive w-100" src="https://comune.viterbo.it/wp-content/uploads/2025/02/2.png" title="Banner Avviso pubblco Comune di Viterbo"/> </div>
+<div class="col-12">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                                AVVISI                            </span>
+<span class="data">23 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.viterbo.it/novita/avviso-pubblico-per-affidamento-incarichi-triennali-come-componenti-della-commissione-e-r-p-2/">
+<h3 class="h5 card-title u-grey-light">Avviso pubblico per affidamento incarichi triennali come Componenti della Commissione E.R.P.</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                            Presentare la candidatura entro le ore 12,00 del giorno 30/06/2026.                        </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-0 flex-column">
+<div class="col-12">
+<img alt="Avviso" class="rounded-top img-fluid img-responsive w-100" src="https://comune.viterbo.it/wp-content/uploads/2025/02/3.png" title="Avviso"/> </div>
+<div class="col-12">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                                AVVISI                            </span>
+<span class="data">12 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.viterbo.it/novita/avviso-di-ricevimento-istanza-per-installazione-e-gestione-di-infrastrutture-di-ricarica-per-veicoli-elettrici/">
+<h3 class="h5 card-title u-grey-light">Avviso di ricevimento istanza per installazione e gestione di infrastrutture di ricarica per veicoli elettrici</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                            Il presente avviso sarà pubblicato per la durata di 15 giorni consecutivi partire da oggi 12/06/2026                        </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6 col-xl-4">
+<div class="card-wrapper border border-light rounded shadow-sm cmp-list-card-img cmp-list-card-img-hr">
+<div class="card no-after rounded">
+<div class="row g-0 flex-column">
+<div class="col-12">
+<img alt="Banner Avviso pubblco Comune di Viterbo con logo e scritta Avviso pubblco" class="rounded-top img-fluid img-responsive w-100" src="https://comune.viterbo.it/wp-content/uploads/2025/02/2.png" title="Banner Avviso pubblco Comune di Viterbo"/> </div>
+<div class="col-12">
+<div class="card-body">
+<div class="category-top cmp-list-card-img__body">
+<span class="category cmp-list-card-img__body-heading-title underline">
+                                AVVISI                            </span>
+<span class="data">11 GIU 26</span>
+</div>
+<a class="text-decoration-none" href="https://comune.viterbo.it/novita/avviso-presentazione-istanza-di-autorizzazione-per-adeguamento-di-un-impianto-di-telecomunicazioni-da-parte-della-societa-fibercop-spa-localita-via-ascenzi-9-vt/">
+<h3 class="h5 card-title u-grey-light">Avviso presentazione istanza di autorizzazione per adeguamento di un impianto di telecomunicazioni da parte della Società Fibercop Spa ,località Via Ascenzi 9 (VT)</h3>
+</a>
+<p class="card-text d-none d-md-block">
+                            Il presente Avviso sarà pubblicato integralmente all'Albo Pretorio online e sul sito Internet Istituzionale del Comune di Viterbo per 30 giorni consecutivi.                        </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+                            La richiesta dovrà pervenire a pena di esclusione entro il giorno 12 giugno 2026 esclusivamente tramite posta elettronica certificata da inviare via pec.                        </p>
+<h3 class="h5 card-title u-grey-light">Online le graduatorie definitive per gli asili nido comunali I Cuccioli e Il Nido a Colori, anno educativo 26/27</h3>

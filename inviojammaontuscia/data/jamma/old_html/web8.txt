@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="nl-be" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="utf-8"/>
+<script>var _paq = _paq || [];(function(){function getCookie(cookieName) {
+    let cookie = {};
+    document.cookie.split(';').forEach(function(el) {
+      let [key,value] = el.split('=');
+      cookie[key.trim()] = value;
+    })
+    return cookie[cookieName];
+  }var cookie_agreed_categories = getCookie('cookie-agreed-categories');
+    var categories = [];
+    var agreed = false;
+
+    if (cookie_agreed_categories && cookie_agreed_categories.length) {
+      agreed = true;
+      categories.forEach(function(category) {
+        // Make sure all categories are agreed.
+        if (!cookie_agreed_categories.includes(category)) {
+          agreed = false;
+        }
+      });
+    }
+
+    if (!agreed) {
+      _paq.push(['requireConsent']);  _paq.push(['disableCookies']);}})();</script>
+<script>var _paq = _paq || [];(function(){var u=(("https:" == document.location.protocol) ? "https://matomo.paddle.be/" : "http://matomo.paddle.be/");_paq.push(["setSiteId", "39"]);_paq.push(["setTrackerUrl", u+"matomo.php"]);if (!window.matomo_search_results_active) {_paq.push(["trackPageView"]);}var d=document,g=d.createElement("script"),s=d.getElementsByTagName("script")[0];g.type="text/javascript";g.defer=true;g.async=true;g.src=u+"matomo.js";s.parentNode.insertBefore(g,s);})();</script>
+<link href="https://www.gamingcommission.be/nl/nieuws/recent-nieuws" rel="canonical"/>
+<meta content="https://www.gamingcommission.be/nl/nieuws/recent-nieuws" property="og:url"/>
+<!-- Matomo Tag Manager -->
+<script>
+            function getCookie(name) {
+                const value = `; ${document.cookie}`;
+                const parts = value.split(`; ${name}=`);
+                if (parts.length === 2) return parts.pop().split(';').shift();
+            }
+            if (getCookie('cookie-agreed-categories').indexOf("statistics") != -1) {
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src='https://matomo.paddle.be/js/container_OMP93HYi.js'; s.parentNode.insertBefore(g,s);
+  })();
+            }
+</script>
+<!-- End Matomo Tag Manager -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-75013248-26"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-75013248-26');
+</script><meta content="/sites/default/files/logo.jpg" property="og:image"/>
+<meta content="/sites/default/files/logo.jpg" name="image_src"/>
+<meta content="width" name="MobileOptimized"/>
+<meta content="true" name="HandheldFriendly"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebPage",
+            "@id": "https://www.gamingcommission.be/nl/nieuws/recent-nieuws",
+            "breadcrumb": {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://www.gamingcommission.be/nl"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Nieuws",
+                        "item": "https://www.gamingcommission.be/nl/nieuws"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Recent nieuws",
+                        "item": "https://www.gamingcommission.be/nl/nieuws/recent-nieuws"
+                    }
+                ]
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "Gaming Commission"
+            },
+            "isAccessibleForFree": "True",
+            "inLanguage": "Nederlands"
+        }
+    ]
+}</script>
+<link href="https://www.gamingcommission.be/nl/nieuws/recent-nieuws" hreflang="nl" rel="alternate"/>
+<link href="https://www.gamingcommission.be/fr/nouvelles/nouvelles-recentes" hreflang="fr" rel="alternate"/>
+<link href="https://www.gamingcommission.be/en/news/recent-news" hreflang="en" rel="alternate"/>
+<link href="https://www.gamingcommission.be/de/nachrichten/neueste-nachrichten" hreflang="de" rel="alternate"/>
+<title>Recent nieuws | Gaming Commission</title>
+<link href="/sites/default/files/css/css_knKRBJXGjnk8pEZTJpsHn1G-XMG_VDvPv4jfYd6bi_o.css?delta=0&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJx9UluS4yAMvBAOR6IEKLYqArmE2FnP6QfnWbOJ9w-6W42QGsgDhZklArt0wUwmGiAl0UxS_fN0OqtUw5pdErkQhnS9Wogso079DZ7u8HSHh1rRZ-0r8CmrrLGbSf0Fk2GZmJo57OHpXlYmqAn9JzBEUHT415jq5eFzvzqGTfporBPn0ZgtipiEQ8Nk4ydv_Jd8YDO1JH9QNy91r3aSkMXCCjkz-r2VQVQ7RYbv7T_sGMPUEDQtxyJFyEl7iYeSs2iZClSYMU9nYjxULlBi13mM_khBZbgcsgx17kMwtS-ytLz79GZSQrNtDHv-h1yVRiQe3A0MT-_2eqZ9IPcI3HLzIveUQFuigGa3CvNj2ft52tfd3G26AVYK0E2uKUFDf4C7JomAQxlhh3C18O_QyRYsQ7u1kU4foeEPvSY_0A" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/css/css_R6M-CeJMMBfj3xteXUsl6YI6NX2m3WE3nUaZEpBxhv0.css?delta=1&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJx9UluS4yAMvBAOR6IEKLYqArmE2FnP6QfnWbOJ9w-6W42QGsgDhZklArt0wUwmGiAl0UxS_fN0OqtUw5pdErkQhnS9Wogso079DZ7u8HSHh1rRZ-0r8CmrrLGbSf0Fk2GZmJo57OHpXlYmqAn9JzBEUHT415jq5eFzvzqGTfporBPn0ZgtipiEQ8Nk4ydv_Jd8YDO1JH9QNy91r3aSkMXCCjkz-r2VQVQ7RYbv7T_sGMPUEDQtxyJFyEl7iYeSs2iZClSYMU9nYjxULlBi13mM_khBZbgcsgx17kMwtS-ytLz79GZSQrNtDHv-h1yVRiQe3A0MT-_2eqZ9IPcI3HLzIveUQFuigGa3CvNj2ft52tfd3G26AVYK0E2uKUFDf4C7JomAQxlhh3C18O_QyRYsQ7u1kU4foeEPvSY_0A" media="all" rel="stylesheet"/>
+<link href="/sites/default/files/css/css_F8o-BpEzTqt5JwXnXRdTJMqM2iTbx4w-RpksQrMsUEw.css?delta=2&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJx9UluS4yAMvBAOR6IEKLYqArmE2FnP6QfnWbOJ9w-6W42QGsgDhZklArt0wUwmGiAl0UxS_fN0OqtUw5pdErkQhnS9Wogso079DZ7u8HSHh1rRZ-0r8CmrrLGbSf0Fk2GZmJo57OHpXlYmqAn9JzBEUHT415jq5eFzvzqGTfporBPn0ZgtipiEQ8Nk4ydv_Jd8YDO1JH9QNy91r3aSkMXCCjkz-r2VQVQ7RYbv7T_sGMPUEDQtxyJFyEl7iYeSs2iZClSYMU9nYjxULlBi13mM_khBZbgcsgx17kMwtS-ytLz79GZSQrNtDHv-h1yVRiQe3A0MT-_2eqZ9IPcI3HLzIveUQFuigGa3CvNj2ft52tfd3G26AVYK0E2uKUFDf4C7JomAQxlhh3C18O_QyRYsQ7u1kU4foeEPvSY_0A" media="print" rel="stylesheet"/>
+</head>
+<body class="nieuwsafbeelding node-431 path-node page-node-type-page">
+<a class="visually-hidden focusable" href="#region-content">
+    Naar de inhoud
+  </a>
+<div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+<div class="page-wrapper-container"> <div class="page-wrapper">
+<header class="header">
+<div class="header-content">
+<div class="container-max-xxl">
+<div class="header__top">
+<div class="navbar navbar-light navbar-expand-lg">
+<div class="collapse navbar-collapse">
+<div class="region region--header-top" id="region-header_top">
+<div class="system-menu-blocktop-navigation" id="block-topnavigation">
+<ul class="navbar-nav menu--main">
+<li class="nav-item menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/564" href="/nl/jobs">Jobs</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/418" href="/nl/kansspelcommissie/faq-frequently-asked-questions">FAQ</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/756" href="/nl/contact-2">Contact</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header__wrapper">
+<a class="logo" href="/nl" title="Ga naar de homepage">
+<img alt="Gaming Commission homepagina" class="img-fluid" fetchpriority="high" src="/sites/default/files/logo_0.jpg"/>
+</a>
+<button aria-controls="main-navbar" aria-expanded="false" aria-label="Menu" class="navbar-toggler hamburger" data-bs-target="#main-navbar" data-bs-toggle="collapse" type="button">
+<span class="hamburger-text">Menu</span>
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+</button>
+<div class="navbar navbar-light navbar-expand-lg">
+<div class="collapse navbar-collapse" id="main-navbar">
+<div class="d-lg-none">
+<div class="region region--header-bottom-mobile" id="region-header_bottom_mobile">
+<div class="system-menu-blockmain" id="block-main-navigation-below-logo-mobile" role="navigation">
+<ul class="navbar-nav menu--main">
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/587" href="/nl/kansspelcommissie-1">Kansspelcommissie</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/412" href="/nl/bescherming-van-de-spelers">Bescherming van de spelers</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/409" href="/nl/gambling-act-of-7-may-1999-0">Wet</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/417" href="/nl/publicaties">Publicaties</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/821" href="/nl/publicaties/internationaal">Internationaal</a>
+</li>
+<li class="nav-item menu-item--collapsed active menu__item">
+<a class="nav-link active" data-drupal-link-system-path="node/416" href="/nl/nieuws">Nieuws</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/414" href="/nl/operatoren">Operatoren</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="paddle-search-form-1 paddle-search-form" data-drupal-selector="paddle-search-form-1" id="block-searchform" novalidate="novalidate">
+<form accept-charset="UTF-8" action="/nl/nieuws/recent-nieuws" id="paddle-search-form-1" method="post">
+<div class="search-wrapper js-form-wrapper form-group" data-drupal-selector="edit-search-wrapper" id="edit-search-wrapper">
+<div class="js-form-item form-item js-form-type-search-api-autocomplete form-type-search-api-autocomplete js-form-item-search form-item-search form-no-label form-group">
+<label class="sr-only" for="edit-search">
+    Zoeken
+      </label>
+<input autocomplete="off" class="form-autocomplete form-text form-control" data-autocomplete-path="/nl/search_api_autocomplete/search?display=search_overview&amp;arguments%5B0%5D=all&amp;tid%5B0%5D=all&amp;nid=1" data-drupal-selector="edit-search" data-search-api-autocomplete-search="search" id="edit-search" maxlength="128" name="search" placeholder="Zoeken" size="60" type="text" value=""/>
+</div>
+<input class="btn-secondary button js-form-submit form-submit btn" data-drupal-selector="edit-submit" id="edit-submit" name="op" type="submit" value="Zoeken"/>
+</div>
+<input autocomplete="off" class="form-control" data-drupal-selector="form-8kyfwd-pl1hidvzkl22jbxgl7qsu8uffjtrkgh-xtco" name="form_build_id" type="hidden" value="form-8Kyfwd-pl1HidvZkl22JbxgL7QsU8UFfjtRKGH-xTCo"/>
+<input class="form-control" data-drupal-selector="edit-paddle-search-form-1" name="form_id" type="hidden" value="paddle_search_form_1"/>
+</form>
+</div>
+</div>
+<div id="block-language-dropdown">
+<div class="dropbutton-wrapper">
+<div class="dropbutton-widget">
+<ul class="dropdown-language-item dropbutton"><li><span class="language-link active-language">NL</span></li><li><a class="language-link" href="/fr/nouvelles/nouvelles-recentes" hreflang="fr">FR</a></li><li><a class="language-link" href="/en/news/recent-news" hreflang="en">EN</a></li><li><a class="language-link" href="/de/nachrichten/neueste-nachrichten" hreflang="de">DE</a></li></ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header__bottom">
+<div class="navbar navbar-light navbar-expand-lg">
+<div class="collapse navbar-collapse">
+<div class="region region--header-bottom" id="region-header_bottom">
+<div class="system-menu-blockmain" id="block-main-navigation-below-logo" role="navigation">
+<ul class="navbar-nav menu--main">
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/587" href="/nl/kansspelcommissie-1">Kansspelcommissie</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/412" href="/nl/bescherming-van-de-spelers">Bescherming van de spelers</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/409" href="/nl/gambling-act-of-7-may-1999-0">Wet</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/417" href="/nl/publicaties">Publicaties</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/821" href="/nl/publicaties/internationaal">Internationaal</a>
+</li>
+<li class="nav-item menu-item--collapsed active menu__item">
+<a class="nav-link active" data-drupal-link-system-path="node/416" href="/nl/nieuws">Nieuws</a>
+</li>
+<li class="nav-item menu-item--collapsed menu__item">
+<a class="nav-link" data-drupal-link-system-path="node/414" href="/nl/operatoren">Operatoren</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="amorphic">
+<img alt="" src="/themes/custom/ocelot_paddle/assets/images/amorphic.svg"/>
+</div>
+</header>
+<main>
+<a id="main-content" tabindex="-1"></a>
+<div class="region region--breadcrumb" id="region-breadcrumb">
+<div class="container-max-xxl">
+<div id="block-ocelot-paddle-breadcrumbs">
+<div>
+<h2 class="visually-hidden" id="system-breadcrumb">U bent hier</h2>
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a href="/nl"><i aria-hidden="true" class="fas fa-home"></i><span class="visually-hidden">Home</span></a>
+</li>
+<li class="breadcrumb-item">
+<a href="/nl/nieuws">Nieuws</a>
+</li>
+<li class="breadcrumb-item active">
+                                Recent nieuws
+                  </li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<div class="region-wrapper--content">
+<div class="container-max-xxl">
+<div class="region region--content-top" id="region-content_top">
+</div>
+</div>
+<div class="container-max-xxl">
+<div class="region region--content" id="region-content">
+<div class="node-page-title" id="block-ocelot-paddle-page-title">
+<h1>Recent nieuws</h1>
+</div>
+<div class="hidden" data-drupal-messages-fallback=""></div>
+<div id="block-ocelot-paddle-content">
+<article class="no-image node node--page node--page--full view-mode--full" data-history-node-id="431" role="presentation">
+<div>
+<div class="layout layout--twocol-section layout--twocol-section--67-33 layout-builder__custom container_region layout-builder__layout--twocol row" style="">
+<div class="layout__region layout__region--first col-md-16" style="--margin:0px;">
+<div class="paddle-component-wrapper paddle-components-list-block-wrapper" id="paddle_components_list_block_1d1891dc-f422-42aa-b128-a838ce63fb3e">
+<div class="paddle-component paddle-component--list-block news-item short"> <div class="paddle-component--body-section"><ul class="list-unstyled"><li id="paddle_components_list_block_865"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="865" role="presentation">
+<span>
+<a href="/nl/wk-voetbal-2026" rel="bookmark">WK voetbal 2026</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-05-20T12:00:00Z">Woensdag 20/05/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_864"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="864" role="presentation">
+<span>
+<a href="/nl/certificering-epis-dagbladhandelaars" rel="bookmark">Certificering EPIS dagbladhandelaars</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-04-29T12:00:00Z">Woensdag 29/04/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_863"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="863" role="presentation">
+<span>
+<a href="/nl/secretariaat-ksc-gesloten-op-105-1405-1505-en-2505" rel="bookmark">Secretariaat KSC gesloten op 1/05, 14/05, 15/05 en 25/05</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-04-27T12:00:00Z">Maandag 27/04/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_862"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="862" role="presentation">
+<span>
+<a href="/nl/bericht-aan-alle-operatoren-fa-en-fd" rel="bookmark">Bericht aan alle operatoren FA en FD</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-04-20T12:00:00Z">Maandag 20/04/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_861"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="861" role="presentation">
+<span>
+<a href="/nl/het-nieuwe-financieel-verslag-is-er" rel="bookmark">Het nieuwe financieel verslag is er!</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-03-31T12:00:00Z">Dinsdag 31/03/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_860"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="860" role="presentation">
+<span>
+<a href="/nl/secretariaat-ksc-gesloten-op-604" rel="bookmark">Secretariaat KSC gesloten op 6/04</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-03-30T12:00:00Z">Maandag 30/03/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_859"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="859" role="presentation">
+<span>
+<a href="/nl/koninklijk-besluit-bijdragen-gepubliceerd-0" rel="bookmark">Koninklijk besluit 'Bijdragen' gepubliceerd</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-03-13T12:00:00Z">Vrijdag 13/03/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_858"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="858" role="presentation">
+<span>
+<a href="/nl/inwerkingtreding-epis-bij-dagbladhandelaars-update" rel="bookmark">Inwerkingtreding EPIS bij dagbladhandelaars (update)</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-03-02T12:00:00Z">Maandag 02/03/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_857"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="857" role="presentation">
+<span>
+<a href="/nl/technische-nota-inzake-de-uitvoering-van-epis-controles-bij-dagbladhandelaars-0" rel="bookmark">Technische nota inzake de uitvoering van EPIS-controles bij dagbladhandelaars</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-02-04T12:00:00Z">Woensdag 04/02/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_856"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="856" role="presentation">
+<span>
+<a href="/nl/vergunningen-f2-voor-dagbladhandelaars" rel="bookmark">Vergunningen F2 voor dagbladhandelaars</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-01-28T12:00:00Z">Woensdag 28/01/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_855"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="855" role="presentation">
+<span>
+<a href="/nl/technische-nota-inzake-de-uitvoering-van-epis-controles-bij-dagbladhandelaars" rel="bookmark">Technische nota inzake de uitvoering van EPIS-controles bij dagbladhandelaars</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-01-16T12:00:00Z">Vrijdag 16/01/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_854"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="854" role="presentation">
+<span>
+<a href="/nl/bijdragen-2026" rel="bookmark">Bijdragen 2026</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2026-01-07T12:00:00Z">Woensdag 07/01/2026</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_853"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="853" role="presentation">
+<span>
+<a href="/nl/secretariaat-ksc-beperkt-bereikbaar-tussen-kerst-en-nieuwjaar-3" rel="bookmark">Secretariaat KSC beperkt bereikbaar tussen Kerst en Nieuwjaar</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-12-16T12:00:00Z">Dinsdag 16/12/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_852"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="852" role="presentation">
+<span>
+<a href="/nl/samenwerkingsakkoord-met-dns-belgium" rel="bookmark">Samenwerkingsakkoord met DNS Belgium</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-12-15T12:00:00Z">Maandag 15/12/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_851"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="851" role="presentation">
+<span>
+<a href="/nl/reminder-versie-soap-van-epis-op-31122025-buiten-gebruik-verplichte-overstap-naar-versie-rest" rel="bookmark">Reminder! Versie SOAP van EPIS op 31/12/2025 buiten gebruik &gt; Verplichte overstap naar versie REST</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-12-03T12:00:00Z">Woensdag 03/12/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_850"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="850" role="presentation">
+<span>
+<a href="/nl/reminder-versie-21-van-egames-op-31122025-buiten-gebruik-verplichte-overstap-naar-versie-23" rel="bookmark">Reminder! Versie 2.1 van Egames op 31/12/2025 buiten gebruik &gt; Verplichte overstap naar versie 2.3</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-12-03T12:00:00Z">Woensdag 03/12/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_849"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="849" role="presentation">
+<span>
+<a href="/nl/inwerkingtreding-epis-bij-dagbladhandelaars" rel="bookmark">Inwerkingtreding EPIS bij dagbladhandelaars </a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-11-25T12:00:00Z">Dinsdag 25/11/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_848"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="848" role="presentation">
+<span>
+<a href="/nl/federale-overheidsrekeningen-worden-overgedragen-aan-bnp-paribas-fortis" rel="bookmark">Federale overheidsrekeningen worden overgedragen aan BNP Paribas Fortis</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-11-12T12:00:00Z">Woensdag 12/11/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_840"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="840" role="presentation">
+<span>
+<a href="/nl/primitieve-ijkingen-casinos-2026" rel="bookmark">Primitieve ijkingen casino's 2026</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-11-04T12:00:00Z">Dinsdag 04/11/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_839"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="839" role="presentation">
+<span>
+<a href="/nl/secretariaat-ksc-gesloten-op-1111" rel="bookmark"> Secretariaat KSC gesloten op 11/11</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-11-03T12:00:00Z">Maandag 03/11/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_838"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="838" role="presentation">
+<span>
+<a href="/nl/advies-ksc-gepubliceerd" rel="bookmark">Advies KSC gepubliceerd</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-10-27T12:00:00Z">Maandag 27/10/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_837"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="837" role="presentation">
+<span>
+<a href="/nl/het-nieuwe-jaarverslag-is-er-4" rel="bookmark">Het nieuwe jaarverslag is er!</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-10-20T12:00:00Z">Maandag 20/10/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_836"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="836" role="presentation">
+<span>
+<a href="/nl/nieuwe-aanvragen-c-en-f2-geen-betalingsuitnodigingen-meer-vanaf-15112025" rel="bookmark">Nieuwe aanvragen C en F2: Geen betalingsuitnodigingen meer vanaf 15/11/2025</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-10-01T12:00:00Z">Woensdag 01/10/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_835"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="835" role="presentation">
+<span>
+<a href="/nl/httpsjoueursaide-en-lignebe" rel="bookmark">https://joueurs.aide-en-ligne.be/</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-09-29T12:00:00Z">Maandag 29/09/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_833"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="833" role="presentation">
+<span>
+<a href="/nl/epis-in-mobiele-wedkantoren-in-dagbladhandels-en-op-renbanen" rel="bookmark">EPIS in mobiele wedkantoren, in dagbladhandels en op renbanen</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-09-16T12:00:00Z">Dinsdag 16/09/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_832"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="832" role="presentation">
+<span>
+<a href="/nl/nederlandstalige-opleidingen-voor-aanvragers-van-een-vergunning-d-eind-2025" rel="bookmark">Nederlandstalige opleidingen voor aanvragers van een vergunning D eind 2025</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-09-02T12:00:00Z">Dinsdag 02/09/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_831"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="831" role="presentation">
+<span>
+<a href="/nl/nieuwe-samenstelling-ksc" rel="bookmark">Nieuwe samenstelling KSC</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-09-01T12:00:00Z">Maandag 01/09/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_830"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="830" role="presentation">
+<span>
+<a href="/nl/consultatie-e-evidence-bipt" rel="bookmark">Consultatie e-evidence - BIPT</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-08-11T12:00:00Z">Maandag 11/08/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_829"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="829" role="presentation">
+<span>
+<a href="/nl/storing-ict-infrastructuur-update" rel="bookmark">Storing ICT-infrastructuur - Update</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-08-08T12:00:00Z">Vrijdag 08/08/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_828"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="828" role="presentation">
+<span>
+<a href="/nl/storing-ict-infrastructuur" rel="bookmark">Storing ICT-infrastructuur</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-08-08T12:00:00Z">Vrijdag 08/08/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_826"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="826" role="presentation">
+<span>
+<a href="/nl/witwassen-van-geld-online-meldsysteem-goaml" rel="bookmark">Witwassen van geld: online meldsysteem goAML</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-07-03T12:00:00Z">Donderdag 03/07/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_825"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="825" role="presentation">
+<span>
+<a href="/nl/uitstel-ksc-vergadering-26062025" rel="bookmark">Uitstel KSC-vergadering 26/06/2025</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-06-26T12:00:00Z">Donderdag 26/06/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_824"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="824" role="presentation">
+<span>
+<a href="/nl/epis-wet-update-24062025" rel="bookmark">EPIS-wet (update 25/06/2025)</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-06-25T12:00:00Z">Woensdag 25/06/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_771"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="771" role="presentation">
+<span>
+<a href="/nl/langere-doorlooptijd-vergunningsbehandelingen-tijdens-de-zomervakantie" rel="bookmark">Langere doorlooptijd vergunningsbehandelingen tijdens de zomervakantie</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-06-18T12:00:00Z">Woensdag 18/06/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_820"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="820" role="presentation">
+<span>
+<a href="/nl/bevraging-datasynergy-jongeren-en-kansspelenweddenschappen" rel="bookmark"> Bevraging DataSynergy: Jongeren en kansspelen/weddenschappen</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-06-06T12:00:00Z">Vrijdag 06/06/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_819"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="819" role="presentation">
+<span>
+<a href="/nl/verschillende-toepassingen-niet-bereikbaar-op-4062025" rel="bookmark">Verschillende toepassingen niet bereikbaar op 4/06/2025</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-06-03T12:00:00Z">Dinsdag 03/06/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_814"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="814" role="presentation">
+<span>
+<a href="/nl/secretariaat-ksc-gesloten-op-2905-3005-en-906" rel="bookmark">Secretariaat KSC gesloten op 29/05, 30/05 en 9/06</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-05-28T12:00:00Z">Woensdag 28/05/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_813"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="813" role="presentation">
+<span>
+<a href="/nl/epis-wet-update-26052025" rel="bookmark"> EPIS-wet (update 26/05/2025)</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-05-26T12:00:00Z">Maandag 26/05/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_809"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="809" role="presentation">
+<span>
+<a href="/nl/informatieve-nota-2032016-verwijderd" rel="bookmark">Informatieve nota 2/03/2016 verwijderd</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-04-28T12:00:00Z">Maandag 28/04/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_808"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="808" role="presentation">
+<span>
+<a href="/nl/epis-wet-update-23042025" rel="bookmark">EPIS-wet (update 23/04/2025)</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-04-23T12:00:00Z">Woensdag 23/04/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_807"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="807" role="presentation">
+<span>
+<a href="/nl/secretariaat-ksc-gesloten-op-2104-105-en-205" rel="bookmark"> Secretariaat KSC gesloten op 21/04, 1/05 en 2/05</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-04-07T12:00:00Z">Maandag 07/04/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_804"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="804" role="presentation">
+<span>
+<a href="/nl/epis-wet-update-31032025" rel="bookmark">EPIS-wet (update 31/03/2025)</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-03-31T12:00:00Z">Maandag 31/03/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_806"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="806" role="presentation">
+<span>
+<a href="/nl/update-van-de-informaticaprotocollen-klasse-i-en-ii" rel="bookmark">Update van de informaticaprotocollen klasse I en II</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-03-28T12:00:00Z">Vrijdag 28/03/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_805"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="805" role="presentation">
+<span>
+<a href="/nl/wijzigingen-egames-na-de-inwerkingtreding-op-1052025-van-de-wet-van-7052024" rel="bookmark">Wijzigingen eGames na de inwerkingtreding op 1/05/2025 van de Wet van 7/05/2024</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-02-27T12:00:00Z">Donderdag 27/02/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_802"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="802" role="presentation">
+<span>
+<a href="/nl/sportsponsoring-update-30012025" rel="bookmark">Sportsponsoring (update 30/01/2025)</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-01-30T12:00:00Z">Donderdag 30/01/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_800"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="800" role="presentation">
+<span>
+<a href="/nl/sportsponsoring-update-23012025" rel="bookmark">Sportsponsoring (update 23/01/2025)</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2025-01-23T12:00:00Z">Donderdag 23/01/2025</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_799"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="799" role="presentation">
+<span>
+<a href="/nl/secretariaat-ksc-beperkt-bereikbaar-tussen-kerst-en-nieuwjaar-2" rel="bookmark">Secretariaat KSC beperkt bereikbaar tussen Kerst en Nieuwjaar</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-12-16T12:00:00Z">Maandag 16/12/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_798"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="798" role="presentation">
+<span>
+<a href="/nl/parrainage-sportif" rel="bookmark">Sportsponsoring</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-12-09T12:00:00Z">Maandag 09/12/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_797"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="797" role="presentation">
+<span>
+<a href="/nl/probleem-limietverhoging-opgelost" rel="bookmark">Probleem limietverhoging opgelost</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-12-03T12:00:00Z">Dinsdag 03/12/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_796"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="796" role="presentation">
+<span>
+<a href="/nl/workshop-betaalde-willekeurige-items" rel="bookmark">Workshop - Betaalde willekeurige items</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-12-02T12:00:00Z">Maandag 02/12/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_787"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="787" role="presentation">
+<span>
+<a href="/nl/uitnodiging-infosessie-17122024-nieuwe-procedure-blokkering-illegale-kansspelen" rel="bookmark">Uitnodiging infosessie 17/12/2024 - Nieuwe procedure blokkering illegale kansspelen</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-11-14T12:00:00Z">Donderdag 14/11/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_786"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="786" role="presentation">
+<span>
+<a href="/nl/sportsponsoring-vanaf-10125" rel="bookmark">Sportsponsoring vanaf 1/01/'25</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-11-06T12:00:00Z">Woensdag 06/11/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_785"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="785" role="presentation">
+<span>
+<a href="/nl/sportzomer-2024-in-cijfers" rel="bookmark">Sportzomer 2024 in cijfers</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-10-28T12:00:00Z">Maandag 28/10/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_784"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="784" role="presentation">
+<span>
+<a href="/nl/secretariaat-ksc-gesloten-op-111-1111-en-1511" rel="bookmark">Secretariaat KSC gesloten op 1/11, 11/11 en 15/11</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-10-28T12:00:00Z">Maandag 28/10/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_783"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="783" role="presentation">
+<span>
+<a href="/nl/protocollen-technische-evaluaties-klasse-iii-en-iv-aangepast" rel="bookmark">Protocollen 'Technische evaluaties' klasse III en IV aangepast</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-10-16T12:00:00Z">Woensdag 16/10/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_782"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="782" role="presentation">
+<span>
+<a href="/nl/exploitatie-van-virtuele-weddenschappen-door-houders-van-een-vergunning-klasse-f1-arrest-van-de-raad" rel="bookmark">Exploitatie van virtuele weddenschappen door houders van een vergunning klasse F1+: Arrest van de Raad van State van 7 oktober 2024, nr. 260.939</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-10-10T12:00:00Z">Donderdag 10/10/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_780"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="780" role="presentation">
+<span>
+<a href="/nl/informatie-over-de-toepassing-van-artikel-60" rel="bookmark">Informatie over de toepassing van artikel 60</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-09-20T12:00:00Z">Vrijdag 20/09/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_779"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="779" role="presentation">
+<span>
+<a href="/nl/wijziging-van-de-kansspelwet-1" rel="bookmark">Wijziging van de Kansspelwet</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-09-02T12:00:00Z">Maandag 02/09/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_778"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="778" role="presentation">
+<span>
+<a href="/nl/aanpassing-minimumleeftijd" rel="bookmark">Aanpassing minimumleeftijd</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-08-30T12:00:00Z">Vrijdag 30/08/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_777"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="777" role="presentation">
+<span>
+<a href="/nl/publicatie-belgisch-staatsblad-leeftijdsverificatie-kansspelinrichtingen-klasse-iii" rel="bookmark">Publicatie Belgisch Staatsblad - Leeftijdsverificatie kansspelinrichtingen klasse III</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-08-01T12:00:00Z">Donderdag 01/08/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_776"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="776" role="presentation">
+<span>
+<a href="/nl/richtlijnnota-voor-kansspelinrichtingen-klasse-iii" rel="bookmark"> Richtlijnnota voor kansspelinrichtingen klasse III</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-07-18T12:00:00Z">Donderdag 18/07/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_775"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="775" role="presentation">
+<span>
+<a href="/nl/consultatie-toepassing-art-60" rel="bookmark">Consultatie toepassing art. 60</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-06-27T12:00:00Z">Donderdag 27/06/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_774"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="774" role="presentation">
+<span>
+<a href="/nl/update-controleacties-zomer-2024" rel="bookmark">Update controleacties zomer 2024</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-06-20T12:00:00Z">Donderdag 20/06/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_773"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="773" role="presentation">
+<span>
+<a href="/nl/documenten-met-het-oog-op-de-solvabiliteitscontrole" rel="bookmark">Documenten met het oog op de solvabiliteitscontrole</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-06-19T12:00:00Z">Woensdag 19/06/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_772"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="772" role="presentation">
+<span>
+<a href="/nl/zomercampagne-2024-neem-een-gokpauze-met-epis" rel="bookmark">Zomercampagne 2024: Neem een gokpauze met EPIS</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-06-13T12:00:00Z">Donderdag 13/06/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_770"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="770" role="presentation">
+<span>
+<a href="/nl/controleacties-zomer-2024" rel="bookmark">Controleacties Zomer 2024 </a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-06-11T12:00:00Z">Dinsdag 11/06/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_769"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="769" role="presentation">
+<span>
+<a href="/nl/procedure-voor-overdracht-van-toestellen" rel="bookmark">Procedure voor overdracht van toestellen</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-06-10T12:00:00Z">Maandag 10/06/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_764"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="764" role="presentation">
+<span>
+<a href="/nl/verhoging-van-de-limiet-voor-online-kansspelen-nieuw-systeem-ingevoerd-door-de-nbb-0" rel="bookmark">Verhoging van de limiet voor online kansspelen: nieuw systeem ingevoerd door de NBB</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-05-28T12:00:00Z">Dinsdag 28/05/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_763"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="763" role="presentation">
+<span>
+<a href="/nl/wijziging-van-de-kansspelwet-0" rel="bookmark">Wijziging van de Kansspelwet</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-05-22T12:00:00Z">Woensdag 22/05/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_759"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="759" role="presentation">
+<span>
+<a href="/nl/franstalige-opleidingen-voor-aanvragers-van-een-vergunning-d-tussen-april-en-einde-juni-2024" rel="bookmark">Franstalige opleidingen voor aanvragers van een vergunning D tussen april en einde juni 2024</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-03-06T12:00:00Z">Woensdag 06/03/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_758"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="758" role="presentation">
+<span>
+<a href="/nl/wijziging-van-de-kansspelwet" rel="bookmark">Wijziging van de Kansspelwet</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-03-01T12:00:00Z">Vrijdag 01/03/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_757"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="757" role="presentation">
+<span>
+<a href="/nl/koninklijk-besluit-bijdragen-gepubliceerd" rel="bookmark">Koninklijk besluit 'Bijdragen' gepubliceerd</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-02-20T12:00:00Z">Dinsdag 20/02/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_749"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="749" role="presentation">
+<span>
+<a href="/nl/wet-van-18012024-om-justitie-menselijker-sneller-en-straffer-te-maken-iii" rel="bookmark">Wet van 18/01/2024 om justitie menselijker, sneller en straffer te maken III</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-02-08T12:00:00Z">Donderdag 08/02/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_748"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="748" role="presentation">
+<span>
+<a href="/nl/formulier-financiele-gegevens-faq" rel="bookmark">Formulier financiële gegevens: FAQ</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-02-06T12:00:00Z">Dinsdag 06/02/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_747"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="747" role="presentation">
+<span>
+<a href="/nl/epis-raadplegingen" rel="bookmark">EPIS-raadplegingen </a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-01-23T12:00:00Z">Dinsdag 23/01/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_746"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="746" role="presentation">
+<span>
+<a href="/nl/vereenvoudigde-aanvraagprocedure-vergunning-d" rel="bookmark">Vereenvoudigde aanvraagprocedure vergunning D</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-01-17T12:00:00Z">Woensdag 17/01/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_745"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="745" role="presentation">
+<span>
+<a href="/nl/bijdragen-2024" rel="bookmark">Bijdragen 2024</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2024-01-10T12:00:00Z">Woensdag 10/01/2024</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li><li id="paddle_components_list_block_740"><article class="no-image node node--news-item node--news-item--short view-mode--short" data-history-node-id="740" role="presentation">
+<span>
+<a href="/nl/uitsluitingen-via-elektronisch-formulier-tijdelijk-niet-mogelijk" rel="bookmark">Uitsluitingen via elektronisch formulier tijdelijk niet mogelijk</a>
+</span>
+<div>
+<div class="field field--publication-date field--type--datetime">
+<div class="items">
+<div class="badge badge-light">
+<i aria-hidden="true" class="fas fa-calendar-day me-2"></i> <time datetime="2023-12-04T12:00:00Z">Maandag 04/12/2023</time>
+</div>
+</div>
+</div>
+</div>
+</article>
+</li></ul></div>
+</div>
+</div>
+</div>
+<div>
+</div>
+</div>
+<div class="layout-builder layout layout--onecol" style="">
+<div class="layout__region layout__region--content">
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="sticky-footer">
+<div class="amorphic">
+<img alt="" src="/themes/custom/ocelot_paddle/assets/images/amorphic180.svg"/>
+</div>
+<div class="sticky-footer-content">
+<div class="region-wrapper--footer">
+<div class="container-max-xxl">
+<div class="region region--footer" id="region-footer">
+<div class="container-max-xxl">
+<div id="block-richfooter">
+<div class="layout layout--threecol-section layout--threecol-section--33-34-33 layout-builder__custom container_region layout-builder layout--threecol row" style="">
+<div class="layout__region layout__region--first col-md-8" style="--margin:0px;">
+<div class="paddle-component-wrapper paddle-components-top-bottom-only-block-wrapper footer-link" id="paddle_components_top_bottom_only_block_c38af4ea-1616-4d19-a772-d732a572e1c0">
+<div class="paddle-component paddle-component--top-bottom-only-block">
+<div class="paddle-component paddle-component--top-section text">
+<a href="https://gamingcommission.paddlecms.net/sites/default/files/2022-07/Formulier%20vrijwillige%20uitsluiting%20NL%202022.pdf">Uitsluitingsformulier</a>
+</div>
+</div>
+</div>
+</div>
+<div class="layout__region layout__region--second col-md-8" style="--margin:0px;">
+<div class="paddle-component-wrapper paddle-components-text-block-wrapper footer-link" id="paddle_components_text_block_2076e9e7-460d-44f6-b5de-7375ce42698b">
+<div class="paddle-component paddle-component--text-block"> <div class="paddle-component--body-section"><p><a href="tel:080035777">SOS Gokken: 0800 35 777</a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="layout__region layout__region--third col-md-8" style="--margin:0px;">
+<div class="paddle-component-wrapper paddle-components-top-bottom-only-block-wrapper footer-link" id="paddle_components_top_bottom_only_block_b8b3a2bc-360a-47b7-b691-6329bee315f4">
+<div class="paddle-component paddle-component--top-bottom-only-block">
+<div class="paddle-component paddle-component--top-section text">
+<a href="https://www.gokhulp.be">www.gokhulp.be</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="layout-builder__custom container_region layout-builder layout layout--onecol" style="">
+<div class="layout__region layout__region--content" style="--margin:0px;">
+<div class="paddle-component-wrapper paddle-components-text-block-wrapper footer-social-platforms" id="paddle_components_text_block_9512639e-f87c-4af5-9a1e-1e7aabffb735">
+<div class="paddle-component paddle-component--text-block"> <div class="paddle-component--body-section"><ul>
+<li><a href="https://www.facebook.com/gamingcommission.be/">Facebook</a></li>
+<li><a href="https://twitter.com/ksc_cjh">Twitter</a></li>
+<li><a href="https://www.linkedin.com/company/kansspelcommissie---commission-des-jeux-de-hasard">Linkedin</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="paddle-component-wrapper paddle-components-text-block-wrapper footer-mainsite-disclaimer" id="paddle_components_text_block_0491f4b6-9838-4975-845a-370c4a756065">
+<div class="paddle-component paddle-component--text-block"> <div class="paddle-component--body-section"><p>© 2026 Kansspelcommissie | <a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="c609fdb1-dc43-403e-837f-22a779c51d89" href="/nl/contact-2" title="Contact">Contact</a> | <a data-entity-type="node" data-entity-uuid="9af2a2c1-a19a-475f-81c8-26dd5d6d699d" href="/nl/kansspelcommissie/faq-frequently-asked-questions" title="FAQ (Frequently asked questions)">FAQ</a> | <a data-entity-type="node" data-entity-uuid="c5904bcf-c116-440f-84e0-c226eec77020" href="/nl/privacyverklaring" title="Privacyverklaring">Privacy</a> | <a data-entity-type="node" data-entity-uuid="71a0c426-eae0-482a-8d47-4d9e8ea38c06" href="/nl/cookieverklaring" title="Cookieverklaring">Cookies</a> | <a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="2808b3d4-403a-4b79-8af8-7ee2c5a9e6a8" href="/nl/toegankelijkheid" title="Toegankelijkheid">Toegankelijkheid</a></p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="layout layout--twocol-section layout--twocol-section--50-50 layout-builder__custom container_region layout-builder__layout--twocol row" style="">
+<div class="layout__region layout__region--first col-md-12" style="--margin:0px;">
+<div class="paddle-component-wrapper paddle-components-text-block-wrapper footer_subsite footer_left_content" id="paddle_components_text_block_03de7688-9691-4a94-a7bf-340238093227">
+<div class="paddle-component paddle-component--text-block"> <div class="paddle-component--body-section"><ul><li><a href="http://facebook.com">Facebook</a></li><li><a href="http://twitter.com">Twitter</a></li><li><a href="http://linkedin.com">Linkedin</a></li></ul><p><a href="http://linkedin.com">​​​​​​​</a>© 2026 Kansspelcommissie</p></div>
+</div>
+</div>
+</div>
+<div class="layout__region layout__region--second col-md-12" style="--margin:0px;">
+<div class="paddle-component-wrapper paddle-components-text-block-wrapper footer_subsite footer_right_content" id="paddle_components_text_block_b31a6bf9-d866-4158-8593-ac180a3f3b6a">
+<div class="paddle-component paddle-component--text-block"> <div class="paddle-component--body-section"><p><a href="https://www.gamingcommission.be/nl/contact-2">Contact</a><br/><a data-entity-type="node" data-entity-uuid="9af2a2c1-a19a-475f-81c8-26dd5d6d699d" href="/nl/kansspelcommissie/faq-frequently-asked-questions" title="FAQ (Frequently asked questions)">FAQ</a><br/><a data-entity-type="node" data-entity-uuid="c5904bcf-c116-440f-84e0-c226eec77020" href="/nl/privacyverklaring" title="Privacyverklaring">Privacy</a><br/><a data-entity-type="node" data-entity-uuid="71a0c426-eae0-482a-8d47-4d9e8ea38c06" href="/nl/cookieverklaring" title="Cookieverklaring">Cookies</a><br/><a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="2808b3d4-403a-4b79-8af8-7ee2c5a9e6a8" href="/nl/toegankelijkheid" title="Toegankelijkheid">Toegankelijkheid</a></p><p> </p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="layout-builder__custom container_region layout-builder layout layout--onecol" style="">
+<div class="layout__region layout__region--content" style="--margin:0px;">
+<div class="paddle-component-wrapper paddle-components-navigation-block-wrapper comp_hidden subsite_main_navigation" id="paddle_components_navigation_block_15a2fac8-50dc-42ed-9a32-f154dceaa9a0">
+<div class="paddle-component paddle-component--navigation-block"> <div class="paddle-component--body-section">
+<ul class="no-bullet">
+<li class="leaf">
+<a class="" href="/nl/preventiefilm-voor-jongeren-van-14-tot-18-jaar">Over Bluf!</a>
+</li>
+<li class="leaf">
+<a class="" href="/nl/video">Video</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-copyright-wrapper">
+<div class="container-max-xxl">
+<div class="footer-copyright">
+<a class="paddle-link" href="https://www.paddle.be" target="_blank" title="Paddle CMS Platform">
+<img alt="paddle.be" src="/themes/custom/ocelot_paddle/assets/images/logo.svg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+<script data-drupal-selector="drupal-settings-json" type="application/json">{"path":{"baseUrl":"\/","pathPrefix":"nl\/","currentPath":"node\/431","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"nl"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":false},"ajaxPageState":{"libraries":"eJx9U1uSozAMvBDEVXMhl2wroIpsUX7MDHv6FYFklgH2z-5u69kGMkB2YHHAnX9goCrZgveSA0ky79PtniVVTKHzIg9C65_Xah2LvstmhfsN7jdY1RlNyG0CvoUsk2u1StrBVDH2TKV22Ow7epyYIHk0Z6B1kPFUbiNUiXL-auU6_K5M6fHKv107hlmaNtSIgzZUx4zohW1BX3UCB_5LTthAxcsn5tlIWl53Wz1bavHIUu0EITCapTSVpXpzDH_m_7A6zL4gZD9eizJC8LlFdym5S459hAQDhv5OjJfKEaJredAFXikoapRLliENTQV9-aLqx2OcVnQettRZRz_8IqdMaqwXt4L2Hbv8pCkn5GKk1X0nZIJPGmDZ129JRnP0y7LITAHLThegjE4ghx167PhftiCrTz56_U9YCjliqvNOUSminYRn3QvvGZnsT-GLwyY1W6dafll4OfeLiUu3usTCRBZalWc3WJcKTvGuiCdgG_Xrg32GMEfoVkeMqp2L_lXjoOBfnpKqnA","theme":"ocelot_paddle","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true},"display_top_navigation_mobile":0,"paddle_core":{"release_notifcation":{"class":""}},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":true,"extNofollow":true,"extTitleNoOverride":false,"extNoreferrer":false,"extFollowNoOverride":true,"extClass":"0","extLabel":"(link is external)","extImgClass":false,"extSubdomains":false,"extExclude":"support\\.paddle\\.be","extInclude":"","extCssExclude":".no-extlink","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":true,"mailtoClass":"0","telClass":"","mailtoLabel":"(link sends email)","telLabel":"(link is een telefoonnummer)","extUseFontAwesome":true,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link-alt","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"cookieContentBlocker":{"consentAwareness":{"accepted":{"event":{"name":"click","selector":".agree-button"},"cookie":{"operator":"===","name":"cookie-agreed","value":"2"}},"declined":{"event":{"name":"click","selector":".decline-button"},"cookie":{"operator":"===","name":"cookie-agreed","value":"0"}},"change":{"event":{"name":"click","selector":".eu-cookie-withdraw-tab"}}},"categories":{"advertising":{"consentAwareness":{"accepted":{"event":{"name":"","selector":""},"cookie":{"operator":"c","name":"cookie-agreed-categories","value":"advertising"}},"declined":{"event":{"name":"","selector":""},"cookie":{"operator":"","name":"","value":""}},"change":{"event":{"name":"","selector":""}}}},"required":{"consentAwareness":{"accepted":{"event":{"name":"","selector":""},"cookie":{"operator":"c","name":"cookie-agreed-categories","value":"required"}},"declined":{"event":{"name":"","selector":""},"cookie":{"operator":"","name":"","value":""}},"change":{"event":{"name":"","selector":""}}}},"statistics":{"consentAwareness":{"accepted":{"event":{"name":"","selector":""},"cookie":{"operator":"c","name":"cookie-agreed-categories","value":"statistics"}},"declined":{"event":{"name":"","selector":""},"cookie":{"operator":"","name":"","value":""}},"change":{"event":{"name":"","selector":""}}}}}},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--categories\u0022\u003E\n  \u003Cdiv class=\u0022container-max-xxl eu-cookie-compliance-wrapper\u0022\u003E\n        \u003Cdiv class=\u0022eu-cookie-compliance-message\u0022\u003E\n      \u003Ch2\u003EWe gebruiken cookies op deze site om je gebruikerservaring te verbeteren\u003C\/h2\u003E\u003Cp\u003EDoor op de knop Accepteren te klikken, stem je ermee in dat wij dit doen.\u003C\/p\u003E\n          \u003C\/div\u003E\n\n          \u003Cdiv id=\u0022eu-cookie-compliance-categories\u0022 class=\u0022eu-cookie-compliance-categories\u0022\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category\u0022\u003E\n            \u003Cdiv class=\u0022form-check\u0022\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 id=\u0022cookie-category-required\u0022\n                value=\u0022required\u0022\n                class=\u0022form-check-input\u0022\n                 checked                  disabled \u003E\n              \u003Clabel for=\u0022cookie-category-required\u0022 class=\u0022form-check-label\u0022\u003EStrikt noodzakelijke cookies \u003C\/label\u003E\n            \u003C\/div\u003E\n                      \u003C\/div\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category\u0022\u003E\n            \u003Cdiv class=\u0022form-check\u0022\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 id=\u0022cookie-category-statistics\u0022\n                value=\u0022statistics\u0022\n                class=\u0022form-check-input\u0022\n                                \u003E\n              \u003Clabel for=\u0022cookie-category-statistics\u0022 class=\u0022form-check-label\u0022\u003EAnalytische cookies\u003C\/label\u003E\n            \u003C\/div\u003E\n                      \u003C\/div\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category\u0022\u003E\n            \u003Cdiv class=\u0022form-check\u0022\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 id=\u0022cookie-category-advertising\u0022\n                value=\u0022advertising\u0022\n                class=\u0022form-check-input\u0022\n                                \u003E\n              \u003Clabel for=\u0022cookie-category-advertising\u0022 class=\u0022form-check-label\u0022\u003EAdvertentie cookies\u003C\/label\u003E\n            \u003C\/div\u003E\n                      \u003C\/div\u003E\n                          \u003Cdiv class=\u0022eu-cookie-compliance-categories-buttons\u0022\u003E\n            \u003Cbutton id=\u0022cookie-compliance-save-preferences-button\u0022 type=\u0022button\u0022 class=\u0022eu-cookie-compliance-save-preferences-button btn btn-outline-light\u0022\u003E\n              Voorkeuren opslaan\n            \u003C\/button\u003E\n          \u003C\/div\u003E\n              \u003C\/div\u003E\n    \n    \u003Cdiv class=\u0022eu-cookie-compliance-buttons eu-cookie-compliance-has-categories\u0022\u003E\n      \u003Cbutton id=\u0022cookie-compliance-agree-button\u0022 type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-default-button btn btn-secondary\u0022\u003EAccepteer alle cookies\u003C\/button\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button visually-hidden btn btn-secondary\u0022\u003EToestemming intrekken\u003C\/button\u003E\n      \n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--categories\u0022\u003E\n  \u003Cdiv class=\u0022container-max-xxl eu-cookie-compliance-wrapper\u0022\u003E\n        \u003Cdiv class=\u0022eu-cookie-compliance-message\u0022\u003E\n      \u003Ch2\u003EWe gebruiken cookies op deze site om je gebruikerservaring te verbeteren\u003C\/h2\u003E\u003Cp\u003EDoor op de knop Accepteren te klikken, stem je ermee in dat wij dit doen.\u003C\/p\u003E\n          \u003C\/div\u003E\n\n          \u003Cdiv id=\u0022eu-cookie-compliance-categories\u0022 class=\u0022eu-cookie-compliance-categories\u0022\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category\u0022\u003E\n            \u003Cdiv class=\u0022form-check\u0022\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 id=\u0022cookie-category-required\u0022\n                value=\u0022required\u0022\n                class=\u0022form-check-input\u0022\n                 checked                  disabled \u003E\n              \u003Clabel for=\u0022cookie-category-required\u0022 class=\u0022form-check-label\u0022\u003EStrikt noodzakelijke cookies \u003C\/label\u003E\n            \u003C\/div\u003E\n                      \u003C\/div\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category\u0022\u003E\n            \u003Cdiv class=\u0022form-check\u0022\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 id=\u0022cookie-category-statistics\u0022\n                value=\u0022statistics\u0022\n                class=\u0022form-check-input\u0022\n                                \u003E\n              \u003Clabel for=\u0022cookie-category-statistics\u0022 class=\u0022form-check-label\u0022\u003EAnalytische cookies\u003C\/label\u003E\n            \u003C\/div\u003E\n                      \u003C\/div\u003E\n                  \u003Cdiv class=\u0022eu-cookie-compliance-category\u0022\u003E\n            \u003Cdiv class=\u0022form-check\u0022\u003E\n              \u003Cinput type=\u0022checkbox\u0022 name=\u0022cookie-categories\u0022 id=\u0022cookie-category-advertising\u0022\n                value=\u0022advertising\u0022\n                class=\u0022form-check-input\u0022\n                                \u003E\n              \u003Clabel for=\u0022cookie-category-advertising\u0022 class=\u0022form-check-label\u0022\u003EAdvertentie cookies\u003C\/label\u003E\n            \u003C\/div\u003E\n                      \u003C\/div\u003E\n                          \u003Cdiv class=\u0022eu-cookie-compliance-categories-buttons\u0022\u003E\n            \u003Cbutton id=\u0022cookie-compliance-save-preferences-button\u0022 type=\u0022button\u0022 class=\u0022eu-cookie-compliance-save-preferences-button btn btn-outline-light\u0022\u003E\n              Voorkeuren opslaan\n            \u003C\/button\u003E\n          \u003C\/div\u003E\n              \u003C\/div\u003E\n    \n    \u003Cdiv class=\u0022eu-cookie-compliance-buttons eu-cookie-compliance-has-categories\u0022\u003E\n      \u003Cbutton id=\u0022cookie-compliance-agree-button\u0022 type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-default-button btn btn-secondary\u0022\u003EAccepteer alle cookies\u003C\/button\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button visually-hidden btn btn-secondary\u0022\u003EToestemming intrekken\u003C\/button\u003E\n      \n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":true,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"https:\/\/www.paddle.be","popup_link_new_window":true,"popup_position":false,"fixed_top_position":true,"popup_language":"nl","store_consent":true,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":true,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":0,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"categories","automatic_cookies_removal":true,"allowed_cookies":"required:cookie-agreed\r\nrequired:cookie-agreed-categories\r\nrequired:cookie-agreed-version\r\nrequired:has_js\r\nstatistics:_utma\r\nstatistics:_utmb\t\r\nstatistics:_utmc\r\nstatistics:_utmt\r\nstatistics:_utmz\r\nstatistics:_ga\t\r\nstatistics:_gid\r\nstatistics:_gat\r\nstatistics:_gat_UA_*\r\nstatistics:_gat_gtag_UA_*\r\nadvertising:NID\t\r\nadvertising:ANID\r\nadvertising:IDE\t\r\nadvertising:RUL\r\nadvertising:1P_JAR\t\r\nadvertising:CONSENT\r\nadvertising:__Secure-3PAPISID\r\nadvertising:__Secure-3PSID\r\nadvertising:__Secure-3PSIDCC\r\nadvertising:SSID\r\nadvertising:SIDCC\r\nadvertising:SID\r\nadvertising:SAPISID\r\nadvertising:APISID\r\nadvertising:HSID\r\nadvertising:PREF\r\nadvertising:VISITOR_INFO1_LIVE\r\nadvertising:YSC\r\nadvertising:yt.innertube::nextId\r\nadvertising:yt.innertube::requests\r\nadvertising:yt-remote-cast-installed\r\nadvertising:yt-remote-cast-available\r\nadvertising:yt-remote-connected-devices\r\nadvertising:yt-remote-device-id\r\nadvertising:yt-remote-fast-check-period\r\nadvertising:yt-remote-session-app\r\nadvertising:yt-remote-session-name\r\nadvertising:yt-player-headers-readable\r\nadvertising:yt-player-bandaid-host\r\nadvertising:yt-player-bandwidth\r\nfont_size","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy-instellingen\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWij gebruiken cookies op deze site om je gebruikerservaring te verbeteren\u003C\/h2\u003E\u003Cp\u003EJe hebt toestemming gegeven voor het plaatsen van cookies.\u003C\/p\u003E\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EToestemming intrekken\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","reject_message":null,"withdraw_enabled":false,"reload_options":1,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":["required","statistics","advertising"],"cookie_categories_details":{"required":{"uuid":"4ea9fc18-080e-4a62-9202-c22a28568173","langcode":"en","status":true,"dependencies":[],"id":"required","label":"Strikt noodzakelijke cookies ","description":"","checkbox_default_state":"required","weight":-10},"statistics":{"uuid":"1120469f-bb33-44dc-bb0b-bd5ac68ca3bb","langcode":"en","status":true,"dependencies":[],"id":"statistics","label":"Analytische cookies","description":"","checkbox_default_state":"unchecked","weight":-9},"advertising":{"uuid":"7093a219-2d0b-4ca7-8dae-34b6863db1ae","langcode":"en","status":true,"dependencies":[],"id":"advertising","label":"Advertentie cookies","description":"","checkbox_default_state":"unchecked","weight":-8}},"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true,"unverified_scripts":[]},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":0,"animateAccordionOpenAndClose":1,"openTabsWithHash":0,"allowHtmlInTitles":1}},"eu_cookie_compliance_matomo":{"matomo_tracking_script":true,"categories":[]},"paddle_components":{"read_more_clickable_area":"button_only"},"drupalSettings":{"drupalSettings":{"paddle_font_resize":{"font_size_small":"14","font_size_normal":"18","font_size_large":"22","font_size":""}}},"user":{"uid":0,"permissionsHash":"455c723e2a6a39869963fab95412872ca2938348bd40e4f19fb61e3c476ee6cc"}}</script>
+<script data-cookieconsent="ignore" src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script data-cookieconsent="ignore" src="/sites/default/files/js/js_Nn_V2EIkxmwSU24i2XJvVXD8d-JJ78pMlwPisrVAXHg.js?scope=footer&amp;delta=1&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJxtkWGOhCAMhS-EkuyFmgodp7FSAnV2vf066uia9R997yt9FGSPDL1oh-LCQJFNC2AIWiJr8sepfRRNRim6oDowQVhLg0506St-k5tdbnZ5oQv5WKaM0saiuZvMNDma4LhnzMKYAvk78ZaEEU1HvW3YPUc_JpyGz-y9dHvnDmkgUYOMMQr59yWalvTtmr6phCU83ebC4dYTrDdmwhf3aMvOtiWcSCH_P66-qBSOVC-cYOon7Kmp32zhuSzyr1tJKNhXs_wO1codC9t8IYxHgqwyP1jk6miGMyJErllwdttbATMDTqZrQLL3qFv9Fx8A4LU"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tg2bdr"></script>
+<script data-cookieconsent="ignore" src="/sites/default/files/js/js_jAJd9ncy7OR1tAT-AlRW_y80TbpJHdk2CFP0y525M8s.js?scope=footer&amp;delta=3&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJxtkWGOhCAMhS-EkuyFmgodp7FSAnV2vf066uia9R997yt9FGSPDL1oh-LCQJFNC2AIWiJr8sepfRRNRim6oDowQVhLg0506St-k5tdbnZ5oQv5WKaM0saiuZvMNDma4LhnzMKYAvk78ZaEEU1HvW3YPUc_JpyGz-y9dHvnDmkgUYOMMQr59yWalvTtmr6phCU83ebC4dYTrDdmwhf3aMvOtiWcSCH_P66-qBSOVC-cYOon7Kmp32zhuSzyr1tJKNhXs_wO1codC9t8IYxHgqwyP1jk6miGMyJErllwdttbATMDTqZrQLL3qFv9Fx8A4LU"></script>
+<script defer="" src="/themes/custom/ocelot_paddle/assets/js/ocelot_paddle.base.min.js?v=1"></script>
+<script data-cookieconsent="ignore" src="/sites/default/files/js/js_1vv3ZOJx_hDhjOThJPPglqke0PB4UwBic63A-c2z85U.js?scope=footer&amp;delta=5&amp;language=nl&amp;theme=ocelot_paddle&amp;include=eJxtkWGOhCAMhS-EkuyFmgodp7FSAnV2vf066uia9R997yt9FGSPDL1oh-LCQJFNC2AIWiJr8sepfRRNRim6oDowQVhLg0506St-k5tdbnZ5oQv5WKaM0saiuZvMNDma4LhnzMKYAvk78ZaEEU1HvW3YPUc_JpyGz-y9dHvnDmkgUYOMMQr59yWalvTtmr6phCU83ebC4dYTrDdmwhf3aMvOtiWcSCH_P66-qBSOVC-cYOon7Kmp32zhuSzyr1tJKNhXs_wO1codC9t8IYxHgqwyP1jk6miGMyJErllwdttbATMDTqZrQLL3qFv9Fx8A4LU"></script>
+<script>
+  (($, Drupal, drupalSettings) => {
+    $(document).ready(function () {
+      //    $(".path-node .layout-builder__custom.page_wide.layout.layout--onecol").insertBefore("#block-ocelot-paddle-breadcrumbs").addClass("js-show");
+      $("<div class='header-hero'></div>").insertAfter("header.header");
+    });
+  })(jQuery, Drupal, drupalSettings);
+</script>
+<script>
+  jQuery(document).ready(function () {
+    var windowWidth = window.innerWidth;
+
+    let page_lang = jQuery("html").attr("lang");
+    var logo_img_path_en = "/sites/default/files/2021-07/logo_en.jpg";
+    var logo_img_path_fr = "/sites/default/files/2021-07/logo_fr.jpg";
+    var logo_img_path_de = "/sites/default/files/2021-07/logo_de.jpg";
+    var logo_img_path_nl = "/sites/default/files/2021-07/logo.jpg";
+    switch (page_lang) {
+      case "nl-be":
+        jQuery(".header .header__wrapper .logo img")
+          .attr("src", logo_img_path_nl)
+          .css("visibility", "visible");
+        jQuery(".header .paddle-search-form .form-item input").attr(
+          "placeholder",
+          "Zoeken"
+        );
+        break;
+      case "en":
+        jQuery(".header .header__wrapper .logo img")
+          .attr("src", logo_img_path_en)
+          .css("visibility", "visible");
+        jQuery(".header .paddle-search-form .form-item input").attr(
+          "placeholder",
+          "Search"
+        );
+        break;
+      case "fr":
+        jQuery(".header .header__wrapper .logo img")
+          .attr("src", logo_img_path_fr)
+          .css("visibility", "visible");
+        jQuery(".header .paddle-search-form .form-item input").attr(
+          "placeholder",
+          "Chercher"
+        );
+        break;
+      case "de":
+        jQuery(".header .header__wrapper .logo img")
+          .attr("src", logo_img_path_de)
+          .css("visibility", "visible");
+        jQuery(".header .paddle-search-form .form-item input").attr(
+          "placeholder",
+          "Suche"
+        );
+        break;
+    }
+
+    //--------- Subsite JS
+    var subsite_home_url = "/home-bluf";
+    var subsite_logo_img_path_en = "/sites/default/files/2021-07/logo_en.jpg";
+    var subsite_logo_img_path_fr = "/sites/default/files/2021-07/logo_fr.jpg";
+    var subsite_logo_img_path_de = "/sites/default/files/2021-07/logo_de.jpg";
+    var subsite_logo_img_path_nl = "/sites/default/files/2021-07/logo.jpg";
+
+    if (jQuery("body").hasClass("body_subsite")) {
+      switch (page_lang) {
+        case "nl":
+          jQuery(".header .header__wrapper .logo img")
+            .attr("src", subsite_logo_img_path_nl)
+            .css("visibility", "visible");
+          break;
+        case "en":
+          jQuery(".header .header__wrapper .logo img")
+            .attr("src", subsite_logo_img_path_en)
+            .css("visibility", "visible");
+          break;
+        case "fr":
+          jQuery(".header .header__wrapper .logo img")
+            .attr("src", subsite_logo_img_path_fr)
+            .css("visibility", "visible");
+          break;
+        case "de":
+          jQuery(".header .header__wrapper .logo img")
+            .attr("src", subsite_logo_img_path_de)
+            .css("visibility", "visible");
+          break;
+      }
+
+      jQuery(".header__wrapper .logo").attr("href", subsite_home_url);
+      jQuery(".page-wrapper .breadcrumb .breadcrumb-item:first-child a").attr(
+        "href",
+        subsite_home_url
+      );
+      jQuery(".subsite_main_navigation").insertBefore(
+        ".page-wrapper .header #block-language-dropdown"
+      );
+
+      if (windowWidth > 991) {
+        jQuery('<div class="subsite-header-search-btn"></div>').insertBefore(
+          "#block-topnavigation"
+        );
+      } else {
+        jQuery('<div class="subsite-header-search-btn"></div>').insertAfter(
+          ".logo"
+        );
+      }
+      jQuery(".subsite-header-search-btn").click(function () {
+        jQuery(".header").toggleClass("show-subsite-search");
+      });
+
+      if (jQuery("body").hasClass("body_subsite")) {
+        if (jQuery(".comp_subsite_bluf_page_banner").length) {
+          var banner_img_src = jQuery(
+            ".comp_subsite_bluf_page_banner .media-frame img"
+          )
+            .attr("src")
+            .replace("_zero", "_xl");
+          jQuery("#block-ocelot-paddle-page-title").css(
+            "--background-image",
+            "url(" + banner_img_src + ")"
+          );
+        }
+      }
+    } //END subsite
+    if (jQuery("body").hasClass("page-node-type-event")) {
+      jQuery(
+        ".field-block.field-date, .extra-field-block.field-ical, .field-block.field-address, .field-block.field-organiser, .field-block.field-phone, .field-block.field-mail, .field-block.field-website"
+      ).wrapAll('<div class="event-info-wrapper" />');
+    }
+
+    if (jQuery(".teaser__image--homepage").length) {
+      jQuery(".teaser__image--homepage")
+        .closest(".row")
+        .addClass("comp-btn-with-icons-wrapper");
+    }
+    switch (page_lang) {
+      case "nl-be":
+        var readMore =
+          '<a class="read-more"><span>Lees meer </span><i class="fas fa-chevron-right"></i></div>';
+        break;
+      case "nl":
+        var readMore =
+          '<a class="read-more"><span>Lees meer </span><i class="fas fa-chevron-right"></i></div>';
+        break;
+      case "en":
+        var readMore =
+          '<a class="read-more"><span>Read more </span><i class="fas fa-chevron-right"></i></div>';
+        break;
+      case "fr-be":
+        var readMore =
+          '<a class="read-more"><span>Lire plus </span><i class="fas fa-chevron-right"></i></div>';
+        break;
+      case "fr":
+        var readMore =
+          '<a class="read-more"><span>Lire plus </span><i class="fas fa-chevron-right"></i></div>';
+        break;
+      case "de":
+        var readMore =
+          '<a class="read-more"><span>Mehr lesen </span><i class="fas fa-chevron-right"></i></div>';
+        break;
+    }
+
+    jQuery(
+      ".paddle-components-list-block-wrapper .view-mode--summary, .paddle-components-list-block-wrapper .view-mode--spotlight"
+    ).each(function () {
+      let cardHref = jQuery("h2 a", this).attr("href");
+
+      jQuery("> div:not([data-contextual-id])", this).append(
+        jQuery(readMore).attr("href", cardHref)
+      );
+    });
+  }); //End Document
+</script>
+</body>
+</html>

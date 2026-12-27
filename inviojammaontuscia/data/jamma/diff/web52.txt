@@ -1,0 +1,39 @@
+<link href="/core/modules/views/css/views-responsive-grid.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/misc/components/progress.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/misc/components/ajax-progress.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/align.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/fieldgroup.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/container-inline.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/clearfix.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/details.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/hidden.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/item-list.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/js.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/nowrap.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/position-container.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/reset-appearance.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/resize.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/system-status-counter.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/system-status-report-counters.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/system-status-report-general-info.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/system/css/components/tablesort.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/core/modules/views/css/views.module.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/eu_cookie_compliance/css/eu_cookie_compliance.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/modules/contrib/addtoany/css/addtoany.css?tfdwrq" media="all" rel="stylesheet"/>
+<link href="/themes/pa_theme/dist/css/theme.min.css?tfdwrq" media="all" rel="stylesheet"/>
+<div class="region region-before-content-second-full-width" id="it-region-before-content-second-full-width"><div class="views-element-container block block-views block-views-blockagcom-copertine-comunicazione-eventi-e-agenda" id="it-block-pa-theme-copertina-eventi-e-agenda"><div data-block="before_content_second_full_width pa_theme_copertina_eventi_e_agenda"><div class="view view-agcom-copertine-comunicazione view-id-agcom_copertine_comunicazione view-name-agcom-copertine-comunicazione view-display-id-eventi_e_agenda js-view-dom-id-b414012455b0e5b20af6d2ffeada7fca8be9c1ac3b87fc8797aab31c91a3e428"></div></div></div></div>
+<main class="content_padding_bottom" id="it-main-content" role="main"><div class="it-local-tasks_wrapper d-print-none container"></div><div class="it-help__wrapper container"></div><div class="it-notification__wrapper container"><div class="region region-notification" id="it-region-notification"><div class="hidden" data-drupal-messages-fallback=""></div></div></div><div class="container"><div class="row"><div class="col-12"><div class="it-content__wrapper"><div class="region region-content" id="it-region-content"><div class="block block-system block-system-main-block" id="it-block-pa-theme-content"><div class="views-element-container"><div class="view view-agcom-elenchi-comunicazione view-id-agcom_elenchi_comunicazione view-name-agcom-elenchi-comunicazione view-display-id-eventi_e_agenda js-view-dom-id-cf53695ddd7dccc399dae67c8a898d7a6398b3f1f119679bd0e62260b0cb25e9"><div class="views-view-responsive-grid views-view-responsive-grid--horizontal" style="--views-responsive-grid--column-count:4;--views-responsive-grid--cell-min-width:400px;--views-responsive-grid--layout-gap:10px;"><div class="views-view-responsive-grid__item"><div class="views-view-responsive-grid__item-inner"><div class="card-wrapper card-avviso card-spacexx"><article class="bordo-rossoxx card card-big card-bg border-bottom-card colore-settore" style="--colore-settore-var: #716F0F;"><a class="flag-icon" href="/competenze/media" style="color:#FFFFFF; background: #716F0F !important; "><i class="fontello-icon icon-tv"></i> 
+				  </div></div><div class="altro-avviso-wrapper"></div><div class="it-card-footer"><a class="read-more" href="/comunicazione/avvisi/comunicazione-del-23-aprile-2026" title="Scopri di più su Comunicazione del 23 aprile 2026"><span class="text">Scopri di più</span><span class="visually-hidden">about Comunicazione del 23 aprile 2026</span><svg aria-hidden="true" aria-label="hidden" class="icon"><use href="/themes/pa_theme/dist/svg/sprites.svg#it-arrow-right" xlink:href="/themes/pa_theme/dist/svg/sprites.svg#it-arrow-right"></use></svg></a></div></div></article></div></div></div><div class="views-view-responsive-grid__item"><div class="views-view-responsive-grid__item-inner"><div class="card-wrapper card-avviso card-spacexx"><article class="bordo-rossoxx card card-big card-bg border-bottom-card card-img colore-settore" style="--colore-settore-var: #952D4E;"><a class="flag-icon" href="/competenze/piattaforme-online" style="color:#FFFFFF; background: #952D4E !important; "><i class="fontello-icon icon-piattaforme-online"></i> 
+<script src="/sites/default/files/languages/it_3KpLw5WaXtwgRhGY9SsiXYEMgIzEoAGBDHu3LejW8ng.js?tfdwrq"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.5.10"></script>
+<script src="/core/misc/drupal.js?v=10.5.10"></script>
+<script src="/core/misc/drupal.init.js?v=10.5.10"></script>
+<script src="/modules/contrib/addtoany/js/addtoany.js?v=10.5.10"></script>
+<script src="/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?v=10.5.10"></script>
+<script src="/core/misc/progress.js?v=10.5.10"></script>
+<script src="/core/misc/debounce.js?v=10.5.10"></script>
+<script src="/core/misc/announce.js?v=10.5.10"></script>
+<script src="/core/misc/message.js?v=10.5.10"></script>
+<script src="/core/misc/ajax.js?v=10.5.10"></script>
+<script src="/themes/pa_theme/src/js/override/ajax.override.js?tfdwrq"></script>
+<script src="/themes/pa_theme/dist/js/theme.min.js?tfdwrq"></script>
