@@ -1,6 +1,9 @@
 """Access to the public Decisioni e pareri search and documents."""
 
 import logging
+import json
+import time
+from pathlib import Path
 import re
 from io import BytesIO
 from urllib.parse import parse_qs, unquote, urljoin, urlsplit
@@ -11,9 +14,12 @@ from bs4 import BeautifulSoup
 logger = logging.getLogger(__name__)
 
 SEARCH_URL = "https://www.giustizia-amministrativa.it/web/guest/dcsnprr"
-NEW_SEARCH_URL = "https://www.giustizia-amministrativa.it/web/guest/decisione-e-pareri"
+NEW_SEARCH_URL = "https://trasparenza.cds.giustizia-amministrativa.it/decisione-e-pareri"
 LEGACY_SEARCH_URL = "https://www.giustizia-amministrativa.it/dcsnprr-old"
+HTTP_SEARCH_URLS = ("https://www.giustizia-amministrativa.it/web/guest/decisione-e-pareri", SEARCH_URL, LEGACY_SEARCH_URL)
 PAGE_SIZE = 60
+SEARCH_INTERVAL = 3
+RETRY_DELAYS = (60, 120)
 NO_RESULTS = re.compile(
     r"\b(?:nessun[oa]? (?:risultat[oi]|provvediment[oi])|"
     r"non (?:sono stati )?trovat[oi] (?:risultati|provvedimenti)|"
@@ -24,6 +30,30 @@ NO_RESULTS = re.compile(
 
 class SearchError(RuntimeError):
     """The portal did not return a recognisable search response."""
+
+
+class PortalAccessError(SearchError):
+    def __init__(self, status, url, retry_after=None):
+        parsed = urlsplit(url)
+        super().__init__(f"HTTP {status} da {parsed.netloc}{parsed.path}")
+        self.retry_after = retry_after
+
+
+def _check_response(response):
+    if response.status_code in (403, 429):
+        raise PortalAccessError(response.status_code, response.url, response.headers.get("Retry-After"))
+    response.raise_for_status()
+
+
+def _wait(seconds, stop_check):
+    deadline = time.monotonic() + seconds
+    while True:
+        if stop_check and stop_check():
+            raise SearchError("Ricerca interrotta dall'utente")
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            return
+        time.sleep(min(remaining, 1))
 
 
 def _find_search_form(soup):
@@ -127,7 +157,7 @@ def parse_decisions(html, base_url):
 
 def _search_http(session, url, term, year, timeout):
     response = session.get(url, timeout=timeout, verify=False)
-    response.raise_for_status()
+    _check_response(response)
     soup = BeautifulSoup(response.content, "html.parser")
     form, search_name = _find_search_form(soup)
     if form is None:
@@ -140,7 +170,7 @@ def _search_http(session, url, term, year, timeout):
         result = session.get(action, params=payload, headers=headers, timeout=timeout, verify=False)
     else:
         result = session.post(action, data=payload, headers=headers, timeout=timeout, verify=False)
-    result.raise_for_status()
+    _check_response(result)
     decisions = parse_decisions(result.content, result.url)
     if decisions:
         return decisions
@@ -166,8 +196,12 @@ def _search_new_portal(term, year, timeout):
             try:
                 page = browser.new_page(locale="it-IT")
                 page.set_default_timeout(timeout * 1000)
-                page.goto(NEW_SEARCH_URL, wait_until="domcontentloaded", timeout=timeout * 1000)
-                keyword = page.get_by_placeholder("Cerca per parola chiave")
+                response = page.goto(NEW_SEARCH_URL, wait_until="domcontentloaded", timeout=timeout * 1000)
+                if response and response.status in (403, 429):
+                    raise PortalAccessError(response.status, response.url, response.headers.get("retry-after"))
+                if response and response.status >= 400:
+                    raise SearchError(f"HTTP {response.status} aprendo il nuovo portale")
+                keyword = page.get_by_placeholder(re.compile(r"cerca per parola chiave", re.I))
                 keyword.fill(term)
                 if year:
                     year_select = page.locator("select:visible").filter(
@@ -213,19 +247,66 @@ def _search_new_portal(term, year, timeout):
         raise SearchError(f"Errore durante la ricerca nel nuovo portale: {exc}") from exc
 
 
-def search_decisions(session, term, year, timeout):
-    """Use the public search form, with support for the new JavaScript portal."""
-    errors = []
-    for url in (NEW_SEARCH_URL, SEARCH_URL, LEGACY_SEARCH_URL):
+def search_decisions(session, term, year, timeout, stop_check=None, search_interval_seconds=SEARCH_INTERVAL):
+    """Reuse the working search route and respect temporary portal refusals."""
+    state = getattr(session, "_giustizia_search_state", None)
+    if not isinstance(state, dict):
+        state = {"route": None, "last_search": None}
+        session._giustizia_search_state = state
+
+    last = state["last_search"]
+    _wait(max(0, search_interval_seconds) if last is not None else 0, stop_check)
+    state["last_search"] = time.monotonic()
+
+    def search_route(route):
+        if route == "browser":
+            return _search_new_portal(term, year, timeout)
+        return _search_http(session, route, term, year, timeout)
+
+    if state["route"] is None:
+        errors = []
+        for route in (*HTTP_SEARCH_URLS, "browser"):
+            try:
+                decisions = search_route(route)
+            except (requests.RequestException, SearchError) as error:
+                errors.append(str(error))
+            else:
+                state["route"] = route
+                return decisions
+        raise SearchError("; ".join(errors))
+
+    for attempt in range(len(RETRY_DELAYS) + 1):
         try:
-            return _search_http(session, url, term, year, timeout)
-        except (requests.RequestException, SearchError) as exc:
-            errors.append(str(exc))
-    try:
-        return _search_new_portal(term, year, timeout)
-    except SearchError as exc:
-        errors.append(str(exc))
-        raise SearchError("; ".join(errors)) from exc
+            return search_route(state["route"])
+        except PortalAccessError as error:
+            if attempt == len(RETRY_DELAYS):
+                raise
+            retry_after = int(error.retry_after) if error.retry_after and error.retry_after.isdigit() else 0
+            delay = max(RETRY_DELAYS[attempt], retry_after)
+            logger.warning("%s. Pausa di %d secondi, poi riprovo '%s'.", error, delay, term)
+            _wait(delay, stop_check)
+            state["last_search"] = time.monotonic()
+        except requests.RequestException as error:
+            raise SearchError(str(error)) from error
+
+
+def load_search_start(data_folder, terms, year):
+    path = Path(data_folder) / "search_progress.json"
+    if path.exists():
+        try:
+            state = json.loads(path.read_text(encoding="utf-8"))
+            if state.get("year") == str(year) and state.get("next_term") in terms:
+                return terms.index(state["next_term"])
+        except (ValueError, OSError):
+            logger.warning("Impossibile leggere il progresso della ricerca Giustizia")
+    return 0
+
+
+def save_search_progress(data_folder, next_term, year):
+    path = Path(data_folder) / "search_progress.json"
+    temporary_path = path.with_suffix(".tmp")
+    temporary_path.write_text(json.dumps({"year": str(year), "next_term": next_term}), encoding="utf-8")
+    temporary_path.replace(path)
 
 
 def fetch_decision_text(session, url, timeout):

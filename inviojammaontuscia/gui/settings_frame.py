@@ -382,6 +382,7 @@ class SettingsFrame(tk.Frame):
         self.jamma_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")
         self.jamma_prompt = self._create_text_field(parent, "Prompt AI:", height=8)
         self.jamma_timeout = self._create_entry_field(parent, "Timeout (secondi):")
+        self.jamma_search_interval = self._create_entry_field(parent, "Pausa tra ricerche (sec):")
         self.jamma_keywords = self._create_text_field(parent, "Parole Chiave (una per riga):", height=4)
         
     def _create_ontuscia_section(self):
@@ -395,6 +396,7 @@ class SettingsFrame(tk.Frame):
         self.ontuscia_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")
         self.ontuscia_prompt = self._create_text_field(parent, "Prompt AI:", height=8)
         self.ontuscia_timeout = self._create_entry_field(parent, "Timeout (secondi):")
+        self.ontuscia_search_interval = self._create_entry_field(parent, "Pausa tra ricerche (sec):")
         self.ontuscia_keywords = self._create_text_field(parent, "Parole Chiave (una per riga):", height=4)
     
     def _create_giustizia_section(self):
@@ -408,6 +410,7 @@ class SettingsFrame(tk.Frame):
         self.giustizia_subject_prefix = self._create_entry_field(parent, "Prefisso Oggetto:")
         self.giustizia_prompt = self._create_text_field(parent, "Prompt AI:", height=8)
         self.giustizia_timeout = self._create_entry_field(parent, "Timeout (secondi):")
+        self.giustizia_search_interval = self._create_entry_field(parent, "Pausa tra ricerche (sec):")
         
     def _create_scheduler_section(self):
         parent = self.scrollable_frame
@@ -455,6 +458,8 @@ class SettingsFrame(tk.Frame):
         self.jamma_prompt.insert("1.0", jamma.get("prompt", ""))
         self.jamma_timeout.delete(0, tk.END)
         self.jamma_timeout.insert(0, str(jamma.get("timeout", 60)))
+        self.jamma_search_interval.delete(0, tk.END)
+        self.jamma_search_interval.insert(0, str(jamma.get("search_interval_seconds", 0)))
         self.jamma_keywords.delete("1.0", tk.END)
         self.jamma_keywords.insert("1.0", "\n".join(jamma.get("keywords", [])))
         
@@ -473,6 +478,8 @@ class SettingsFrame(tk.Frame):
         self.ontuscia_prompt.insert("1.0", ontuscia.get("prompt", ""))
         self.ontuscia_timeout.delete(0, tk.END)
         self.ontuscia_timeout.insert(0, str(ontuscia.get("timeout", 60)))
+        self.ontuscia_search_interval.delete(0, tk.END)
+        self.ontuscia_search_interval.insert(0, str(ontuscia.get("search_interval_seconds", 0)))
         self.ontuscia_keywords.delete("1.0", tk.END)
         self.ontuscia_keywords.insert("1.0", "\n".join(ontuscia.get("keywords", [])))
         
@@ -491,6 +498,8 @@ class SettingsFrame(tk.Frame):
         self.giustizia_prompt.insert("1.0", giustizia.get("prompt", ""))
         self.giustizia_timeout.delete(0, tk.END)
         self.giustizia_timeout.insert(0, str(giustizia.get("timeout", 60)))
+        self.giustizia_search_interval.delete(0, tk.END)
+        self.giustizia_search_interval.insert(0, str(giustizia.get("search_interval_seconds", 3)))
         
         # Scheduler
         scheduler = settings.get("scheduler", {})
@@ -505,6 +514,13 @@ class SettingsFrame(tk.Frame):
             messagebox.showwarning("Modello mancante", "Seleziona un modello Gemini dalle impostazioni AI.")
             return
         try:
+            search_intervals = {
+                "jamma": int(self.jamma_search_interval.get().strip() or 0),
+                "ontuscia": int(self.ontuscia_search_interval.get().strip() or 0),
+                "giustizia": int(self.giustizia_search_interval.get().strip() or 3),
+            }
+            if any(value < 0 for value in search_intervals.values()):
+                raise ValueError("La pausa tra ricerche deve essere un numero di secondi maggiore o uguale a zero.")
             self.config_manager.settings["ai"] = {
                 "google_api_key": self.ai_api_key.get().strip(),
                 "model": self.model_var.get(),  # Get from StringVar
@@ -526,6 +542,7 @@ class SettingsFrame(tk.Frame):
                 },
                 "prompt": self.jamma_prompt.get("1.0", tk.END).strip(),
                 "timeout": int(self.jamma_timeout.get() or 60),
+                "search_interval_seconds": search_intervals["jamma"],
                 "keywords": jamma_keywords,
                 "sites_no_keywords": self.config_manager.get("jamma", "sites_no_keywords", default=[])
             }
@@ -542,6 +559,7 @@ class SettingsFrame(tk.Frame):
                 },
                 "prompt": self.ontuscia_prompt.get("1.0", tk.END).strip(),
                 "timeout": int(self.ontuscia_timeout.get() or 60),
+                "search_interval_seconds": search_intervals["ontuscia"],
                 "keywords": ontuscia_keywords
             }
             
@@ -558,6 +576,7 @@ class SettingsFrame(tk.Frame):
                 },
                 "prompt": self.giustizia_prompt.get("1.0", tk.END).strip(),
                 "timeout": int(self.giustizia_timeout.get() or 60),
+                "search_interval_seconds": search_intervals["giustizia"],
                 "search_terms": existing_giustizia.get("search_terms", [])
             }
             

@@ -4,6 +4,7 @@ import json
 import logging
 import os
 import re
+import time
 from abc import ABC, abstractmethod
 from pathlib import Path
 from typing import List, Optional, Set, Tuple
@@ -452,6 +453,7 @@ class BaseScraper(ABC):
             
         pbar = tqdm(enumerate(websites), total=len(websites))
         
+        first_search = True
         for i, website in pbar:
             # Check if we should stop
             if self.should_stop():
@@ -464,6 +466,16 @@ class BaseScraper(ABC):
                 tqdm.write(f"Skipping {website} (commented out)")
                 continue
                 
+            if not first_search:
+                for _ in range(max(0, self.config.search_interval_seconds)):
+                    if self.should_stop():
+                        pbar.close()
+                        return
+                    time.sleep(1)
+                if self.should_stop():
+                    pbar.close()
+                    return
+            first_search = False
             pbar.set_description(self.get_website_name(website))
             
             try:

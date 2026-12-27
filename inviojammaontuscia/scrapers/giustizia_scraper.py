@@ -14,7 +14,9 @@ from tqdm import tqdm
 from ..config import get_config_manager
 from ..services.ai_processor import AIProcessor
 from ..services.email_service import EmailService
-from ..services.giustizia_client import search_decisions, fetch_decision_text
+from ..services.giustizia_client import (
+    SearchError, search_decisions, fetch_decision_text, load_search_start, save_search_progress,
+)
 
 # Disable SSL warnings
 import urllib3
@@ -72,21 +74,24 @@ class GiustiziaScraper:
         """Fetch and clean article text from URL."""
         return fetch_decision_text(self.session, url, self.config.timeout)
 
-    def search_term(self, search_term: str, year_filter: str = None, storico: bool = False) -> None:
+    def search_term(self, search_term: str, year_filter: str = None, storico: bool = False) -> bool:
         """Search for decisions and process the ones that have not been seen."""
         processed_ids = self.load_processed_ids()
         try:
-            decisions = search_decisions(self.session, search_term, year_filter, self.config.timeout)
+            decisions = search_decisions(
+                self.session, search_term, year_filter, self.config.timeout,
+                self.should_stop, self.config.search_interval_seconds,
+            )
             if not decisions:
                 tqdm.write(f"Nessun risultato per '{search_term}'")
-                return
+                return True
 
             tqdm.write(f"Trovati {len(decisions)} risultati per '{search_term}'")
             with tqdm(decisions, desc=search_term) as progress:
                 for decision_id, link in progress:
                     if self.should_stop():
                         tqdm.write("Scraper interrotto dall'utente")
-                        return
+                        return False
 
                     progress.set_description(f"{search_term} - {decision_id}")
                     if decision_id in processed_ids:
@@ -109,9 +114,13 @@ class GiustiziaScraper:
                     elif ai_result:
                         tqdm.write(f"Errore invio email per {decision_id}; riproverò al prossimo ciclo")
 
+            return True
+        except SearchError:
+            raise
         except Exception as e:
             logger.exception(f"Error searching for '{search_term}': {e}")
             tqdm.write(f"Errore ricerca '{search_term}': {e}")
+            return False
 
     def run(self, storico: bool = False) -> None:
         """
@@ -129,8 +138,19 @@ class GiustiziaScraper:
             
         tqdm.write(f"Avvio ricerca Giustizia Amministrativa per {len(search_terms)} termini")
         
-        for term in search_terms:
+        start = 0 if storico else load_search_start(self.data_folder, search_terms, current_year)
+        if start:
+            tqdm.write(f"Riprendo la ricerca da '{search_terms[start]}'")
+        for index in range(start, len(search_terms)):
+            term = search_terms[index]
             if self.should_stop():
-                tqdm.write("Scraper interrotto dall'utente")
                 return
-            self.search_term(term, current_year, storico=storico)
+            try:
+                if not self.search_term(term, current_year, storico=storico):
+                    return
+            except SearchError as error:
+                tqdm.write(f"Ricerca interrotta a '{term}': {error}. Riprenderò da qui al prossimo ciclo.")
+                return
+            if not storico:
+                next_term = search_terms[index + 1] if index + 1 < len(search_terms) else search_terms[0]
+                save_search_progress(self.data_folder, next_term, current_year)

@@ -6,3 +6,5 @@ __pycache__/
 .env
 .env.*
 pending_mail/
+search_progress.json
+search_progress.tmp

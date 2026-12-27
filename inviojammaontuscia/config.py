@@ -64,6 +64,7 @@ class ScraperConfig:
     timeout: int = 60
     keywords: List[str] = field(default_factory=list)
     sites_no_keywords: List[str] = field(default_factory=list)
+    search_interval_seconds: int = 0
     
     def to_dict(self) -> Dict[str, Any]:
         data = asdict(self)
@@ -85,6 +86,7 @@ class GiustiziaConfig:
     prompt: str = ""
     timeout: int = 60
     search_terms: List[str] = field(default_factory=list)
+    search_interval_seconds: int = 3
     
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -259,6 +261,7 @@ class ConfigManager:
                 },
                 "prompt": "Usa il contenuto per creare un articolo giornalistico in italiano. Scrivi l'articolo come un giornalista professionista, nel titolo non mettere le iniziali di ogni parola in maiuscolo, usa solo le maiuscole dove necessario e dove grammaticamente corretto (per esempio nome di paese, persona etc.). Non inviare articoli in formato HTML. Non usare elenchi e emojii. Non usare sottotitoli. Non usare il doppio asterisco per il bold. Pronto per copia incolla.",
                 "timeout": 60,
+                "search_interval_seconds": 0,
                 "keywords": [
                     "Avvisi", "Novità", "Novita", "News", "AVVISI", "news",
                     "ANNOUNCEMENTS", "INTERACTIVE GAMING", "aktuelnosti", "releases",
@@ -281,6 +284,7 @@ class ConfigManager:
                 },
                 "prompt": "Crea un articolo giornalistico in italiano. Scrivi l'articolo come un giornalista professionista. Non inviare articoli in formato HTML. Non usare elenchi e emojii. Non usare sottotitoli. Non usare il doppio asterisco per il bold.",
                 "timeout": 60,
+                "search_interval_seconds": 0,
                 "keywords": [
                     "Avvisi", "Novità", "Novita", "News", "AVVISI", "news",
                     "Comunicati", "COMUNICATI", "COMUNICATO", "Pubblicata"
@@ -297,6 +301,7 @@ class ConfigManager:
                 },
                 "prompt": "Usa il contenuto di questo documento per creare un articolo giornalistico in italiano. Scrivi l'articolo come un giornalista professionista. Non inviare articoli in formato HTML. Non usare elenchi e emojii. Non usare sottotitoli. Non usare il doppio asterisco per il bold.",
                 "timeout": 60,
+                "search_interval_seconds": 3,
                 "search_terms": [
                     "BINGO", "Scommesse", "awp", "vlt", "gioco", "azzardo",
                     "lotteria", "lotterie", "intrattenimento", "pvr", "ctd",
@@ -433,6 +438,7 @@ class ConfigManager:
             data_folder=str(DATA_DIR / "jamma"),
             prompt=jamma.get("prompt", ""),
             timeout=jamma.get("timeout", 60),
+            search_interval_seconds=jamma.get("search_interval_seconds", 0),
             keywords=jamma.get("keywords", []),
             sites_no_keywords=jamma.get("sites_no_keywords", [])
         )
@@ -456,6 +462,7 @@ class ConfigManager:
             data_folder=str(DATA_DIR / "ontuscia"),
             prompt=ontuscia.get("prompt", ""),
             timeout=ontuscia.get("timeout", 60),
+            search_interval_seconds=ontuscia.get("search_interval_seconds", 0),
             keywords=ontuscia.get("keywords", [])
         )
         
@@ -477,6 +484,7 @@ class ConfigManager:
             data_folder=str(DATA_DIR / "giustizia"),
             prompt=giustizia.get("prompt", ""),
             timeout=giustizia.get("timeout", 60),
+            search_interval_seconds=giustizia.get("search_interval_seconds", 3),
             search_terms=giustizia.get("search_terms", [])
         )
         
