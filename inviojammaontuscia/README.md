@@ -52,9 +52,10 @@ pip install requests beautifulsoup4 google-generativeai tqdm
    - `data/websites_jamma.txt` - One URL per line for Jamma sources
    - `data/websites_ontuscia.txt` - One URL per line for Ontuscia sources
 
-3. Update `config.py` with your credentials:
-   - Google API key for Gemini
-   - Email credentials
+3. Enter the Gemini API key and email credentials in the GUI settings and save.
+   Credentials are stored in the local, Git-ignored `data/secrets.json` file.
+   The command-line scrapers use the same credentials. Gemini also supports
+   the `GOOGLE_API_KEY` or `GEMINI_API_KEY` environment variable.
 
 ## Usage
 

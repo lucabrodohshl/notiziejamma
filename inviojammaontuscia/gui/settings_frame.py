@@ -35,24 +35,14 @@ def fetch_available_models(api_key: str) -> List[str]:
     Returns:
         List of model names (without 'models/' prefix).
     """
-    try:
-        import google.generativeai as genai
-        genai.configure(api_key=api_key)
-        
-        models = []
-        for m in genai.list_models():
-            if 'generateContent' in m.supported_generation_methods:
-                # Extract model name without 'models/' prefix
-                name = m.name
-                if name.startswith('models/'):
-                    name = name[7:]  # Remove 'models/' prefix
-                models.append(name)
-        
-        return models if models else FALLBACK_MODELS
-        
-    except Exception as e:
-        print(f"Error fetching models: {e}")
-        return FALLBACK_MODELS
+    from google import genai
+
+    with genai.Client(api_key=api_key) as client:
+        return [
+            model.name.removeprefix("models/")
+            for model in client.models.list()
+            if model.name and "generateContent" in (model.supported_actions or [])
+        ]
 
 
 class SettingsFrame(tk.Frame):
@@ -273,12 +263,21 @@ class SettingsFrame(tk.Frame):
         self.ai_model_refresh_btn.config(text="Caricamento...", state=tk.DISABLED)
         
         def fetch_thread():
-            models = fetch_available_models(api_key)
-            # Update UI in main thread
-            self.after(0, lambda: self._update_model_list(models))
+            try:
+                models = fetch_available_models(api_key)
+            except Exception as error:
+                code = getattr(error, "code", None)
+                message = f"Impossibile verificare la chiave API (errore {code})." if code else "Impossibile collegarsi all'API Gemini."
+                self.after(0, lambda: self._model_fetch_error(message))
+            else:
+                self.after(0, lambda: self._update_model_list(models))
         
         thread = threading.Thread(target=fetch_thread, daemon=True)
         thread.start()
+
+    def _model_fetch_error(self, message):
+        self.ai_model_refresh_btn.config(text="Aggiorna", state=tk.NORMAL)
+        messagebox.showerror("Errore Gemini", message)
     
     def _update_model_list(self, models: List[str]):
         """Aggiorna la lista dei modelli nel dropdown."""

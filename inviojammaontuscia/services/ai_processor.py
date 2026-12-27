@@ -33,6 +33,8 @@ class AIProcessor:
             config: AI configuration containing API key, model, and retry settings.
         """
         self.config = config
+        if not config.google_api_key:
+            raise ValueError("Inserisci la nuova chiave Gemini in Impostazioni > AI > Chiave API Google.")
         self.client = genai.Client(api_key=config.google_api_key)
         
     def _create_retry_decorator(self):
